@@ -1,0 +1,50 @@
+{
+ "repo": "jt-mchorse/mcp-server-cookbook",
+ "repo_id": 1234883481,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jt-mchorse/mcp-server-cookbook",
+  "databaseId": 1234883481,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Four production-pattern MCP servers (Postgres read-only, FS sandbox, API-with-auth, internal-tools bridge) with security notes and example clients.",
+  "createdAt": "2026-05-10T19:06:10Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 188
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9ff986f943673f412c004b70622ae4dd3f6f6f40"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1234883481/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 180
+}

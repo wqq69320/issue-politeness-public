@@ -1,0 +1,101 @@
+{
+ "repo": "agentnameservice/ans-spec",
+ "repo_id": 1099394437,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "agentnameservice/ans-spec",
+  "databaseId": 1099394437,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An Agent Name Service (ANS) registry, based on https://datatracker.ietf.org/doc/draft-narajala-courtney-ansv2/02",
+  "createdAt": "2025-11-19T00:01:15Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 44
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "a2a"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-discovery"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-identity"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-name-service"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-registry"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-trust"
+     }
+    },
+    {
+     "topic": {
+      "name": "agentic-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-identity"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0922b3d40b17a4c9a47727cd78f63e27a26c0e6c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1099394437/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

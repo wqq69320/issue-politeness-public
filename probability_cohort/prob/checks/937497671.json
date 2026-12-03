@@ -1,0 +1,18 @@
+{
+ "repo": "kisodev/status",
+ "repo_id": 937497671,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "kisodev/status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/kisodev/status",
+  "evidence_urls": [
+   "https://github.com/kisodev/status/issues/9",
+   "https://github.com/kisodev/status/issues/64",
+   "https://github.com/kisodev/status/issues/63"
+  ]
+ },
+ "frame_path": "screen-cache-v1/937497671/inventory.json"
+}

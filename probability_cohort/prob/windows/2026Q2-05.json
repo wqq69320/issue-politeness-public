@@ -1,0 +1,500 @@
+{
+ "window": {
+  "window_id": "2026Q2-05",
+  "stratum": "2026Q2",
+  "offset_minute": 60190,
+  "start": "2026-05-12T19:10:00Z",
+  "end_exclusive": "2026-05-12T19:11:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Cannoneers-of-Create/CreateBigCannons",
+   "number": 912,
+   "issue_id": 4431909939,
+   "created_at": "2026-05-12T19:10:00Z"
+  },
+  {
+   "repo": "sablierapp/sablier",
+   "number": 896,
+   "issue_id": 4431910272,
+   "created_at": "2026-05-12T19:10:02Z"
+  },
+  {
+   "repo": "KofTwentyTwo/Jarvis",
+   "number": 59,
+   "issue_id": 4431910303,
+   "created_at": "2026-05-12T19:10:02Z"
+  },
+  {
+   "repo": "ORNLSlicer/ORNLSlicer",
+   "number": 126,
+   "issue_id": 4431910463,
+   "created_at": "2026-05-12T19:10:04Z"
+  },
+  {
+   "repo": "yvgude/lean-ctx",
+   "number": 208,
+   "issue_id": 4431910568,
+   "created_at": "2026-05-12T19:10:05Z"
+  },
+  {
+   "repo": "RKNF404/chromium-hardening-guide",
+   "number": 46,
+   "issue_id": 4431910674,
+   "created_at": "2026-05-12T19:10:06Z"
+  },
+  {
+   "repo": "rafapcdev/Projeto-Placa-Solar",
+   "number": 42,
+   "issue_id": 4431910639,
+   "created_at": "2026-05-12T19:10:06Z"
+  },
+  {
+   "repo": "dotnet/macios",
+   "number": 25408,
+   "issue_id": 4431910788,
+   "created_at": "2026-05-12T19:10:07Z"
+  },
+  {
+   "repo": "KofTwentyTwo/Jarvis",
+   "number": 60,
+   "issue_id": 4431910734,
+   "created_at": "2026-05-12T19:10:07Z"
+  },
+  {
+   "repo": "tursodatabase/turso",
+   "number": 6963,
+   "issue_id": 4431910922,
+   "created_at": "2026-05-12T19:10:09Z"
+  },
+  {
+   "repo": "semiotic-agentium/agentium-os",
+   "number": 390,
+   "issue_id": 4431910902,
+   "created_at": "2026-05-12T19:10:09Z"
+  },
+  {
+   "repo": "openai/codex",
+   "number": 22367,
+   "issue_id": 4431910940,
+   "created_at": "2026-05-12T19:10:09Z"
+  },
+  {
+   "repo": "Scottcjn/rustchain-bounties",
+   "number": 9166,
+   "issue_id": 4431910991,
+   "created_at": "2026-05-12T19:10:09Z"
+  },
+  {
+   "repo": "sillsdev/interlinearizer-extension",
+   "number": 61,
+   "issue_id": 4431911251,
+   "created_at": "2026-05-12T19:10:10Z"
+  },
+  {
+   "repo": "Automattic/harper",
+   "number": 3364,
+   "issue_id": 4431911191,
+   "created_at": "2026-05-12T19:10:10Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 214,
+   "issue_id": 4431911300,
+   "created_at": "2026-05-12T19:10:11Z"
+  },
+  {
+   "repo": "semiotic-agentium/agentium-os",
+   "number": 391,
+   "issue_id": 4431911302,
+   "created_at": "2026-05-12T19:10:11Z"
+  },
+  {
+   "repo": "53rpent/cubewizard",
+   "number": 8,
+   "issue_id": 4431911310,
+   "created_at": "2026-05-12T19:10:11Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 131,
+   "issue_id": 4431911297,
+   "created_at": "2026-05-12T19:10:11Z"
+  },
+  {
+   "repo": "sb224sc-HT22-VT27/4dt908",
+   "number": 11,
+   "issue_id": 4431911368,
+   "created_at": "2026-05-12T19:10:12Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 132,
+   "issue_id": 4431911427,
+   "created_at": "2026-05-12T19:10:12Z"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "number": 42449,
+   "issue_id": 4431911403,
+   "created_at": "2026-05-12T19:10:12Z"
+  },
+  {
+   "repo": "semiotic-agentium/agentium-os",
+   "number": 392,
+   "issue_id": 4431911524,
+   "created_at": "2026-05-12T19:10:13Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 133,
+   "issue_id": 4431911550,
+   "created_at": "2026-05-12T19:10:14Z"
+  },
+  {
+   "repo": "LuucasCoutinho/Meu-Restaurantee",
+   "number": 10,
+   "issue_id": 4431911612,
+   "created_at": "2026-05-12T19:10:15Z"
+  },
+  {
+   "repo": "dongdongbh/Mindwtr",
+   "number": 480,
+   "issue_id": 4431911666,
+   "created_at": "2026-05-12T19:10:15Z"
+  },
+  {
+   "repo": "semiotic-agentium/agentium-os",
+   "number": 393,
+   "issue_id": 4431911706,
+   "created_at": "2026-05-12T19:10:15Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 134,
+   "issue_id": 4431911708,
+   "created_at": "2026-05-12T19:10:15Z"
+  },
+  {
+   "repo": "KofTwentyTwo/Jarvis",
+   "number": 61,
+   "issue_id": 4431911716,
+   "created_at": "2026-05-12T19:10:15Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 135,
+   "issue_id": 4431911864,
+   "created_at": "2026-05-12T19:10:17Z"
+  },
+  {
+   "repo": "lambertf917/flower-ordering-app-firebase",
+   "number": 240,
+   "issue_id": 4431911921,
+   "created_at": "2026-05-12T19:10:17Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 215,
+   "issue_id": 4431911998,
+   "created_at": "2026-05-12T19:10:18Z"
+  },
+  {
+   "repo": "AstrBotDevs/AstrBot",
+   "number": 8168,
+   "issue_id": 4431911974,
+   "created_at": "2026-05-12T19:10:18Z"
+  },
+  {
+   "repo": "apache/hop",
+   "number": 7118,
+   "issue_id": 4431912005,
+   "created_at": "2026-05-12T19:10:19Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 136,
+   "issue_id": 4431912010,
+   "created_at": "2026-05-12T19:10:19Z"
+  },
+  {
+   "repo": "Dremich/DT-MPC",
+   "number": 4,
+   "issue_id": 4431912009,
+   "created_at": "2026-05-12T19:10:19Z"
+  },
+  {
+   "repo": "UCL-Biosciences/Auto-Prot",
+   "number": 69,
+   "issue_id": 4431912079,
+   "created_at": "2026-05-12T19:10:19Z"
+  },
+  {
+   "repo": "marknutter/coomander",
+   "number": 137,
+   "issue_id": 4431912132,
+   "created_at": "2026-05-12T19:10:20Z"
+  },
+  {
+   "repo": "KofTwentyTwo/Jarvis",
+   "number": 62,
+   "issue_id": 4431912094,
+   "created_at": "2026-05-12T19:10:20Z"
+  },
+  {
+   "repo": "hendpale/Sckwik-mess",
+   "number": 1,
+   "issue_id": 4431912362,
+   "created_at": "2026-05-12T19:10:23Z"
+  },
+  {
+   "repo": "tiffanie-Healy/open-source-delivery-management-software",
+   "number": 279,
+   "issue_id": 4431912495,
+   "created_at": "2026-05-12T19:10:24Z"
+  },
+  {
+   "repo": "gnana997/periscope",
+   "number": 187,
+   "issue_id": 4431912627,
+   "created_at": "2026-05-12T19:10:26Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 216,
+   "issue_id": 4431912650,
+   "created_at": "2026-05-12T19:10:26Z"
+  },
+  {
+   "repo": "zanfranceschi/rinha-de-backend-2026",
+   "number": 3750,
+   "issue_id": 4431912778,
+   "created_at": "2026-05-12T19:10:27Z"
+  },
+  {
+   "repo": "gesundheitskollektiv-berlin/alpra-frontend",
+   "number": 4,
+   "issue_id": 4431912960,
+   "created_at": "2026-05-12T19:10:28Z"
+  },
+  {
+   "repo": "KofTwentyTwo/Jarvis",
+   "number": 63,
+   "issue_id": 4431913358,
+   "created_at": "2026-05-12T19:10:31Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 217,
+   "issue_id": 4431913680,
+   "created_at": "2026-05-12T19:10:33Z"
+  },
+  {
+   "repo": "NumstackPtyLtd/supaproxy-core",
+   "number": 79,
+   "issue_id": 4431913646,
+   "created_at": "2026-05-12T19:10:33Z"
+  },
+  {
+   "repo": "oakwood-commons/scafctl",
+   "number": 371,
+   "issue_id": 4431913615,
+   "created_at": "2026-05-12T19:10:33Z"
+  },
+  {
+   "repo": "Generous-Corp/pulp",
+   "number": 1866,
+   "issue_id": 4431913711,
+   "created_at": "2026-05-12T19:10:34Z"
+  },
+  {
+   "repo": "markmishaev76/Prompt-Shield",
+   "number": 96,
+   "issue_id": 4431913796,
+   "created_at": "2026-05-12T19:10:34Z"
+  },
+  {
+   "repo": "yamagutisenior/nodejs-demoapp",
+   "number": 1,
+   "issue_id": 4431914192,
+   "created_at": "2026-05-12T19:10:37Z"
+  },
+  {
+   "repo": "GnuCash-Pocket/gnucash-android",
+   "number": 479,
+   "issue_id": 4431914098,
+   "created_at": "2026-05-12T19:10:37Z"
+  },
+  {
+   "repo": "bravelycowering/pacman",
+   "number": 3,
+   "issue_id": 4431914115,
+   "created_at": "2026-05-12T19:10:37Z"
+  },
+  {
+   "repo": "NCAR/musica",
+   "number": 873,
+   "issue_id": 4431914526,
+   "created_at": "2026-05-12T19:10:40Z"
+  },
+  {
+   "repo": "aelassas/servy",
+   "number": 1617,
+   "issue_id": 4431914512,
+   "created_at": "2026-05-12T19:10:40Z"
+  },
+  {
+   "repo": "danlourenco/freemarker-preview",
+   "number": 24,
+   "issue_id": 4431914674,
+   "created_at": "2026-05-12T19:10:41Z"
+  },
+  {
+   "repo": "dbadventtruth/dbat",
+   "number": 11,
+   "issue_id": 4431914625,
+   "created_at": "2026-05-12T19:10:41Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 218,
+   "issue_id": 4431914718,
+   "created_at": "2026-05-12T19:10:42Z"
+  },
+  {
+   "repo": "scverse/rustar-aligner",
+   "number": 50,
+   "issue_id": 4431914741,
+   "created_at": "2026-05-12T19:10:42Z"
+  },
+  {
+   "repo": "owainlewis/awesome-artificial-intelligence",
+   "number": 224,
+   "issue_id": 4431914858,
+   "created_at": "2026-05-12T19:10:43Z"
+  },
+  {
+   "repo": "treangenlab/somatem",
+   "number": 120,
+   "issue_id": 4431914905,
+   "created_at": "2026-05-12T19:10:44Z"
+  },
+  {
+   "repo": "gnana997/periscope",
+   "number": 188,
+   "issue_id": 4431914991,
+   "created_at": "2026-05-12T19:10:45Z"
+  },
+  {
+   "repo": "crossplane-contrib/provider-talos",
+   "number": 19,
+   "issue_id": 4431915018,
+   "created_at": "2026-05-12T19:10:45Z"
+  },
+  {
+   "repo": "SimonVTinjar/IDATG2901-Bacheloropgave",
+   "number": 43,
+   "issue_id": 4431915208,
+   "created_at": "2026-05-12T19:10:47Z"
+  },
+  {
+   "repo": "andreknieriem/open-headunit",
+   "number": 499,
+   "issue_id": 4431915224,
+   "created_at": "2026-05-12T19:10:47Z"
+  },
+  {
+   "repo": "assistantgit/salo-board-frontend",
+   "number": 200,
+   "issue_id": 4431915189,
+   "created_at": "2026-05-12T19:10:47Z"
+  },
+  {
+   "repo": "AleHiguera/LosPOP-1",
+   "number": 10,
+   "issue_id": 4431915182,
+   "created_at": "2026-05-12T19:10:47Z"
+  },
+  {
+   "repo": "StudioOrdo/ordo",
+   "number": 219,
+   "issue_id": 4431915435,
+   "created_at": "2026-05-12T19:10:49Z"
+  },
+  {
+   "repo": "new-usemame/Calibre-Web-NextGen",
+   "number": 150,
+   "issue_id": 4431915516,
+   "created_at": "2026-05-12T19:10:50Z"
+  },
+  {
+   "repo": "aidan729/Gain-Knob",
+   "number": 4,
+   "issue_id": 4431915568,
+   "created_at": "2026-05-12T19:10:51Z"
+  },
+  {
+   "repo": "bwendell/gemini-desktop",
+   "number": 306,
+   "issue_id": 4431915682,
+   "created_at": "2026-05-12T19:10:52Z"
+  },
+  {
+   "repo": "lambertf917/flower-ordering-app-firebase",
+   "number": 241,
+   "issue_id": 4431915639,
+   "created_at": "2026-05-12T19:10:52Z"
+  },
+  {
+   "repo": "mhmdsamerdev/VertiFlow",
+   "number": 3,
+   "issue_id": 4431915644,
+   "created_at": "2026-05-12T19:10:52Z"
+  },
+  {
+   "repo": "oakwood-commons/scafctl",
+   "number": 372,
+   "issue_id": 4431915762,
+   "created_at": "2026-05-12T19:10:53Z"
+  },
+  {
+   "repo": "receptron/mulmoclaude",
+   "number": 1323,
+   "issue_id": 4431916092,
+   "created_at": "2026-05-12T19:10:55Z"
+  },
+  {
+   "repo": "franklin02/CORVID",
+   "number": 45,
+   "issue_id": 4431916327,
+   "created_at": "2026-05-12T19:10:56Z"
+  },
+  {
+   "repo": "karpenter-gcp/karpenter-provider-gcp",
+   "number": 330,
+   "issue_id": 4431916249,
+   "created_at": "2026-05-12T19:10:56Z"
+  },
+  {
+   "repo": "tiffanie-Healy/open-source-delivery-management-software",
+   "number": 280,
+   "issue_id": 4431916483,
+   "created_at": "2026-05-12T19:10:58Z"
+  },
+  {
+   "repo": "TheScubaDiver/camera-gallery-card",
+   "number": 124,
+   "issue_id": 4431916517,
+   "created_at": "2026-05-12T19:10:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-05-12T19:10:00Z",
+   "end_exclusive": "2026-05-12T19:11:00Z",
+   "total_count": 80,
+   "incomplete_results": false,
+   "enumerated": 80
+  }
+ ]
+}

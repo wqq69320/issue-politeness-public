@@ -1,0 +1,475 @@
+{
+ "repo": "nextcloud/all-in-one",
+ "repo_id": 433383766,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "AGPL-3.0",
+ "N_eligible": 361,
+ "quarter_counts": {
+  "2025Q1": 58,
+  "2025Q2": 48,
+  "2025Q3": 44,
+  "2025Q4": 67,
+  "2026Q1": 49,
+  "2026Q2": 73,
+  "2026Q3": 20
+ },
+ "pi_issue_given_repo": 0.2770083102493075,
+ "selected": [
+  {
+   "number": 8413,
+   "created_at": "2026-07-03T07:27:59Z"
+  },
+  {
+   "number": 6827,
+   "created_at": "2025-09-06T19:16:12Z"
+  },
+  {
+   "number": 6177,
+   "created_at": "2025-03-16T11:55:06Z"
+  },
+  {
+   "number": 6421,
+   "created_at": "2025-05-18T16:49:53Z"
+  },
+  {
+   "number": 8414,
+   "created_at": "2026-07-03T10:38:29Z"
+  },
+  {
+   "number": 8182,
+   "created_at": "2026-05-20T15:23:51Z"
+  },
+  {
+   "number": 8317,
+   "created_at": "2026-06-13T16:34:22Z"
+  },
+  {
+   "number": 8104,
+   "created_at": "2026-05-14T19:46:53Z"
+  },
+  {
+   "number": 7404,
+   "created_at": "2026-01-10T02:01:52Z"
+  },
+  {
+   "number": 7010,
+   "created_at": "2025-10-20T07:20:44Z"
+  },
+  {
+   "number": 5848,
+   "created_at": "2025-01-08T15:43:31Z"
+  },
+  {
+   "number": 7401,
+   "created_at": "2026-01-09T09:52:33Z"
+  },
+  {
+   "number": 6905,
+   "created_at": "2025-09-27T09:13:00Z"
+  },
+  {
+   "number": 7245,
+   "created_at": "2025-12-02T12:16:03Z"
+  },
+  {
+   "number": 8454,
+   "created_at": "2026-07-15T07:29:05Z"
+  },
+  {
+   "number": 8101,
+   "created_at": "2026-05-14T15:43:37Z"
+  },
+  {
+   "number": 8186,
+   "created_at": "2026-05-21T08:46:44Z"
+  },
+  {
+   "number": 7399,
+   "created_at": "2026-01-08T19:03:15Z"
+  },
+  {
+   "number": 8031,
+   "created_at": "2026-04-30T08:08:28Z"
+  },
+  {
+   "number": 7480,
+   "created_at": "2026-01-23T16:14:25Z"
+  },
+  {
+   "number": 7096,
+   "created_at": "2025-11-11T00:03:27Z"
+  },
+  {
+   "number": 5863,
+   "created_at": "2025-01-11T01:18:10Z"
+  },
+  {
+   "number": 6358,
+   "created_at": "2025-04-29T14:07:30Z"
+  },
+  {
+   "number": 5907,
+   "created_at": "2025-01-19T08:07:43Z"
+  },
+  {
+   "number": 8424,
+   "created_at": "2026-07-06T20:19:54Z"
+  },
+  {
+   "number": 8273,
+   "created_at": "2026-06-08T08:31:53Z"
+  },
+  {
+   "number": 7484,
+   "created_at": "2026-01-24T17:01:56Z"
+  },
+  {
+   "number": 5913,
+   "created_at": "2025-01-20T02:44:00Z"
+  },
+  {
+   "number": 7643,
+   "created_at": "2026-02-24T03:04:42Z"
+  },
+  {
+   "number": 8294,
+   "created_at": "2026-06-10T05:45:08Z"
+  },
+  {
+   "number": 8420,
+   "created_at": "2026-07-05T18:31:02Z"
+  },
+  {
+   "number": 6297,
+   "created_at": "2025-04-14T16:06:53Z"
+  },
+  {
+   "number": 8171,
+   "created_at": "2026-05-19T20:55:30Z"
+  },
+  {
+   "number": 6593,
+   "created_at": "2025-06-30T17:08:40Z"
+  },
+  {
+   "number": 7379,
+   "created_at": "2026-01-05T11:23:48Z"
+  },
+  {
+   "number": 5995,
+   "created_at": "2025-02-01T19:26:44Z"
+  },
+  {
+   "number": 7057,
+   "created_at": "2025-11-01T13:39:08Z"
+  },
+  {
+   "number": 7308,
+   "created_at": "2025-12-13T16:47:01Z"
+  },
+  {
+   "number": 6410,
+   "created_at": "2025-05-13T08:33:39Z"
+  },
+  {
+   "number": 8105,
+   "created_at": "2026-05-14T20:48:56Z"
+  },
+  {
+   "number": 7062,
+   "created_at": "2025-11-03T08:02:29Z"
+  },
+  {
+   "number": 6826,
+   "created_at": "2025-09-05T23:30:27Z"
+  },
+  {
+   "number": 7223,
+   "created_at": "2025-11-29T09:40:20Z"
+  },
+  {
+   "number": 6632,
+   "created_at": "2025-07-09T03:11:46Z"
+  },
+  {
+   "number": 6355,
+   "created_at": "2025-04-29T10:10:43Z"
+  },
+  {
+   "number": 7800,
+   "created_at": "2026-03-22T18:31:22Z"
+  },
+  {
+   "number": 6233,
+   "created_at": "2025-03-26T18:49:44Z"
+  },
+  {
+   "number": 6398,
+   "created_at": "2025-05-10T13:13:44Z"
+  },
+  {
+   "number": 8311,
+   "created_at": "2026-06-11T20:52:45Z"
+  },
+  {
+   "number": 6138,
+   "created_at": "2025-03-07T11:19:55Z"
+  },
+  {
+   "number": 5944,
+   "created_at": "2025-01-23T15:25:14Z"
+  },
+  {
+   "number": 7322,
+   "created_at": "2025-12-15T22:43:41Z"
+  },
+  {
+   "number": 8092,
+   "created_at": "2026-05-13T12:33:45Z"
+  },
+  {
+   "number": 7678,
+   "created_at": "2026-02-27T14:14:23Z"
+  },
+  {
+   "number": 6829,
+   "created_at": "2025-09-07T06:44:26Z"
+  },
+  {
+   "number": 8415,
+   "created_at": "2026-07-03T19:44:37Z"
+  },
+  {
+   "number": 6426,
+   "created_at": "2025-05-20T09:57:11Z"
+  },
+  {
+   "number": 6385,
+   "created_at": "2025-05-05T20:43:27Z"
+  },
+  {
+   "number": 6895,
+   "created_at": "2025-09-25T17:46:57Z"
+  },
+  {
+   "number": 6267,
+   "created_at": "2025-04-08T12:52:58Z"
+  },
+  {
+   "number": 7692,
+   "created_at": "2026-01-29T19:05:49Z"
+  },
+  {
+   "number": 6621,
+   "created_at": "2025-07-04T19:50:33Z"
+  },
+  {
+   "number": 7801,
+   "created_at": "2026-03-23T01:00:33Z"
+  },
+  {
+   "number": 7364,
+   "created_at": "2026-01-01T13:04:00Z"
+  },
+  {
+   "number": 7848,
+   "created_at": "2026-04-02T14:57:51Z"
+  },
+  {
+   "number": 8262,
+   "created_at": "2026-06-05T08:00:37Z"
+  },
+  {
+   "number": 6578,
+   "created_at": "2025-06-23T18:59:30Z"
+  },
+  {
+   "number": 8351,
+   "created_at": "2026-06-17T10:32:13Z"
+  },
+  {
+   "number": 6345,
+   "created_at": "2025-04-27T15:33:40Z"
+  },
+  {
+   "number": 8367,
+   "created_at": "2026-06-24T06:52:15Z"
+  },
+  {
+   "number": 8418,
+   "created_at": "2026-07-05T09:05:50Z"
+  },
+  {
+   "number": 6436,
+   "created_at": "2025-05-24T07:54:15Z"
+  },
+  {
+   "number": 6224,
+   "created_at": "2025-03-25T19:16:20Z"
+  },
+  {
+   "number": 5946,
+   "created_at": "2025-01-23T16:24:19Z"
+  },
+  {
+   "number": 7295,
+   "created_at": "2025-12-11T07:20:40Z"
+  },
+  {
+   "number": 8239,
+   "created_at": "2026-06-01T18:19:17Z"
+  },
+  {
+   "number": 5964,
+   "created_at": "2025-01-26T18:45:04Z"
+  },
+  {
+   "number": 6855,
+   "created_at": "2025-09-11T22:14:30Z"
+  },
+  {
+   "number": 6875,
+   "created_at": "2025-09-19T06:58:05Z"
+  },
+  {
+   "number": 6024,
+   "created_at": "2025-02-11T07:00:57Z"
+  },
+  {
+   "number": 7725,
+   "created_at": "2026-03-09T22:10:19Z"
+  },
+  {
+   "number": 8309,
+   "created_at": "2026-06-11T17:07:40Z"
+  },
+  {
+   "number": 7831,
+   "created_at": "2026-03-30T00:53:38Z"
+  },
+  {
+   "number": 8163,
+   "created_at": "2026-05-19T15:20:32Z"
+  },
+  {
+   "number": 7615,
+   "created_at": "2026-02-17T09:20:49Z"
+  },
+  {
+   "number": 8009,
+   "created_at": "2026-04-27T09:06:44Z"
+  },
+  {
+   "number": 8044,
+   "created_at": "2026-05-03T11:39:06Z"
+  },
+  {
+   "number": 6763,
+   "created_at": "2025-08-18T22:05:55Z"
+  },
+  {
+   "number": 5926,
+   "created_at": "2025-01-21T03:19:02Z"
+  },
+  {
+   "number": 5957,
+   "created_at": "2025-01-25T17:40:04Z"
+  },
+  {
+   "number": 7843,
+   "created_at": "2026-04-02T11:46:38Z"
+  },
+  {
+   "number": 7853,
+   "created_at": "2026-04-04T10:07:38Z"
+  },
+  {
+   "number": 7168,
+   "created_at": "2025-11-21T14:03:27Z"
+  },
+  {
+   "number": 7420,
+   "created_at": "2026-01-14T20:37:13Z"
+  },
+  {
+   "number": 8095,
+   "created_at": "2026-05-13T14:00:20Z"
+  },
+  {
+   "number": 7060,
+   "created_at": "2025-11-03T01:18:09Z"
+  },
+  {
+   "number": 7137,
+   "created_at": "2025-11-17T06:45:20Z"
+  },
+  {
+   "number": 5958,
+   "created_at": "2025-01-26T08:57:28Z"
+  },
+  {
+   "number": 8041,
+   "created_at": "2026-05-01T16:38:36Z"
+  },
+  {
+   "number": 7021,
+   "created_at": "2025-10-22T13:15:36Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "nextcloud/all-in-one",
+  "databaseId": 433383766,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.",
+  "createdAt": "2021-11-30T10:16:41Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1854
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextcloud"
+     }
+    },
+    {
+     "topic": {
+      "name": "backup"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "restore"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "16a93a9a1fb077fbe9b86605a8c919bb484e6565"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/433383766/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 528,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

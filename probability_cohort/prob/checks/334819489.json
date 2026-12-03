@@ -1,0 +1,37 @@
+{
+ "repo": "rapyuta-robotics/turtlebot3-UE",
+ "repo_id": 334819489,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 334819489,
+  "nameWithOwner": "rapyuta-robotics/turtlebot3-UE",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-02-01T03:30:03Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9e44a884cdcf9c13030a4b8d5da7105c14c8d32e"
+   }
+  },
+  "recent": {
+   "totalCount": 16
+  }
+ }
+}

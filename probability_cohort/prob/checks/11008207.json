@@ -1,0 +1,485 @@
+{
+ "repo": "vitessio/vitess",
+ "repo_id": 11008207,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 489,
+ "quarter_counts": {
+  "2025Q1": 93,
+  "2025Q2": 49,
+  "2025Q3": 41,
+  "2025Q4": 40,
+  "2026Q1": 51,
+  "2026Q2": 87,
+  "2026Q3": 100
+ },
+ "pi_issue_given_repo": 0.20449897750511248,
+ "selected": [
+  {
+   "number": 17560,
+   "created_at": "2025-01-16T21:18:28Z"
+  },
+  {
+   "number": 20847,
+   "created_at": "2026-08-16T08:55:04Z"
+  },
+  {
+   "number": 20360,
+   "created_at": "2026-06-19T15:18:32Z"
+  },
+  {
+   "number": 18438,
+   "created_at": "2025-07-10T09:51:37Z"
+  },
+  {
+   "number": 17909,
+   "created_at": "2025-03-05T20:20:36Z"
+  },
+  {
+   "number": 17592,
+   "created_at": "2025-01-21T14:23:06Z"
+  },
+  {
+   "number": 19530,
+   "created_at": "2026-03-01T13:27:04Z"
+  },
+  {
+   "number": 19621,
+   "created_at": "2026-03-11T12:36:01Z"
+  },
+  {
+   "number": 19127,
+   "created_at": "2026-01-12T12:15:33Z"
+  },
+  {
+   "number": 20857,
+   "created_at": "2026-08-18T18:20:53Z"
+  },
+  {
+   "number": 19019,
+   "created_at": "2025-12-12T14:51:45Z"
+  },
+  {
+   "number": 21156,
+   "created_at": "2026-09-21T00:14:45Z"
+  },
+  {
+   "number": 20419,
+   "created_at": "2026-06-30T07:28:15Z"
+  },
+  {
+   "number": 19524,
+   "created_at": "2026-02-28T05:12:39Z"
+  },
+  {
+   "number": 21287,
+   "created_at": "2026-09-29T19:58:16Z"
+  },
+  {
+   "number": 19735,
+   "created_at": "2026-03-27T18:00:52Z"
+  },
+  {
+   "number": 19072,
+   "created_at": "2025-12-23T16:00:32Z"
+  },
+  {
+   "number": 21241,
+   "created_at": "2026-09-26T20:53:38Z"
+  },
+  {
+   "number": 18894,
+   "created_at": "2025-11-11T17:38:45Z"
+  },
+  {
+   "number": 19942,
+   "created_at": "2026-04-23T08:00:48Z"
+  },
+  {
+   "number": 21711,
+   "created_at": "2026-10-22T06:04:13Z"
+  },
+  {
+   "number": 17710,
+   "created_at": "2025-02-06T09:38:07Z"
+  },
+  {
+   "number": 20004,
+   "created_at": "2026-04-30T17:53:54Z"
+  },
+  {
+   "number": 18210,
+   "created_at": "2025-04-26T07:03:50Z"
+  },
+  {
+   "number": 17831,
+   "created_at": "2025-02-20T09:19:03Z"
+  },
+  {
+   "number": 20843,
+   "created_at": "2026-08-16T08:06:07Z"
+  },
+  {
+   "number": 17922,
+   "created_at": "2025-03-06T13:42:32Z"
+  },
+  {
+   "number": 20876,
+   "created_at": "2026-08-20T07:28:19Z"
+  },
+  {
+   "number": 20199,
+   "created_at": "2026-05-27T11:12:38Z"
+  },
+  {
+   "number": 17615,
+   "created_at": "2025-01-22T23:42:48Z"
+  },
+  {
+   "number": 19353,
+   "created_at": "2026-02-10T21:27:34Z"
+  },
+  {
+   "number": 19743,
+   "created_at": "2026-03-28T00:33:42Z"
+  },
+  {
+   "number": 18185,
+   "created_at": "2025-04-21T20:56:13Z"
+  },
+  {
+   "number": 20334,
+   "created_at": "2026-06-16T13:54:09Z"
+  },
+  {
+   "number": 17859,
+   "created_at": "2025-02-24T22:57:36Z"
+  },
+  {
+   "number": 17629,
+   "created_at": "2025-01-27T04:06:05Z"
+  },
+  {
+   "number": 19751,
+   "created_at": "2026-03-29T04:09:55Z"
+  },
+  {
+   "number": 18545,
+   "created_at": "2025-08-14T09:13:20Z"
+  },
+  {
+   "number": 18209,
+   "created_at": "2025-04-25T15:13:21Z"
+  },
+  {
+   "number": 19054,
+   "created_at": "2025-12-18T20:34:10Z"
+  },
+  {
+   "number": 20836,
+   "created_at": "2026-08-14T21:37:14Z"
+  },
+  {
+   "number": 17983,
+   "created_at": "2025-03-18T15:53:38Z"
+  },
+  {
+   "number": 19032,
+   "created_at": "2025-12-15T17:23:02Z"
+  },
+  {
+   "number": 17645,
+   "created_at": "2025-01-28T20:28:37Z"
+  },
+  {
+   "number": 19538,
+   "created_at": "2026-03-02T07:50:32Z"
+  },
+  {
+   "number": 20443,
+   "created_at": "2026-07-01T15:26:27Z"
+  },
+  {
+   "number": 20953,
+   "created_at": "2026-08-31T14:46:00Z"
+  },
+  {
+   "number": 20610,
+   "created_at": "2026-07-17T18:56:44Z"
+  },
+  {
+   "number": 18664,
+   "created_at": "2025-09-17T20:19:36Z"
+  },
+  {
+   "number": 21263,
+   "created_at": "2026-09-28T22:48:16Z"
+  },
+  {
+   "number": 21353,
+   "created_at": "2026-10-01T23:41:33Z"
+  },
+  {
+   "number": 17637,
+   "created_at": "2025-01-28T08:57:47Z"
+  },
+  {
+   "number": 20159,
+   "created_at": "2026-05-21T15:01:22Z"
+  },
+  {
+   "number": 19124,
+   "created_at": "2026-01-11T22:42:16Z"
+  },
+  {
+   "number": 21239,
+   "created_at": "2026-09-26T17:17:09Z"
+  },
+  {
+   "number": 20470,
+   "created_at": "2026-07-04T01:32:10Z"
+  },
+  {
+   "number": 20566,
+   "created_at": "2026-07-11T18:33:58Z"
+  },
+  {
+   "number": 21192,
+   "created_at": "2026-09-23T12:20:34Z"
+  },
+  {
+   "number": 17754,
+   "created_at": "2025-02-12T14:05:46Z"
+  },
+  {
+   "number": 20639,
+   "created_at": "2026-07-20T21:57:11Z"
+  },
+  {
+   "number": 17569,
+   "created_at": "2025-01-18T02:20:40Z"
+  },
+  {
+   "number": 17954,
+   "created_at": "2025-03-12T06:43:05Z"
+  },
+  {
+   "number": 18211,
+   "created_at": "2025-04-26T16:16:54Z"
+  },
+  {
+   "number": 17938,
+   "created_at": "2025-03-10T07:12:57Z"
+  },
+  {
+   "number": 20851,
+   "created_at": "2026-08-16T12:46:49Z"
+  },
+  {
+   "number": 17849,
+   "created_at": "2025-02-24T07:35:04Z"
+  },
+  {
+   "number": 20007,
+   "created_at": "2026-05-01T15:40:52Z"
+  },
+  {
+   "number": 19034,
+   "created_at": "2025-12-16T08:21:49Z"
+  },
+  {
+   "number": 20114,
+   "created_at": "2026-05-15T11:43:45Z"
+  },
+  {
+   "number": 17579,
+   "created_at": "2025-01-20T16:54:52Z"
+  },
+  {
+   "number": 20011,
+   "created_at": "2026-05-04T13:37:12Z"
+  },
+  {
+   "number": 20091,
+   "created_at": "2026-05-12T16:21:41Z"
+  },
+  {
+   "number": 19279,
+   "created_at": "2026-02-04T14:07:50Z"
+  },
+  {
+   "number": 19458,
+   "created_at": "2026-02-24T14:04:40Z"
+  },
+  {
+   "number": 21433,
+   "created_at": "2026-10-06T23:09:14Z"
+  },
+  {
+   "number": 20752,
+   "created_at": "2026-07-29T16:39:02Z"
+  },
+  {
+   "number": 18141,
+   "created_at": "2025-04-09T10:07:22Z"
+  },
+  {
+   "number": 20057,
+   "created_at": "2026-05-07T18:09:11Z"
+  },
+  {
+   "number": 19541,
+   "created_at": "2026-03-02T19:47:18Z"
+  },
+  {
+   "number": 18789,
+   "created_at": "2025-10-23T16:34:35Z"
+  },
+  {
+   "number": 17760,
+   "created_at": "2025-02-12T14:37:11Z"
+  },
+  {
+   "number": 18270,
+   "created_at": "2025-05-15T17:49:36Z"
+  },
+  {
+   "number": 19775,
+   "created_at": "2026-04-01T11:56:15Z"
+  },
+  {
+   "number": 18222,
+   "created_at": "2025-04-29T07:29:36Z"
+  },
+  {
+   "number": 17925,
+   "created_at": "2025-03-06T16:56:29Z"
+  },
+  {
+   "number": 19459,
+   "created_at": "2026-02-24T14:53:56Z"
+  },
+  {
+   "number": 18892,
+   "created_at": "2025-11-11T11:15:51Z"
+  },
+  {
+   "number": 18997,
+   "created_at": "2025-12-05T18:50:49Z"
+  },
+  {
+   "number": 17864,
+   "created_at": "2025-02-25T10:06:47Z"
+  },
+  {
+   "number": 20856,
+   "created_at": "2026-08-18T15:35:42Z"
+  },
+  {
+   "number": 17880,
+   "created_at": "2025-03-01T01:10:26Z"
+  },
+  {
+   "number": 19531,
+   "created_at": "2026-03-01T14:40:25Z"
+  },
+  {
+   "number": 17709,
+   "created_at": "2025-02-06T09:24:51Z"
+  },
+  {
+   "number": 20373,
+   "created_at": "2026-06-23T16:58:57Z"
+  },
+  {
+   "number": 20575,
+   "created_at": "2026-07-12T06:13:10Z"
+  },
+  {
+   "number": 18371,
+   "created_at": "2025-06-18T05:41:30Z"
+  },
+  {
+   "number": 20227,
+   "created_at": "2026-06-03T07:03:43Z"
+  },
+  {
+   "number": 20849,
+   "created_at": "2026-08-16T09:36:02Z"
+  },
+  {
+   "number": 20316,
+   "created_at": "2026-06-12T16:29:13Z"
+  },
+  {
+   "number": 18344,
+   "created_at": "2025-06-09T22:23:41Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "vitessio/vitess",
+  "databaseId": 11008207,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Vitess is a database clustering system for horizontal scaling of MySQL.",
+  "createdAt": "2013-06-27T21:20:28Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 5226
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cncf"
+     }
+    },
+    {
+     "topic": {
+      "name": "mysql"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-cluster"
+     }
+    },
+    {
+     "topic": {
+      "name": "shard"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "vitess"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f027a8ace9d2f8863df827369e860956f7670983"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/11008207/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1021,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

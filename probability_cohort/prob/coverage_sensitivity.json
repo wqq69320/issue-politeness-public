@@ -1,0 +1,19 @@
+{
+  "note": "Sensitivity diagnostic at fixed phase-1/2 sample. Simulate including every license-review project with a 7d response fraction at either extreme. Not a confidence interval; excludes deleted/private projects and other coverage errors.",
+  "license_review_counts": {
+    "documented_negative": 11,
+    "mixed_or_unresolved": 8,
+    "no_positive_evidence": 6
+  },
+  "confirmed_project_weight_sum": 26887.643564493374,
+  "including_every_review": {
+    "added_weight_share": 0.1071898287153237,
+    "low": 0.4476153468043,
+    "high": 0.5548051755196237
+  },
+  "except_documented_negatives": {
+    "added_weight_share": 0.07637260447844647,
+    "low": 0.46306573363679643,
+    "high": 0.5394383381152429
+  }
+}

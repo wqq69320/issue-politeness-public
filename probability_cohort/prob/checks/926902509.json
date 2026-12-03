@@ -1,0 +1,106 @@
+{
+ "repo": "neavo/LinguaGacha",
+ "repo_id": 926902509,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 18,
+  "2025Q2": 14,
+  "2025Q3": 4,
+  "2025Q4": 0,
+  "2026Q1": 17,
+  "2026Q2": 8,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "neavo/LinguaGacha",
+  "databaseId": 926902509,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式",
+  "createdAt": "2025-02-04T03:51:04Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 760
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "epub"
+     }
+    },
+    {
+     "topic": {
+      "name": "pdf"
+     }
+    },
+    {
+     "topic": {
+      "name": "rpg-maker"
+     }
+    },
+    {
+     "topic": {
+      "name": "subtitles"
+     }
+    },
+    {
+     "topic": {
+      "name": "translation"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-translation"
+     }
+    },
+    {
+     "topic": {
+      "name": "epub-translator"
+     }
+    },
+    {
+     "topic": {
+      "name": "game-translation"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9c64e0ea60b0f329726539d4d7fc212e5eceeff8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/926902509/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 675,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "9c64e0ea60b0f329726539d4d7fc212e5eceeff8",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "joaofanchini/blog",
+ "repo_id": 971029111,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 971029111,
+  "nameWithOwner": "joaofanchini/blog",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-22T22:53:22Z",
+  "description": "A blog about subjects I find interesting",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "53fedf40ebcd526dc0c710176bcce42d992eadb1"
+   }
+  },
+  "recent": {
+   "totalCount": 22
+  }
+ },
+ "frame_path": "screen-cache-v1/971029111/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

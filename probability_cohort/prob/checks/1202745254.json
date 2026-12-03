@@ -1,0 +1,17 @@
+{
+ "repo": "diegovelasquezweb/a11y-test-react",
+ "repo_id": 1202745254,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "diegovelasquezweb/a11y-test-react",
+  "exclude": true,
+  "reason": "Repository explicitly dedicated to testing an accessibility scanner, with repeated fixture tickets.",
+  "url": "https://github.com/diegovelasquezweb/a11y-test-react",
+  "evidence_urls": [
+   "https://github.com/diegovelasquezweb/a11y-test-react/issues/89",
+   "https://github.com/diegovelasquezweb/a11y-test-react/issues/149",
+   "https://github.com/diegovelasquezweb/a11y-test-react/issues/146"
+  ]
+ }
+}

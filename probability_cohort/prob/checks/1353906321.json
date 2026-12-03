@@ -1,0 +1,50 @@
+{
+ "repo": "madmax983/waymaker",
+ "repo_id": 1353906321,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "madmax983/waymaker",
+  "databaseId": 1353906321,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Durable Workflow Engine on Firmware",
+  "createdAt": "2026-09-01T18:33:58Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 102
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b353592359e2aa162a81713098a20b2044364078"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1353906321/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 102
+}

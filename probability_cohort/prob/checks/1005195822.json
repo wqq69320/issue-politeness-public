@@ -1,0 +1,71 @@
+{
+ "repo": "perplext/LLMrecon",
+ "repo_id": 1005195822,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "perplext/LLMrecon",
+  "databaseId": 1005195822,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Enterprise-grade LLM security testing framework implementing OWASP LLM Top 10 with advanced prompt injection, jailbreak techniques, and automated vulnerability discovery for AI safety research.",
+  "createdAt": "2025-06-19T20:42:39Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 30
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "llms"
+     }
+    },
+    {
+     "topic": {
+      "name": "pentest-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "red-team-tools"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a323610779148b1f514250e27d4c17ad6227a4cc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1005195822/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 29
+}

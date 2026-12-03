@@ -1,0 +1,71 @@
+{
+ "repo": "dice-group/dice-template-library",
+ "repo_id": 470967743,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 5,
+  "2026Q1": 5,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dice-group/dice-template-library",
+  "databaseId": 470967743,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "This template library is a collection of template-oriented code that we, the Data Science Group at UPB, found pretty handy. ",
+  "createdAt": "2022-03-17T11:34:52Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cpp20"
+     }
+    },
+    {
+     "topic": {
+      "name": "switch-case"
+     }
+    },
+    {
+     "topic": {
+      "name": "template"
+     }
+    },
+    {
+     "topic": {
+      "name": "tuple"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "92c49bc4d06baeadcf2f6d7d1346c643928314cd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/470967743/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

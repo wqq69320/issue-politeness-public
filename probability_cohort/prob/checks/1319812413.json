@@ -1,0 +1,50 @@
+{
+ "repo": "SlopDotCash/slopdotcash",
+ "repo_id": 1319812413,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 121
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SlopDotCash/slopdotcash",
+  "databaseId": 1319812413,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Make money shipping slop",
+  "createdAt": "2026-08-02T04:17:34Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 222
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "728c72d38394539f6b6d36aa5b3ddf6cecf05a7a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1319812413/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 187
+}

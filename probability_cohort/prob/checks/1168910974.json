@@ -1,0 +1,50 @@
+{
+ "repo": "alepaez-dev/TasksGO-UI",
+ "repo_id": 1168910974,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "alepaez-dev/TasksGO-UI",
+  "databaseId": 1168910974,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "design system for tasks go",
+  "createdAt": "2026-02-27T23:53:41Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 190
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e546571e7b309504e5f11e6bd29c49c64576e9ca"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1168910974/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 189
+}

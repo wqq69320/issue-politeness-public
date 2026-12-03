@@ -1,0 +1,48 @@
+{
+ "repo": "franklinbaldo/franklinbaldo.github.io",
+ "repo_id": 1015501675,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "franklinbaldo/franklinbaldo.github.io",
+  "databaseId": 1015501675,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Personal knowledge base and blog built with Astro and Pico.css.",
+  "createdAt": "2025-07-07T15:42:44Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 228
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "89422c6cfdf27b1423b2b69fa77ba394960ffdd9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1015501675/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 227
+}

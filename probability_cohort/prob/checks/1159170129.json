@@ -1,0 +1,50 @@
+{
+ "repo": "betagouv/sylvasan",
+ "repo_id": 1159170129,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "betagouv/sylvasan",
+  "databaseId": 1159170129,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Faciliter le relevé et le suivi des problèmes sanitaires des arbres en forêt",
+  "createdAt": "2026-02-16T12:03:27Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 48
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3cdbdfd34cdde6487db9b7ba2bf121537fd4d86f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1159170129/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 29
+}

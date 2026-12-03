@@ -1,0 +1,412 @@
+{
+ "repo": "hneemann/Digital",
+ "repo_id": 62161750,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 90,
+ "quarter_counts": {
+  "2025Q1": 24,
+  "2025Q2": 13,
+  "2025Q3": 9,
+  "2025Q4": 17,
+  "2026Q1": 13,
+  "2026Q2": 9,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1477,
+   "created_at": "2025-11-19T15:41:39Z"
+  },
+  {
+   "number": 1398,
+   "created_at": "2025-02-21T10:26:33Z"
+  },
+  {
+   "number": 1434,
+   "created_at": "2025-05-29T20:30:44Z"
+  },
+  {
+   "number": 1496,
+   "created_at": "2026-02-18T12:27:58Z"
+  },
+  {
+   "number": 1425,
+   "created_at": "2025-04-12T22:32:04Z"
+  },
+  {
+   "number": 1517,
+   "created_at": "2026-06-01T15:17:20Z"
+  },
+  {
+   "number": 1391,
+   "created_at": "2025-02-10T17:42:21Z"
+  },
+  {
+   "number": 1386,
+   "created_at": "2025-02-06T00:39:27Z"
+  },
+  {
+   "number": 1424,
+   "created_at": "2025-04-11T04:02:08Z"
+  },
+  {
+   "number": 1400,
+   "created_at": "2025-02-21T15:32:11Z"
+  },
+  {
+   "number": 1479,
+   "created_at": "2025-11-22T12:43:26Z"
+  },
+  {
+   "number": 1510,
+   "created_at": "2026-04-24T01:08:10Z"
+  },
+  {
+   "number": 1446,
+   "created_at": "2025-07-02T15:15:14Z"
+  },
+  {
+   "number": 1401,
+   "created_at": "2025-03-07T14:22:14Z"
+  },
+  {
+   "number": 1379,
+   "created_at": "2025-01-16T17:10:53Z"
+  },
+  {
+   "number": 1438,
+   "created_at": "2025-06-03T00:34:25Z"
+  },
+  {
+   "number": 1382,
+   "created_at": "2025-01-24T15:18:50Z"
+  },
+  {
+   "number": 1533,
+   "created_at": "2026-10-06T14:47:53Z"
+  },
+  {
+   "number": 1493,
+   "created_at": "2026-02-12T11:58:19Z"
+  },
+  {
+   "number": 1499,
+   "created_at": "2026-03-11T07:27:54Z"
+  },
+  {
+   "number": 1506,
+   "created_at": "2026-04-06T03:35:09Z"
+  },
+  {
+   "number": 1450,
+   "created_at": "2025-07-27T08:34:38Z"
+  },
+  {
+   "number": 1530,
+   "created_at": "2026-09-28T01:27:24Z"
+  },
+  {
+   "number": 1384,
+   "created_at": "2025-02-04T16:33:12Z"
+  },
+  {
+   "number": 1389,
+   "created_at": "2025-02-09T17:54:35Z"
+  },
+  {
+   "number": 1488,
+   "created_at": "2026-01-13T18:49:31Z"
+  },
+  {
+   "number": 1501,
+   "created_at": "2026-03-19T15:56:14Z"
+  },
+  {
+   "number": 1512,
+   "created_at": "2026-04-24T17:11:46Z"
+  },
+  {
+   "number": 1484,
+   "created_at": "2025-12-16T10:43:18Z"
+  },
+  {
+   "number": 1519,
+   "created_at": "2026-06-30T03:42:14Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2025-01-02T22:03:55Z"
+  },
+  {
+   "number": 1455,
+   "created_at": "2025-09-02T07:55:52Z"
+  },
+  {
+   "number": 1465,
+   "created_at": "2025-10-17T09:09:58Z"
+  },
+  {
+   "number": 1430,
+   "created_at": "2025-05-14T08:15:29Z"
+  },
+  {
+   "number": 1452,
+   "created_at": "2025-08-11T07:30:47Z"
+  },
+  {
+   "number": 1435,
+   "created_at": "2025-06-02T11:34:42Z"
+  },
+  {
+   "number": 1485,
+   "created_at": "2025-12-25T15:54:45Z"
+  },
+  {
+   "number": 1498,
+   "created_at": "2026-03-07T05:19:50Z"
+  },
+  {
+   "number": 1461,
+   "created_at": "2025-10-12T16:20:19Z"
+  },
+  {
+   "number": 1514,
+   "created_at": "2026-05-03T16:08:09Z"
+  },
+  {
+   "number": 1474,
+   "created_at": "2025-11-12T05:13:56Z"
+  },
+  {
+   "number": 1387,
+   "created_at": "2025-02-06T02:49:35Z"
+  },
+  {
+   "number": 1418,
+   "created_at": "2025-03-26T11:00:43Z"
+  },
+  {
+   "number": 1448,
+   "created_at": "2025-07-08T08:37:37Z"
+  },
+  {
+   "number": 1480,
+   "created_at": "2025-11-26T12:24:39Z"
+  },
+  {
+   "number": 1497,
+   "created_at": "2026-02-23T12:26:40Z"
+  },
+  {
+   "number": 1487,
+   "created_at": "2025-12-30T11:04:59Z"
+  },
+  {
+   "number": 1486,
+   "created_at": "2025-12-30T01:08:41Z"
+  },
+  {
+   "number": 1534,
+   "created_at": "2026-10-07T16:32:04Z"
+  },
+  {
+   "number": 1515,
+   "created_at": "2026-05-19T21:09:28Z"
+  },
+  {
+   "number": 1407,
+   "created_at": "2025-03-13T15:39:14Z"
+  },
+  {
+   "number": 1397,
+   "created_at": "2025-02-19T11:36:03Z"
+  },
+  {
+   "number": 1432,
+   "created_at": "2025-05-23T01:18:54Z"
+  },
+  {
+   "number": 1444,
+   "created_at": "2025-06-27T16:20:56Z"
+  },
+  {
+   "number": 1471,
+   "created_at": "2025-11-04T11:34:07Z"
+  },
+  {
+   "number": 1502,
+   "created_at": "2026-03-23T13:41:58Z"
+  },
+  {
+   "number": 1451,
+   "created_at": "2025-08-07T06:36:37Z"
+  },
+  {
+   "number": 1414,
+   "created_at": "2025-03-17T19:48:04Z"
+  },
+  {
+   "number": 1403,
+   "created_at": "2025-03-09T13:58:04Z"
+  },
+  {
+   "number": 1509,
+   "created_at": "2026-04-22T12:09:10Z"
+  },
+  {
+   "number": 1428,
+   "created_at": "2025-05-04T00:17:05Z"
+  },
+  {
+   "number": 1462,
+   "created_at": "2025-10-14T06:49:41Z"
+  },
+  {
+   "number": 1388,
+   "created_at": "2025-02-09T00:45:41Z"
+  },
+  {
+   "number": 1421,
+   "created_at": "2025-03-27T02:28:11Z"
+  },
+  {
+   "number": 1490,
+   "created_at": "2026-02-06T20:41:32Z"
+  },
+  {
+   "number": 1378,
+   "created_at": "2025-01-15T05:05:03Z"
+  },
+  {
+   "number": 1442,
+   "created_at": "2025-06-26T19:19:07Z"
+  },
+  {
+   "number": 1443,
+   "created_at": "2025-06-27T03:48:33Z"
+  },
+  {
+   "number": 1525,
+   "created_at": "2026-07-30T16:36:01Z"
+  },
+  {
+   "number": 1385,
+   "created_at": "2025-02-05T22:37:41Z"
+  },
+  {
+   "number": 1503,
+   "created_at": "2026-03-23T13:46:42Z"
+  },
+  {
+   "number": 1399,
+   "created_at": "2025-02-21T10:46:13Z"
+  },
+  {
+   "number": 1467,
+   "created_at": "2025-10-26T13:50:40Z"
+  },
+  {
+   "number": 1504,
+   "created_at": "2026-03-27T05:53:20Z"
+  },
+  {
+   "number": 1381,
+   "created_at": "2025-01-24T15:15:56Z"
+  },
+  {
+   "number": 1500,
+   "created_at": "2026-03-15T17:42:41Z"
+  },
+  {
+   "number": 1458,
+   "created_at": "2025-09-25T16:46:09Z"
+  },
+  {
+   "number": 1518,
+   "created_at": "2026-06-29T09:07:47Z"
+  },
+  {
+   "number": 1537,
+   "created_at": "2026-10-16T21:13:51Z"
+  },
+  {
+   "number": 1476,
+   "created_at": "2025-11-16T03:57:11Z"
+  },
+  {
+   "number": 1402,
+   "created_at": "2025-03-07T14:46:12Z"
+  },
+  {
+   "number": 1453,
+   "created_at": "2025-08-13T14:02:40Z"
+  },
+  {
+   "number": 1468,
+   "created_at": "2025-10-26T16:22:12Z"
+  },
+  {
+   "number": 1447,
+   "created_at": "2025-07-06T06:26:07Z"
+  },
+  {
+   "number": 1440,
+   "created_at": "2025-06-23T14:28:25Z"
+  },
+  {
+   "number": 1415,
+   "created_at": "2025-03-21T15:06:47Z"
+  },
+  {
+   "number": 1505,
+   "created_at": "2026-03-30T12:55:22Z"
+  },
+  {
+   "number": 1441,
+   "created_at": "2025-06-24T14:13:53Z"
+  },
+  {
+   "number": 1482,
+   "created_at": "2025-12-12T16:24:32Z"
+  },
+  {
+   "number": 1483,
+   "created_at": "2025-12-14T22:33:14Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 62161750,
+  "nameWithOwner": "hneemann/Digital",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2016-06-28T17:40:16Z",
+  "description": "A digital logic designer and circuit simulator.",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d4f2825320af7c72bb6aa87a0949c2dad9875702"
+   }
+  },
+  "recent": {
+   "totalCount": 117
+  }
+ },
+ "frame_path": "screen-cache-v1/62161750/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

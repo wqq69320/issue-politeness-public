@@ -1,0 +1,71 @@
+{
+ "repo": "YeLauncher/YeLauncher",
+ "repo_id": 1236847687,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "YeLauncher/YeLauncher",
+  "databaseId": 1236847687,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Modern Minecraft launcher",
+  "createdAt": "2026-05-12T16:20:49Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 52
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "fabric"
+     }
+    },
+    {
+     "topic": {
+      "name": "forge"
+     }
+    },
+    {
+     "topic": {
+      "name": "launcher"
+     }
+    },
+    {
+     "topic": {
+      "name": "minecraft"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d5f45bf47d761ca18b44bef2ba5c73e89a12facb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1236847687/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

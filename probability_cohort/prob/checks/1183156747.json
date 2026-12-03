@@ -1,0 +1,96 @@
+{
+ "repo": "Intellindust-AI-Lab/EdgeCrafter",
+ "repo_id": 1183156747,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 7,
+  "2026Q2": 8,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Intellindust-AI-Lab/EdgeCrafter",
+  "databaseId": 1183156747,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "[TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation",
+  "createdAt": "2026-03-16T10:28:22Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 35
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "computer-vision"
+     }
+    },
+    {
+     "topic": {
+      "name": "dinov3"
+     }
+    },
+    {
+     "topic": {
+      "name": "distillation"
+     }
+    },
+    {
+     "topic": {
+      "name": "instance-segmentation"
+     }
+    },
+    {
+     "topic": {
+      "name": "lightweight"
+     }
+    },
+    {
+     "topic": {
+      "name": "object-detection"
+     }
+    },
+    {
+     "topic": {
+      "name": "pose-estimation"
+     }
+    },
+    {
+     "topic": {
+      "name": "real-time"
+     }
+    },
+    {
+     "topic": {
+      "name": "tmlr-2026"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d8752b75c9beaecfcdd0e5cd207bae3b6946ae23"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1183156747/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

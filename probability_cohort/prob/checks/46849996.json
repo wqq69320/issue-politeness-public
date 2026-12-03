@@ -1,0 +1,48 @@
+{
+ "repo": "TycheSoftwares/product-delivery-date-for-woocommerce-lite",
+ "repo_id": 46849996,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 3,
+  "2025Q3": 0,
+  "2025Q4": 2,
+  "2026Q1": 3,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TycheSoftwares/product-delivery-date-for-woocommerce-lite",
+  "databaseId": 46849996,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Product Delivery Date plugin for WooCommerce - Lite",
+  "createdAt": "2015-11-25T09:08:01Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 100
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "097abda1744c896d8e4f441772026077eb0dc70a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/46849996/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 13
+}

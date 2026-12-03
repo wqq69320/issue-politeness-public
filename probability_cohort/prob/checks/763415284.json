@@ -1,0 +1,18 @@
+{
+ "repo": "jjj201200/lobe-chat",
+ "repo_id": 763415284,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "jjj201200/lobe-chat",
+  "exclude": true,
+  "reason": "Mirror with repeated identically titled synchronization-failure notifications.",
+  "url": "https://github.com/jjj201200/lobe-chat",
+  "evidence_urls": [
+   "https://github.com/jjj201200/lobe-chat/issues/189",
+   "https://github.com/jjj201200/lobe-chat/issues/430",
+   "https://github.com/jjj201200/lobe-chat/issues/429"
+  ]
+ },
+ "frame_path": "screen-cache-v1/763415284/inventory.json"
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "onflow/FRW-Extension",
+ "repo_id": 692942829,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 27,
+  "2025Q3": 53,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 692942829,
+  "nameWithOwner": "onflow/FRW-Extension",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-09-18T02:45:31Z",
+  "description": "Flow Reference Wallet - Chrome Extension Client",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "805ab0c3627d5fbd65a602fa396e38a107f267c8"
+   }
+  },
+  "recent": {
+   "totalCount": 572
+  }
+ },
+ "frame_path": "screen-cache-v1/692942829/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

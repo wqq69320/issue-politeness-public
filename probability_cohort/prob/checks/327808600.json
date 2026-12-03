@@ -1,0 +1,260 @@
+{
+ "repo": "python-jsonschema/check-jsonschema",
+ "repo_id": 327808600,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 45,
+ "quarter_counts": {
+  "2025Q1": 11,
+  "2025Q2": 6,
+  "2025Q3": 8,
+  "2025Q4": 0,
+  "2026Q1": 10,
+  "2026Q2": 4,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 550,
+   "created_at": "2025-04-03T02:23:35Z"
+  },
+  {
+   "number": 536,
+   "created_at": "2025-03-07T18:17:51Z"
+  },
+  {
+   "number": 545,
+   "created_at": "2025-03-27T12:26:27Z"
+  },
+  {
+   "number": 581,
+   "created_at": "2025-07-25T20:24:31Z"
+  },
+  {
+   "number": 654,
+   "created_at": "2026-02-27T03:03:56Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2026-03-25T01:50:41Z"
+  },
+  {
+   "number": 664,
+   "created_at": "2026-03-05T16:42:17Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2026-03-04T13:42:28Z"
+  },
+  {
+   "number": 644,
+   "created_at": "2026-02-03T17:52:53Z"
+  },
+  {
+   "number": 678,
+   "created_at": "2026-04-25T12:15:39Z"
+  },
+  {
+   "number": 702,
+   "created_at": "2026-08-05T15:41:28Z"
+  },
+  {
+   "number": 586,
+   "created_at": "2025-08-11T16:56:18Z"
+  },
+  {
+   "number": 518,
+   "created_at": "2025-01-24T20:10:42Z"
+  },
+  {
+   "number": 638,
+   "created_at": "2026-01-19T04:43:10Z"
+  },
+  {
+   "number": 666,
+   "created_at": "2026-03-11T20:37:33Z"
+  },
+  {
+   "number": 535,
+   "created_at": "2025-03-04T16:32:18Z"
+  },
+  {
+   "number": 540,
+   "created_at": "2025-03-19T19:08:15Z"
+  },
+  {
+   "number": 531,
+   "created_at": "2025-02-28T09:36:14Z"
+  },
+  {
+   "number": 561,
+   "created_at": "2025-04-22T11:58:52Z"
+  },
+  {
+   "number": 516,
+   "created_at": "2025-01-14T19:58:43Z"
+  },
+  {
+   "number": 571,
+   "created_at": "2025-06-18T18:13:40Z"
+  },
+  {
+   "number": 584,
+   "created_at": "2025-08-11T04:29:16Z"
+  },
+  {
+   "number": 551,
+   "created_at": "2025-04-03T07:55:40Z"
+  },
+  {
+   "number": 688,
+   "created_at": "2026-06-12T15:35:54Z"
+  },
+  {
+   "number": 639,
+   "created_at": "2026-01-20T16:06:33Z"
+  },
+  {
+   "number": 725,
+   "created_at": "2026-10-06T17:09:35Z"
+  },
+  {
+   "number": 737,
+   "created_at": "2026-10-24T08:33:53Z"
+  },
+  {
+   "number": 588,
+   "created_at": "2025-08-14T15:56:43Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2025-02-18T21:23:54Z"
+  },
+  {
+   "number": 577,
+   "created_at": "2025-07-04T23:38:59Z"
+  },
+  {
+   "number": 595,
+   "created_at": "2025-09-02T09:38:28Z"
+  },
+  {
+   "number": 648,
+   "created_at": "2026-02-26T14:43:15Z"
+  },
+  {
+   "number": 549,
+   "created_at": "2025-04-01T13:25:11Z"
+  },
+  {
+   "number": 542,
+   "created_at": "2025-03-22T15:07:44Z"
+  },
+  {
+   "number": 521,
+   "created_at": "2025-01-30T09:53:13Z"
+  },
+  {
+   "number": 708,
+   "created_at": "2026-08-25T09:20:05Z"
+  },
+  {
+   "number": 583,
+   "created_at": "2025-08-11T04:25:05Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2025-08-14T15:58:27Z"
+  },
+  {
+   "number": 719,
+   "created_at": "2026-09-22T23:36:07Z"
+  },
+  {
+   "number": 640,
+   "created_at": "2026-01-23T22:09:51Z"
+  },
+  {
+   "number": 677,
+   "created_at": "2026-04-17T09:33:13Z"
+  },
+  {
+   "number": 714,
+   "created_at": "2026-09-08T21:47:39Z"
+  },
+  {
+   "number": 574,
+   "created_at": "2025-06-24T23:40:32Z"
+  },
+  {
+   "number": 513,
+   "created_at": "2025-01-11T16:50:25Z"
+  },
+  {
+   "number": 680,
+   "created_at": "2026-05-04T09:07:45Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "python-jsonschema/check-jsonschema",
+  "databaseId": 327808600,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A CLI and set of pre-commit hooks for jsonschema validation with built-in support for GitHub Workflows, Renovate, Azure Pipelines, and more!",
+  "createdAt": "2021-01-08T05:35:34Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 178
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "json-schema"
+     }
+    },
+    {
+     "topic": {
+      "name": "pre-commit"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5cd68003238a7d47422b94d96a5fa492667cc92c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/327808600/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47,
+ "license_evidence": {
+  "spdx_id": "Apache-2.0",
+  "repo": "python-jsonschema/check-jsonschema",
+  "note": "Root copyright notice applies Apache License version 2.0.",
+  "source": "Manually inspected project grant",
+  "git_oid": "6411ba9206bb32f1eeb80aeb5a7b42b06770c88c",
+  "evidence": "https://github.com/python-jsonschema/check-jsonschema/blob/5cd68003238a7d47422b94d96a5fa492667cc92c/LICENSE"
+ }
+}

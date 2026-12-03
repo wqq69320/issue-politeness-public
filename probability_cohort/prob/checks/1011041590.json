@@ -1,0 +1,46 @@
+{
+ "repo": "2025-Summer-Bootcamp-TeamA/frontend",
+ "repo_id": 1011041590,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1011041590,
+  "nameWithOwner": "2025-Summer-Bootcamp-TeamA/frontend",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-06-30T08:04:56Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "524e97298945471b660d7d5db4d17f56b8df1be5"
+   }
+  },
+  "recent": {
+   "totalCount": 22
+  }
+ },
+ "frame_path": "screen-cache-v1/1011041590/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

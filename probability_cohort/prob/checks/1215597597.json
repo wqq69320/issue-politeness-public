@@ -1,0 +1,17 @@
+{
+ "repo": "WeBuddhist-Data/pune-master-class-course",
+ "repo_id": 1215597597,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "WeBuddhist-Data/pune-master-class-course",
+  "exclude": true,
+  "reason": "Course production tracker for video editing and workbook layout.",
+  "url": "https://github.com/WeBuddhist-Data/pune-master-class-course",
+  "evidence_urls": [
+   "https://github.com/WeBuddhist-Data/pune-master-class-course/issues/2",
+   "https://github.com/WeBuddhist-Data/pune-master-class-course/issues/80",
+   "https://github.com/WeBuddhist-Data/pune-master-class-course/issues/79"
+  ]
+ }
+}

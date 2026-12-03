@@ -1,0 +1,94 @@
+{
+ "repo": "masa-san-jp/100-times-ai-world-building",
+ "repo_id": 1155065669,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "masa-san-jp/100-times-ai-world-building",
+  "databaseId": 1155065669,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "自由な入力から、物語制作の土台となる世界設定資料を自律的に生成・検証・深化するエージェントハーネス。出力形式（JSON Schema）と採否の基準をリポジトリが定め、固定した判定モデルでどのモデルにも守らせる。Ollama・Anthropic対応。物語本文は生成しません。",
+  "createdAt": "2026-02-11T04:44:49Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 60
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "generative-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "jupyter-notebook"
+     }
+    },
+    {
+     "topic": {
+      "name": "worldbuilding"
+     }
+    },
+    {
+     "topic": {
+      "name": "writing-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-harness"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "ollama"
+     }
+    },
+    {
+     "topic": {
+      "name": "structured-output"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "220661b4da88e6984dd0f78f6e7ccba26739730c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1155065669/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 58
+}

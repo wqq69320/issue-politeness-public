@@ -1,0 +1,48 @@
+{
+ "repo": "NVIDIA-BioNeMo/nvMolKit",
+ "repo_id": 1045828828,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 6,
+  "2025Q4": 8,
+  "2026Q1": 8,
+  "2026Q2": 6,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NVIDIA-BioNeMo/nvMolKit",
+  "databaseId": 1045828828,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A high-performance, GPU-accelerated library for key computational chemistry tasks, such as molecular similarity, conformer generation, and geometry relaxation.",
+  "createdAt": "2025-08-27T19:15:26Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 138
+  },
+  "primaryLanguage": {
+   "name": "Cuda"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cbb0b9b7ce8a6d65961ee6f279969bbcf6761bc3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1045828828/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 82
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "heidi-holappa/remarkable-virtual-filesystem",
+ "repo_id": 1131774567,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "heidi-holappa/remarkable-virtual-filesystem",
+  "databaseId": 1131774567,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Virtual FileSystem to make manipulating user collections and files in reMarkable more convenient.",
+  "createdAt": "2026-01-10T17:08:58Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 105
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1372eb4f913d9e7885b26803ce4370ce196db218"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1131774567/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 95
+}

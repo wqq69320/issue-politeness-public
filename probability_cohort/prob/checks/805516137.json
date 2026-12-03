@@ -1,0 +1,48 @@
+{
+ "repo": "Wikijito7/ECIBotKt",
+ "repo_id": 805516137,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Wikijito7/ECIBotKt",
+  "databaseId": 805516137,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A custom Discord bot made in Kotlin.",
+  "createdAt": "2024-05-24T18:46:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 57
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4badb9207fe89672fb05fb8de28d1f7e9a4ad2a9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/805516137/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40
+}

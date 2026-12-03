@@ -1,0 +1,50 @@
+{
+ "repo": "JInghoeg/face-lora-dataset-selector",
+ "repo_id": 1375744778,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "JInghoeg/face-lora-dataset-selector",
+  "databaseId": 1375744778,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-18T11:06:23Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 34
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "14f2e79afa8081efee942044f79ebc6c53bd65cc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1375744778/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

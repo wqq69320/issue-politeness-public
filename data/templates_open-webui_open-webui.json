@@ -1,0 +1,24 @@
+{
+  "bug_report.yaml": [
+    "Before Submitting",
+    "Installation Method",
+    "Open WebUI Version",
+    "Operating System",
+    "Browser",
+    "Ollama Version",
+    "Summary",
+    "Expected Behavior",
+    "Actual Behavior",
+    "Steps to Reproduce",
+    "Logs, Screenshots, and Config",
+    "Additional Information"
+  ],
+  "feature_request.yaml": [
+    "Before Submitting",
+    "Problem",
+    "Desired Behavior",
+    "Why This Matters",
+    "Examples or References",
+    "Alternatives or Workarounds"
+  ]
+}

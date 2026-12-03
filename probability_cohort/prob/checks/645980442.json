@@ -1,0 +1,46 @@
+{
+ "repo": "mo9a7i/time_now",
+ "repo_id": 645980442,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mo9a7i/time_now",
+  "databaseId": 645980442,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "a repo that shows the time depends on https://github.com/flowdegree/js_github_bot",
+  "createdAt": "2023-05-26T23:18:34Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 53133
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "53a1dd1adf86c3c29a29af1bda90f0319649549d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/645980442/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 20140
+}

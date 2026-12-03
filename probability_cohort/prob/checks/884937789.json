@@ -1,0 +1,17 @@
+{
+ "repo": "TinkerHost/upptime-free-hosting-servers",
+ "repo_id": 884937789,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "TinkerHost/upptime-free-hosting-servers",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/TinkerHost/upptime-free-hosting-servers",
+  "evidence_urls": [
+   "https://github.com/TinkerHost/upptime-free-hosting-servers/issues/5818",
+   "https://github.com/TinkerHost/upptime-free-hosting-servers/issues/33581",
+   "https://github.com/TinkerHost/upptime-free-hosting-servers/issues/55530"
+  ]
+ }
+}

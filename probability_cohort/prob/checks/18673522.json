@@ -1,0 +1,48 @@
+{
+ "repo": "dingo/api",
+ "repo_id": 18673522,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 18673522,
+  "nameWithOwner": "dingo/api",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2014-04-11T12:31:18Z",
+  "description": "A RESTful API package for the Laravel and Lumen frameworks.",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42b6afa6e20a27f938a45e676665e57d26422cea"
+   }
+  },
+  "recent": {
+   "totalCount": 26
+  }
+ },
+ "frame_path": "screen-cache-v1/18673522/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 15
+}

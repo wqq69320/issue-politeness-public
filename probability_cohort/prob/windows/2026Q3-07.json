@@ -1,0 +1,650 @@
+{
+ "window": {
+  "window_id": "2026Q3-07",
+  "stratum": "2026Q3",
+  "offset_minute": 104781,
+  "start": "2026-09-11T18:21:00Z",
+  "end_exclusive": "2026-09-11T18:22:00Z"
+ },
+ "rows": [
+  {
+   "repo": "DCRSDK/SonicCD-DC",
+   "number": 6,
+   "issue_id": 5427663245,
+   "created_at": "2026-09-11T18:21:00Z"
+  },
+  {
+   "repo": "shyden-labs/shyden.co.uk",
+   "number": 146,
+   "issue_id": 5427663256,
+   "created_at": "2026-09-11T18:21:00Z"
+  },
+  {
+   "repo": "nobbs/domestique",
+   "number": 700,
+   "issue_id": 5427663327,
+   "created_at": "2026-09-11T18:21:01Z"
+  },
+  {
+   "repo": "nvergez/orchestrator",
+   "number": 120,
+   "issue_id": 5427663406,
+   "created_at": "2026-09-11T18:21:01Z"
+  },
+  {
+   "repo": "yan-h/harmonigraph",
+   "number": 852,
+   "issue_id": 5427663540,
+   "created_at": "2026-09-11T18:21:02Z"
+  },
+  {
+   "repo": "OpenEngine/OpenEngine",
+   "number": 405,
+   "issue_id": 5427663547,
+   "created_at": "2026-09-11T18:21:02Z"
+  },
+  {
+   "repo": "beinsiculous/insiculous_2d",
+   "number": 142,
+   "issue_id": 5427663579,
+   "created_at": "2026-09-11T18:21:03Z"
+  },
+  {
+   "repo": "maheshhbhat/income-portfolio-analyzer",
+   "number": 112,
+   "issue_id": 5427663627,
+   "created_at": "2026-09-11T18:21:03Z"
+  },
+  {
+   "repo": "nushell/nushell",
+   "number": 19015,
+   "issue_id": 5427663620,
+   "created_at": "2026-09-11T18:21:03Z"
+  },
+  {
+   "repo": "TeneikaAskew/stocks",
+   "number": 1089,
+   "issue_id": 5427663675,
+   "created_at": "2026-09-11T18:21:03Z"
+  },
+  {
+   "repo": "xifan2333/xrwm",
+   "number": 17,
+   "issue_id": 5427663820,
+   "created_at": "2026-09-11T18:21:04Z"
+  },
+  {
+   "repo": "vais-dolphin-prod-prober-ota/prober-fixture-DO-NOT-DELETE",
+   "number": 8750,
+   "issue_id": 5427663791,
+   "created_at": "2026-09-11T18:21:04Z"
+  },
+  {
+   "repo": "alatyr-programming-language/compiler",
+   "number": 691,
+   "issue_id": 5427663757,
+   "created_at": "2026-09-11T18:21:04Z"
+  },
+  {
+   "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+   "number": 1389,
+   "issue_id": 5427663878,
+   "created_at": "2026-09-11T18:21:05Z"
+  },
+  {
+   "repo": "DeusData/codebase-memory-mcp",
+   "number": 2178,
+   "issue_id": 5427663998,
+   "created_at": "2026-09-11T18:21:06Z"
+  },
+  {
+   "repo": "mi-erasmusmc/studyGenerics",
+   "number": 115,
+   "issue_id": 5427664041,
+   "created_at": "2026-09-11T18:21:06Z"
+  },
+  {
+   "repo": "Karazaa/Argus",
+   "number": 310,
+   "issue_id": 5427664245,
+   "created_at": "2026-09-11T18:21:08Z"
+  },
+  {
+   "repo": "christopherthompson81/vernacula-phonemizer",
+   "number": 1278,
+   "issue_id": 5427664284,
+   "created_at": "2026-09-11T18:21:08Z"
+  },
+  {
+   "repo": "lsm/HyperNeo",
+   "number": 4317,
+   "issue_id": 5427664344,
+   "created_at": "2026-09-11T18:21:08Z"
+  },
+  {
+   "repo": "Leo-T22/grass-mod",
+   "number": 60,
+   "issue_id": 5427664433,
+   "created_at": "2026-09-11T18:21:09Z"
+  },
+  {
+   "repo": "Trestly-team/trestly-sdk",
+   "number": 2,
+   "issue_id": 5427664623,
+   "created_at": "2026-09-11T18:21:10Z"
+  },
+  {
+   "repo": "vais-dolphin-prod-prober-ota/prober-fixture-DO-NOT-DELETE",
+   "number": 8751,
+   "issue_id": 5427664516,
+   "created_at": "2026-09-11T18:21:10Z"
+  },
+  {
+   "repo": "MillenniumDawn/Millennium-Dawn",
+   "number": 4027,
+   "issue_id": 5427664867,
+   "created_at": "2026-09-11T18:21:12Z"
+  },
+  {
+   "repo": "acromere/carta",
+   "number": 20,
+   "issue_id": 5427665086,
+   "created_at": "2026-09-11T18:21:14Z"
+  },
+  {
+   "repo": "roundcube/roundcubemail",
+   "number": 10339,
+   "issue_id": 5427665118,
+   "created_at": "2026-09-11T18:21:14Z"
+  },
+  {
+   "repo": "christopherthompson81/vernacula-phonemizer",
+   "number": 1279,
+   "issue_id": 5427665245,
+   "created_at": "2026-09-11T18:21:15Z"
+  },
+  {
+   "repo": "FreshlyBrewedCode/wayful",
+   "number": 62,
+   "issue_id": 5427665204,
+   "created_at": "2026-09-11T18:21:15Z"
+  },
+  {
+   "repo": "a-holm/paceq",
+   "number": 321,
+   "issue_id": 5427665393,
+   "created_at": "2026-09-11T18:21:16Z"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "number": 335837,
+   "issue_id": 5427665567,
+   "created_at": "2026-09-11T18:21:17Z"
+  },
+  {
+   "repo": "legumeinfo/microservices",
+   "number": 1120,
+   "issue_id": 5427665606,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "Moulberry/PandoraLauncher",
+   "number": 668,
+   "issue_id": 5427665616,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "Nikoheld/fasrv-status",
+   "number": 3642,
+   "issue_id": 5427665668,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "radius-project/ai-extensions",
+   "number": 802,
+   "issue_id": 5427665611,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "G-Braghin/Sistema-de-gestao",
+   "number": 5,
+   "issue_id": 5429448366,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "maheshhbhat/income-portfolio-analyzer",
+   "number": 113,
+   "issue_id": 5427665583,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "PaulinaPracticante/Code-Advisor",
+   "number": 1,
+   "issue_id": 5427665576,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "LoveTropics/LTPermissions",
+   "number": 12,
+   "issue_id": 5427665574,
+   "created_at": "2026-09-11T18:21:18Z"
+  },
+  {
+   "repo": "justinmchase/uffda",
+   "number": 147,
+   "issue_id": 5427665798,
+   "created_at": "2026-09-11T18:21:19Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 55,
+   "issue_id": 5427665750,
+   "created_at": "2026-09-11T18:21:19Z"
+  },
+  {
+   "repo": "qnbs/WorldScript-Studio",
+   "number": 709,
+   "issue_id": 5427665824,
+   "created_at": "2026-09-11T18:21:19Z"
+  },
+  {
+   "repo": "African-DC/klassci-college-frontend",
+   "number": 473,
+   "issue_id": 5427665787,
+   "created_at": "2026-09-11T18:21:19Z"
+  },
+  {
+   "repo": "Pullwright/agent-ops",
+   "number": 1405,
+   "issue_id": 5427665736,
+   "created_at": "2026-09-11T18:21:19Z"
+  },
+  {
+   "repo": "zitalk/PaperClaw",
+   "number": 404,
+   "issue_id": 5427665836,
+   "created_at": "2026-09-11T18:21:20Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 56,
+   "issue_id": 5427666128,
+   "created_at": "2026-09-11T18:21:22Z"
+  },
+  {
+   "repo": "christopherthompson81/vernacula-phonemizer",
+   "number": 1280,
+   "issue_id": 5427666182,
+   "created_at": "2026-09-11T18:21:22Z"
+  },
+  {
+   "repo": "vais-dolphin-prod-prober-ota/prober-fixture-DO-NOT-DELETE",
+   "number": 8752,
+   "issue_id": 5427666204,
+   "created_at": "2026-09-11T18:21:22Z"
+  },
+  {
+   "repo": "metasequoiaime/msime",
+   "number": 422,
+   "issue_id": 5427666248,
+   "created_at": "2026-09-11T18:21:23Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 57,
+   "issue_id": 5427666454,
+   "created_at": "2026-09-11T18:21:24Z"
+  },
+  {
+   "repo": "cli/cli",
+   "number": 14431,
+   "issue_id": 5427666464,
+   "created_at": "2026-09-11T18:21:24Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 58,
+   "issue_id": 5427666819,
+   "created_at": "2026-09-11T18:21:27Z"
+  },
+  {
+   "repo": "SCKelemen/oak",
+   "number": 171,
+   "issue_id": 5427666785,
+   "created_at": "2026-09-11T18:21:27Z"
+  },
+  {
+   "repo": "ministackorg/ministack",
+   "number": 1691,
+   "issue_id": 5427666941,
+   "created_at": "2026-09-11T18:21:28Z"
+  },
+  {
+   "repo": "CMU-313/fall-26-opencode-patient-zero",
+   "number": 10,
+   "issue_id": 5427666963,
+   "created_at": "2026-09-11T18:21:28Z"
+  },
+  {
+   "repo": "svanur/utanvega",
+   "number": 765,
+   "issue_id": 5427667011,
+   "created_at": "2026-09-11T18:21:29Z"
+  },
+  {
+   "repo": "FreshlyBrewedCode/wayful",
+   "number": 63,
+   "issue_id": 5427667103,
+   "created_at": "2026-09-11T18:21:29Z"
+  },
+  {
+   "repo": "tatuylonen/wikitextprocessor",
+   "number": 428,
+   "issue_id": 5427667177,
+   "created_at": "2026-09-11T18:21:30Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 59,
+   "issue_id": 5427667245,
+   "created_at": "2026-09-11T18:21:30Z"
+  },
+  {
+   "repo": "jiripolasek/EditorBar",
+   "number": 169,
+   "issue_id": 5427667192,
+   "created_at": "2026-09-11T18:21:30Z"
+  },
+  {
+   "repo": "Abilityai/trinity",
+   "number": 2730,
+   "issue_id": 5427667347,
+   "created_at": "2026-09-11T18:21:31Z"
+  },
+  {
+   "repo": "LeoCeubs/sistema-controle-gastos-pessoais",
+   "number": 2,
+   "issue_id": 5427667453,
+   "created_at": "2026-09-11T18:21:32Z"
+  },
+  {
+   "repo": "googa27/finite_difference_options",
+   "number": 176,
+   "issue_id": 5427667632,
+   "created_at": "2026-09-11T18:21:33Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 60,
+   "issue_id": 5427667537,
+   "created_at": "2026-09-11T18:21:33Z"
+  },
+  {
+   "repo": "jerrashi/wonni",
+   "number": 70,
+   "issue_id": 5427667768,
+   "created_at": "2026-09-11T18:21:34Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 61,
+   "issue_id": 5427667877,
+   "created_at": "2026-09-11T18:21:35Z"
+  },
+  {
+   "repo": "G-Braghin/Sistema-de-gestao",
+   "number": 4,
+   "issue_id": 5429446570,
+   "created_at": "2026-09-11T18:21:35Z"
+  },
+  {
+   "repo": "AlexanderMattTurner/agent-glovebox",
+   "number": 6259,
+   "issue_id": 5427667832,
+   "created_at": "2026-09-11T18:21:35Z"
+  },
+  {
+   "repo": "justinmchase/uffda",
+   "number": 148,
+   "issue_id": 5427667993,
+   "created_at": "2026-09-11T18:21:36Z"
+  },
+  {
+   "repo": "TheLarkInn/aipm",
+   "number": 2114,
+   "issue_id": 5427667950,
+   "created_at": "2026-09-11T18:21:36Z"
+  },
+  {
+   "repo": "kamenkurtev/ui-consistency",
+   "number": 71,
+   "issue_id": 5427668075,
+   "created_at": "2026-09-11T18:21:37Z"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "number": 335838,
+   "issue_id": 5427668002,
+   "created_at": "2026-09-11T18:21:37Z"
+  },
+  {
+   "repo": "mrveiss/AutoBot-AI",
+   "number": 16403,
+   "issue_id": 5427668182,
+   "created_at": "2026-09-11T18:21:38Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 62,
+   "issue_id": 5427668262,
+   "created_at": "2026-09-11T18:21:38Z"
+  },
+  {
+   "repo": "talos-rit/project_documentation",
+   "number": 31,
+   "issue_id": 5427668248,
+   "created_at": "2026-09-11T18:21:38Z"
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "number": 11274,
+   "issue_id": 5427668217,
+   "created_at": "2026-09-11T18:21:38Z"
+  },
+  {
+   "repo": "securo-finance/securo",
+   "number": 897,
+   "issue_id": 5427668449,
+   "created_at": "2026-09-11T18:21:40Z"
+  },
+  {
+   "repo": "jgfpedra/projeto-estudo-mc857-simulador-f1",
+   "number": 42,
+   "issue_id": 5427668582,
+   "created_at": "2026-09-11T18:21:41Z"
+  },
+  {
+   "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+   "number": 63,
+   "issue_id": 5427668601,
+   "created_at": "2026-09-11T18:21:41Z"
+  },
+  {
+   "repo": "luke321/vault-shelf",
+   "number": 44,
+   "issue_id": 5427668534,
+   "created_at": "2026-09-11T18:21:41Z"
+  },
+  {
+   "repo": "mieweb/eSheet",
+   "number": 214,
+   "issue_id": 5427668725,
+   "created_at": "2026-09-11T18:21:42Z"
+  },
+  {
+   "repo": "luke321/vault-shelf",
+   "number": 45,
+   "issue_id": 5427668666,
+   "created_at": "2026-09-11T18:21:42Z"
+  },
+  {
+   "repo": "CMU-313/fall-26-opencode-patient-zero",
+   "number": 11,
+   "issue_id": 5427668729,
+   "created_at": "2026-09-11T18:21:42Z"
+  },
+  {
+   "repo": "dennispayne/astrostack-downloader",
+   "number": 5,
+   "issue_id": 5427668786,
+   "created_at": "2026-09-11T18:21:43Z"
+  },
+  {
+   "repo": "stuagano/apx-agent",
+   "number": 756,
+   "issue_id": 5427668768,
+   "created_at": "2026-09-11T18:21:43Z"
+  },
+  {
+   "repo": "canada-ca/ore-ero",
+   "number": 2192,
+   "issue_id": 5427668816,
+   "created_at": "2026-09-11T18:21:43Z"
+  },
+  {
+   "repo": "vais-dolphin-prod-prober-ota/prober-fixture-DO-NOT-DELETE",
+   "number": 8753,
+   "issue_id": 5427668877,
+   "created_at": "2026-09-11T18:21:43Z"
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "number": 28774,
+   "issue_id": 5427668827,
+   "created_at": "2026-09-11T18:21:43Z"
+  },
+  {
+   "repo": "Design-and-Code/support",
+   "number": 2030,
+   "issue_id": 5427669039,
+   "created_at": "2026-09-11T18:21:44Z"
+  },
+  {
+   "repo": "opsclawd/comfy-content-orchestrator",
+   "number": 248,
+   "issue_id": 5427668999,
+   "created_at": "2026-09-11T18:21:44Z"
+  },
+  {
+   "repo": "beaconsproject/KBA_analysis-GUI",
+   "number": 73,
+   "issue_id": 5427669170,
+   "created_at": "2026-09-11T18:21:45Z"
+  },
+  {
+   "repo": "JacobMitchell088/EcoRisk-AI",
+   "number": 42,
+   "issue_id": 5427669092,
+   "created_at": "2026-09-11T18:21:45Z"
+  },
+  {
+   "repo": "vangiemp04/alerta-apagones",
+   "number": 711,
+   "issue_id": 5427669134,
+   "created_at": "2026-09-11T18:21:45Z"
+  },
+  {
+   "repo": "kburson/ai-task-manager",
+   "number": 1599,
+   "issue_id": 5427669191,
+   "created_at": "2026-09-11T18:21:46Z"
+  },
+  {
+   "repo": "OpenAgriNet/discovery-service",
+   "number": 33,
+   "issue_id": 5427669361,
+   "created_at": "2026-09-11T18:21:47Z"
+  },
+  {
+   "repo": "TheBoredTeam/boring.notch",
+   "number": 1530,
+   "issue_id": 5427669366,
+   "created_at": "2026-09-11T18:21:47Z"
+  },
+  {
+   "repo": "PaulinaPracticante/Code-Advisor",
+   "number": 2,
+   "issue_id": 5427669525,
+   "created_at": "2026-09-11T18:21:48Z"
+  },
+  {
+   "repo": "pixelelated/distribution",
+   "number": 132,
+   "issue_id": 5427669850,
+   "created_at": "2026-09-11T18:21:50Z"
+  },
+  {
+   "repo": "Eric-D/ha-mediatheque-veauche",
+   "number": 8,
+   "issue_id": 5427669766,
+   "created_at": "2026-09-11T18:21:50Z"
+  },
+  {
+   "repo": "halfsend-03/test-repo",
+   "number": 1985,
+   "issue_id": 5427669936,
+   "created_at": "2026-09-11T18:21:51Z"
+  },
+  {
+   "repo": "Grass-Development-Team/grass-worker",
+   "number": 193,
+   "issue_id": 5427670243,
+   "created_at": "2026-09-11T18:21:53Z"
+  },
+  {
+   "repo": "Kuberwastaken/math-gambling",
+   "number": 1503,
+   "issue_id": 5427670621,
+   "created_at": "2026-09-11T18:21:56Z"
+  },
+  {
+   "repo": "debCristina/MoneyWise",
+   "number": 15,
+   "issue_id": 5427670574,
+   "created_at": "2026-09-11T18:21:56Z"
+  },
+  {
+   "repo": "corvmc/corvmc.org",
+   "number": 1026,
+   "issue_id": 5427670591,
+   "created_at": "2026-09-11T18:21:56Z"
+  },
+  {
+   "repo": "ironarachne/vastways",
+   "number": 262,
+   "issue_id": 5427670785,
+   "created_at": "2026-09-11T18:21:57Z"
+  },
+  {
+   "repo": "CMU-313/fall-26-opencode-patient-zero",
+   "number": 12,
+   "issue_id": 5427670914,
+   "created_at": "2026-09-11T18:21:58Z"
+  },
+  {
+   "repo": "SistemasTecTlaxiaco/gestion-de-proyectos-de-software-plantilla-plan-de-calidad-group-3",
+   "number": 1,
+   "issue_id": 5427671026,
+   "created_at": "2026-09-11T18:21:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-09-11T18:21:00Z",
+   "end_exclusive": "2026-09-11T18:22:00Z",
+   "total_count": 105,
+   "incomplete_results": false,
+   "enumerated": 105
+  }
+ ]
+}

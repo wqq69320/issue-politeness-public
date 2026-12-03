@@ -1,0 +1,46 @@
+{
+ "repo": "metrophilly/docs.metrophilly.org",
+ "repo_id": 796029252,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 796029252,
+  "nameWithOwner": "metrophilly/docs.metrophilly.org",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-05-04T18:09:19Z",
+  "description": "Documentation and tutorial store for a few processes and tools for Metro",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "93613cc3f0ff79f3b08a87458a08c41dd9838489"
+   }
+  },
+  "recent": {
+   "totalCount": 278
+  }
+ },
+ "frame_path": "screen-cache-v1/796029252/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "liyu1981/inspect-http-proxy-plus",
+ "repo_id": 999208619,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "liyu1981/inspect-http-proxy-plus",
+  "databaseId": 999208619,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Simple HTTP proxy that prints out the request/response that go through it for debugging",
+  "createdAt": "2025-06-09T23:00:14Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 30
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "763ed1494e079ce780f7bbe86359e37000258938"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/999208619/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

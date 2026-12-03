@@ -1,0 +1,61 @@
+{
+ "repo": "allinbits/dither.chat",
+ "repo_id": 963995263,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 18,
+  "2025Q3": 10,
+  "2025Q4": 42,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "allinbits/dither.chat",
+  "databaseId": 963995263,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A monorepo of all the services, indexers, and frontend for dither.chat",
+  "createdAt": "2025-04-10T14:26:53Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 178
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "atomone"
+     }
+    },
+    {
+     "topic": {
+      "name": "atone"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "26880fbc3a0580221836a834ab0b1d82a5adbe7c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/963995263/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

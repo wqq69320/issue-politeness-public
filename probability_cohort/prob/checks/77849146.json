@@ -1,0 +1,454 @@
+{
+ "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+ "repo_id": 77849146,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 196,
+ "quarter_counts": {
+  "2025Q1": 27,
+  "2025Q2": 25,
+  "2025Q3": 26,
+  "2025Q4": 35,
+  "2026Q1": 32,
+  "2026Q2": 27,
+  "2026Q3": 18
+ },
+ "pi_issue_given_repo": 0.5102040816326531,
+ "selected": [
+  {
+   "number": 1334,
+   "created_at": "2026-04-26T15:35:41Z"
+  },
+  {
+   "number": 1223,
+   "created_at": "2025-07-13T19:20:52Z"
+  },
+  {
+   "number": 1155,
+   "created_at": "2025-01-15T02:01:18Z"
+  },
+  {
+   "number": 1397,
+   "created_at": "2026-10-14T13:53:24Z"
+  },
+  {
+   "number": 1216,
+   "created_at": "2025-07-05T17:15:11Z"
+  },
+  {
+   "number": 1200,
+   "created_at": "2025-05-06T19:08:30Z"
+  },
+  {
+   "number": 1335,
+   "created_at": "2026-04-27T21:53:05Z"
+  },
+  {
+   "number": 1197,
+   "created_at": "2025-05-01T10:21:07Z"
+  },
+  {
+   "number": 1230,
+   "created_at": "2025-07-26T00:17:46Z"
+  },
+  {
+   "number": 1357,
+   "created_at": "2026-06-16T17:29:31Z"
+  },
+  {
+   "number": 1234,
+   "created_at": "2025-08-03T15:56:35Z"
+  },
+  {
+   "number": 1172,
+   "created_at": "2025-03-15T23:14:54Z"
+  },
+  {
+   "number": 1217,
+   "created_at": "2025-07-06T11:19:35Z"
+  },
+  {
+   "number": 1377,
+   "created_at": "2026-08-25T06:29:10Z"
+  },
+  {
+   "number": 1388,
+   "created_at": "2026-09-06T15:05:03Z"
+  },
+  {
+   "number": 1207,
+   "created_at": "2025-06-03T01:56:02Z"
+  },
+  {
+   "number": 1370,
+   "created_at": "2026-07-27T08:12:11Z"
+  },
+  {
+   "number": 1361,
+   "created_at": "2026-06-24T15:49:31Z"
+  },
+  {
+   "number": 1153,
+   "created_at": "2025-01-06T02:17:54Z"
+  },
+  {
+   "number": 1390,
+   "created_at": "2026-09-13T15:56:24Z"
+  },
+  {
+   "number": 1259,
+   "created_at": "2025-11-06T18:42:54Z"
+  },
+  {
+   "number": 1314,
+   "created_at": "2026-02-28T05:19:26Z"
+  },
+  {
+   "number": 1170,
+   "created_at": "2025-03-12T05:03:03Z"
+  },
+  {
+   "number": 1241,
+   "created_at": "2025-09-22T02:03:43Z"
+  },
+  {
+   "number": 1218,
+   "created_at": "2025-07-08T12:30:28Z"
+  },
+  {
+   "number": 1394,
+   "created_at": "2026-10-05T04:14:12Z"
+  },
+  {
+   "number": 1263,
+   "created_at": "2025-11-22T09:33:51Z"
+  },
+  {
+   "number": 1375,
+   "created_at": "2026-08-14T13:26:25Z"
+  },
+  {
+   "number": 1331,
+   "created_at": "2026-04-18T16:06:26Z"
+  },
+  {
+   "number": 1341,
+   "created_at": "2026-05-11T03:26:49Z"
+  },
+  {
+   "number": 1214,
+   "created_at": "2025-06-22T16:04:27Z"
+  },
+  {
+   "number": 1251,
+   "created_at": "2025-10-24T21:02:04Z"
+  },
+  {
+   "number": 1356,
+   "created_at": "2026-06-14T01:03:11Z"
+  },
+  {
+   "number": 1180,
+   "created_at": "2025-03-30T16:03:54Z"
+  },
+  {
+   "number": 1227,
+   "created_at": "2025-07-19T09:34:29Z"
+  },
+  {
+   "number": 1342,
+   "created_at": "2026-05-11T03:57:38Z"
+  },
+  {
+   "number": 1247,
+   "created_at": "2025-10-17T03:28:46Z"
+  },
+  {
+   "number": 1174,
+   "created_at": "2025-03-27T11:49:10Z"
+  },
+  {
+   "number": 1282,
+   "created_at": "2025-12-31T14:00:06Z"
+  },
+  {
+   "number": 1257,
+   "created_at": "2025-11-04T14:49:24Z"
+  },
+  {
+   "number": 1260,
+   "created_at": "2025-11-17T00:10:16Z"
+  },
+  {
+   "number": 1319,
+   "created_at": "2026-03-18T10:59:20Z"
+  },
+  {
+   "number": 1307,
+   "created_at": "2026-02-18T14:17:43Z"
+  },
+  {
+   "number": 1289,
+   "created_at": "2026-01-15T05:51:28Z"
+  },
+  {
+   "number": 1309,
+   "created_at": "2026-02-19T11:55:12Z"
+  },
+  {
+   "number": 1281,
+   "created_at": "2025-12-27T02:12:36Z"
+  },
+  {
+   "number": 1348,
+   "created_at": "2026-05-17T20:44:53Z"
+  },
+  {
+   "number": 1376,
+   "created_at": "2026-08-22T17:21:24Z"
+  },
+  {
+   "number": 1249,
+   "created_at": "2025-10-21T20:29:35Z"
+  },
+  {
+   "number": 1372,
+   "created_at": "2026-07-29T09:05:50Z"
+  },
+  {
+   "number": 1256,
+   "created_at": "2025-11-04T09:43:20Z"
+  },
+  {
+   "number": 1191,
+   "created_at": "2025-04-19T20:20:34Z"
+  },
+  {
+   "number": 1322,
+   "created_at": "2026-03-26T05:25:49Z"
+  },
+  {
+   "number": 1338,
+   "created_at": "2026-05-03T16:54:50Z"
+  },
+  {
+   "number": 1284,
+   "created_at": "2026-01-09T15:51:34Z"
+  },
+  {
+   "number": 1178,
+   "created_at": "2025-03-28T15:02:24Z"
+  },
+  {
+   "number": 1213,
+   "created_at": "2025-06-20T21:43:17Z"
+  },
+  {
+   "number": 1158,
+   "created_at": "2025-01-18T17:52:53Z"
+  },
+  {
+   "number": 1378,
+   "created_at": "2026-08-25T14:44:59Z"
+  },
+  {
+   "number": 1294,
+   "created_at": "2026-01-28T01:18:36Z"
+  },
+  {
+   "number": 1292,
+   "created_at": "2026-01-24T12:30:20Z"
+  },
+  {
+   "number": 1330,
+   "created_at": "2026-04-18T13:31:26Z"
+  },
+  {
+   "number": 1208,
+   "created_at": "2025-06-04T08:04:36Z"
+  },
+  {
+   "number": 1283,
+   "created_at": "2026-01-07T21:47:21Z"
+  },
+  {
+   "number": 1181,
+   "created_at": "2025-03-30T19:35:26Z"
+  },
+  {
+   "number": 1354,
+   "created_at": "2026-06-09T18:51:41Z"
+  },
+  {
+   "number": 1253,
+   "created_at": "2025-10-26T16:04:54Z"
+  },
+  {
+   "number": 1368,
+   "created_at": "2026-07-25T20:08:19Z"
+  },
+  {
+   "number": 1320,
+   "created_at": "2026-03-18T20:15:50Z"
+  },
+  {
+   "number": 1355,
+   "created_at": "2026-06-12T15:26:32Z"
+  },
+  {
+   "number": 1245,
+   "created_at": "2025-10-15T01:49:39Z"
+  },
+  {
+   "number": 1154,
+   "created_at": "2025-01-08T12:22:01Z"
+  },
+  {
+   "number": 1329,
+   "created_at": "2026-04-18T13:30:10Z"
+  },
+  {
+   "number": 1325,
+   "created_at": "2026-04-13T20:12:20Z"
+  },
+  {
+   "number": 1231,
+   "created_at": "2025-07-26T06:29:08Z"
+  },
+  {
+   "number": 1161,
+   "created_at": "2025-02-02T15:13:42Z"
+  },
+  {
+   "number": 1386,
+   "created_at": "2026-09-03T17:55:08Z"
+  },
+  {
+   "number": 1177,
+   "created_at": "2025-03-28T05:41:54Z"
+  },
+  {
+   "number": 1311,
+   "created_at": "2026-02-21T08:21:10Z"
+  },
+  {
+   "number": 1275,
+   "created_at": "2025-12-18T17:26:22Z"
+  },
+  {
+   "number": 1225,
+   "created_at": "2025-07-16T10:49:27Z"
+  },
+  {
+   "number": 1300,
+   "created_at": "2026-02-02T00:42:45Z"
+  },
+  {
+   "number": 1367,
+   "created_at": "2026-07-21T20:04:50Z"
+  },
+  {
+   "number": 1271,
+   "created_at": "2025-12-14T05:51:03Z"
+  },
+  {
+   "number": 1193,
+   "created_at": "2025-04-27T21:28:35Z"
+  },
+  {
+   "number": 1203,
+   "created_at": "2025-05-21T21:18:06Z"
+  },
+  {
+   "number": 1205,
+   "created_at": "2025-05-30T14:28:47Z"
+  },
+  {
+   "number": 1229,
+   "created_at": "2025-07-22T14:02:54Z"
+  },
+  {
+   "number": 1266,
+   "created_at": "2025-12-07T00:56:33Z"
+  },
+  {
+   "number": 1250,
+   "created_at": "2025-10-23T16:27:53Z"
+  },
+  {
+   "number": 1276,
+   "created_at": "2025-12-21T05:34:43Z"
+  },
+  {
+   "number": 1306,
+   "created_at": "2026-02-16T09:13:56Z"
+  },
+  {
+   "number": 1391,
+   "created_at": "2026-10-03T08:30:18Z"
+  },
+  {
+   "number": 1308,
+   "created_at": "2026-02-18T20:35:03Z"
+  },
+  {
+   "number": 1379,
+   "created_at": "2026-08-29T22:04:13Z"
+  },
+  {
+   "number": 1254,
+   "created_at": "2025-10-28T13:37:58Z"
+  },
+  {
+   "number": 1186,
+   "created_at": "2025-04-07T00:43:53Z"
+  },
+  {
+   "number": 1242,
+   "created_at": "2025-09-23T02:53:05Z"
+  },
+  {
+   "number": 1156,
+   "created_at": "2025-01-15T02:08:02Z"
+  },
+  {
+   "number": 1232,
+   "created_at": "2025-07-26T06:33:33Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "UltimateDoomBuilder/UltimateDoomBuilder",
+  "databaseId": 77849146,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Comprehensive map editor for Doom, Heretic, Hexen and Strife based games. Works best for ZDoom-family ports while also supporting classic engines. Based on GZDoomBuilder by MaxED & Doom Builder 2 by CodeImp (see — http://doombuilder.com)",
+  "createdAt": "2017-01-02T17:11:01Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1208
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ba5212109a70f0a9e1532f49952f0123b6d240fc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/77849146/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 201,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

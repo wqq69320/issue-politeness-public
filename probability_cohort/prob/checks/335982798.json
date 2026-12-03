@@ -1,0 +1,18 @@
+{
+ "repo": "pejotes/upptime",
+ "repo_id": 335982798,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "pejotes/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/pejotes/upptime",
+  "evidence_urls": [
+   "https://github.com/pejotes/upptime/issues/4885",
+   "https://github.com/pejotes/upptime/issues/7093",
+   "https://github.com/pejotes/upptime/issues/7092"
+  ]
+ },
+ "frame_path": "screen-cache-v1/335982798/inventory.json"
+}

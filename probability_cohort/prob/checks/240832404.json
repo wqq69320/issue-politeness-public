@@ -1,0 +1,74 @@
+{
+ "repo": "HikaruEgashira/dotfiles",
+ "repo_id": 240832404,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "HikaruEgashira/dotfiles",
+  "databaseId": 240832404,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "We love ❄️",
+  "createdAt": "2020-02-16T04:41:35Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 190
+  },
+  "primaryLanguage": {
+   "name": "Nix"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "dotfiles"
+     }
+    },
+    {
+     "topic": {
+      "name": "dotfiles-macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "home-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "nix"
+     }
+    },
+    {
+     "topic": {
+      "name": "nix-darwin"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "712f0f5704c965f4582f9284b7f345a7e8ad6315"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/240832404/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 99
+}

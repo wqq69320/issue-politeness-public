@@ -1,0 +1,50 @@
+{
+ "repo": "Whocares66-Dev/DAOTurnBased",
+ "repo_id": 1398548563,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Whocares66-Dev/DAOTurnBased",
+  "databaseId": 1398548563,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Turn-based combat for Dragon Age: Origins",
+  "createdAt": "2026-09-30T17:46:58Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 127
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a0824f34b3fc91acd8464d62b4693f635b5b2f9c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1398548563/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 121
+}

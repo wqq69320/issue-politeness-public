@@ -1,0 +1,86 @@
+{
+ "repo": "knodemd/knode",
+ "repo_id": 1426098128,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "knodemd/knode",
+  "databaseId": 1426098128,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Your second brain for AI: one local memory every agent shares, with a native app. Rust core, Mac, iPhone and web.",
+  "createdAt": "2026-10-19T19:46:56Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 248
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "knode"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "second-brain"
+     }
+    },
+    {
+     "topic": {
+      "name": "swift"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6e7c3619e776b2099fff3b8c0d1e84e470405594"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1426098128/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 113
+}

@@ -1,0 +1,17 @@
+{
+ "repo": "Design-and-Code/support",
+ "repo_id": 406278386,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "Design-and-Code/support",
+  "exclude": true,
+  "reason": "Community organization membership invitation queue.",
+  "url": "https://github.com/Design-and-Code/support",
+  "evidence_urls": [
+   "https://github.com/Design-and-Code/support/issues/2030",
+   "https://github.com/Design-and-Code/support/issues/2104",
+   "https://github.com/Design-and-Code/support/issues/2103"
+  ]
+ }
+}

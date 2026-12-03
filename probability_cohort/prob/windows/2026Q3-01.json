@@ -1,0 +1,860 @@
+{
+ "window": {
+  "window_id": "2026Q3-01",
+  "stratum": "2026Q3",
+  "offset_minute": 47097,
+  "start": "2026-08-02T16:57:00Z",
+  "end_exclusive": "2026-08-02T16:58:00Z"
+ },
+ "rows": [
+  {
+   "repo": "TroonCataroon/Troon-Stats",
+   "number": 23,
+   "issue_id": 5043537635,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "freema/cursor-plugin-cc",
+   "number": 25,
+   "issue_id": 5043537605,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "diegovelasquezweb/a11y-test-react",
+   "number": 89,
+   "issue_id": 5043537630,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "pre-commit/pre-commit",
+   "number": 3733,
+   "issue_id": 5043537642,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "JetBrains/ytdb-slate",
+   "number": 83,
+   "issue_id": 5043537626,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 701,
+   "issue_id": 5043537648,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "repo": "PSModule/Json",
+   "number": 38,
+   "issue_id": 5043537716,
+   "created_at": "2026-08-02T16:57:01Z"
+  },
+  {
+   "repo": "PSModule/Json",
+   "number": 39,
+   "issue_id": 5043537717,
+   "created_at": "2026-08-02T16:57:01Z"
+  },
+  {
+   "repo": "klarlabs-studio/mnemos",
+   "number": 332,
+   "issue_id": 5043537782,
+   "created_at": "2026-08-02T16:57:02Z"
+  },
+  {
+   "repo": "adarsh9835/Sargam-main",
+   "number": 2,
+   "issue_id": 5043537747,
+   "created_at": "2026-08-02T16:57:02Z"
+  },
+  {
+   "repo": "Itsjustrick12/AgainstTheGrain",
+   "number": 41,
+   "issue_id": 5043537748,
+   "created_at": "2026-08-02T16:57:02Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 43,
+   "issue_id": 5043537781,
+   "created_at": "2026-08-02T16:57:02Z"
+  },
+  {
+   "repo": "WindWang2/paleo-workbench",
+   "number": 219,
+   "issue_id": 5043537752,
+   "created_at": "2026-08-02T16:57:02Z"
+  },
+  {
+   "repo": "andymai/gridfinity-layout-tool",
+   "number": 3157,
+   "issue_id": 5043537834,
+   "created_at": "2026-08-02T16:57:03Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 702,
+   "issue_id": 5043537800,
+   "created_at": "2026-08-02T16:57:03Z"
+  },
+  {
+   "repo": "rask-lang/rask",
+   "number": 556,
+   "issue_id": 5043537862,
+   "created_at": "2026-08-02T16:57:04Z"
+  },
+  {
+   "repo": "JetBrains/ytdb-slate",
+   "number": 84,
+   "issue_id": 5043537922,
+   "created_at": "2026-08-02T16:57:05Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 703,
+   "issue_id": 5043537935,
+   "created_at": "2026-08-02T16:57:05Z"
+  },
+  {
+   "repo": "taljljlj/bfg-fleet-list",
+   "number": 104,
+   "issue_id": 5043538028,
+   "created_at": "2026-08-02T16:57:06Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 704,
+   "issue_id": 5043538061,
+   "created_at": "2026-08-02T16:57:07Z"
+  },
+  {
+   "repo": "tikoci/quickchr",
+   "number": 125,
+   "issue_id": 5043538143,
+   "created_at": "2026-08-02T16:57:08Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 705,
+   "issue_id": 5043538238,
+   "created_at": "2026-08-02T16:57:09Z"
+  },
+  {
+   "repo": "ceakin-cyber/A-T",
+   "number": 12,
+   "issue_id": 5043538245,
+   "created_at": "2026-08-02T16:57:09Z"
+  },
+  {
+   "repo": "JetBrains/ytdb-slate",
+   "number": 85,
+   "issue_id": 5043538305,
+   "created_at": "2026-08-02T16:57:10Z"
+  },
+  {
+   "repo": "PurHur/php-compiler",
+   "number": 26974,
+   "issue_id": 5043538368,
+   "created_at": "2026-08-02T16:57:11Z"
+  },
+  {
+   "repo": "trappuss/D4AssetBrowser",
+   "number": 12,
+   "issue_id": 5043538339,
+   "created_at": "2026-08-02T16:57:11Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 44,
+   "issue_id": 5043538352,
+   "created_at": "2026-08-02T16:57:11Z"
+  },
+  {
+   "repo": "PurHur/php-compiler",
+   "number": 26975,
+   "issue_id": 5043538431,
+   "created_at": "2026-08-02T16:57:12Z"
+  },
+  {
+   "repo": "diegopetrucci/the-last-harness",
+   "number": 426,
+   "issue_id": 5043538402,
+   "created_at": "2026-08-02T16:57:12Z"
+  },
+  {
+   "repo": "SudokuMaker/issues",
+   "number": 29,
+   "issue_id": 5043538397,
+   "created_at": "2026-08-02T16:57:12Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 706,
+   "issue_id": 5043538385,
+   "created_at": "2026-08-02T16:57:12Z"
+  },
+  {
+   "repo": "microsoft/site-admin",
+   "number": 322,
+   "issue_id": 5043538448,
+   "created_at": "2026-08-02T16:57:13Z"
+  },
+  {
+   "repo": "PurHur/php-compiler",
+   "number": 26976,
+   "issue_id": 5043538501,
+   "created_at": "2026-08-02T16:57:14Z"
+  },
+  {
+   "repo": "MeteorDevelopment/meteor-client",
+   "number": 6551,
+   "issue_id": 5043538506,
+   "created_at": "2026-08-02T16:57:14Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 707,
+   "issue_id": 5043538525,
+   "created_at": "2026-08-02T16:57:14Z"
+  },
+  {
+   "repo": "PurHur/php-compiler",
+   "number": 26977,
+   "issue_id": 5043538573,
+   "created_at": "2026-08-02T16:57:15Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 45,
+   "issue_id": 5043538611,
+   "created_at": "2026-08-02T16:57:15Z"
+  },
+  {
+   "repo": "leekt/oaath",
+   "number": 11,
+   "issue_id": 5043538647,
+   "created_at": "2026-08-02T16:57:16Z"
+  },
+  {
+   "repo": "OMR-PRAIG-UA-ES/kernpy",
+   "number": 76,
+   "issue_id": 5043538633,
+   "created_at": "2026-08-02T16:57:16Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 708,
+   "issue_id": 5043538668,
+   "created_at": "2026-08-02T16:57:16Z"
+  },
+  {
+   "repo": "mylinuxforwork/dotfiles",
+   "number": 1771,
+   "issue_id": 5043538721,
+   "created_at": "2026-08-02T16:57:17Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 709,
+   "issue_id": 5043538823,
+   "created_at": "2026-08-02T16:57:18Z"
+  },
+  {
+   "repo": "kq7v/dota2-customs",
+   "number": 9,
+   "issue_id": 5043538877,
+   "created_at": "2026-08-02T16:57:19Z"
+  },
+  {
+   "repo": "ElementsProject/lightning",
+   "number": 9371,
+   "issue_id": 5043538997,
+   "created_at": "2026-08-02T16:57:19Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 46,
+   "issue_id": 5043539021,
+   "created_at": "2026-08-02T16:57:20Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 710,
+   "issue_id": 5043539075,
+   "created_at": "2026-08-02T16:57:21Z"
+  },
+  {
+   "repo": "Vanclief/agent-composer",
+   "number": 28,
+   "issue_id": 5043539099,
+   "created_at": "2026-08-02T16:57:21Z"
+  },
+  {
+   "repo": "JackTheFoxOtter/Lizzy-Issues",
+   "number": 73,
+   "issue_id": 5043539115,
+   "created_at": "2026-08-02T16:57:22Z"
+  },
+  {
+   "repo": "peerigon/configs",
+   "number": 240,
+   "issue_id": 5043539136,
+   "created_at": "2026-08-02T16:57:22Z"
+  },
+  {
+   "repo": "ceakin-cyber/A-T",
+   "number": 13,
+   "issue_id": 5043539167,
+   "created_at": "2026-08-02T16:57:22Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 711,
+   "issue_id": 5043539204,
+   "created_at": "2026-08-02T16:57:23Z"
+  },
+  {
+   "repo": "WindWang2/paleo-workbench",
+   "number": 220,
+   "issue_id": 5043539191,
+   "created_at": "2026-08-02T16:57:23Z"
+  },
+  {
+   "repo": "baiqwerdvd/torappu-excel",
+   "number": 102,
+   "issue_id": 5043539276,
+   "created_at": "2026-08-02T16:57:24Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 47,
+   "issue_id": 5043539252,
+   "created_at": "2026-08-02T16:57:24Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 132200,
+   "issue_id": 5043539266,
+   "created_at": "2026-08-02T16:57:24Z"
+  },
+  {
+   "repo": "cuttyflam04/nexus-media-preview-extension",
+   "number": 1,
+   "issue_id": 5043539322,
+   "created_at": "2026-08-02T16:57:25Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 712,
+   "issue_id": 5043539333,
+   "created_at": "2026-08-02T16:57:25Z"
+  },
+  {
+   "repo": "ThinkIbrokeIt/waychain",
+   "number": 175,
+   "issue_id": 5043539346,
+   "created_at": "2026-08-02T16:57:25Z"
+  },
+  {
+   "repo": "UmairBaig8/okf-generator",
+   "number": 9,
+   "issue_id": 5043539364,
+   "created_at": "2026-08-02T16:57:26Z"
+  },
+  {
+   "repo": "umiyosh/dcss-0.16-ja",
+   "number": 69,
+   "issue_id": 5043539382,
+   "created_at": "2026-08-02T16:57:26Z"
+  },
+  {
+   "repo": "WindWang2/paleo-workbench",
+   "number": 221,
+   "issue_id": 5043539357,
+   "created_at": "2026-08-02T16:57:26Z"
+  },
+  {
+   "repo": "jjbaumert/OgreNotes",
+   "number": 240,
+   "issue_id": 5043539366,
+   "created_at": "2026-08-02T16:57:26Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 713,
+   "issue_id": 5043539451,
+   "created_at": "2026-08-02T16:57:27Z"
+  },
+  {
+   "repo": "Galya808/helpdesk-platform",
+   "number": 18,
+   "issue_id": 5043539563,
+   "created_at": "2026-08-02T16:57:29Z"
+  },
+  {
+   "repo": "rustyeddy/trader",
+   "number": 19,
+   "issue_id": 5043539546,
+   "created_at": "2026-08-02T16:57:29Z"
+  },
+  {
+   "repo": "AgathaTrack/AgathaTrack",
+   "number": 530,
+   "issue_id": 5043539565,
+   "created_at": "2026-08-02T16:57:29Z"
+  },
+  {
+   "repo": "WindWang2/paleo-workbench",
+   "number": 222,
+   "issue_id": 5043539543,
+   "created_at": "2026-08-02T16:57:29Z"
+  },
+  {
+   "repo": "Zyrecx/TFlix",
+   "number": 5,
+   "issue_id": 5043539594,
+   "created_at": "2026-08-02T16:57:30Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 714,
+   "issue_id": 5043539579,
+   "created_at": "2026-08-02T16:57:30Z"
+  },
+  {
+   "repo": "Hale-MTU/OpenVitals",
+   "number": 195,
+   "issue_id": 5731722761,
+   "created_at": "2026-08-02T16:57:31Z"
+  },
+  {
+   "repo": "geolens-io/geolens",
+   "number": 1128,
+   "issue_id": 5043539671,
+   "created_at": "2026-08-02T16:57:31Z"
+  },
+  {
+   "repo": "bambapappa/valflask",
+   "number": 715,
+   "issue_id": 5043539720,
+   "created_at": "2026-08-02T16:57:32Z"
+  },
+  {
+   "repo": "PSModule/Json",
+   "number": 40,
+   "issue_id": 5043539784,
+   "created_at": "2026-08-02T16:57:33Z"
+  },
+  {
+   "repo": "PSModule/Json",
+   "number": 41,
+   "issue_id": 5043539791,
+   "created_at": "2026-08-02T16:57:33Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 48,
+   "issue_id": 5043539769,
+   "created_at": "2026-08-02T16:57:33Z"
+  },
+  {
+   "repo": "WindWang2/paleo-workbench",
+   "number": 223,
+   "issue_id": 5043539777,
+   "created_at": "2026-08-02T16:57:33Z"
+  },
+  {
+   "repo": "Niketkumardheeryan/ML-CaPsule",
+   "number": 2256,
+   "issue_id": 5043539873,
+   "created_at": "2026-08-02T16:57:34Z"
+  },
+  {
+   "repo": "Themerr/ThemerrDB",
+   "number": 7901,
+   "issue_id": 5043540055,
+   "created_at": "2026-08-02T16:57:36Z"
+  },
+  {
+   "repo": "uplbtools/room-tba",
+   "number": 839,
+   "issue_id": 5043540167,
+   "created_at": "2026-08-02T16:57:37Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 49,
+   "issue_id": 5043540145,
+   "created_at": "2026-08-02T16:57:37Z"
+  },
+  {
+   "repo": "reddb-io/red-skills",
+   "number": 3071,
+   "issue_id": 5043540143,
+   "created_at": "2026-08-02T16:57:37Z"
+  },
+  {
+   "repo": "ordinary9843/gitizens",
+   "number": 1120,
+   "issue_id": 5043540247,
+   "created_at": "2026-08-02T16:57:38Z"
+  },
+  {
+   "repo": "rustyeddy/trader",
+   "number": 20,
+   "issue_id": 5043540289,
+   "created_at": "2026-08-02T16:57:38Z"
+  },
+  {
+   "repo": "liminisapp/liminis-context-graph",
+   "number": 315,
+   "issue_id": 5043540288,
+   "created_at": "2026-08-02T16:57:38Z"
+  },
+  {
+   "repo": "uplbtools/room-tba",
+   "number": 840,
+   "issue_id": 5043540305,
+   "created_at": "2026-08-02T16:57:39Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 50,
+   "issue_id": 5043540377,
+   "created_at": "2026-08-02T16:57:40Z"
+  },
+  {
+   "repo": "bmaland/.",
+   "number": 65,
+   "issue_id": 5043540595,
+   "created_at": "2026-08-02T16:57:43Z"
+  },
+  {
+   "repo": "tliversaps/quick-cheatsheet",
+   "number": 1,
+   "issue_id": 5043540633,
+   "created_at": "2026-08-02T16:57:44Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 51,
+   "issue_id": 5043540607,
+   "created_at": "2026-08-02T16:57:44Z"
+  },
+  {
+   "repo": "casehubio/engine",
+   "number": 854,
+   "issue_id": 5043540691,
+   "created_at": "2026-08-02T16:57:45Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 109,
+   "issue_id": 5043540777,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "freedomfoxvare/cve",
+   "number": 2,
+   "issue_id": 5043540731,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "pygame-community/pygame-ce",
+   "number": 3881,
+   "issue_id": 5043540793,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "TooTechnical/neuronudge",
+   "number": 1,
+   "issue_id": 5043540770,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "block/buzz",
+   "number": 4361,
+   "issue_id": 5043540776,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "rustyeddy/trader",
+   "number": 21,
+   "issue_id": 5043540791,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "tliversaps/modern-corner",
+   "number": 1,
+   "issue_id": 5043540775,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "ceakin-cyber/A-T",
+   "number": 14,
+   "issue_id": 5043540779,
+   "created_at": "2026-08-02T16:57:46Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 110,
+   "issue_id": 5043540834,
+   "created_at": "2026-08-02T16:57:47Z"
+  },
+  {
+   "repo": "tliversaps/studyutils",
+   "number": 1,
+   "issue_id": 5043540847,
+   "created_at": "2026-08-02T16:57:47Z"
+  },
+  {
+   "repo": "MSXOrg/docs",
+   "number": 146,
+   "issue_id": 5043540797,
+   "created_at": "2026-08-02T16:57:47Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 111,
+   "issue_id": 5043540902,
+   "created_at": "2026-08-02T16:57:48Z"
+  },
+  {
+   "repo": "Draggie306/norris",
+   "number": 12,
+   "issue_id": 5043540866,
+   "created_at": "2026-08-02T16:57:48Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 112,
+   "issue_id": 5043540962,
+   "created_at": "2026-08-02T16:57:49Z"
+  },
+  {
+   "repo": "tliverslab01/proj-ubaex6",
+   "number": 1,
+   "issue_id": 5043540932,
+   "created_at": "2026-08-02T16:57:49Z"
+  },
+  {
+   "repo": "tliverslab01/proj-onhqzl",
+   "number": 1,
+   "issue_id": 5043541024,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 113,
+   "issue_id": 5043541033,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "repo": "SeedSigner/seedsigner",
+   "number": 975,
+   "issue_id": 5043541027,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "repo": "irgendjemandkeinkorper/godot-scene-architect",
+   "number": 6,
+   "issue_id": 5043541055,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "repo": "vybestack/llxprt-code",
+   "number": 2946,
+   "issue_id": 5043541013,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 114,
+   "issue_id": 5043541079,
+   "created_at": "2026-08-02T16:57:51Z"
+  },
+  {
+   "repo": "tliverslab01/proj-1yoazg",
+   "number": 1,
+   "issue_id": 5043541091,
+   "created_at": "2026-08-02T16:57:51Z"
+  },
+  {
+   "repo": "bryanthaboi/gen1recomp",
+   "number": 679,
+   "issue_id": 5043541161,
+   "created_at": "2026-08-02T16:57:52Z"
+  },
+  {
+   "repo": "vipinsun/aries-cloudagent-python",
+   "number": 117,
+   "issue_id": 5043541138,
+   "created_at": "2026-08-02T16:57:52Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 115,
+   "issue_id": 5043541151,
+   "created_at": "2026-08-02T16:57:52Z"
+  },
+  {
+   "repo": "irgendjemandkeinkorper/godot-scene-architect",
+   "number": 7,
+   "issue_id": 5043541126,
+   "created_at": "2026-08-02T16:57:52Z"
+  },
+  {
+   "repo": "ror-community/ror-updates",
+   "number": 38032,
+   "issue_id": 5043541192,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "ALeonard9/druthers-api",
+   "number": 254,
+   "issue_id": 5043541236,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 116,
+   "issue_id": 5043541208,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "daniel-ospina/agent-infra",
+   "number": 29,
+   "issue_id": 5043541220,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "irgendjemandkeinkorper/godot-scene-architect",
+   "number": 8,
+   "issue_id": 5043541206,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "ceakin-cyber/A-T",
+   "number": 15,
+   "issue_id": 5043541210,
+   "created_at": "2026-08-02T16:57:53Z"
+  },
+  {
+   "repo": "shiroku46/trpg-booth-search",
+   "number": 51,
+   "issue_id": 5043541275,
+   "created_at": "2026-08-02T16:57:54Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 117,
+   "issue_id": 5043541273,
+   "created_at": "2026-08-02T16:57:54Z"
+  },
+  {
+   "repo": "SUNHAOJUN22/TsaoSciComputation",
+   "number": 85,
+   "issue_id": 5043541281,
+   "created_at": "2026-08-02T16:57:54Z"
+  },
+  {
+   "repo": "irgendjemandkeinkorper/godot-scene-architect",
+   "number": 9,
+   "issue_id": 5043541293,
+   "created_at": "2026-08-02T16:57:54Z"
+  },
+  {
+   "repo": "TroonCataroon/Troon-Stats",
+   "number": 24,
+   "issue_id": 5043541524,
+   "created_at": "2026-08-02T16:57:55Z"
+  },
+  {
+   "repo": "dnviti/code-agents-webcli",
+   "number": 182,
+   "issue_id": 5043541509,
+   "created_at": "2026-08-02T16:57:55Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 118,
+   "issue_id": 5043541464,
+   "created_at": "2026-08-02T16:57:55Z"
+  },
+  {
+   "repo": "potomak/VaniaVolpe",
+   "number": 197,
+   "issue_id": 5043541465,
+   "created_at": "2026-08-02T16:57:55Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 52,
+   "issue_id": 5043541517,
+   "created_at": "2026-08-02T16:57:55Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 177694,
+   "issue_id": 5043541563,
+   "created_at": "2026-08-02T16:57:56Z"
+  },
+  {
+   "repo": "WastonGura/GuraNovel",
+   "number": 119,
+   "issue_id": 5043541550,
+   "created_at": "2026-08-02T16:57:56Z"
+  },
+  {
+   "repo": "rustyeddy/trader",
+   "number": 22,
+   "issue_id": 5043541618,
+   "created_at": "2026-08-02T16:57:57Z"
+  },
+  {
+   "repo": "ChrisRoyse/Astrolabe",
+   "number": 933,
+   "issue_id": 5043541719,
+   "created_at": "2026-08-02T16:57:58Z"
+  },
+  {
+   "repo": "adarsh9835/Sargam-main",
+   "number": 3,
+   "issue_id": 5043541732,
+   "created_at": "2026-08-02T16:57:58Z"
+  },
+  {
+   "repo": "Bitmugger/wordle-cli",
+   "number": 14,
+   "issue_id": 5043541704,
+   "created_at": "2026-08-02T16:57:58Z"
+  },
+  {
+   "repo": "BPMspaceUG/bpm-pizza-simcontainer",
+   "number": 4,
+   "issue_id": 5043541781,
+   "created_at": "2026-08-02T16:57:59Z"
+  },
+  {
+   "repo": "kvnlng/Murmur",
+   "number": 53,
+   "issue_id": 5043541756,
+   "created_at": "2026-08-02T16:57:59Z"
+  },
+  {
+   "repo": "hugimuni-labs/brnrd",
+   "number": 1008,
+   "issue_id": 5043541746,
+   "created_at": "2026-08-02T16:57:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-08-02T16:57:00Z",
+   "end_exclusive": "2026-08-02T16:58:00Z",
+   "total_count": 140,
+   "incomplete_results": false,
+   "enumerated": 140
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "overcodelions/overcli",
+ "repo_id": 1234138343,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 268
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "overcodelions/overcli",
+  "databaseId": 1234138343,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A cross-platform desktop app that wraps claude, codex, gemini, ollama and copilot: conversations, diffs, git worktrees and usage stats in one window.",
+  "createdAt": "2026-05-09T19:53:29Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 955
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "copilot"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "gemini"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-worktree"
+     }
+    },
+    {
+     "topic": {
+      "name": "ollama"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7b6838c24abc52e924036085ece225a2f9a7aa94"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1234138343/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 442
+}

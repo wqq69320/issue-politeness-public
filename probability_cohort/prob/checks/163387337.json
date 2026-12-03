@@ -1,0 +1,490 @@
+{
+ "repo": "apache/incubator-seata",
+ "repo_id": 163387337,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 167,
+ "quarter_counts": {
+  "2025Q1": 34,
+  "2025Q2": 29,
+  "2025Q3": 38,
+  "2025Q4": 32,
+  "2026Q1": 16,
+  "2026Q2": 10,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 0.5988023952095808,
+ "selected": [
+  {
+   "number": 7967,
+   "created_at": "2026-01-28T10:27:03Z"
+  },
+  {
+   "number": 7607,
+   "created_at": "2025-08-28T09:05:41Z"
+  },
+  {
+   "number": 7726,
+   "created_at": "2025-10-23T07:13:23Z"
+  },
+  {
+   "number": 7646,
+   "created_at": "2025-09-19T16:02:25Z"
+  },
+  {
+   "number": 7090,
+   "created_at": "2025-01-02T05:21:50Z"
+  },
+  {
+   "number": 8036,
+   "created_at": "2026-04-01T03:35:50Z"
+  },
+  {
+   "number": 7508,
+   "created_at": "2025-07-08T10:05:45Z"
+  },
+  {
+   "number": 7103,
+   "created_at": "2025-01-11T07:15:14Z"
+  },
+  {
+   "number": 7932,
+   "created_at": "2026-01-13T09:18:47Z"
+  },
+  {
+   "number": 7173,
+   "created_at": "2025-02-20T12:14:51Z"
+  },
+  {
+   "number": 7274,
+   "created_at": "2025-04-08T13:03:05Z"
+  },
+  {
+   "number": 7595,
+   "created_at": "2025-08-24T14:46:36Z"
+  },
+  {
+   "number": 7623,
+   "created_at": "2025-09-05T18:34:46Z"
+  },
+  {
+   "number": 7301,
+   "created_at": "2025-04-17T13:38:13Z"
+  },
+  {
+   "number": 7877,
+   "created_at": "2025-12-19T10:05:45Z"
+  },
+  {
+   "number": 7629,
+   "created_at": "2025-09-09T23:12:40Z"
+  },
+  {
+   "number": 7467,
+   "created_at": "2025-06-25T06:45:15Z"
+  },
+  {
+   "number": 7166,
+   "created_at": "2025-02-17T08:31:55Z"
+  },
+  {
+   "number": 7128,
+   "created_at": "2025-01-22T07:00:23Z"
+  },
+  {
+   "number": 7407,
+   "created_at": "2025-06-04T02:13:11Z"
+  },
+  {
+   "number": 7285,
+   "created_at": "2025-04-13T01:52:46Z"
+  },
+  {
+   "number": 7091,
+   "created_at": "2025-01-03T01:32:44Z"
+  },
+  {
+   "number": 8210,
+   "created_at": "2026-08-24T09:43:50Z"
+  },
+  {
+   "number": 7784,
+   "created_at": "2025-11-15T12:47:50Z"
+  },
+  {
+   "number": 7805,
+   "created_at": "2025-11-21T14:41:05Z"
+  },
+  {
+   "number": 7999,
+   "created_at": "2026-02-17T19:19:26Z"
+  },
+  {
+   "number": 7793,
+   "created_at": "2025-11-19T08:15:30Z"
+  },
+  {
+   "number": 7982,
+   "created_at": "2026-01-30T07:55:19Z"
+  },
+  {
+   "number": 7854,
+   "created_at": "2025-12-13T02:23:35Z"
+  },
+  {
+   "number": 7204,
+   "created_at": "2025-03-11T10:06:14Z"
+  },
+  {
+   "number": 7220,
+   "created_at": "2025-03-14T02:07:05Z"
+  },
+  {
+   "number": 7405,
+   "created_at": "2025-06-04T01:52:47Z"
+  },
+  {
+   "number": 7217,
+   "created_at": "2025-03-13T10:50:56Z"
+  },
+  {
+   "number": 7300,
+   "created_at": "2025-04-17T08:31:46Z"
+  },
+  {
+   "number": 7469,
+   "created_at": "2025-06-25T12:08:35Z"
+  },
+  {
+   "number": 7758,
+   "created_at": "2025-11-01T10:02:23Z"
+  },
+  {
+   "number": 7735,
+   "created_at": "2025-10-27T10:06:23Z"
+  },
+  {
+   "number": 7279,
+   "created_at": "2025-04-11T08:56:27Z"
+  },
+  {
+   "number": 8038,
+   "created_at": "2026-04-01T09:30:53Z"
+  },
+  {
+   "number": 7670,
+   "created_at": "2025-09-27T07:51:36Z"
+  },
+  {
+   "number": 7108,
+   "created_at": "2025-01-13T14:09:56Z"
+  },
+  {
+   "number": 7238,
+   "created_at": "2025-03-20T11:45:44Z"
+  },
+  {
+   "number": 8025,
+   "created_at": "2026-03-22T03:51:01Z"
+  },
+  {
+   "number": 7853,
+   "created_at": "2025-12-13T02:17:30Z"
+  },
+  {
+   "number": 7694,
+   "created_at": "2025-10-13T01:58:49Z"
+  },
+  {
+   "number": 7325,
+   "created_at": "2025-04-28T07:42:55Z"
+  },
+  {
+   "number": 7547,
+   "created_at": "2025-07-18T08:51:52Z"
+  },
+  {
+   "number": 7340,
+   "created_at": "2025-05-15T02:07:23Z"
+  },
+  {
+   "number": 7897,
+   "created_at": "2025-12-24T11:32:53Z"
+  },
+  {
+   "number": 7730,
+   "created_at": "2025-10-25T11:48:28Z"
+  },
+  {
+   "number": 7121,
+   "created_at": "2025-01-17T09:27:08Z"
+  },
+  {
+   "number": 7724,
+   "created_at": "2025-10-22T16:04:36Z"
+  },
+  {
+   "number": 7581,
+   "created_at": "2025-08-11T10:09:18Z"
+  },
+  {
+   "number": 7589,
+   "created_at": "2025-08-21T14:57:18Z"
+  },
+  {
+   "number": 8159,
+   "created_at": "2026-07-07T01:47:39Z"
+  },
+  {
+   "number": 7539,
+   "created_at": "2025-07-15T09:15:17Z"
+  },
+  {
+   "number": 7374,
+   "created_at": "2025-05-28T08:14:10Z"
+  },
+  {
+   "number": 7592,
+   "created_at": "2025-08-23T11:32:48Z"
+  },
+  {
+   "number": 7186,
+   "created_at": "2025-02-26T08:23:09Z"
+  },
+  {
+   "number": 7413,
+   "created_at": "2025-06-04T09:54:06Z"
+  },
+  {
+   "number": 7831,
+   "created_at": "2025-12-03T08:23:39Z"
+  },
+  {
+   "number": 8037,
+   "created_at": "2026-04-01T09:30:48Z"
+  },
+  {
+   "number": 7773,
+   "created_at": "2025-11-09T14:38:12Z"
+  },
+  {
+   "number": 7519,
+   "created_at": "2025-07-10T10:01:36Z"
+  },
+  {
+   "number": 8310,
+   "created_at": "2026-10-20T06:11:11Z"
+  },
+  {
+   "number": 8041,
+   "created_at": "2026-04-02T06:14:05Z"
+  },
+  {
+   "number": 7165,
+   "created_at": "2025-02-17T02:08:37Z"
+  },
+  {
+   "number": 7880,
+   "created_at": "2025-12-19T15:11:11Z"
+  },
+  {
+   "number": 7562,
+   "created_at": "2025-07-28T11:28:03Z"
+  },
+  {
+   "number": 7180,
+   "created_at": "2025-02-24T09:06:59Z"
+  },
+  {
+   "number": 7666,
+   "created_at": "2025-09-26T08:03:06Z"
+  },
+  {
+   "number": 7836,
+   "created_at": "2025-12-05T05:49:23Z"
+  },
+  {
+   "number": 7606,
+   "created_at": "2025-08-28T07:57:03Z"
+  },
+  {
+   "number": 7869,
+   "created_at": "2025-12-16T09:28:36Z"
+  },
+  {
+   "number": 7713,
+   "created_at": "2025-10-21T01:57:24Z"
+  },
+  {
+   "number": 7254,
+   "created_at": "2025-03-26T07:36:42Z"
+  },
+  {
+   "number": 7100,
+   "created_at": "2025-01-09T12:56:08Z"
+  },
+  {
+   "number": 7821,
+   "created_at": "2025-12-01T02:30:27Z"
+  },
+  {
+   "number": 7406,
+   "created_at": "2025-06-04T02:02:00Z"
+  },
+  {
+   "number": 7096,
+   "created_at": "2025-01-06T09:20:26Z"
+  },
+  {
+   "number": 7661,
+   "created_at": "2025-09-25T05:41:58Z"
+  },
+  {
+   "number": 8225,
+   "created_at": "2026-09-14T01:25:35Z"
+  },
+  {
+   "number": 7993,
+   "created_at": "2026-02-09T18:49:31Z"
+  },
+  {
+   "number": 8045,
+   "created_at": "2026-04-03T09:46:19Z"
+  },
+  {
+   "number": 7678,
+   "created_at": "2025-09-30T00:57:24Z"
+  },
+  {
+   "number": 7937,
+   "created_at": "2026-01-14T03:12:17Z"
+  },
+  {
+   "number": 7817,
+   "created_at": "2025-11-28T06:51:59Z"
+  },
+  {
+   "number": 8169,
+   "created_at": "2026-07-17T08:08:07Z"
+  },
+  {
+   "number": 7656,
+   "created_at": "2025-09-23T02:54:37Z"
+  },
+  {
+   "number": 7351,
+   "created_at": "2025-05-20T07:11:30Z"
+  },
+  {
+   "number": 7618,
+   "created_at": "2025-09-03T01:12:48Z"
+  },
+  {
+   "number": 8076,
+   "created_at": "2026-04-28T06:01:58Z"
+  },
+  {
+   "number": 7304,
+   "created_at": "2025-04-19T02:25:51Z"
+  },
+  {
+   "number": 7110,
+   "created_at": "2025-01-14T10:24:55Z"
+  },
+  {
+   "number": 7126,
+   "created_at": "2025-01-21T06:53:07Z"
+  },
+  {
+   "number": 7237,
+   "created_at": "2025-03-20T08:10:39Z"
+  },
+  {
+   "number": 7532,
+   "created_at": "2025-07-13T07:27:46Z"
+  },
+  {
+   "number": 7465,
+   "created_at": "2025-06-24T14:34:59Z"
+  },
+  {
+   "number": 7914,
+   "created_at": "2026-01-04T03:53:56Z"
+  },
+  {
+   "number": 7409,
+   "created_at": "2025-06-04T02:35:17Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "apache/incubator-seata",
+  "databaseId": 163387337,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ":fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution.",
+  "createdAt": "2018-12-28T08:37:22Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 4399
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "tcc"
+     }
+    },
+    {
+     "topic": {
+      "name": "saga"
+     }
+    },
+    {
+     "topic": {
+      "name": "xa"
+     }
+    },
+    {
+     "topic": {
+      "name": "at"
+     }
+    },
+    {
+     "topic": {
+      "name": "consistency"
+     }
+    },
+    {
+     "topic": {
+      "name": "distributed-transaction"
+     }
+    },
+    {
+     "topic": {
+      "name": "microservice"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d262f4b9871f396ca77be74db8b52bd6ae4b7556"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/163387337/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 425,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

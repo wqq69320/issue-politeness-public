@@ -1,0 +1,56 @@
+{
+ "repo": "coccinella-labs/browser",
+ "repo_id": 1106051517,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "coccinella-labs/browser",
+  "databaseId": 1106051517,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Flutter desktop browser for macOS, Windows, and Linux.",
+  "createdAt": "2025-11-28T14:51:56Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 244
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "browser"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "415603aa60ebc6ec83565fec3a4ae313f821e26d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1106051517/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 94
+}

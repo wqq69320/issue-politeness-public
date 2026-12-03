@@ -1,0 +1,46 @@
+{
+ "repo": "MonsieurCiao/voxellogs",
+ "repo_id": 1030951520,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1030951520,
+  "nameWithOwner": "MonsieurCiao/voxellogs",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-08-02T17:23:49Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "93e88a79238499478b5fdc248f2bc962c49366ba"
+   }
+  },
+  "recent": {
+   "totalCount": 44
+  }
+ },
+ "frame_path": "screen-cache-v1/1030951520/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "ohah/zntc",
+ "repo_id": 1185143928,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ohah/zntc",
+  "databaseId": 1185143928,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A high-performance JavaScript/TypeScript transpiler written in Zig",
+  "createdAt": "2026-03-18T09:30:40Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1110
+  },
+  "primaryLanguage": {
+   "name": "Zig"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f5a9628a413e932905c512121047aa808dac70b9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1185143928/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 1095
+}

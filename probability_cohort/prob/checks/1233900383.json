@@ -1,0 +1,50 @@
+{
+ "repo": "kellylford/QuickMail",
+ "repo_id": 1233900383,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 28,
+  "2026Q3": 71
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "kellylford/QuickMail",
+  "databaseId": 1233900383,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A screen reader friendly email program for Windows. Gmail, Outlook.com, Microsoft 365, iCloud, and any IMAP or POP3 account.",
+  "createdAt": "2026-05-09T13:51:33Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 534
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5e2ce552b582c1b429aacd101d6a70fc0343d637"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1233900383/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 370
+}

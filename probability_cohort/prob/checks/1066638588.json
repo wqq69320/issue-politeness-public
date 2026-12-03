@@ -1,0 +1,48 @@
+{
+ "repo": "CMPUT301F25yellow/yellow-project",
+ "repo_id": 1066638588,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 17,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CMPUT301F25yellow/yellow-project",
+  "databaseId": 1066638588,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-29T18:59:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 53
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ad4d7e89e1802123330399bd52adb5a6a9d9777d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1066638588/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 53
+}

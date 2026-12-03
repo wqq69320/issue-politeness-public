@@ -1,0 +1,184 @@
+{
+ "repo": "huandu/go-sqlbuilder",
+ "repo_id": 115539456,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 33,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 7,
+  "2025Q3": 4,
+  "2025Q4": 3,
+  "2026Q1": 5,
+  "2026Q2": 4,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 210,
+   "created_at": "2025-07-20T11:32:38Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2026-03-19T18:57:10Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2025-12-25T17:18:21Z"
+  },
+  {
+   "number": 235,
+   "created_at": "2026-03-30T12:12:35Z"
+  },
+  {
+   "number": 187,
+   "created_at": "2025-01-18T12:46:31Z"
+  },
+  {
+   "number": 237,
+   "created_at": "2026-04-30T00:25:03Z"
+  },
+  {
+   "number": 229,
+   "created_at": "2026-01-17T02:36:37Z"
+  },
+  {
+   "number": 198,
+   "created_at": "2025-04-22T19:33:07Z"
+  },
+  {
+   "number": 193,
+   "created_at": "2025-03-06T04:11:09Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2026-06-20T03:50:39Z"
+  },
+  {
+   "number": 200,
+   "created_at": "2025-06-11T15:36:09Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2025-01-17T09:34:25Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2025-06-25T09:46:27Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2025-12-13T03:13:50Z"
+  },
+  {
+   "number": 240,
+   "created_at": "2026-06-07T19:46:43Z"
+  },
+  {
+   "number": 211,
+   "created_at": "2025-07-21T10:00:54Z"
+  },
+  {
+   "number": 199,
+   "created_at": "2025-05-10T00:40:59Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2025-03-19T22:26:09Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-03-30T11:45:16Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2025-06-25T09:44:28Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2026-08-11T07:16:44Z"
+  },
+  {
+   "number": 192,
+   "created_at": "2025-02-21T06:26:38Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-03-17T12:58:36Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-03-20T16:47:09Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2025-06-25T09:59:17Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2026-04-04T09:48:50Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2025-09-17T07:05:34Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2026-02-13T14:16:13Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2025-12-25T16:58:46Z"
+  },
+  {
+   "number": 185,
+   "created_at": "2025-01-08T11:37:46Z"
+  },
+  {
+   "number": 209,
+   "created_at": "2025-07-18T12:28:11Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2026-07-06T10:32:13Z"
+  },
+  {
+   "number": 203,
+   "created_at": "2025-06-17T05:02:40Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 115539456,
+  "nameWithOwner": "huandu/go-sqlbuilder",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2017-12-27T16:37:48Z",
+  "description": "A flexible and powerful SQL string builder library plus a zero-config ORM.",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "75425033451c349bda898d0f1918e47805c82991"
+   }
+  },
+  "recent": {
+   "totalCount": 40
+  }
+ },
+ "frame_path": "screen-cache-v1/115539456/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 37,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

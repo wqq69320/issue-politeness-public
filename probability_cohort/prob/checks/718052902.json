@@ -1,0 +1,505 @@
+{
+ "repo": "chrisvel/tududi",
+ "repo_id": 718052902,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 537,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 23,
+  "2025Q3": 103,
+  "2025Q4": 125,
+  "2026Q1": 59,
+  "2026Q2": 69,
+  "2026Q3": 114
+ },
+ "pi_issue_given_repo": 0.186219739292365,
+ "selected": [
+  {
+   "number": 540,
+   "created_at": "2025-11-14T05:38:16Z"
+  },
+  {
+   "number": 1672,
+   "created_at": "2026-09-28T11:19:28Z"
+  },
+  {
+   "number": 1432,
+   "created_at": "2026-08-27T09:22:38Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2025-08-07T02:47:50Z"
+  },
+  {
+   "number": 1497,
+   "created_at": "2026-09-07T11:20:01Z"
+  },
+  {
+   "number": 980,
+   "created_at": "2026-03-27T18:08:52Z"
+  },
+  {
+   "number": 617,
+   "created_at": "2025-11-30T02:28:59Z"
+  },
+  {
+   "number": 1814,
+   "created_at": "2026-10-07T09:18:07Z"
+  },
+  {
+   "number": 842,
+   "created_at": "2026-02-18T12:57:53Z"
+  },
+  {
+   "number": 1002,
+   "created_at": "2026-04-11T12:16:19Z"
+  },
+  {
+   "number": 901,
+   "created_at": "2026-03-04T14:14:01Z"
+  },
+  {
+   "number": 616,
+   "created_at": "2025-11-30T02:15:09Z"
+  },
+  {
+   "number": 619,
+   "created_at": "2025-11-30T05:25:28Z"
+  },
+  {
+   "number": 761,
+   "created_at": "2026-01-05T09:09:58Z"
+  },
+  {
+   "number": 516,
+   "created_at": "2025-11-11T13:06:37Z"
+  },
+  {
+   "number": 816,
+   "created_at": "2026-02-02T20:21:00Z"
+  },
+  {
+   "number": 670,
+   "created_at": "2025-12-06T20:05:26Z"
+  },
+  {
+   "number": 583,
+   "created_at": "2025-11-20T06:52:59Z"
+  },
+  {
+   "number": 1321,
+   "created_at": "2026-07-23T18:06:29Z"
+  },
+  {
+   "number": 1810,
+   "created_at": "2026-10-06T10:30:14Z"
+  },
+  {
+   "number": 1016,
+   "created_at": "2026-04-13T16:42:34Z"
+  },
+  {
+   "number": 420,
+   "created_at": "2025-10-18T12:13:39Z"
+  },
+  {
+   "number": 1125,
+   "created_at": "2026-05-19T06:31:05Z"
+  },
+  {
+   "number": 1099,
+   "created_at": "2026-05-03T17:32:28Z"
+  },
+  {
+   "number": 1796,
+   "created_at": "2026-10-05T14:35:41Z"
+  },
+  {
+   "number": 519,
+   "created_at": "2025-11-12T06:27:31Z"
+  },
+  {
+   "number": 418,
+   "created_at": "2025-10-17T20:11:25Z"
+  },
+  {
+   "number": 545,
+   "created_at": "2025-11-15T06:18:36Z"
+  },
+  {
+   "number": 1064,
+   "created_at": "2026-04-24T17:24:21Z"
+  },
+  {
+   "number": 1133,
+   "created_at": "2026-05-23T20:10:59Z"
+  },
+  {
+   "number": 996,
+   "created_at": "2026-04-10T21:45:41Z"
+  },
+  {
+   "number": 1545,
+   "created_at": "2026-09-17T09:43:35Z"
+  },
+  {
+   "number": 261,
+   "created_at": "2025-08-07T21:02:58Z"
+  },
+  {
+   "number": 627,
+   "created_at": "2025-12-01T20:52:35Z"
+  },
+  {
+   "number": 1461,
+   "created_at": "2026-09-03T05:43:23Z"
+  },
+  {
+   "number": 612,
+   "created_at": "2025-11-29T13:43:08Z"
+  },
+  {
+   "number": 1776,
+   "created_at": "2026-10-03T13:20:23Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-07-25T16:52:41Z"
+  },
+  {
+   "number": 654,
+   "created_at": "2025-12-05T01:59:58Z"
+  },
+  {
+   "number": 1061,
+   "created_at": "2026-04-24T10:22:27Z"
+  },
+  {
+   "number": 607,
+   "created_at": "2025-11-29T13:01:15Z"
+  },
+  {
+   "number": 1669,
+   "created_at": "2026-09-27T23:14:03Z"
+  },
+  {
+   "number": 1162,
+   "created_at": "2026-06-01T19:18:03Z"
+  },
+  {
+   "number": 769,
+   "created_at": "2026-01-09T09:30:47Z"
+  },
+  {
+   "number": 1715,
+   "created_at": "2026-09-30T10:34:44Z"
+  },
+  {
+   "number": 539,
+   "created_at": "2025-11-14T05:16:14Z"
+  },
+  {
+   "number": 1420,
+   "created_at": "2026-08-24T09:53:50Z"
+  },
+  {
+   "number": 476,
+   "created_at": "2025-11-03T19:44:20Z"
+  },
+  {
+   "number": 69,
+   "created_at": "2025-06-09T21:26:59Z"
+  },
+  {
+   "number": 1527,
+   "created_at": "2026-09-12T21:40:00Z"
+  },
+  {
+   "number": 542,
+   "created_at": "2025-11-14T07:25:25Z"
+  },
+  {
+   "number": 1053,
+   "created_at": "2026-04-21T08:22:20Z"
+  },
+  {
+   "number": 1063,
+   "created_at": "2026-04-24T14:52:12Z"
+  },
+  {
+   "number": 105,
+   "created_at": "2025-07-02T16:19:45Z"
+  },
+  {
+   "number": 1257,
+   "created_at": "2026-07-10T13:35:21Z"
+  },
+  {
+   "number": 117,
+   "created_at": "2025-07-07T09:07:51Z"
+  },
+  {
+   "number": 181,
+   "created_at": "2025-07-19T16:06:32Z"
+  },
+  {
+   "number": 625,
+   "created_at": "2025-12-01T02:26:18Z"
+  },
+  {
+   "number": 77,
+   "created_at": "2025-06-13T13:52:55Z"
+  },
+  {
+   "number": 784,
+   "created_at": "2026-01-21T04:56:33Z"
+  },
+  {
+   "number": 408,
+   "created_at": "2025-10-11T20:29:43Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2025-11-06T16:43:35Z"
+  },
+  {
+   "number": 1546,
+   "created_at": "2026-09-17T18:36:36Z"
+  },
+  {
+   "number": 815,
+   "created_at": "2026-02-02T20:20:17Z"
+  },
+  {
+   "number": 1854,
+   "created_at": "2026-10-09T16:36:53Z"
+  },
+  {
+   "number": 576,
+   "created_at": "2025-11-18T14:17:05Z"
+  },
+  {
+   "number": 1166,
+   "created_at": "2026-06-03T13:55:49Z"
+  },
+  {
+   "number": 334,
+   "created_at": "2025-09-16T08:34:57Z"
+  },
+  {
+   "number": 1189,
+   "created_at": "2026-06-12T12:56:58Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-06-12T22:48:43Z"
+  },
+  {
+   "number": 1928,
+   "created_at": "2026-10-18T09:55:24Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-06-13T14:14:47Z"
+  },
+  {
+   "number": 772,
+   "created_at": "2026-01-12T19:22:31Z"
+  },
+  {
+   "number": 1279,
+   "created_at": "2026-07-16T02:56:32Z"
+  },
+  {
+   "number": 207,
+   "created_at": "2025-07-28T08:54:52Z"
+  },
+  {
+   "number": 289,
+   "created_at": "2025-08-24T07:49:35Z"
+  },
+  {
+   "number": 1667,
+   "created_at": "2026-09-27T23:06:27Z"
+  },
+  {
+   "number": 817,
+   "created_at": "2026-02-02T21:18:51Z"
+  },
+  {
+   "number": 1826,
+   "created_at": "2026-10-07T16:13:14Z"
+  },
+  {
+   "number": 395,
+   "created_at": "2025-10-06T23:30:21Z"
+  },
+  {
+   "number": 658,
+   "created_at": "2025-12-05T06:00:20Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2025-07-06T16:35:15Z"
+  },
+  {
+   "number": 1930,
+   "created_at": "2026-10-18T11:53:40Z"
+  },
+  {
+   "number": 517,
+   "created_at": "2025-11-11T16:15:44Z"
+  },
+  {
+   "number": 656,
+   "created_at": "2025-12-05T05:28:08Z"
+  },
+  {
+   "number": 757,
+   "created_at": "2025-12-31T15:03:34Z"
+  },
+  {
+   "number": 1842,
+   "created_at": "2026-10-09T07:01:31Z"
+  },
+  {
+   "number": 417,
+   "created_at": "2025-10-17T19:52:55Z"
+  },
+  {
+   "number": 725,
+   "created_at": "2025-12-19T08:57:12Z"
+  },
+  {
+   "number": 1375,
+   "created_at": "2026-08-09T13:59:38Z"
+  },
+  {
+   "number": 1481,
+   "created_at": "2026-09-05T22:27:33Z"
+  },
+  {
+   "number": 622,
+   "created_at": "2025-11-30T11:26:03Z"
+  },
+  {
+   "number": 705,
+   "created_at": "2025-12-12T09:20:47Z"
+  },
+  {
+   "number": 578,
+   "created_at": "2025-11-18T15:41:21Z"
+  },
+  {
+   "number": 1821,
+   "created_at": "2026-10-07T11:27:17Z"
+  },
+  {
+   "number": 492,
+   "created_at": "2025-11-06T16:48:14Z"
+  },
+  {
+   "number": 920,
+   "created_at": "2026-03-07T17:33:08Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2026-08-09T12:05:53Z"
+  },
+  {
+   "number": 1526,
+   "created_at": "2026-09-12T20:20:16Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2025-11-13T13:58:09Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "chrisvel/tududi",
+  "databaseId": 718052902,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted.",
+  "createdAt": "2023-11-13T09:23:23Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 752
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "project-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "todo"
+     }
+    },
+    {
+     "topic": {
+      "name": "get-things-done"
+     }
+    },
+    {
+     "topic": {
+      "name": "gtd"
+     }
+    },
+    {
+     "topic": {
+      "name": "gtd-applications"
+     }
+    },
+    {
+     "topic": {
+      "name": "gtd-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "reactjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "task-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "expressjs"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9d48f26ca34f5b6905473f79670dbc6d6e01288b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/718052902/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 668,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

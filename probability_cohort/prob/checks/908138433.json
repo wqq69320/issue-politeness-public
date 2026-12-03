@@ -1,0 +1,17 @@
+{
+ "repo": "SpaceTheme/Steam-Custom-Artworks",
+ "repo_id": 908138433,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "SpaceTheme/Steam-Custom-Artworks",
+  "exclude": true,
+  "reason": "Asset gallery; issues request and replace individual Steam art by ID.",
+  "url": "https://github.com/SpaceTheme/Steam-Custom-Artworks",
+  "evidence_urls": [
+   "https://github.com/SpaceTheme/Steam-Custom-Artworks/issues/171",
+   "https://github.com/SpaceTheme/Steam-Custom-Artworks/issues/172",
+   "https://github.com/SpaceTheme/Steam-Custom-Artworks/issues/2287"
+  ]
+ }
+}

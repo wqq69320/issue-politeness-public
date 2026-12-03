@@ -1,0 +1,50 @@
+{
+ "repo": "Bigelazo/u-roadmaps",
+ "repo_id": 1280424903,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Bigelazo/u-roadmaps",
+  "databaseId": 1280424903,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Visualización y gestión de roadmaps interactivos para los cursos de la FCFM, Universidad de Chile",
+  "createdAt": "2026-06-25T15:11:16Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 315
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c7be91e8d249a9fe17c5b36400dea95bff0ec4ac"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1280424903/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 267
+}

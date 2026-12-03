@@ -1,0 +1,101 @@
+{
+ "repo": "qnbs/WorldScript-Studio",
+ "repo_id": 1088913537,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "qnbs/WorldScript-Studio",
+  "databaseId": 1088913537,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🖋️ AI-powered writing studio for authors & screenwriters. Story planning, character & world building, AI assistants, offline PWA + desktop app with strong privacy focus.",
+  "createdAt": "2025-11-03T16:20:10Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 234
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-writing"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-writing-assistant"
+     }
+    },
+    {
+     "topic": {
+      "name": "author-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "character-development"
+     }
+    },
+    {
+     "topic": {
+      "name": "creative-writing"
+     }
+    },
+    {
+     "topic": {
+      "name": "creative-writing-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "novel-writing"
+     }
+    },
+    {
+     "topic": {
+      "name": "offline-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "pwa"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "495dc377b8519a01081250f0aeea7db10c2909e5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1088913537/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 174
+}

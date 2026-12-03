@@ -1,0 +1,96 @@
+{
+ "repo": "deessejs/deessejs",
+ "repo_id": 1273180042,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "deessejs/deessejs",
+  "databaseId": 1273180042,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The SaaS template that never sleeps.",
+  "createdAt": "2026-06-18T09:25:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 160
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "auth"
+     }
+    },
+    {
+     "topic": {
+      "name": "billing"
+     }
+    },
+    {
+     "topic": {
+      "name": "drizzle"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "saas"
+     }
+    },
+    {
+     "topic": {
+      "name": "tailwind"
+     }
+    },
+    {
+     "topic": {
+      "name": "template"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8cfbeb2facb45899fb61578a9e8daa30e5ce3509"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1273180042/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 67
+}

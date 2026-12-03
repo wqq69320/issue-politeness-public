@@ -1,0 +1,61 @@
+{
+ "repo": "s8lap/bezel-lang",
+ "repo_id": 1251306924,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "s8lap/bezel-lang",
+  "databaseId": 1251306924,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Bezel is a compiled language without GC. For memory management, the compiler statically tracks ownership of every heap object and ensures that each one is disposed exactly once.",
+  "createdAt": "2026-05-27T12:58:11Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 9713
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "programming-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "memory-management"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "70ace99db74f4491233467a9ee5f77731882a809"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1251306924/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 7043
+}

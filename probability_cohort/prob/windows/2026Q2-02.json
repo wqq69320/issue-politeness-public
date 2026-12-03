@@ -1,0 +1,620 @@
+{
+ "window": {
+  "window_id": "2026Q2-02",
+  "stratum": "2026Q2",
+  "offset_minute": 16909,
+  "start": "2026-04-12T17:49:00Z",
+  "end_exclusive": "2026-04-12T17:50:00Z"
+ },
+ "rows": [
+  {
+   "repo": "orka-agents/orka",
+   "number": 86,
+   "issue_id": 4249207765,
+   "created_at": "2026-04-12T17:49:01Z"
+  },
+  {
+   "repo": "pbauermeister/dfd",
+   "number": 63,
+   "issue_id": 4249207789,
+   "created_at": "2026-04-12T17:49:02Z"
+  },
+  {
+   "repo": "marlonblandonq2-eng/-rvore-Espiritual",
+   "number": 1,
+   "issue_id": 4249207792,
+   "created_at": "2026-04-12T17:49:02Z"
+  },
+  {
+   "repo": "TheAnsarya/Nexen",
+   "number": 1231,
+   "issue_id": 4249207854,
+   "created_at": "2026-04-12T17:49:03Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 912,
+   "issue_id": 4249207916,
+   "created_at": "2026-04-12T17:49:04Z"
+  },
+  {
+   "repo": "Ditharles/brain-tumor-cnn-gradcam",
+   "number": 15,
+   "issue_id": 4249207911,
+   "created_at": "2026-04-12T17:49:04Z"
+  },
+  {
+   "repo": "ejbills/DockDoor",
+   "number": 1224,
+   "issue_id": 4249208025,
+   "created_at": "2026-04-12T17:49:06Z"
+  },
+  {
+   "repo": "tranngochuy191995-prog/huyconnect",
+   "number": 14,
+   "issue_id": 4249208001,
+   "created_at": "2026-04-12T17:49:06Z"
+  },
+  {
+   "repo": "Grupo4-MISO/TravelHub-ProyectoFinal",
+   "number": 75,
+   "issue_id": 4249207996,
+   "created_at": "2026-04-12T17:49:06Z"
+  },
+  {
+   "repo": "wwsqaured/up",
+   "number": 943,
+   "issue_id": 4249207992,
+   "created_at": "2026-04-12T17:49:06Z"
+  },
+  {
+   "repo": "idobaruch7/couchcasino",
+   "number": 5,
+   "issue_id": 4249208083,
+   "created_at": "2026-04-12T17:49:08Z"
+  },
+  {
+   "repo": "paulmthompson/WhiskerToolbox",
+   "number": 218,
+   "issue_id": 4249208095,
+   "created_at": "2026-04-12T17:49:08Z"
+  },
+  {
+   "repo": "phpbb-fr-com/status-site",
+   "number": 3550,
+   "issue_id": 4249208168,
+   "created_at": "2026-04-12T17:49:09Z"
+  },
+  {
+   "repo": "bgu-nasa/Chronos.Service",
+   "number": 199,
+   "issue_id": 4249208152,
+   "created_at": "2026-04-12T17:49:09Z"
+  },
+  {
+   "repo": "TheAnsarya/Nexen",
+   "number": 1232,
+   "issue_id": 4249208136,
+   "created_at": "2026-04-12T17:49:09Z"
+  },
+  {
+   "repo": "CamronMDB/docker-github-action",
+   "number": 2,
+   "issue_id": 4249208478,
+   "created_at": "2026-04-12T17:49:13Z"
+  },
+  {
+   "repo": "pnz1990/kardinal-promoter",
+   "number": 264,
+   "issue_id": 4249208595,
+   "created_at": "2026-04-12T17:49:15Z"
+  },
+  {
+   "repo": "orka-agents/orka",
+   "number": 87,
+   "issue_id": 4249208589,
+   "created_at": "2026-04-12T17:49:15Z"
+  },
+  {
+   "repo": "llvm/circt",
+   "number": 10187,
+   "issue_id": 4249208581,
+   "created_at": "2026-04-12T17:49:15Z"
+  },
+  {
+   "repo": "Renohun/Vizsgaremek-Poharnyi",
+   "number": 142,
+   "issue_id": 4249208624,
+   "created_at": "2026-04-12T17:49:16Z"
+  },
+  {
+   "repo": "llaske/sugarizer",
+   "number": 2134,
+   "issue_id": 4249208671,
+   "created_at": "2026-04-12T17:49:16Z"
+  },
+  {
+   "repo": "xmidt-org/wrpssp",
+   "number": 102,
+   "issue_id": 4249208691,
+   "created_at": "2026-04-12T17:49:17Z"
+  },
+  {
+   "repo": "Innmind/BlackBox",
+   "number": 84,
+   "issue_id": 4249208747,
+   "created_at": "2026-04-12T17:49:18Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 913,
+   "issue_id": 4249208756,
+   "created_at": "2026-04-12T17:49:18Z"
+  },
+  {
+   "repo": "OPENSPHERE-Inc/branch-output",
+   "number": 142,
+   "issue_id": 4249208817,
+   "created_at": "2026-04-12T17:49:19Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 914,
+   "issue_id": 4249208809,
+   "created_at": "2026-04-12T17:49:19Z"
+  },
+  {
+   "repo": "TheAnsarya/Nexen",
+   "number": 1233,
+   "issue_id": 4249208813,
+   "created_at": "2026-04-12T17:49:19Z"
+  },
+  {
+   "repo": "mirceaman56/sim-companies-helper",
+   "number": 118,
+   "issue_id": 4249208787,
+   "created_at": "2026-04-12T17:49:19Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 915,
+   "issue_id": 4249208839,
+   "created_at": "2026-04-12T17:49:20Z"
+  },
+  {
+   "repo": "mehdialimoussa/mehdiexercise1",
+   "number": 1,
+   "issue_id": 4249208822,
+   "created_at": "2026-04-12T17:49:20Z"
+  },
+  {
+   "repo": "KuvopLLC/better-bear",
+   "number": 19,
+   "issue_id": 4249208894,
+   "created_at": "2026-04-12T17:49:21Z"
+  },
+  {
+   "repo": "spirytus100/ogarniacz",
+   "number": 17,
+   "issue_id": 4249208919,
+   "created_at": "2026-04-12T17:49:21Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 916,
+   "issue_id": 4249208882,
+   "created_at": "2026-04-12T17:49:21Z"
+  },
+  {
+   "repo": "NotAProgrammer404/assignment-3",
+   "number": 15,
+   "issue_id": 4249208950,
+   "created_at": "2026-04-12T17:49:22Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 917,
+   "issue_id": 4249208932,
+   "created_at": "2026-04-12T17:49:22Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8345,
+   "issue_id": 4249209008,
+   "created_at": "2026-04-12T17:49:23Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 918,
+   "issue_id": 4249208965,
+   "created_at": "2026-04-12T17:49:23Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 919,
+   "issue_id": 4249209016,
+   "created_at": "2026-04-12T17:49:24Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 920,
+   "issue_id": 4249209059,
+   "created_at": "2026-04-12T17:49:25Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 921,
+   "issue_id": 4249209236,
+   "created_at": "2026-04-12T17:49:25Z"
+  },
+  {
+   "repo": "BlasAB/practico2B-is1_2025_eti",
+   "number": 1,
+   "issue_id": 4249209068,
+   "created_at": "2026-04-12T17:49:25Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8346,
+   "issue_id": 4249209271,
+   "created_at": "2026-04-12T17:49:26Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 922,
+   "issue_id": 4249209287,
+   "created_at": "2026-04-12T17:49:26Z"
+  },
+  {
+   "repo": "Advenaa/Junkyard",
+   "number": 337,
+   "issue_id": 4249209280,
+   "created_at": "2026-04-12T17:49:26Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 923,
+   "issue_id": 4249209324,
+   "created_at": "2026-04-12T17:49:27Z"
+  },
+  {
+   "repo": "ocx-sh/ocx",
+   "number": 42,
+   "issue_id": 4249209292,
+   "created_at": "2026-04-12T17:49:27Z"
+  },
+  {
+   "repo": "larspohlmann/markdownobserver",
+   "number": 283,
+   "issue_id": 4249209351,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8347,
+   "issue_id": 4249209365,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "orka-agents/orka",
+   "number": 88,
+   "issue_id": 4249209342,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 924,
+   "issue_id": 4249209356,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "AirGap-org/AirGap",
+   "number": 110,
+   "issue_id": 4249209339,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "aandrsta/monetoo",
+   "number": 1,
+   "issue_id": 4249209344,
+   "created_at": "2026-04-12T17:49:28Z"
+  },
+  {
+   "repo": "jamie8johnson/cqs",
+   "number": 925,
+   "issue_id": 4249209401,
+   "created_at": "2026-04-12T17:49:29Z"
+  },
+  {
+   "repo": "mkwcat/nsmbw-project",
+   "number": 125,
+   "issue_id": 4249209407,
+   "created_at": "2026-04-12T17:49:29Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8348,
+   "issue_id": 4249209514,
+   "created_at": "2026-04-12T17:49:31Z"
+  },
+  {
+   "repo": "Embrapac/backend",
+   "number": 5,
+   "issue_id": 4249209502,
+   "created_at": "2026-04-12T17:49:31Z"
+  },
+  {
+   "repo": "macalegin-admin/status",
+   "number": 297,
+   "issue_id": 4249209578,
+   "created_at": "2026-04-12T17:49:33Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8349,
+   "issue_id": 4249209625,
+   "created_at": "2026-04-12T17:49:34Z"
+  },
+  {
+   "repo": "TheAnsarya/Nexen",
+   "number": 1234,
+   "issue_id": 4249209640,
+   "created_at": "2026-04-12T17:49:34Z"
+  },
+  {
+   "repo": "Jypaaaa/Lab-3-Installing-GitHub-Apps-Creating-a-GitHub-Action",
+   "number": 4,
+   "issue_id": 4249209665,
+   "created_at": "2026-04-12T17:49:35Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8350,
+   "issue_id": 4249209731,
+   "created_at": "2026-04-12T17:49:36Z"
+  },
+  {
+   "repo": "mikaelapom/MAD_P5",
+   "number": 3,
+   "issue_id": 4249209723,
+   "created_at": "2026-04-12T17:49:36Z"
+  },
+  {
+   "repo": "puj-course/FIS_2610_3517_G2",
+   "number": 421,
+   "issue_id": 4249209770,
+   "created_at": "2026-04-12T17:49:37Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8351,
+   "issue_id": 4249209931,
+   "created_at": "2026-04-12T17:49:38Z"
+  },
+  {
+   "repo": "QED-it/ragu",
+   "number": 67,
+   "issue_id": 4249209954,
+   "created_at": "2026-04-12T17:49:38Z"
+  },
+  {
+   "repo": "Visnalize/resources",
+   "number": 5445,
+   "issue_id": 4249210019,
+   "created_at": "2026-04-12T17:49:39Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8352,
+   "issue_id": 4249210077,
+   "created_at": "2026-04-12T17:49:40Z"
+  },
+  {
+   "repo": "Visnalize/resources",
+   "number": 5446,
+   "issue_id": 4249210102,
+   "created_at": "2026-04-12T17:49:40Z"
+  },
+  {
+   "repo": "phpbb-fr-com/status-site",
+   "number": 3551,
+   "issue_id": 4249210120,
+   "created_at": "2026-04-12T17:49:41Z"
+  },
+  {
+   "repo": "espressif/esp-idf",
+   "number": 18455,
+   "issue_id": 4249210137,
+   "created_at": "2026-04-12T17:49:41Z"
+  },
+  {
+   "repo": "OpenSourceKingdom/OSK.Storage.Local",
+   "number": 21,
+   "issue_id": 4249210141,
+   "created_at": "2026-04-12T17:49:41Z"
+  },
+  {
+   "repo": "PO-Smith/DAT-490-Team-10-Project",
+   "number": 7,
+   "issue_id": 4249210135,
+   "created_at": "2026-04-12T17:49:41Z"
+  },
+  {
+   "repo": "hagezi/dns-blocklists",
+   "number": 9763,
+   "issue_id": 4249210182,
+   "created_at": "2026-04-12T17:49:42Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8353,
+   "issue_id": 4249210186,
+   "created_at": "2026-04-12T17:49:42Z"
+  },
+  {
+   "repo": "henrycashe26/VLA-Synth-Data",
+   "number": 30,
+   "issue_id": 4249210191,
+   "created_at": "2026-04-12T17:49:42Z"
+  },
+  {
+   "repo": "dalyIsaac/Whim",
+   "number": 1211,
+   "issue_id": 4249210192,
+   "created_at": "2026-04-12T17:49:42Z"
+  },
+  {
+   "repo": "jimthompson5802/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 4249210218,
+   "created_at": "2026-04-12T17:49:43Z"
+  },
+  {
+   "repo": "Advenaa/Junkyard",
+   "number": 339,
+   "issue_id": 4249210293,
+   "created_at": "2026-04-12T17:49:44Z"
+  },
+  {
+   "repo": "larspohlmann/markdownobserver",
+   "number": 284,
+   "issue_id": 4249210325,
+   "created_at": "2026-04-12T17:49:45Z"
+  },
+  {
+   "repo": "TheAnsarya/Nexen",
+   "number": 1235,
+   "issue_id": 4249210306,
+   "created_at": "2026-04-12T17:49:45Z"
+  },
+  {
+   "repo": "mikaelapom/MAD_P5",
+   "number": 4,
+   "issue_id": 4249210295,
+   "created_at": "2026-04-12T17:49:45Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8354,
+   "issue_id": 4249210370,
+   "created_at": "2026-04-12T17:49:46Z"
+  },
+  {
+   "repo": "Grupo4-MISO/TravelHub-ProyectoFinal",
+   "number": 76,
+   "issue_id": 4249210372,
+   "created_at": "2026-04-12T17:49:46Z"
+  },
+  {
+   "repo": "salgo60/DIGG-skuggbacklog",
+   "number": 1804,
+   "issue_id": 4249210383,
+   "created_at": "2026-04-12T17:49:46Z"
+  },
+  {
+   "repo": "Helloworld-fatec/valle-leads-system",
+   "number": 36,
+   "issue_id": 4249210417,
+   "created_at": "2026-04-12T17:49:47Z"
+  },
+  {
+   "repo": "agynio/agents-orchestrator",
+   "number": 124,
+   "issue_id": 4249210426,
+   "created_at": "2026-04-12T17:49:47Z"
+  },
+  {
+   "repo": "idobaruch7/couchcasino",
+   "number": 6,
+   "issue_id": 4249210469,
+   "created_at": "2026-04-12T17:49:48Z"
+  },
+  {
+   "repo": "solve4it/mycollections",
+   "number": 100,
+   "issue_id": 4249210463,
+   "created_at": "2026-04-12T17:49:48Z"
+  },
+  {
+   "repo": "kring1029/JuniorKAIST_Enjoy_AI",
+   "number": 87,
+   "issue_id": 4249210491,
+   "created_at": "2026-04-12T17:49:48Z"
+  },
+  {
+   "repo": "VX59/musiql",
+   "number": 41,
+   "issue_id": 4249210471,
+   "created_at": "2026-04-12T17:49:48Z"
+  },
+  {
+   "repo": "deepsteve/deepsteve",
+   "number": 416,
+   "issue_id": 4249210550,
+   "created_at": "2026-04-12T17:49:49Z"
+  },
+  {
+   "repo": "sopel-irc/sopel",
+   "number": 2734,
+   "issue_id": 4249210574,
+   "created_at": "2026-04-12T17:49:50Z"
+  },
+  {
+   "repo": "Faugus/faugus-launcher",
+   "number": 586,
+   "issue_id": 4249210851,
+   "created_at": "2026-04-12T17:49:52Z"
+  },
+  {
+   "repo": "Ditharles/brain-tumor-cnn-gradcam",
+   "number": 16,
+   "issue_id": 4249210985,
+   "created_at": "2026-04-12T17:49:55Z"
+  },
+  {
+   "repo": "xanister/sandbox",
+   "number": 1666,
+   "issue_id": 4249210961,
+   "created_at": "2026-04-12T17:49:55Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8355,
+   "issue_id": 4249210999,
+   "created_at": "2026-04-12T17:49:56Z"
+  },
+  {
+   "repo": "MauroNanda/tp-turismo-html-css",
+   "number": 2,
+   "issue_id": 4249211091,
+   "created_at": "2026-04-12T17:49:58Z"
+  },
+  {
+   "repo": "ggamesbrasil/pixelproject",
+   "number": 8356,
+   "issue_id": 4249211088,
+   "created_at": "2026-04-12T17:49:58Z"
+  },
+  {
+   "repo": "larspohlmann/markdownobserver",
+   "number": 285,
+   "issue_id": 4249211185,
+   "created_at": "2026-04-12T17:49:59Z"
+  },
+  {
+   "repo": "xanister/sandbox",
+   "number": 1667,
+   "issue_id": 4249211149,
+   "created_at": "2026-04-12T17:49:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-04-12T17:49:00Z",
+   "end_exclusive": "2026-04-12T17:50:00Z",
+   "total_count": 100,
+   "incomplete_results": false,
+   "enumerated": 100
+  }
+ ]
+}

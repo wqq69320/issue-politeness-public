@@ -1,0 +1,470 @@
+{
+ "seed": "issue-politeness-prob-20261202-window-v1",
+ "design": "Within each stratum fixed-size simple random sample without replacement of UTC minutes. No repository or response selection. Immutable design.",
+ "strata": [
+  {
+   "stratum": "2025Q1",
+   "start": "2025-01-01T00:00:00Z",
+   "end_exclusive": "2025-04-01T00:00:00Z",
+   "total_minutes": 129600,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2025Q2",
+   "start": "2025-04-01T00:00:00Z",
+   "end_exclusive": "2025-07-01T00:00:00Z",
+   "total_minutes": 131040,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2025Q3",
+   "start": "2025-07-01T00:00:00Z",
+   "end_exclusive": "2025-10-01T00:00:00Z",
+   "total_minutes": 132480,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2025Q4",
+   "start": "2025-10-01T00:00:00Z",
+   "end_exclusive": "2026-01-01T00:00:00Z",
+   "total_minutes": 132480,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2026Q1",
+   "start": "2026-01-01T00:00:00Z",
+   "end_exclusive": "2026-04-01T00:00:00Z",
+   "total_minutes": 129600,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2026Q2",
+   "start": "2026-04-01T00:00:00Z",
+   "end_exclusive": "2026-07-01T00:00:00Z",
+   "total_minutes": 131040,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2026Q3",
+   "start": "2026-07-01T00:00:00Z",
+   "end_exclusive": "2026-10-01T00:00:00Z",
+   "total_minutes": 132480,
+   "drawn_minutes": 8
+  },
+  {
+   "stratum": "2026Oct",
+   "start": "2026-10-01T00:00:00Z",
+   "end_exclusive": "2026-10-28T00:00:00Z",
+   "total_minutes": 38880,
+   "drawn_minutes": 2
+  }
+ ],
+ "windows": [
+  {
+   "window_id": "2025Q1-01",
+   "stratum": "2025Q1",
+   "offset_minute": 13933,
+   "start": "2025-01-10T16:13:00Z",
+   "end_exclusive": "2025-01-10T16:14:00Z"
+  },
+  {
+   "window_id": "2025Q1-02",
+   "stratum": "2025Q1",
+   "offset_minute": 18324,
+   "start": "2025-01-13T17:24:00Z",
+   "end_exclusive": "2025-01-13T17:25:00Z"
+  },
+  {
+   "window_id": "2025Q1-03",
+   "stratum": "2025Q1",
+   "offset_minute": 22672,
+   "start": "2025-01-16T17:52:00Z",
+   "end_exclusive": "2025-01-16T17:53:00Z"
+  },
+  {
+   "window_id": "2025Q1-04",
+   "stratum": "2025Q1",
+   "offset_minute": 33289,
+   "start": "2025-01-24T02:49:00Z",
+   "end_exclusive": "2025-01-24T02:50:00Z"
+  },
+  {
+   "window_id": "2025Q1-05",
+   "stratum": "2025Q1",
+   "offset_minute": 90154,
+   "start": "2025-03-04T14:34:00Z",
+   "end_exclusive": "2025-03-04T14:35:00Z"
+  },
+  {
+   "window_id": "2025Q1-06",
+   "stratum": "2025Q1",
+   "offset_minute": 95953,
+   "start": "2025-03-08T15:13:00Z",
+   "end_exclusive": "2025-03-08T15:14:00Z"
+  },
+  {
+   "window_id": "2025Q1-07",
+   "stratum": "2025Q1",
+   "offset_minute": 103179,
+   "start": "2025-03-13T15:39:00Z",
+   "end_exclusive": "2025-03-13T15:40:00Z"
+  },
+  {
+   "window_id": "2025Q1-08",
+   "stratum": "2025Q1",
+   "offset_minute": 108778,
+   "start": "2025-03-17T12:58:00Z",
+   "end_exclusive": "2025-03-17T12:59:00Z"
+  },
+  {
+   "window_id": "2025Q2-01",
+   "stratum": "2025Q2",
+   "offset_minute": 290,
+   "start": "2025-04-01T04:50:00Z",
+   "end_exclusive": "2025-04-01T04:51:00Z"
+  },
+  {
+   "window_id": "2025Q2-02",
+   "stratum": "2025Q2",
+   "offset_minute": 53391,
+   "start": "2025-05-08T01:51:00Z",
+   "end_exclusive": "2025-05-08T01:52:00Z"
+  },
+  {
+   "window_id": "2025Q2-03",
+   "stratum": "2025Q2",
+   "offset_minute": 53997,
+   "start": "2025-05-08T11:57:00Z",
+   "end_exclusive": "2025-05-08T11:58:00Z"
+  },
+  {
+   "window_id": "2025Q2-04",
+   "stratum": "2025Q2",
+   "offset_minute": 54114,
+   "start": "2025-05-08T13:54:00Z",
+   "end_exclusive": "2025-05-08T13:55:00Z"
+  },
+  {
+   "window_id": "2025Q2-05",
+   "stratum": "2025Q2",
+   "offset_minute": 60147,
+   "start": "2025-05-12T18:27:00Z",
+   "end_exclusive": "2025-05-12T18:28:00Z"
+  },
+  {
+   "window_id": "2025Q2-06",
+   "stratum": "2025Q2",
+   "offset_minute": 84138,
+   "start": "2025-05-29T10:18:00Z",
+   "end_exclusive": "2025-05-29T10:19:00Z"
+  },
+  {
+   "window_id": "2025Q2-07",
+   "stratum": "2025Q2",
+   "offset_minute": 91284,
+   "start": "2025-06-03T09:24:00Z",
+   "end_exclusive": "2025-06-03T09:25:00Z"
+  },
+  {
+   "window_id": "2025Q2-08",
+   "stratum": "2025Q2",
+   "offset_minute": 116922,
+   "start": "2025-06-21T04:42:00Z",
+   "end_exclusive": "2025-06-21T04:43:00Z"
+  },
+  {
+   "window_id": "2025Q3-01",
+   "stratum": "2025Q3",
+   "offset_minute": 23364,
+   "start": "2025-07-17T05:24:00Z",
+   "end_exclusive": "2025-07-17T05:25:00Z"
+  },
+  {
+   "window_id": "2025Q3-02",
+   "stratum": "2025Q3",
+   "offset_minute": 26795,
+   "start": "2025-07-19T14:35:00Z",
+   "end_exclusive": "2025-07-19T14:36:00Z"
+  },
+  {
+   "window_id": "2025Q3-03",
+   "stratum": "2025Q3",
+   "offset_minute": 45307,
+   "start": "2025-08-01T11:07:00Z",
+   "end_exclusive": "2025-08-01T11:08:00Z"
+  },
+  {
+   "window_id": "2025Q3-04",
+   "stratum": "2025Q3",
+   "offset_minute": 53250,
+   "start": "2025-08-06T23:30:00Z",
+   "end_exclusive": "2025-08-06T23:31:00Z"
+  },
+  {
+   "window_id": "2025Q3-05",
+   "stratum": "2025Q3",
+   "offset_minute": 55801,
+   "start": "2025-08-08T18:01:00Z",
+   "end_exclusive": "2025-08-08T18:02:00Z"
+  },
+  {
+   "window_id": "2025Q3-06",
+   "stratum": "2025Q3",
+   "offset_minute": 95652,
+   "start": "2025-09-05T10:12:00Z",
+   "end_exclusive": "2025-09-05T10:13:00Z"
+  },
+  {
+   "window_id": "2025Q3-07",
+   "stratum": "2025Q3",
+   "offset_minute": 99041,
+   "start": "2025-09-07T18:41:00Z",
+   "end_exclusive": "2025-09-07T18:42:00Z"
+  },
+  {
+   "window_id": "2025Q3-08",
+   "stratum": "2025Q3",
+   "offset_minute": 124181,
+   "start": "2025-09-25T05:41:00Z",
+   "end_exclusive": "2025-09-25T05:42:00Z"
+  },
+  {
+   "window_id": "2025Q4-01",
+   "stratum": "2025Q4",
+   "offset_minute": 20341,
+   "start": "2025-10-15T03:01:00Z",
+   "end_exclusive": "2025-10-15T03:02:00Z"
+  },
+  {
+   "window_id": "2025Q4-02",
+   "stratum": "2025Q4",
+   "offset_minute": 37744,
+   "start": "2025-10-27T05:04:00Z",
+   "end_exclusive": "2025-10-27T05:05:00Z"
+  },
+  {
+   "window_id": "2025Q4-03",
+   "stratum": "2025Q4",
+   "offset_minute": 87622,
+   "start": "2025-11-30T20:22:00Z",
+   "end_exclusive": "2025-11-30T20:23:00Z"
+  },
+  {
+   "window_id": "2025Q4-04",
+   "stratum": "2025Q4",
+   "offset_minute": 91338,
+   "start": "2025-12-03T10:18:00Z",
+   "end_exclusive": "2025-12-03T10:19:00Z"
+  },
+  {
+   "window_id": "2025Q4-05",
+   "stratum": "2025Q4",
+   "offset_minute": 101341,
+   "start": "2025-12-10T09:01:00Z",
+   "end_exclusive": "2025-12-10T09:02:00Z"
+  },
+  {
+   "window_id": "2025Q4-06",
+   "stratum": "2025Q4",
+   "offset_minute": 101893,
+   "start": "2025-12-10T18:13:00Z",
+   "end_exclusive": "2025-12-10T18:14:00Z"
+  },
+  {
+   "window_id": "2025Q4-07",
+   "stratum": "2025Q4",
+   "offset_minute": 117728,
+   "start": "2025-12-21T18:08:00Z",
+   "end_exclusive": "2025-12-21T18:09:00Z"
+  },
+  {
+   "window_id": "2025Q4-08",
+   "stratum": "2025Q4",
+   "offset_minute": 120782,
+   "start": "2025-12-23T21:02:00Z",
+   "end_exclusive": "2025-12-23T21:03:00Z"
+  },
+  {
+   "window_id": "2026Q1-01",
+   "stratum": "2026Q1",
+   "offset_minute": 25947,
+   "start": "2026-01-19T00:27:00Z",
+   "end_exclusive": "2026-01-19T00:28:00Z"
+  },
+  {
+   "window_id": "2026Q1-02",
+   "stratum": "2026Q1",
+   "offset_minute": 35782,
+   "start": "2026-01-25T20:22:00Z",
+   "end_exclusive": "2026-01-25T20:23:00Z"
+  },
+  {
+   "window_id": "2026Q1-03",
+   "stratum": "2026Q1",
+   "offset_minute": 54074,
+   "start": "2026-02-07T13:14:00Z",
+   "end_exclusive": "2026-02-07T13:15:00Z"
+  },
+  {
+   "window_id": "2026Q1-04",
+   "stratum": "2026Q1",
+   "offset_minute": 84226,
+   "start": "2026-02-28T11:46:00Z",
+   "end_exclusive": "2026-02-28T11:47:00Z"
+  },
+  {
+   "window_id": "2026Q1-05",
+   "stratum": "2026Q1",
+   "offset_minute": 95641,
+   "start": "2026-03-08T10:01:00Z",
+   "end_exclusive": "2026-03-08T10:02:00Z"
+  },
+  {
+   "window_id": "2026Q1-06",
+   "stratum": "2026Q1",
+   "offset_minute": 96313,
+   "start": "2026-03-08T21:13:00Z",
+   "end_exclusive": "2026-03-08T21:14:00Z"
+  },
+  {
+   "window_id": "2026Q1-07",
+   "stratum": "2026Q1",
+   "offset_minute": 111524,
+   "start": "2026-03-19T10:44:00Z",
+   "end_exclusive": "2026-03-19T10:45:00Z"
+  },
+  {
+   "window_id": "2026Q1-08",
+   "stratum": "2026Q1",
+   "offset_minute": 126299,
+   "start": "2026-03-29T16:59:00Z",
+   "end_exclusive": "2026-03-29T17:00:00Z"
+  },
+  {
+   "window_id": "2026Q2-01",
+   "stratum": "2026Q2",
+   "offset_minute": 11051,
+   "start": "2026-04-08T16:11:00Z",
+   "end_exclusive": "2026-04-08T16:12:00Z"
+  },
+  {
+   "window_id": "2026Q2-02",
+   "stratum": "2026Q2",
+   "offset_minute": 16909,
+   "start": "2026-04-12T17:49:00Z",
+   "end_exclusive": "2026-04-12T17:50:00Z"
+  },
+  {
+   "window_id": "2026Q2-03",
+   "stratum": "2026Q2",
+   "offset_minute": 29112,
+   "start": "2026-04-21T05:12:00Z",
+   "end_exclusive": "2026-04-21T05:13:00Z"
+  },
+  {
+   "window_id": "2026Q2-04",
+   "stratum": "2026Q2",
+   "offset_minute": 46105,
+   "start": "2026-05-03T00:25:00Z",
+   "end_exclusive": "2026-05-03T00:26:00Z"
+  },
+  {
+   "window_id": "2026Q2-05",
+   "stratum": "2026Q2",
+   "offset_minute": 60190,
+   "start": "2026-05-12T19:10:00Z",
+   "end_exclusive": "2026-05-12T19:11:00Z"
+  },
+  {
+   "window_id": "2026Q2-06",
+   "stratum": "2026Q2",
+   "offset_minute": 75501,
+   "start": "2026-05-23T10:21:00Z",
+   "end_exclusive": "2026-05-23T10:22:00Z"
+  },
+  {
+   "window_id": "2026Q2-07",
+   "stratum": "2026Q2",
+   "offset_minute": 90292,
+   "start": "2026-06-02T16:52:00Z",
+   "end_exclusive": "2026-06-02T16:53:00Z"
+  },
+  {
+   "window_id": "2026Q2-08",
+   "stratum": "2026Q2",
+   "offset_minute": 92117,
+   "start": "2026-06-03T23:17:00Z",
+   "end_exclusive": "2026-06-03T23:18:00Z"
+  },
+  {
+   "window_id": "2026Q3-01",
+   "stratum": "2026Q3",
+   "offset_minute": 47097,
+   "start": "2026-08-02T16:57:00Z",
+   "end_exclusive": "2026-08-02T16:58:00Z"
+  },
+  {
+   "window_id": "2026Q3-02",
+   "stratum": "2026Q3",
+   "offset_minute": 66726,
+   "start": "2026-08-16T08:06:00Z",
+   "end_exclusive": "2026-08-16T08:07:00Z"
+  },
+  {
+   "window_id": "2026Q3-03",
+   "stratum": "2026Q3",
+   "offset_minute": 71081,
+   "start": "2026-08-19T08:41:00Z",
+   "end_exclusive": "2026-08-19T08:42:00Z"
+  },
+  {
+   "window_id": "2026Q3-04",
+   "stratum": "2026Q3",
+   "offset_minute": 81014,
+   "start": "2026-08-26T06:14:00Z",
+   "end_exclusive": "2026-08-26T06:15:00Z"
+  },
+  {
+   "window_id": "2026Q3-05",
+   "stratum": "2026Q3",
+   "offset_minute": 98115,
+   "start": "2026-09-07T03:15:00Z",
+   "end_exclusive": "2026-09-07T03:16:00Z"
+  },
+  {
+   "window_id": "2026Q3-06",
+   "stratum": "2026Q3",
+   "offset_minute": 100667,
+   "start": "2026-09-08T21:47:00Z",
+   "end_exclusive": "2026-09-08T21:48:00Z"
+  },
+  {
+   "window_id": "2026Q3-07",
+   "stratum": "2026Q3",
+   "offset_minute": 104781,
+   "start": "2026-09-11T18:21:00Z",
+   "end_exclusive": "2026-09-11T18:22:00Z"
+  },
+  {
+   "window_id": "2026Q3-08",
+   "stratum": "2026Q3",
+   "offset_minute": 122955,
+   "start": "2026-09-24T09:15:00Z",
+   "end_exclusive": "2026-09-24T09:16:00Z"
+  },
+  {
+   "window_id": "2026Oct-01",
+   "stratum": "2026Oct",
+   "offset_minute": 13909,
+   "start": "2026-10-10T15:49:00Z",
+   "end_exclusive": "2026-10-10T15:50:00Z"
+  },
+  {
+   "window_id": "2026Oct-02",
+   "stratum": "2026Oct",
+   "offset_minute": 27337,
+   "start": "2026-10-19T23:37:00Z",
+   "end_exclusive": "2026-10-19T23:38:00Z"
+  }
+ ]
+}

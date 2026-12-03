@@ -1,0 +1,48 @@
+{
+ "repo": "BfArM-MVH/grz-tools",
+ "repo_id": 902295696,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 5,
+  "2026Q1": 1,
+  "2026Q2": 3,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BfArM-MVH/grz-tools",
+  "databaseId": 902295696,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Tools and libraries for submitting and processing genomic data at German Genome Data Centers (GRZ) in the genomDE Modellvorhaben Genomsequenzierung",
+  "createdAt": "2024-12-12T09:40:55Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 237
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "94fc0937c4c59eea1973ee3a16b7be0e2d63cfd7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/902295696/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 95
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "MoonlightByte/NeverEndingQuest",
+ "repo_id": 981381532,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 4,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "MoonlightByte/NeverEndingQuest",
+  "databaseId": 981381532,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI Powered Dungeon Master Based on WOTC Creative Commons",
+  "createdAt": "2025-05-11T01:18:01Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1103
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a031194f7f7e7e9fd19a5625828fe095181c7941"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/981381532/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 827
+}

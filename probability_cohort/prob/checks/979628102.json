@@ -1,0 +1,44 @@
+{
+ "repo": "An0nXm0us/RegularShow",
+ "repo_id": 979628102,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 979628102,
+  "nameWithOwner": "An0nXm0us/RegularShow",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-07T20:15:32Z",
+  "description": "INSY6212 Assignment 2",
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b065b071feb1e48c88c4d78de6bc7b85f35ed025"
+   }
+  },
+  "recent": {
+   "totalCount": 44
+  }
+ },
+ "frame_path": "screen-cache-v1/979628102/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

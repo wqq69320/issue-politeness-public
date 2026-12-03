@@ -1,0 +1,48 @@
+{
+ "repo": "everycure-org/matrix-indication-list",
+ "repo_id": 845344824,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "everycure-org/matrix-indication-list",
+  "databaseId": 845344824,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "The aim of the MATRIX indication list is to provide a set of ground truths that can be used as training data for predictive models for drug repurposing.",
+  "createdAt": "2024-08-21T04:22:25Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6d2c5c1ad8a626d7d4711e0ef81d7cf828fd5b39"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/845344824/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 14
+}

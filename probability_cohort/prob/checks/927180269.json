@@ -1,0 +1,56 @@
+{
+ "repo": "Iquana-tool/frontend-react",
+ "repo_id": 927180269,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 7,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Iquana-tool/frontend-react",
+  "databaseId": 927180269,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Frontend implementation of IQUANA in React.js",
+  "createdAt": "2025-02-04T14:39:56Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 136
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "frontend-web"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8746b27155a38c9de2afbdbbce511e332fd9ad1f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/927180269/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

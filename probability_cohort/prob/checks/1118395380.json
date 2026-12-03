@@ -1,0 +1,50 @@
+{
+ "repo": "forks-felickz/github-changelog-reader",
+ "repo_id": 1118395380,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "forks-felickz/github-changelog-reader",
+  "databaseId": 1118395380,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-12-17T17:30:42Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 841
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ccc2bfb251595d8490fdb61af2f0ec3843fe47c1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1118395380/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 622
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "dhodgson615/Ticket-Master",
+ "repo_id": 1063727112,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dhodgson615/Ticket-Master",
+  "databaseId": 1063727112,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A project that attempts to use AI to suggest GitHub issues with descriptions based on the contents of a Git repository",
+  "createdAt": "2025-09-25T03:23:10Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 92
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "467527cf6cb3047db864081236c6ec101a3d277c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1063727112/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 92
+}

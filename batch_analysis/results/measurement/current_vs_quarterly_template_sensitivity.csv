@@ -1,0 +1,4 @@
+cohort,issues,current_templates_match,pooled_templates_match,changed_match_status,changed_prepared_body,changed_issue_kind
+unique_union,23732,8898,9294,396,244,157
+expansion,10000,4345,4717,372,220,157
+probability_unweighted,13733,4553,4577,24,24,0

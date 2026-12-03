@@ -1,0 +1,48 @@
+{
+ "repo": "DriftingLi/FL",
+ "repo_id": 1281877796,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "DriftingLi/FL",
+  "databaseId": 1281877796,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-06-27T03:16:01Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1512
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "41faed82b2380944083a3b01b0129748861fafad"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1281877796/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 983
+}

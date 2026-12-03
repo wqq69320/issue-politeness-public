@@ -1,0 +1,50 @@
+{
+ "repo": "snowflakedb/ArcticInference",
+ "repo_id": 952800391,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 38,
+  "2025Q3": 28,
+  "2025Q4": 11,
+  "2026Q1": 11,
+  "2026Q2": 2,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "snowflakedb/ArcticInference",
+  "databaseId": 952800391,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ArcticInference: vLLM plugin for high-throughput, low-latency inference",
+  "createdAt": "2025-03-21T22:53:18Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 103
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "aca5d9a8a62474035c15d114d40a01abc8c94b51"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/952800391/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

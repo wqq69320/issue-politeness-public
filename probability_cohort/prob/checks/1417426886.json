@@ -1,0 +1,48 @@
+{
+ "repo": "TomBennett-Lloyd/cram.ai",
+ "repo_id": 1417426886,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TomBennett-Lloyd/cram.ai",
+  "databaseId": 1417426886,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Self-hosted AI tutor that teaches only from your own lecture slides — every sentence cited and verified",
+  "createdAt": "2026-10-13T16:04:07Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 422
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1c54c043581c006967b3f322cb2f65f6ea3962ca"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1417426886/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 221
+}

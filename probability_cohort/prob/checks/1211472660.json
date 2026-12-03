@@ -1,0 +1,50 @@
+{
+ "repo": "jonatansoderberg/Maui.Spine",
+ "repo_id": 1211472660,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jonatansoderberg/Maui.Spine",
+  "databaseId": 1211472660,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-15T12:32:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 329
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ce406c0806f3bd8213568656586e5da3de896356"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1211472660/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 266
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "agajdosi/artificial_witness",
+ "repo_id": 839053112,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "agajdosi/artificial_witness",
+  "databaseId": 839053112,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Artificial Witness is an experimental art game that explores the biases and prejudices of different AI models. Experience AI biases firsthand through modified gameplay of Unusual Suspects board game.",
+  "createdAt": "2024-08-06T21:47:25Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 47
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "game"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "art"
+     }
+    },
+    {
+     "topic": {
+      "name": "artistic-research"
+     }
+    },
+    {
+     "topic": {
+      "name": "bias"
+     }
+    },
+    {
+     "topic": {
+      "name": "fine-art"
+     }
+    },
+    {
+     "topic": {
+      "name": "net-art"
+     }
+    },
+    {
+     "topic": {
+      "name": "prejudice"
+     }
+    },
+    {
+     "topic": {
+      "name": "svelte"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7b38414b7ee71280040538cfeba5dc4d3d65d1a4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/839053112/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 37
+}

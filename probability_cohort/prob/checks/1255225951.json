@@ -1,0 +1,50 @@
+{
+ "repo": "sindhurajain/superset",
+ "repo_id": 1255225951,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sindhurajain/superset",
+  "databaseId": 1255225951,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+  "createdAt": "2026-05-31T15:09:44Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 18
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9a79588d35945941f145a2c8ed0c2d0dc83fbe62"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1255225951/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

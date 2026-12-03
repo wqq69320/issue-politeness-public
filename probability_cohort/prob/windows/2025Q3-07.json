@@ -1,0 +1,230 @@
+{
+ "window": {
+  "window_id": "2025Q3-07",
+  "stratum": "2025Q3",
+  "offset_minute": 99041,
+  "start": "2025-09-07T18:41:00Z",
+  "end_exclusive": "2025-09-07T18:42:00Z"
+ },
+ "rows": [
+  {
+   "repo": "portugalgit/aws",
+   "number": 29,
+   "issue_id": 3391891299,
+   "created_at": "2025-09-07T18:41:02Z"
+  },
+  {
+   "repo": "LeahKorol/remez",
+   "number": 88,
+   "issue_id": 3391891318,
+   "created_at": "2025-09-07T18:41:04Z"
+  },
+  {
+   "repo": "nextcloud/context_chat_backend",
+   "number": 208,
+   "issue_id": 3391891381,
+   "created_at": "2025-09-07T18:41:09Z"
+  },
+  {
+   "repo": "NATY-ITSA/naty-itsa-programacion-web-introoduccion-a-html-git-clone-https-github.com-microsoft-Web-Dev-For-Beg",
+   "number": 3,
+   "issue_id": 3391891378,
+   "created_at": "2025-09-07T18:41:09Z"
+  },
+  {
+   "repo": "ilkaxd/ugc_sprint_1",
+   "number": 1,
+   "issue_id": 3391891396,
+   "created_at": "2025-09-07T18:41:10Z"
+  },
+  {
+   "repo": "AllTheMods/All-the-mods-10-Sky",
+   "number": 481,
+   "issue_id": 3391891387,
+   "created_at": "2025-09-07T18:41:10Z"
+  },
+  {
+   "repo": "ilkaxd/ugc_sprint_1",
+   "number": 2,
+   "issue_id": 3391891404,
+   "created_at": "2025-09-07T18:41:11Z"
+  },
+  {
+   "repo": "ilkaxd/ugc_sprint_1",
+   "number": 3,
+   "issue_id": 3391891407,
+   "created_at": "2025-09-07T18:41:11Z"
+  },
+  {
+   "repo": "ilkaxd/ugc_sprint_1",
+   "number": 4,
+   "issue_id": 3391891411,
+   "created_at": "2025-09-07T18:41:11Z"
+  },
+  {
+   "repo": "Vivek-suthar1406/web-dev",
+   "number": 2,
+   "issue_id": 3391891429,
+   "created_at": "2025-09-07T18:41:13Z"
+  },
+  {
+   "repo": "sakethakella/SIH_Gradient",
+   "number": 2,
+   "issue_id": 3391891430,
+   "created_at": "2025-09-07T18:41:13Z"
+  },
+  {
+   "repo": "aemdemos/sta-xwalk-e2e",
+   "number": 1703,
+   "issue_id": 3391891427,
+   "created_at": "2025-09-07T18:41:13Z"
+  },
+  {
+   "repo": "ppdd9596/web",
+   "number": 3,
+   "issue_id": 3391891475,
+   "created_at": "2025-09-07T18:41:16Z"
+  },
+  {
+   "repo": "brlin-tw/curl-metalink-snap",
+   "number": 3,
+   "issue_id": 3391891473,
+   "created_at": "2025-09-07T18:41:16Z"
+  },
+  {
+   "repo": "MonsieurCiao/voxellogs",
+   "number": 12,
+   "issue_id": 3391891487,
+   "created_at": "2025-09-07T18:41:17Z"
+  },
+  {
+   "repo": "ICEI-PUCMinas-PSG-SI-TI/projeto-gps-hipercompras",
+   "number": 5,
+   "issue_id": 3391891503,
+   "created_at": "2025-09-07T18:41:19Z"
+  },
+  {
+   "repo": "Abhishek2634/Foodie",
+   "number": 564,
+   "issue_id": 3391891543,
+   "created_at": "2025-09-07T18:41:22Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 151984,
+   "issue_id": 3391891574,
+   "created_at": "2025-09-07T18:41:24Z"
+  },
+  {
+   "repo": "brecert/ProtoFluxContextualActions",
+   "number": 32,
+   "issue_id": 3391891584,
+   "created_at": "2025-09-07T18:41:25Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 151985,
+   "issue_id": 3391891591,
+   "created_at": "2025-09-07T18:41:26Z"
+  },
+  {
+   "repo": "oxen-io/session-pysogs",
+   "number": 232,
+   "issue_id": 3391891599,
+   "created_at": "2025-09-07T18:41:26Z"
+  },
+  {
+   "repo": "ServerOpenMC/PluginV2",
+   "number": 753,
+   "issue_id": 3391891602,
+   "created_at": "2025-09-07T18:41:26Z"
+  },
+  {
+   "repo": "neo4j/neo4j",
+   "number": 13694,
+   "issue_id": 3391891614,
+   "created_at": "2025-09-07T18:41:27Z"
+  },
+  {
+   "repo": "TinkerHost/upptime-free-hosting-servers",
+   "number": 5818,
+   "issue_id": 3391891667,
+   "created_at": "2025-09-07T18:41:32Z"
+  },
+  {
+   "repo": "ICEI-PUCMinas-PSG-SI-TI/projeto-gps-hipercompras",
+   "number": 6,
+   "issue_id": 3391891696,
+   "created_at": "2025-09-07T18:41:34Z"
+  },
+  {
+   "repo": "frederik-hoeft/rimworld-more-injuries",
+   "number": 109,
+   "issue_id": 3391891693,
+   "created_at": "2025-09-07T18:41:34Z"
+  },
+  {
+   "repo": "helix-editor/helix",
+   "number": 14406,
+   "issue_id": 3391891707,
+   "created_at": "2025-09-07T18:41:35Z"
+  },
+  {
+   "repo": "haubna/PhysicsMod",
+   "number": 1103,
+   "issue_id": 3391891710,
+   "created_at": "2025-09-07T18:41:35Z"
+  },
+  {
+   "repo": "woobay/homelab",
+   "number": 36,
+   "issue_id": 3391891722,
+   "created_at": "2025-09-07T18:41:36Z"
+  },
+  {
+   "repo": "seerge/g-helper",
+   "number": 4532,
+   "issue_id": 3391891728,
+   "created_at": "2025-09-07T18:41:37Z"
+  },
+  {
+   "repo": "brecert/ProtoFluxContextualActions",
+   "number": 33,
+   "issue_id": 3391891794,
+   "created_at": "2025-09-07T18:41:41Z"
+  },
+  {
+   "repo": "tonybolanyo/chordme",
+   "number": 373,
+   "issue_id": 3391891868,
+   "created_at": "2025-09-07T18:41:48Z"
+  },
+  {
+   "repo": "portugalgit/aws",
+   "number": 30,
+   "issue_id": 3391891885,
+   "created_at": "2025-09-07T18:41:49Z"
+  },
+  {
+   "repo": "schmacka/printernizer",
+   "number": 9,
+   "issue_id": 3391891900,
+   "created_at": "2025-09-07T18:41:50Z"
+  },
+  {
+   "repo": "tatteddev/LifeSprint",
+   "number": 164,
+   "issue_id": 3391891993,
+   "created_at": "2025-09-07T18:41:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-09-07T18:41:00Z",
+   "end_exclusive": "2025-09-07T18:42:00Z",
+   "total_count": 35,
+   "incomplete_results": false,
+   "enumerated": 35
+  }
+ ]
+}

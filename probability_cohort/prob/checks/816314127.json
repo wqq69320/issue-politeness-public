@@ -1,0 +1,71 @@
+{
+ "repo": "askama-rs/askama",
+ "repo_id": 816314127,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 14,
+  "2025Q3": 21,
+  "2025Q4": 12,
+  "2026Q1": 12,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "askama-rs/askama",
+  "databaseId": 816314127,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A template rendering engine based on Jinja, generating type-safe Rust code at compile time.",
+  "createdAt": "2024-06-17T13:42:32Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 211
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "html"
+     }
+    },
+    {
+     "topic": {
+      "name": "jinja"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "template-engine"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2187259a7ccda12fc3177e54041ff265e322f570"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/816314127/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 91
+}

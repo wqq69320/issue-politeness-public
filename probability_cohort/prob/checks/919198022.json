@@ -1,0 +1,50 @@
+{
+ "repo": "googa27/finite_difference_options",
+ "repo_id": 919198022,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "googa27/finite_difference_options",
+  "databaseId": 919198022,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "PDE option pricing with finite difference methods",
+  "createdAt": "2025-01-19T23:49:10Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 91
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "55134eb4f75b7928d0c23e6e96d5d9e5c9315dd7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/919198022/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 91
+}

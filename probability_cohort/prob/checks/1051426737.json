@@ -1,0 +1,50 @@
+{
+ "repo": "crossplane-contrib/provider-talos",
+ "repo_id": 1051426737,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "crossplane-contrib/provider-talos",
+  "databaseId": 1051426737,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-06T01:20:20Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 18
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "52fff4514f55ef086361eeb8f063ddb3520571ec"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1051426737/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

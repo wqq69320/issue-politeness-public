@@ -1,0 +1,303 @@
+{
+ "repo": "Pryaxis/TShock",
+ "repo_id": 1841284,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 52,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 6,
+  "2025Q3": 3,
+  "2025Q4": 1,
+  "2026Q1": 22,
+  "2026Q2": 3,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 3256,
+   "created_at": "2026-03-07T20:56:01Z"
+  },
+  {
+   "number": 3072,
+   "created_at": "2025-03-17T05:48:32Z"
+  },
+  {
+   "number": 3277,
+   "created_at": "2026-03-18T18:35:31Z"
+  },
+  {
+   "number": 3323,
+   "created_at": "2026-10-27T17:34:24Z"
+  },
+  {
+   "number": 3073,
+   "created_at": "2025-03-17T08:35:40Z"
+  },
+  {
+   "number": 3175,
+   "created_at": "2026-02-08T18:14:19Z"
+  },
+  {
+   "number": 3298,
+   "created_at": "2026-08-20T09:39:55Z"
+  },
+  {
+   "number": 3180,
+   "created_at": "2026-02-16T15:08:56Z"
+  },
+  {
+   "number": 3149,
+   "created_at": "2026-01-10T06:30:08Z"
+  },
+  {
+   "number": 3131,
+   "created_at": "2025-07-16T13:44:10Z"
+  },
+  {
+   "number": 3147,
+   "created_at": "2025-10-03T23:02:22Z"
+  },
+  {
+   "number": 3061,
+   "created_at": "2025-02-20T11:26:10Z"
+  },
+  {
+   "number": 3135,
+   "created_at": "2025-07-28T22:32:01Z"
+  },
+  {
+   "number": 3127,
+   "created_at": "2025-06-21T23:06:09Z"
+  },
+  {
+   "number": 3069,
+   "created_at": "2025-03-17T02:25:31Z"
+  },
+  {
+   "number": 3296,
+   "created_at": "2026-07-15T14:59:22Z"
+  },
+  {
+   "number": 3281,
+   "created_at": "2026-03-31T15:23:51Z"
+  },
+  {
+   "number": 3321,
+   "created_at": "2026-10-20T21:33:07Z"
+  },
+  {
+   "number": 3261,
+   "created_at": "2026-03-08T15:52:16Z"
+  },
+  {
+   "number": 3159,
+   "created_at": "2026-01-27T15:40:13Z"
+  },
+  {
+   "number": 3158,
+   "created_at": "2026-01-22T08:33:09Z"
+  },
+  {
+   "number": 3270,
+   "created_at": "2026-03-14T00:13:57Z"
+  },
+  {
+   "number": 3132,
+   "created_at": "2025-07-20T22:12:28Z"
+  },
+  {
+   "number": 3269,
+   "created_at": "2026-03-13T23:51:25Z"
+  },
+  {
+   "number": 3071,
+   "created_at": "2025-03-17T03:38:02Z"
+  },
+  {
+   "number": 3293,
+   "created_at": "2026-06-16T00:49:40Z"
+  },
+  {
+   "number": 3322,
+   "created_at": "2026-10-23T17:38:59Z"
+  },
+  {
+   "number": 3075,
+   "created_at": "2025-03-17T17:19:56Z"
+  },
+  {
+   "number": 3268,
+   "created_at": "2026-03-13T07:22:25Z"
+  },
+  {
+   "number": 3280,
+   "created_at": "2026-03-31T03:56:46Z"
+  },
+  {
+   "number": 3070,
+   "created_at": "2025-03-17T03:31:39Z"
+  },
+  {
+   "number": 3324,
+   "created_at": "2026-10-27T18:31:37Z"
+  },
+  {
+   "number": 3100,
+   "created_at": "2025-05-11T14:53:06Z"
+  },
+  {
+   "number": 3312,
+   "created_at": "2026-09-08T10:20:51Z"
+  },
+  {
+   "number": 3316,
+   "created_at": "2026-10-01T11:15:57Z"
+  },
+  {
+   "number": 3103,
+   "created_at": "2025-05-18T18:32:50Z"
+  },
+  {
+   "number": 3262,
+   "created_at": "2026-03-08T15:55:41Z"
+  },
+  {
+   "number": 3151,
+   "created_at": "2026-01-17T08:30:27Z"
+  },
+  {
+   "number": 3102,
+   "created_at": "2025-05-16T11:31:57Z"
+  },
+  {
+   "number": 3091,
+   "created_at": "2025-04-23T00:12:37Z"
+  },
+  {
+   "number": 3243,
+   "created_at": "2026-03-04T17:48:36Z"
+  },
+  {
+   "number": 3174,
+   "created_at": "2026-02-07T17:25:41Z"
+  },
+  {
+   "number": 3278,
+   "created_at": "2026-03-19T07:24:21Z"
+  },
+  {
+   "number": 3096,
+   "created_at": "2025-05-07T13:44:53Z"
+  },
+  {
+   "number": 3242,
+   "created_at": "2026-03-04T10:19:09Z"
+  },
+  {
+   "number": 3291,
+   "created_at": "2026-06-03T13:21:11Z"
+  },
+  {
+   "number": 3239,
+   "created_at": "2026-03-02T11:55:42Z"
+  },
+  {
+   "number": 3303,
+   "created_at": "2026-08-30T12:24:04Z"
+  },
+  {
+   "number": 3288,
+   "created_at": "2026-05-04T22:39:21Z"
+  },
+  {
+   "number": 3263,
+   "created_at": "2026-03-09T21:47:55Z"
+  },
+  {
+   "number": 3317,
+   "created_at": "2026-10-01T13:57:34Z"
+  },
+  {
+   "number": 3249,
+   "created_at": "2026-03-06T15:23:27Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Pryaxis/TShock",
+  "databaseId": 1841284,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "☕️⚡️TShock provides Terraria servers with server-side characters, anti-cheat, and community management tools.",
+  "createdAt": "2011-06-03T07:14:27Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1577
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "terraria"
+     }
+    },
+    {
+     "topic": {
+      "name": "terraria-server"
+     }
+    },
+    {
+     "topic": {
+      "name": "tshock"
+     }
+    },
+    {
+     "topic": {
+      "name": "otapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "tsapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "c-sharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "terraria-servers"
+     }
+    },
+    {
+     "topic": {
+      "name": "terraria-api"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b25b3e5bf59870e08175a33df3f8a9c7fc9958c1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1841284/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 66,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

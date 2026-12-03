@@ -1,0 +1,50 @@
+{
+ "repo": "pragmaticalabs/pragmatica",
+ "repo_id": 1148100935,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 86,
+  "2026Q2": 234,
+  "2026Q3": 927
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pragmaticalabs/pragmatica",
+  "databaseId": 1148100935,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Pragmatica Monorepo — Functional Core • JBCT Tooling • Aether Unified Application Runtime",
+  "createdAt": "2026-02-02T15:24:03Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 2237
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4e5004476462dce014cdf68c27c639b86ce1fcc4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1148100935/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1535
+}

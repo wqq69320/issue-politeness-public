@@ -1,0 +1,86 @@
+{
+ "repo": "theDesConnet/AniDesk",
+ "repo_id": 986467927,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "theDesConnet/AniDesk",
+  "databaseId": 986467927,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Unofficial Desktop Client for Anixart",
+  "createdAt": "2025-05-19T16:48:50Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 39
+  },
+  "primaryLanguage": {
+   "name": "Svelte"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "anime4k"
+     }
+    },
+    {
+     "topic": {
+      "name": "anixart"
+     }
+    },
+    {
+     "topic": {
+      "name": "client"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "watching-anime"
+     }
+    },
+    {
+     "topic": {
+      "name": "webgpu"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "917add3974fc6d3ae89c59c3033bdd60fe64e990"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/986467927/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 39
+}

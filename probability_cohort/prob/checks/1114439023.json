@@ -1,0 +1,50 @@
+{
+ "repo": "helloIAmPau/pul.se",
+ "repo_id": 1114439023,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "helloIAmPau/pul.se",
+  "databaseId": 1114439023,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "pul.se: an open-source, self-hosted live streaming platform.",
+  "createdAt": "2025-12-11T11:23:56Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 42
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "03be032c33edf774407448bd2f330c4f6e928dab"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1114439023/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 42
+}

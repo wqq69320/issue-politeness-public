@@ -1,0 +1,46 @@
+{
+ "repo": "4GeeksAcademy/Final_Project-FS-PT-98-HSP",
+ "repo_id": 982298598,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 982298598,
+  "nameWithOwner": "4GeeksAcademy/Final_Project-FS-PT-98-HSP",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-12T17:08:09Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ff0468d497cd31bec1d807595d9530c10a66364d"
+   }
+  },
+  "recent": {
+   "totalCount": 20
+  }
+ },
+ "frame_path": "screen-cache-v1/982298598/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "frank890417/taiwan-md",
+ "repo_id": 1184063789,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 19,
+  "2026Q2": 17,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "frank890417/taiwan-md",
+  "databaseId": 1184063789,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan",
+  "createdAt": "2026-03-17T08:05:33Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 284
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "104bba9f1fca5955fa1a37a071a43188373b5a85"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1184063789/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 247
+}

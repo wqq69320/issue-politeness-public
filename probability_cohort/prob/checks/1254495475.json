@@ -1,0 +1,48 @@
+{
+ "repo": "Ummah-Professionals-2026-Internship/team-maryland-fried-chicken",
+ "repo_id": 1254495475,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 60,
+  "2026Q3": 53
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Ummah-Professionals-2026-Internship/team-maryland-fried-chicken",
+  "databaseId": 1254495475,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-05-30T16:30:40Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 116
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ea3c7205a81605cb6c54a1f83abc3413b954e3db"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1254495475/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 116
+}

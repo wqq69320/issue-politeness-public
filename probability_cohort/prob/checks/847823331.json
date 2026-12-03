@@ -1,0 +1,48 @@
+{
+ "repo": "munich-quantum-toolkit/naviz",
+ "repo_id": 847823331,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 847823331,
+  "nameWithOwner": "munich-quantum-toolkit/naviz",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-08-26T16:02:41Z",
+  "description": "MQT NAViz - A Visualizer for Neutral Atom Quantum Computers",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "304042752aedaac91c23fff45e9395b8a3589409"
+   }
+  },
+  "recent": {
+   "totalCount": 63
+  }
+ },
+ "frame_path": "screen-cache-v1/847823331/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 59
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "EngineerCafeJP/engineercafe-navigator",
+ "repo_id": 1091551967,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "EngineerCafeJP/engineercafe-navigator",
+  "databaseId": 1091551967,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-11-07T07:09:35Z",
+  "licenseInfo": {
+   "spdxId": "ISC"
+  },
+  "issues": {
+   "totalCount": 445
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4c48311eec33a43610612e3242454d1c6caaaa2b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1091551967/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 300
+}

@@ -1,0 +1,37 @@
+{
+ "repo": "fkdl0048/merchants-journey",
+ "repo_id": 873715206,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 873715206,
+  "nameWithOwner": "fkdl0048/merchants-journey",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-10-16T15:41:57Z",
+  "description": "GameMakers 9th Project",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "14ee2fa965724e89c83d0b530d70fb0dcf6ea519"
+   }
+  },
+  "recent": {
+   "totalCount": 14
+  }
+ }
+}

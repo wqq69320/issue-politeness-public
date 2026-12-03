@@ -1,0 +1,18 @@
+{
+ "repo": "navadhiti/upptime",
+ "repo_id": 585117230,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "navadhiti/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/navadhiti/upptime",
+  "evidence_urls": [
+   "https://github.com/navadhiti/upptime/issues/5747",
+   "https://github.com/navadhiti/upptime/issues/13528",
+   "https://github.com/navadhiti/upptime/issues/13527"
+  ]
+ },
+ "frame_path": "screen-cache-v1/585117230/inventory.json"
+}

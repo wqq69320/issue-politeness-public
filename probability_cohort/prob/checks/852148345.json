@@ -1,0 +1,46 @@
+{
+ "repo": "gyenoch/Youtube-Deployment",
+ "repo_id": 852148345,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 852148345,
+  "nameWithOwner": "gyenoch/Youtube-Deployment",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-04T10:00:33Z",
+  "description": "Deploying a Youtube Application on EKS using Jenkins with Slack Integration",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6a25b3cc97b385b5f279d71b51d03cbabf7c493c"
+   }
+  },
+  "recent": {
+   "totalCount": 70
+  }
+ },
+ "frame_path": "screen-cache-v1/852148345/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 70
+}

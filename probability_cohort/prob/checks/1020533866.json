@@ -1,0 +1,50 @@
+{
+ "repo": "jd-opensource/joyagent-jdgenie",
+ "repo_id": 1020533866,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 10,
+  "2025Q4": 17,
+  "2026Q1": 4,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jd-opensource/joyagent-jdgenie",
+  "databaseId": 1020533866,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "开源的端到端产品级通用智能体",
+  "createdAt": "2025-07-16T02:59:53Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 341
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2417e0b8b636d941ad5fb14c59b20dddfef5375d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1020533866/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

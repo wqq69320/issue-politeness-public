@@ -1,0 +1,71 @@
+{
+ "repo": "thiagola92/discord-social-sdk",
+ "repo_id": 952902291,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 5,
+  "2025Q4": 1,
+  "2026Q1": 2,
+  "2026Q2": 1,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "thiagola92/discord-social-sdk",
+  "databaseId": 952902291,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GDExtension for Discord Social SDK",
+  "createdAt": "2025-03-22T05:34:24Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 25
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "discord"
+     }
+    },
+    {
+     "topic": {
+      "name": "gdextension"
+     }
+    },
+    {
+     "topic": {
+      "name": "godot"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdk"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b824af0376dc764cd2332087be39fdd851eed10e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/952902291/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "SaladDay/cc-switch-cli",
+ "repo_id": 1102384337,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 4,
+  "2026Q1": 16,
+  "2026Q2": 46,
+  "2026Q3": 49
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SaladDay/cc-switch-cli",
+  "databaseId": 1102384337,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+  "createdAt": "2025-11-23T11:15:12Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 350
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bc8dfab9c1896314132a202042fa70adcca04f41"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1102384337/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 333
+}

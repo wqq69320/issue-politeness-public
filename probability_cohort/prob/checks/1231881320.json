@@ -1,0 +1,101 @@
+{
+ "repo": "mirkobozzetto/flowflow",
+ "repo_id": 1231881320,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mirkobozzetto/flowflow",
+  "databaseId": 1231881320,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Agentic Voice Notes for iPhone and macOS - Rust, Dioxus, LanceDB + RIG + SQLite",
+  "createdAt": "2026-05-07T11:28:47Z",
+  "licenseInfo": {
+   "spdxId": "EUPL-1.2"
+  },
+  "issues": {
+   "totalCount": 117
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "dioxus"
+     }
+    },
+    {
+     "topic": {
+      "name": "ios"
+     }
+    },
+    {
+     "topic": {
+      "name": "lancedb"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    },
+    {
+     "topic": {
+      "name": "rrf"
+     }
+    },
+    {
+     "topic": {
+      "name": "stt"
+     }
+    },
+    {
+     "topic": {
+      "name": "vector-database"
+     }
+    },
+    {
+     "topic": {
+      "name": "vector-search"
+     }
+    },
+    {
+     "topic": {
+      "name": "embeddings"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8cde840b5d58a6624b3f122ae3cb7d477db4c907"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1231881320/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "natashalunaa/sistema-de-gestion-estudiantil-G6",
+ "repo_id": 1057992846,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "natashalunaa/sistema-de-gestion-estudiantil-G6",
+  "databaseId": 1057992846,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-16T13:33:13Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 23
+  },
+  "primaryLanguage": {
+   "name": "Mustache"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0b5fa40c8d36d7ccf3f11d69f522d2d9f8fd9946"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1057992846/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

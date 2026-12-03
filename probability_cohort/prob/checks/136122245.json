@@ -1,0 +1,48 @@
+{
+ "repo": "CFPAOrg/cfpaorg.github.io",
+ "repo_id": 136122245,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CFPAOrg/cfpaorg.github.io",
+  "databaseId": 136122245,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2018-06-05T05:02:28Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 304
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "44b007a323c19e7a311e27fd480d74e004c2d4ee"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/136122245/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2
+}

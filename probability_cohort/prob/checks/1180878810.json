@@ -1,0 +1,101 @@
+{
+ "repo": "hamidfzm/glyph",
+ "repo_id": 1180878810,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 8
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "hamidfzm/glyph",
+  "databaseId": 1180878810,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A modern, cross-platform markdown viewer and editor with native styling, live preview, AI assistance, and offline-first.",
+  "createdAt": "2026-03-13T14:06:29Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 364
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "desktop-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "markdown"
+     }
+    },
+    {
+     "topic": {
+      "name": "markdown-viewer"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "gfm"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "65c1ff4cce4b10a6416346df61f4496523f3c230"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1180878810/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 354
+}

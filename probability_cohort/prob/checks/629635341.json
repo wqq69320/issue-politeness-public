@@ -1,0 +1,46 @@
+{
+ "repo": "microsoft/vscode-copilot-release",
+ "repo_id": 629635341,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 95,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 629635341,
+  "nameWithOwner": "microsoft/vscode-copilot-release",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-04-18T18:01:01Z",
+  "description": "Feedback on GitHub Copilot Chat UX in Visual Studio Code.",
+  "primaryLanguage": null,
+  "licenseInfo": {
+   "spdxId": "CC-BY-4.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "626080883d9b5fddb0f9d977b95d465203d0d91e"
+   }
+  },
+  "recent": {
+   "totalCount": 11937
+  }
+ },
+ "frame_path": "screen-cache-v1/629635341/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

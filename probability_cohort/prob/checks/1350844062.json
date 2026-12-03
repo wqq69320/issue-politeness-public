@@ -1,0 +1,101 @@
+{
+ "repo": "All-The-Vibes/ecorp",
+ "repo_id": 1350844062,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "All-The-Vibes/ecorp",
+  "databaseId": 1350844062,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Your 24/7 software factory with all of your human and agent team mates in one digital office. An entire AI company at work: Copilot, Codex, Claude Code & OpenCode crews, multiplayer control, isolated worktrees, human approvals, and evidence-backed pull requests.",
+  "createdAt": "2026-08-29T19:05:08Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 217
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "a2a"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-orchestration"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-worktrees"
+     }
+    },
+    {
+     "topic": {
+      "name": "github-copilot"
+     }
+    },
+    {
+     "topic": {
+      "name": "human-in-the-loop"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "878a1774774b0630c904cbaf4b05e1b346777817"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1350844062/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 217
+}

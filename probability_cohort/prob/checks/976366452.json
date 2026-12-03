@@ -1,0 +1,46 @@
+{
+ "repo": "SebastianMorel/AIOLists",
+ "repo_id": 976366452,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 20,
+  "2025Q3": 27,
+  "2025Q4": 8,
+  "2026Q1": 5,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 976366452,
+  "nameWithOwner": "SebastianMorel/AIOLists",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-02T01:36:32Z",
+  "description": "Stremio Addon with a bunch of features to manage lists from MDBList and Trakt",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "af2490053a21168793083972fe3610a9cc6e8ffd"
+   }
+  },
+  "recent": {
+   "totalCount": 64
+  }
+ },
+ "frame_path": "screen-cache-v1/976366452/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 64
+}

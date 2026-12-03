@@ -1,0 +1,212 @@
+repo,templates_with_headings,field_headings_total,env_sections,log_sections,meta_sections,label_rules
+117HD/RLHD,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ARM-software/SDS-Framework,1,3,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Admidio/admidio,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Adyen/adyen-flutter,0,0,[],[],[],"[[""bug"", ""bug""], [""bug report"", ""bug""], [""enhancement"", ""feature""]]"
+AndrewGuenther/fck-nat,0,0,[],[],[],"[[""bug"", ""bug""]]"
+Automattic/harper,8,27,"[""platform""]",[],"[""platform"", ""screenshots"", ""screenshots/examples""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Azure/azure-functions-core-tools,4,16,"[""cli version reference (`func --version`)"", ""environment and prerequisites"", ""version""]","[""stack trace / logs""]","[""cli version reference (`func --version`)"", ""environment and prerequisites"", ""stack trace / logs"", ""version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""], [""feature"", ""feature""]]"
+Bubberstation/Bubberstation,1,5,"[""client version""]",[],"[""client version""]","[[""Bug"", ""bug""]]"
+Cannoneers-of-Create/CreateBigCannons,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ChrisTitusTech/winutil,9,29,"[""version of winutil""]","[""error logs""]","[""error logs"", ""paste the full error output (if available) or screenshot."", ""screenshots"", ""version of winutil"", ""\u2699\ufe0f issue checklist""]","[[""bug"", ""bug""], [""new feature"", ""feature""]]"
+ClickHouse/clickhouse-java,4,16,"[""environment""]","[""error log"", ""error log or exception stacktrace""]","[""environment"", ""error log"", ""error log or exception stacktrace""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+CommunityToolkit/Maui,2,18,"[""environment""]",[],"[""environment""]","[[""bug"", ""bug""], [""proposal"", ""feature""]]"
+Courseplay/Courseplay_FS25,7,24,"[""game version"", ""version""]","[""attach your log.txt!"", ""bitte h\u00e4nge deine log.txt an!""]","[""attach your log.txt!"", ""bitte h\u00e4nge deine log.txt an!"", ""game version"", ""screenshots"", ""version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+CrossPaste/crosspaste-desktop,2,10,"[""os"", ""version""]","[""stacktrace & log output""]","[""os"", ""stacktrace & log output"", ""version""]","[[""Bug"", ""bug""], [""Enhancement"", ""feature""]]"
+DaxStudio/DaxStudio,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Deltares/Ribasim,0,0,[],[],[],[]
+DependencyTrack/frontend,2,9,"[""browser"", ""browser version"", ""dependency-track frontend version"", ""operating system""]",[],"[""browser"", ""browser version"", ""checklist"", ""dependency-track frontend version"", ""operating system""]","[[""defect"", ""bug""], [""enhancement"", ""feature""]]"
+DeterminateSystems/nix-installer,0,0,[],[],[],"[[""bug"", ""bug""]]"
+Digital-Square-Tanzania/opensrp-client-chw,0,0,[],[],[],"[[""enhancement"", ""feature""]]"
+ElementsProject/lightning,1,2,[],[],[],[]
+EtheaDev/StyledComponents,0,0,[],[],[],[]
+Expensify/App,12,41,[],[],"[""checklist"", ""screenshots/videos""]","[[""Bug"", ""bug""]]"
+FAIRDataTeam/FAIRDataPoint,0,0,[],[],[],"[[""bug"", ""bug""], [""feature"", ""feature""]]"
+Faugus/faugus-launcher,1,7,"[""desktop environment"", ""distro""]","[""terminal logs""]","[""before submitting"", ""desktop environment"", ""distro"", ""screenshots (if applicable)"", ""terminal logs""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+FilOzone/filecoin-pay,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+GnuCash-Pocket/gnucash-android,1,5,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+HumanSignal/label-studio,0,0,[],[],[],"[[""feature"", ""feature""]]"
+IgniteUI/igniteui-theming,0,0,[],[],[],[]
+Jackett/Jackett,5,19,"[""environment""]",[],"[""environment"", ""screenshots""]","[[""Enhancement"", ""feature""]]"
+KhronosGroup/Vulkan-ValidationLayers,0,0,[],[],[],"[[""Bug"", ""bug""], [""Enhancement"", ""feature""]]"
+KieronQuinn/uTag,0,0,[],[],[],[]
+Kilo-Org/kilocode,7,12,"[""kilo version"", ""opencode version"", ""operating system""]",[],"[""kilo version"", ""opencode version"", ""operating system"", ""screenshot and/or share link""]","[[""bug"", ""bug""], [""enhancement"", ""feature""], [""proposal"", ""feature""]]"
+Koenkk/zigbee2mqtt,8,24,"[""adapter firmware version"", ""zigbee2mqtt version""]","[""debug log""]","[""adapter firmware version"", ""debug log"", ""zigbee2mqtt version""]",[]
+Koromix/koffi,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+LiveContainer/LiveContainer,7,13,"[""the name, version the app having issues"", ""what version of livecontainer and ios are you using?"", ""what version of livecontainer are you using?""]","[""console logs"", ""crash log""]","[""console logs"", ""crash log"", ""the name, version the app having issues"", ""what version of livecontainer and ios are you using?"", ""what version of livecontainer are you using?""]","[[""bug"", ""bug""]]"
+MODSetter/SurfSense,9,62,"[""additional environment details (for self-hosted only)"", ""environment information""]","[""logs"", ""logs/error messages""]","[""additional environment details (for self-hosted only)"", ""checklist"", ""environment information"", ""logs"", ""logs/error messages"", ""screenshots/videos""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Mahmud0808/ColorBlendr,4,22,"[""android version and build"", ""app version"", ""device""]","[""logs""]","[""android version and build"", ""app version"", ""before submitting"", ""device"", ""logs"", ""screenshots"", ""screenshots or screen recording""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+MattFiler/OpenCAGE,0,0,[],[],[],"[[""Bug"", ""bug""], [""Enhancement"", ""feature""]]"
+MobileGL-Dev/MobileGlues-release,0,0,[],[],[],[]
+Mudlet/Mudlet,3,12,[],[],[],"[[""regression"", ""bug""]]"
+OSGeo/gdal,2,5,"[""versions and provenance""]",[],"[""versions and provenance""]","[[""enhancement"", ""feature""]]"
+OhMyGuus/I-Still-Dont-Care-About-Cookies,1,4,"[""version"", ""what browser are u using?""]",[],"[""version"", ""what browser are u using?""]",[]
+OpenIdentityPlatform/OpenDJ,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+PixiEditor/PixiEditor,2,11,"[""operating system"", ""os version"", ""version channel"", ""version number""]",[],"[""operating system"", ""os version"", ""version channel"", ""version number""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Pryaxis/TShock,1,5,[],[],"[""any screenshots?""]",[]
+RMC-14/RMC-14,1,1,[],[],[],[]
+Rello/analytics,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+RimSort/RimSort,2,12,"[""operating system"", ""version""]","[""relevant logs""]","[""operating system"", ""relevant logs"", ""version""]",[]
+SeedSigner/seedsigner,0,0,[],[],[],[]
+Sienna-Platform/PowerNetworkMatrices.jl,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+SpikeInterface/spikeinterface,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Supergiovane/node-red-contrib-knx-ultimate,0,0,[],[],[],"[[""enhancement"", ""feature""]]"
+Tasshack/dreame-vacuum,6,18,"[""device"", ""environment""]","[""logs"", ""unsupported device log""]","[""checklist"", ""device"", ""environment"", ""logs"", ""screenshots"", ""screenshots or screen recording"", ""unsupported device log""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+TheGammaSqueeze/GammaOSNext,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ThirteenAG/GTAIV.EFLC.FusionFix,3,11,"[""game version this happens in"", ""last working version""]","[""crashdumps and logs""]","[""checklist"", ""crashdumps and logs"", ""game version this happens in"", ""last working version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+UltimateDoomBuilder/UltimateDoomBuilder,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+Wh1isper/mcp-email-server,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+WhatYouThing/NoFrills,0,0,[],[],[],[]
+WordPress/two-factor,2,10,"[""environment information""]",[],"[""environment information"", ""screenshots, screen recording, code snippet""]",[]
+ZalithLauncher/ZalithLauncher2,3,10,"[""android version / android \u7248\u672c"", ""launcher version / \u542f\u52a8\u5668\u7248\u672c""]","[""log file / \u65e5\u5fd7\u6587\u4ef6""]","[""android version / android \u7248\u672c"", ""launcher version / \u542f\u52a8\u5668\u7248\u672c"", ""log file / \u65e5\u5fd7\u6587\u4ef6"", ""screenshots or videos / \u622a\u56fe\u6216\u89c6\u9891""]","[[""Bug"", ""bug""], [""enhancement"", ""feature""]]"
+alibaba/ROLL,0,0,[],[],[],[]
+alireza0/s-ui,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+an-anime-team/the-honkers-railway-launcher,0,0,[],[],[],[]
+ankitects/anki,1,8,[],[],[],[]
+apache/arrow,3,4,[],[],[],"[[""Type: bug"", ""bug""], [""Type: enhancement"", ""feature""]]"
+apache/hertzbeat,5,16,"[""environment""]","[""debug logs""]","[""debug logs"", ""environment""]","[[""bug"", ""bug""], [""feature"", ""feature""], [""new feature"", ""feature""]]"
+apache/incubator-seata,4,10,"[""\u2175. environment""]",[],"[""\u2175. environment""]","[[""type: bug"", ""bug""], [""type: feature"", ""feature""]]"
+apecloud/kubeblocks-addons,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+archcraft-os/archcraft,1,9,[],"[""failure logs""]","[""failure logs"", ""prerequisites""]",[]
+astral-sh/ty,2,3,"[""version""]",[],"[""version""]","[[""bug"", ""bug""], [""regression"", ""bug""], [""feature"", ""feature""]]"
+axcore/tartube,3,6,"[""what operating system are you using?"", ""what version of tartube are you using?""]",[],"[""what operating system are you using?"", ""what version of tartube are you using?""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+backstage/community-plugins,6,20,[],[],"[""\ud83d\udc4e actual behavior with screenshots""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+berkeley-dsep-infra/datahub,13,49,"[""environment & setup"", ""package version""]",[],"[""environment & setup"", ""package version""]","[[""bug"", ""bug""]]"
+brainlid/langchain,0,0,[],[],[],"[[""bug"", ""bug""]]"
+bryntum/bryntum,2,11,"[""environment""]","[""screenshots / logs""]","[""environment"", ""screenshots / logs""]","[[""bug"", ""bug""], [""feature request"", ""feature""]]"
+carapace-sh/carapace-bin,4,17,"[""os"", ""version""]",[],"[""os"", ""version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+chrisvel/tududi,1,9,"[""browser"", ""operating system"", ""tududi version""]",[],"[""browser"", ""operating system"", ""screenshots"", ""tududi version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+coder/registry,0,0,[],[],[],"[[""bug"", ""bug""], [""Feature"", ""feature""]]"
+cognizant-ai-lab/neuro-san-studio,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+coreruleset/coreruleset,4,29,"[""your environment""]","[""logs""]","[""confirmation"", ""logs"", ""your environment""]",[]
+dalyIsaac/Whim,3,11,"[""environment""]",[],"[""environment""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+dart-lang/sdk,3,18,"[""flutter version""]",[],"[""flutter version""]","[[""type-bug"", ""bug""], [""type-enhancement"", ""feature""]]"
+davmac314/dinit,0,0,[],[],[],[]
+decentraland/unity-explorer,4,34,"[""\ud83d\udcca **version & environment**"", ""\ud83d\udee0\ufe0f **build version:**""]",[],"[""\ud83d\udcca **version & environment**"", ""\ud83d\udccb **investigation checklist:**"", ""\ud83d\udee0\ufe0f **build version:**""]","[[""bug"", ""bug""], [""enhancement"", ""feature""], [""feature"", ""feature""], [""suggestion"", ""feature""]]"
+denoland/deno,0,0,[],[],[],"[[""bug"", ""bug""], [""suggestion"", ""feature""]]"
+dependabot/dependabot-core,3,13,"[""language version"", ""package manager version""]",[],"[""language version"", ""package manager version""]",[]
+dependency-check/DependencyCheck,1,6,"[""odc version""]",[],"[""odc version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+digitalfabrik/integreat-app,13,21,"[""environment""]",[],"[""environment""]",[]
+doen1el/calibre-web-companion,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""], [""feature"", ""feature""]]"
+dotenvx/dotenvx,0,0,[],[],[],[]
+dotnet/extensions,2,13,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+dotnet/macios,3,9,"[""affected platform version"", ""apple platform"", ""framework version""]","[""build logs"", ""relevant log output"", ""relevant logs""]","[""affected platform version"", ""apple platform"", ""build logs"", ""framework version"", ""relevant log output"", ""relevant logs""]","[[""bug"", ""bug""], [""regression"", ""bug""], [""enhancement"", ""feature""], [""feature"", ""feature""]]"
+duckdb/duckdb-postgres,1,10,"[""duckdb version"", ""os"", ""postgresql version""]",[],"[""duckdb version"", ""os"", ""postgresql version""]",[]
+duplicati/ngclient,0,0,[],[],[],"[[""enhancement"", ""feature""]]"
+eProsima/Fast-DDS,1,11,"[""fast dds version/commit"", ""platform/architecture""]","[""relevant log output""]","[""fast dds version/commit"", ""platform/architecture"", ""relevant log output""]","[[""bug"", ""bug""]]"
+eclipse-jdt/eclipse.jdt.core,0,0,[],[],[],"[[""bug"", ""bug""], [""regression"", ""bug""], [""enhancement"", ""feature""]]"
+egovernments/DIGIT-Frontend,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+element-plus/element-plus,1,1,[],[],[],[]
+emmett-framework/granian,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+emoacht/Monitorian,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+equinor/flotilla,0,0,[],[],[],"[[""bug"", ""bug""], [""feature"", ""feature""]]"
+equinor/fmu-sumo-sim2sumo,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+exequtic/apdatifier,2,10,"[""version or commit""]","[""plasmashell logs / screenshots (optional)""]","[""plasmashell logs / screenshots (optional)"", ""version or commit""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+expo/expo,9,19,"[""environment"", ""package versions"", ""sdk version"", ""what platform(s) does this occur on?""]","[""stacktrace (if a crash is involved)""]","[""environment"", ""package versions"", ""sdk version"", ""stacktrace (if a crash is involved)"", ""what platform(s) does this occur on?""]",[]
+firstcontributions/first-contributions,0,0,[],[],[],[]
+foundryvtt/dnd5e,0,0,[],[],[],"[[""bug"", ""bug""]]"
+freeipa/freeipa-webui,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+frequency-chain/gateway,5,13,[],"[""any logs, error output, etc?""]","[""any logs, error output, etc?""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+fuma-nama/fumadocs,3,9,"[""provide environment information""]",[],"[""provide environment information""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+fwupd/fwupd,5,26,"[""fwupd version information"", ""installation method"", ""operating system and version""]","[""verbose daemon logs""]","[""fwupd version information"", ""human confirmation"", ""installation method"", ""operating system and version"", ""verbose daemon logs""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+g-plane/markup_fmt,0,0,[],[],[],[]
+george8188625/Create-Diesel-Generators,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ggml-org/llama.cpp,8,23,"[""hardware"", ""name and version""]","[""relevant log output""]","[""hardware"", ""name and version"", ""prerequisites"", ""relevant log output""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+go-vikunja/vikunja,3,7,"[""browser and version"", ""vikunja version""]",[],"[""browser and version"", ""pre-submission checklist"", ""screenshots"", ""vikunja version""]",[]
+google-gemini/gemini-cli,3,10,[],[],[],"[[""kind/bug"", ""bug""], [""type/bug"", ""bug""], [""kind/enhancement"", ""feature""], [""type/feature"", ""feature""]]"
+google/flatbuffers,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+google/xls,1,3,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+googleapis/google-cloud-node,7,13,"[""environment details""]",[],"[""a screenshot that you have tested with \""try this api\""."", ""environment details""]","[[""type: bug"", ""bug""], [""type: feature request"", ""feature""]]"
+googlemaps/android-maps-compose,1,4,"[""environment details""]","[""stack trace""]","[""environment details"", ""stack trace""]","[[""type: bug"", ""bug""], [""type: feature request"", ""feature""]]"
+grblHAL/core,0,0,[],[],[],[]
+hathach/tinyusb,4,14,"[""operating system""]","[""debug log as txt file (log/cfg_tusb_debug=2)""]","[""debug log as txt file (log/cfg_tusb_debug=2)"", ""operating system"", ""screenshots""]",[]
+hey-api/hey-api,4,6,"[""system information (optional)""]",[],"[""system information (optional)""]",[]
+hneemann/Digital,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+huandu/go-sqlbuilder,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+huggingface/lighteval,3,9,"[""version info""]",[],"[""version info""]","[[""bug"", ""bug""], [""feature"", ""feature""]]"
+huggingface/trl,5,13,"[""system info""]",[],"[""checklist"", ""system info""]",[]
+hyperion-project/hyperion.ng,2,10,[],[],[],"[[""Bug"", ""bug""]]"
+ihmily/DouyinLiveRecorder,6,27,"[""\ud83d\udcbb please select your system environment""]",[],"[""\ud83d\udcbb please select your system environment""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+insightsengineering/teal.modules.clinical,4,13,[],"[""relevant log output""]","[""relevant log output""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ironcore-dev/metal-operator,2,4,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+jgraph/drawio,1,1,[],[],"[""preflight checklist""]","[[""bug"", ""bug""], [""enhancement"", ""feature""], [""feature request"", ""feature""]]"
+jgromes/RadioLib,4,10,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+juicedata/juicefs,0,0,[],[],[],"[[""kind/bug"", ""bug""], [""kind/feature"", ""feature""]]"
+k2-fsa/icefall,0,0,[],[],[],[]
+karpenter-gcp/karpenter-provider-gcp,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+kestra-io/kestra,2,3,"[""environment""]",[],"[""environment""]",[]
+klikli-dev/modonomicon,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+kyma-project/kyma-environment-broker,1,4,[],"[""decision log""]","[""decision log""]","[[""kind/bug"", ""bug""], [""kind/enhancement"", ""feature""], [""kind/feature"", ""feature""]]"
+langbot-app/LangBot,10,23,"[""deployment version"", ""runtime environment""]",[],"[""deployment version"", ""runtime environment""]",[]
+lejianwen/rustdesk-api,0,0,[],[],[],[]
+libsdl-org/SDL,0,0,[],[],[],[]
+llvm/circt,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+loof2736/scyfin,0,0,[],[],[],[]
+magiksoft/aider-desk,2,10,"[""operating system"", ""version""]",[],"[""operating system"", ""screenshots"", ""version""]","[[""bug"", ""bug""]]"
+malmeloo/FindMy.py,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+marcoslucianops/DeepStream-Yolo,0,0,[],[],[],[]
+marian-m12l/studio,0,0,[],[],[],[]
+marketcalls/openalgo,0,0,[],[],[],"[[""bug"", ""bug""], [""Suggestion"", ""feature""], [""enhancement"", ""feature""]]"
+markusfisch/BinaryEye,0,0,[],[],[],[]
+masesgroup/KNet,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+mdn/rari,1,4,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+microsoft/TypeScript,6,27,"[""\ud83d\udd57 version & regression information""]",[],"[""acknowledgement"", ""\u2705 viability checklist"", ""\ud83d\udd57 version & regression information""]","[[""Bug"", ""bug""], [""Suggestion"", ""feature""]]"
+microsoft/WSL,2,11,"[""distro version"", ""kernel version"", ""windows version"", ""wsl version""]","[""diagnostic logs""]","[""diagnostic logs"", ""distro version"", ""kernel version"", ""windows version"", ""wsl version""]","[[""bug"", ""bug""], [""feature"", ""feature""]]"
+microsoft/azure-devops-mcp,4,12,[],[],[],[]
+microsoft/openvmm,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+microsoft/site-admin,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+microsoft/typescript-go,6,12,"[""extension version"", ""operating system version"", ""vs code version""]","[""stack trace""]","[""extension version"", ""operating system version"", ""stack trace"", ""vs code version""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+microsoft/vscode,0,0,[],[],[],"[[""bug"", ""bug""], [""regression"", ""bug""]]"
+microsoft/winget-cli,5,9,"[""environment""]",[],"[""environment""]",[]
+mjordan/islandora_workbench,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+mthom/scryer-prolog,0,0,[],[],[],[]
+newton-physics/newton,3,7,"[""system information""]",[],"[""system information""]",[]
+nextcloud/all-in-one,4,16,[],"[""output of `sudo docker logs nextcloud-aio-mastercontainer`""]","[""output of `sudo docker logs nextcloud-aio-mastercontainer`""]","[[""bug"", ""bug""], [""regression"", ""bug""], [""enhancement"", ""feature""]]"
+nextflow-io/language-server,0,0,[],[],[],"[[""bug"", ""bug""]]"
+nf-core/differentialabundance,2,5,"[""system information""]",[],"[""system information""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+nhsuk/nhsuk-frontend,1,5,"[""what was the environment where this issue occurred?""]",[],"[""what was the environment where this issue occurred?""]",[]
+nicolargo/glances,0,0,[],[],[],"[[""bug"", ""bug""], [""regression"", ""bug""], [""enhancement"", ""feature""], [""new feature"", ""feature""]]"
+nim-lang/nimony,0,0,[],[],[],[]
+openai/codex,13,22,"[""what platform is your computer?"", ""what version of codex cli is running?"", ""what version of codex is running?"", ""what version of the codex app are you using (from \u201cabout codex\u201d dialog)?"", ""what version of the ide extension are you using?"", ""what version of the vs code extension are you using?""]",[],"[""what platform is your computer?"", ""what version of codex cli is running?"", ""what version of codex is running?"", ""what version of the codex app are you using (from \u201cabout codex\u201d dialog)?"", ""what version of the ide extension are you using?"", ""what version of the vs code extension are you using?""]","[[""bug"", ""bug""], [""regression"", ""bug""], [""enhancement"", ""feature""]]"
+openchoreo/openchoreo,9,26,"[""environment"", ""environment details (with versions)"", ""version""]",[],"[""environment"", ""environment details (with versions)"", ""prerequisites"", ""version""]","[[""Type/Bug"", ""bug""]]"
+openci-org/openci,0,0,[],[],[],"[[""bug"", ""bug""], [""Feature"", ""feature""], [""enhancement"", ""feature""]]"
+oxc-project/oxc,5,14,"[""what version of oxlint are you using?""]",[],"[""what version of oxlint are you using?""]",[]
+pi-hole/pi-hole,1,8,"[""platform"", ""versions""]",[],"[""platform"", ""screenshots"", ""versions""]",[]
+pre-commit/pre-commit,2,6,"[""pre-commit --version""]","[""~/.cache/pre-commit/pre-commit.log (if present)""]","[""pre-commit --version"", ""~/.cache/pre-commit/pre-commit.log (if present)""]",[]
+prefix-dev/pixi,2,5,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+pygame-community/pygame-ce,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+pygments/pygments,0,0,[],[],[],[]
+python-jsonschema/check-jsonschema,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ratgdo/esphome-ratgdo,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+raycast/extensions,7,10,"[""macos version"", ""os version"", ""raycast version""]",[],"[""macos version"", ""os version"", ""raycast version""]","[[""bug"", ""bug""], [""feature request"", ""feature""]]"
+rclone/rclone-ui,0,0,[],[],[],[]
+reactor/reactor-core,3,11,"[""your environment""]",[],"[""your environment""]","[[""type/bug"", ""bug""], [""type/enhancement"", ""feature""]]"
+remix-run/react-router,3,7,"[""system info""]",[],"[""system info""]","[[""bug"", ""bug""]]"
+ryansolid/dom-expressions,0,0,[],[],[],[]
+saadeghi/daisyui,3,8,"[""what version of daisyui are you using?""]",[],"[""what version of daisyui are you using?""]",[]
+shopware/shopware,11,42,"[""environment"", ""php version"", ""shopware version""]",[],"[""environment"", ""php version"", ""shopware version""]",[]
+siyuan-note/siyuan,8,36,"[""version environment""]","[""log file""]","[""before submitting"", ""log file"", ""screenshot or screen recording presentation"", ""version environment""]","[[""Bug"", ""bug""], [""Enhancement"", ""feature""]]"
+spf13/viper,2,14,"[""go version"", ""viper version""]",[],"[""go version"", ""preflight checklist"", ""viper version""]","[[""kind/bug"", ""bug""], [""kind/enhancement"", ""feature""]]"
+spiceai/spiceai,11,70,"[""what `<version>` is""]",[],"[""announcement checklist"", ""planning checklist"", ""release checklist"", ""screenshots"", ""what `<version>` is""]","[[""kind/bug"", ""bug""], [""kind/enhancement"", ""feature""], [""kind/feature"", ""feature""]]"
+spring-attic/spring-authorization-server,0,0,[],[],[],"[[""type: bug"", ""bug""], [""type: enhancement"", ""feature""]]"
+spring-projects/spring-ai,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+spring-projects/spring-framework,0,0,[],[],[],"[[""type: bug"", ""bug""], [""type: regression"", ""bug""], [""type: enhancement"", ""feature""]]"
+spyder-ide/spyder,1,7,"[""versions""]","[""paste traceback/error below (if applicable)""]","[""issue report checklist"", ""paste traceback/error below (if applicable)"", ""versions""]","[[""type:Bug"", ""bug""], [""type:Enhancement"", ""feature""], [""type:Feature"", ""feature""]]"
+stacks-sbtc/sbtc,5,24,[],[],"[""3. execution checklist""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+stark81/VutronMusic,0,0,[],[],[],"[[""bug"", ""bug""]]"
+swyddfa/esbonio,2,5,[],"[""log output""]","[""log output""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+tallstackui/tallstackui,2,13,"[""laravel version"", ""livewire version"", ""php version"", ""tallstackui version""]",[],"[""laravel version"", ""livewire version"", ""php version"", ""tallstackui version""]","[[""feature request"", ""feature""]]"
+the-via/app,0,0,[],[],[],[]
+thomaspoignant/go-feature-flag,5,7,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+tilt-dev/tilt,2,8,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+tradingview/lightweight-charts,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+traggo/server,0,0,[],[],[],[]
+typescript-eslint/typescript-eslint,12,31,"[""versions""]",[],"[""versions""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+ublue-os/bazzite,4,9,"[""hardware""]","[""output of `ujust get-logs`"", ""session logs""]","[""hardware"", ""output of `ujust get-logs`"", ""session logs""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+usetrmnl/larapaper,0,0,[],[],[],"[[""bug"", ""bug""], [""enhancement"", ""feature""]]"
+vantage6/vantage6,5,24,"[""environment"", ""version""]","[""logs""]","[""environment"", ""logs"", ""version""]","[[""bug"", ""bug""]]"
+vercel/next.js,3,16,"[""provide environment information"", ""what browser are you using? (if relevant)""]",[],"[""provide environment information"", ""what browser are you using? (if relevant)""]","[[""bug"", ""bug""]]"
+vitessio/vitess,3,8,"[""binary version"", ""operating system and environment details""]","[""log fragments""]","[""binary version"", ""log fragments"", ""operating system and environment details""]","[[""Type: Bug"", ""bug""], [""Type: Enhancement"", ""feature""], [""Type: Feature"", ""feature""]]"
+ydb-platform/ydb,0,0,[],[],[],"[[""bug"", ""bug""]]"
+ytmdesktop/ytmdesktop,2,13,"[""os"", ""os version""]",[],"[""os"", ""os version""]","[[""Bug"", ""bug""], [""Enhancement"", ""feature""]]"
+zooniverse/front-end-monorepo,2,11,[],[],"[""screenshots""]","[[""bug"", ""bug""], [""enhancement"", ""feature""]]"

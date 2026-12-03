@@ -1,0 +1,308 @@
+{
+ "repo": "Wh1isper/mcp-email-server",
+ "repo_id": 938111182,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 64,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 6,
+  "2025Q3": 5,
+  "2025Q4": 6,
+  "2026Q1": 14,
+  "2026Q2": 10,
+  "2026Q3": 18
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 277,
+   "created_at": "2026-10-27T20:57:44Z"
+  },
+  {
+   "number": 128,
+   "created_at": "2026-03-13T00:20:42Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-12-11T16:31:28Z"
+  },
+  {
+   "number": 97,
+   "created_at": "2026-01-14T23:28:28Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2026-03-13T00:25:49Z"
+  },
+  {
+   "number": 8,
+   "created_at": "2025-03-17T12:58:03Z"
+  },
+  {
+   "number": 257,
+   "created_at": "2026-09-28T22:09:03Z"
+  },
+  {
+   "number": 20,
+   "created_at": "2025-04-11T11:12:25Z"
+  },
+  {
+   "number": 161,
+   "created_at": "2026-05-09T21:24:49Z"
+  },
+  {
+   "number": 64,
+   "created_at": "2025-10-22T13:18:41Z"
+  },
+  {
+   "number": 42,
+   "created_at": "2025-08-26T14:44:39Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2026-04-23T21:54:04Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2026-08-25T15:38:32Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2026-09-06T19:35:00Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2026-03-11T12:09:37Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2026-04-04T16:56:58Z"
+  },
+  {
+   "number": 172,
+   "created_at": "2026-05-28T16:07:51Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2026-09-02T22:14:46Z"
+  },
+  {
+   "number": 162,
+   "created_at": "2026-05-12T19:41:28Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2026-08-21T22:20:50Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-11-18T22:18:28Z"
+  },
+  {
+   "number": 17,
+   "created_at": "2025-04-02T03:25:47Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2026-08-28T10:31:23Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2026-09-10T06:45:44Z"
+  },
+  {
+   "number": 94,
+   "created_at": "2026-01-07T23:03:23Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2026-04-02T12:55:53Z"
+  },
+  {
+   "number": 142,
+   "created_at": "2026-03-25T10:42:41Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2026-03-13T00:21:41Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2026-03-13T00:06:11Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2026-01-29T16:40:39Z"
+  },
+  {
+   "number": 34,
+   "created_at": "2025-06-13T15:00:21Z"
+  },
+  {
+   "number": 35,
+   "created_at": "2025-07-02T10:18:02Z"
+  },
+  {
+   "number": 43,
+   "created_at": "2025-08-27T12:08:11Z"
+  },
+  {
+   "number": 49,
+   "created_at": "2025-09-08T11:04:47Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2026-03-13T00:27:14Z"
+  },
+  {
+   "number": 141,
+   "created_at": "2026-03-24T18:46:30Z"
+  },
+  {
+   "number": 138,
+   "created_at": "2026-03-23T15:21:10Z"
+  },
+  {
+   "number": 192,
+   "created_at": "2026-07-03T09:36:47Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2026-05-07T11:13:16Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2026-07-31T11:18:44Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-12-30T18:55:16Z"
+  },
+  {
+   "number": 252,
+   "created_at": "2026-09-10T20:53:04Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2026-08-03T07:38:07Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2026-07-03T09:33:37Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2026-07-31T12:47:16Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2026-09-28T21:49:13Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2026-08-07T19:27:47Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2026-04-09T01:09:33Z"
+  },
+  {
+   "number": 191,
+   "created_at": "2026-07-03T09:36:38Z"
+  },
+  {
+   "number": 22,
+   "created_at": "2025-04-20T20:08:13Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2026-03-13T00:29:55Z"
+  },
+  {
+   "number": 9,
+   "created_at": "2025-03-17T13:32:45Z"
+  },
+  {
+   "number": 270,
+   "created_at": "2026-10-12T13:49:34Z"
+  },
+  {
+   "number": 27,
+   "created_at": "2025-05-04T21:00:39Z"
+  },
+  {
+   "number": 92,
+   "created_at": "2026-01-07T11:43:48Z"
+  },
+  {
+   "number": 154,
+   "created_at": "2026-04-17T18:06:05Z"
+  },
+  {
+   "number": 25,
+   "created_at": "2025-04-29T15:41:12Z"
+  },
+  {
+   "number": 70,
+   "created_at": "2025-11-14T10:58:29Z"
+  },
+  {
+   "number": 185,
+   "created_at": "2026-06-25T00:02:29Z"
+  },
+  {
+   "number": 85,
+   "created_at": "2025-12-30T09:14:14Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-09-28T22:09:01Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2026-09-01T01:50:38Z"
+  },
+  {
+   "number": 10,
+   "created_at": "2025-03-19T06:17:08Z"
+  },
+  {
+   "number": 40,
+   "created_at": "2025-08-25T15:45:56Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 938111182,
+  "nameWithOwner": "Wh1isper/mcp-email-server",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-24T12:46:46Z",
+  "description": "Full-featured, multi-account MCP email server for Windows, macOS, and Linux—read, search, organize, and send email via IMAP and SMTP.",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "546aacfe932cbee7613cdd061487c3150a803b66"
+   }
+  },
+  "recent": {
+   "totalCount": 72
+  }
+ },
+ "frame_path": "screen-cache-v1/938111182/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 67,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

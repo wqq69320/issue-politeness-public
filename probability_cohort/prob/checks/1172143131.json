@@ -1,0 +1,50 @@
+{
+ "repo": "worker-sentinel/ghirlandaio",
+ "repo_id": 1172143131,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 175,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "worker-sentinel/ghirlandaio",
+  "databaseId": 1172143131,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Repository  matakuliah arsip dan perpustakaan digital uin jakarta",
+  "createdAt": "2026-03-04T01:37:19Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 4497
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "299a9a63a8b2bb070194bbf2e541cdb8885df6ab"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1172143131/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4497
+}

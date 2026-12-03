@@ -1,0 +1,48 @@
+{
+ "repo": "ModificationStation/StationAPI",
+ "repo_id": 162680794,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 14,
+  "2025Q2": 18,
+  "2025Q3": 10,
+  "2025Q4": 5,
+  "2026Q1": 2,
+  "2026Q2": 2,
+  "2026Q3": 9
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 162680794,
+  "nameWithOwner": "ModificationStation/StationAPI",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-12-21T07:23:52Z",
+  "description": "A general use API for Fabric Loader mods on legacy Minecraft versions.",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "489703cd99e8623400a3907e79b56b1b5e272aca"
+   }
+  },
+  "recent": {
+   "totalCount": 96
+  }
+ },
+ "frame_path": "screen-cache-v1/162680794/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 84
+}

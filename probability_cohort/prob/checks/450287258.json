@@ -1,0 +1,50 @@
+{
+ "repo": "abuzarmahmood/pytau",
+ "repo_id": 450287258,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 3,
+  "2025Q3": 1,
+  "2025Q4": 6,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "abuzarmahmood/pytau",
+  "databaseId": 450287258,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Library to streamline batch-fitting of Bayesian changepoint models to neural population spiking data",
+  "createdAt": "2022-01-20T23:12:41Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 142
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "294856f54d84a2d3e1910185eeded56f1290186b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/450287258/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

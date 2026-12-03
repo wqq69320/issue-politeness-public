@@ -1,0 +1,46 @@
+{
+ "repo": "WorqHat/worqhat",
+ "repo_id": 388016837,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 38,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WorqHat/worqhat",
+  "databaseId": 388016837,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2021-07-21T06:27:47Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8800ab83b7b52c59cf979cf73c1ce32215e9651f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/388016837/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 51
+}

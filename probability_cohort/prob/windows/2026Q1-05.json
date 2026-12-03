@@ -1,0 +1,362 @@
+{
+ "window": {
+  "window_id": "2026Q1-05",
+  "stratum": "2026Q1",
+  "offset_minute": 95641,
+  "start": "2026-03-08T10:01:00Z",
+  "end_exclusive": "2026-03-08T10:02:00Z"
+ },
+ "rows": [
+  {
+   "repo": "gilfort/Zauberei",
+   "number": 29,
+   "issue_id": 4040983342,
+   "created_at": "2026-03-08T10:01:03Z"
+  },
+  {
+   "repo": "remoteclaw/remoteclaw",
+   "number": 440,
+   "issue_id": 4040983379,
+   "created_at": "2026-03-08T10:01:05Z"
+  },
+  {
+   "repo": "oqtopus-team/qdash",
+   "number": 744,
+   "issue_id": 4040983378,
+   "created_at": "2026-03-08T10:01:05Z"
+  },
+  {
+   "repo": "camcos-sjsu/Programmable-Cryptography-CAMCOS",
+   "number": 3,
+   "issue_id": 4040983383,
+   "created_at": "2026-03-08T10:01:05Z"
+  },
+  {
+   "repo": "liyu1981/inspect-http-proxy-plus",
+   "number": 28,
+   "issue_id": 4040983468,
+   "created_at": "2026-03-08T10:01:08Z"
+  },
+  {
+   "repo": "nbbrd/sdmx-upptime",
+   "number": 63311,
+   "issue_id": 4040983480,
+   "created_at": "2026-03-08T10:01:09Z"
+  },
+  {
+   "repo": "Cillyonline/Trading-engine",
+   "number": 574,
+   "issue_id": 4040983507,
+   "created_at": "2026-03-08T10:01:09Z"
+  },
+  {
+   "repo": "Pryaxis/TShock",
+   "number": 3260,
+   "issue_id": 4040983547,
+   "created_at": "2026-03-08T10:01:10Z"
+  },
+  {
+   "repo": "pyo-sh/pyosh-blog-ai",
+   "number": 68,
+   "issue_id": 4040983612,
+   "created_at": "2026-03-08T10:01:14Z"
+  },
+  {
+   "repo": "loganylchen/NanoInsight",
+   "number": 31,
+   "issue_id": 4040983656,
+   "created_at": "2026-03-08T10:01:16Z"
+  },
+  {
+   "repo": "pulpgrinder/GorillaPresenter",
+   "number": 28,
+   "issue_id": 4040983693,
+   "created_at": "2026-03-08T10:01:17Z"
+  },
+  {
+   "repo": "WangYiJie020/ysyx-submit-test",
+   "number": 18,
+   "issue_id": 4040983790,
+   "created_at": "2026-03-08T10:01:22Z"
+  },
+  {
+   "repo": "remoteclaw/remoteclaw",
+   "number": 441,
+   "issue_id": 4040983795,
+   "created_at": "2026-03-08T10:01:22Z"
+  },
+  {
+   "repo": "malachi43/pdf-generator-workflow",
+   "number": 54,
+   "issue_id": 4040983794,
+   "created_at": "2026-03-08T10:01:22Z"
+  },
+  {
+   "repo": "loganylchen/NanoInsight",
+   "number": 32,
+   "issue_id": 4040983786,
+   "created_at": "2026-03-08T10:01:22Z"
+  },
+  {
+   "repo": "open-cybernauts/open-range",
+   "number": 70,
+   "issue_id": 4040983814,
+   "created_at": "2026-03-08T10:01:23Z"
+  },
+  {
+   "repo": "sigongjoa/wawa_smart_erp",
+   "number": 13,
+   "issue_id": 4040983853,
+   "created_at": "2026-03-08T10:01:24Z"
+  },
+  {
+   "repo": "swimmwatch/vk-mini-app-auth",
+   "number": 117,
+   "issue_id": 4040983874,
+   "created_at": "2026-03-08T10:01:25Z"
+  },
+  {
+   "repo": "erikjuhani/basalt",
+   "number": 423,
+   "issue_id": 4040983892,
+   "created_at": "2026-03-08T10:01:26Z"
+  },
+  {
+   "repo": "michaellak66/finally",
+   "number": 2,
+   "issue_id": 4040983923,
+   "created_at": "2026-03-08T10:01:27Z"
+  },
+  {
+   "repo": "BlackRoad-Media/content",
+   "number": 1460,
+   "issue_id": 4040983950,
+   "created_at": "2026-03-08T10:01:28Z"
+  },
+  {
+   "repo": "AstrBotDevs/shipyard-neo",
+   "number": 6,
+   "issue_id": 4040984002,
+   "created_at": "2026-03-08T10:01:30Z"
+  },
+  {
+   "repo": "betagouv/sylvasan",
+   "number": 56,
+   "issue_id": 4040984007,
+   "created_at": "2026-03-08T10:01:31Z"
+  },
+  {
+   "repo": "Subaru-SciOp/subaru-sciop-status",
+   "number": 147,
+   "issue_id": 4040984028,
+   "created_at": "2026-03-08T10:01:32Z"
+  },
+  {
+   "repo": "ResourceManagementProduct/Sprints-planning-",
+   "number": 237,
+   "issue_id": 4040984126,
+   "created_at": "2026-03-08T10:01:36Z"
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "number": 514,
+   "issue_id": 4040984130,
+   "created_at": "2026-03-08T10:01:36Z"
+  },
+  {
+   "repo": "BlackRoad-AI/lucidia-platform",
+   "number": 993,
+   "issue_id": 4040984119,
+   "created_at": "2026-03-08T10:01:36Z"
+  },
+  {
+   "repo": "aicers/reproduce",
+   "number": 812,
+   "issue_id": 4040984169,
+   "created_at": "2026-03-08T10:01:38Z"
+  },
+  {
+   "repo": "zircote/.github",
+   "number": 158,
+   "issue_id": 4040984208,
+   "created_at": "2026-03-08T10:01:39Z"
+  },
+  {
+   "repo": "modeldrivendevopsai/mddoai",
+   "number": 128,
+   "issue_id": 4040984268,
+   "created_at": "2026-03-08T10:01:42Z"
+  },
+  {
+   "repo": "CrayonsCodeTech/cms-sdk",
+   "number": 2,
+   "issue_id": 4040984289,
+   "created_at": "2026-03-08T10:01:43Z"
+  },
+  {
+   "repo": "remoteclaw/remoteclaw",
+   "number": 442,
+   "issue_id": 4040984311,
+   "created_at": "2026-03-08T10:01:44Z"
+  },
+  {
+   "repo": "Cillyonline/Trading-engine",
+   "number": 575,
+   "issue_id": 4040984313,
+   "created_at": "2026-03-08T10:01:44Z"
+  },
+  {
+   "repo": "Dewhs/makeat",
+   "number": 3,
+   "issue_id": 4040984302,
+   "created_at": "2026-03-08T10:01:44Z"
+  },
+  {
+   "repo": "g-plane/markup_fmt",
+   "number": 209,
+   "issue_id": 4040984318,
+   "created_at": "2026-03-08T10:01:44Z"
+  },
+  {
+   "repo": "xadupre/yet-another-onnx-builder",
+   "number": 785,
+   "issue_id": 4040984323,
+   "created_at": "2026-03-08T10:01:45Z"
+  },
+  {
+   "repo": "NUS-CS2103-AY2526-S2/forum",
+   "number": 510,
+   "issue_id": 4040984369,
+   "created_at": "2026-03-08T10:01:46Z"
+  },
+  {
+   "repo": "concerned-us-citizen/protest-map",
+   "number": 111,
+   "issue_id": 4040984380,
+   "created_at": "2026-03-08T10:01:47Z"
+  },
+  {
+   "repo": "ricardoparro/MetalDrummerGear",
+   "number": 666,
+   "issue_id": 4040984383,
+   "created_at": "2026-03-08T10:01:47Z"
+  },
+  {
+   "repo": "vcav-io/selkey",
+   "number": 279,
+   "issue_id": 4040984393,
+   "created_at": "2026-03-08T10:01:48Z"
+  },
+  {
+   "repo": "vcav-io/selkey",
+   "number": 280,
+   "issue_id": 4040984409,
+   "created_at": "2026-03-08T10:01:49Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 314,
+   "issue_id": 4040984449,
+   "created_at": "2026-03-08T10:01:50Z"
+  },
+  {
+   "repo": "lucas42/lucos_agent_coding_sandbox",
+   "number": 25,
+   "issue_id": 4040984441,
+   "created_at": "2026-03-08T10:01:50Z"
+  },
+  {
+   "repo": "superteamMGS/supersolver",
+   "number": 14,
+   "issue_id": 4040984500,
+   "created_at": "2026-03-08T10:01:52Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 315,
+   "issue_id": 4040984491,
+   "created_at": "2026-03-08T10:01:52Z"
+  },
+  {
+   "repo": "pinchtab/pinchtab",
+   "number": 199,
+   "issue_id": 4040984539,
+   "created_at": "2026-03-08T10:01:53Z"
+  },
+  {
+   "repo": "hminh729/demo_api_gateway_discovery",
+   "number": 33,
+   "issue_id": 4040984559,
+   "created_at": "2026-03-08T10:01:54Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 316,
+   "issue_id": 4040984548,
+   "created_at": "2026-03-08T10:01:54Z"
+  },
+  {
+   "repo": "joinframework/join",
+   "number": 148,
+   "issue_id": 4040984557,
+   "created_at": "2026-03-08T10:01:54Z"
+  },
+  {
+   "repo": "step-security-experiments/canary-tls",
+   "number": 9530,
+   "issue_id": 4040984582,
+   "created_at": "2026-03-08T10:01:55Z"
+  },
+  {
+   "repo": "step-integration-tests/arm-int-tests",
+   "number": 2844,
+   "issue_id": 4040984572,
+   "created_at": "2026-03-08T10:01:55Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 317,
+   "issue_id": 4040984580,
+   "created_at": "2026-03-08T10:01:55Z"
+  },
+  {
+   "repo": "blamechris/chroxy",
+   "number": 1740,
+   "issue_id": 4040984592,
+   "created_at": "2026-03-08T10:01:56Z"
+  },
+  {
+   "repo": "SpaceTheme/Steam-Custom-Artworks",
+   "number": 1037,
+   "issue_id": 4040984586,
+   "created_at": "2026-03-08T10:01:56Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 318,
+   "issue_id": 4040984613,
+   "created_at": "2026-03-08T10:01:57Z"
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "number": 16586,
+   "issue_id": 4040984637,
+   "created_at": "2026-03-08T10:01:58Z"
+  },
+  {
+   "repo": "iAmSomething/idol-song-app",
+   "number": 319,
+   "issue_id": 4040984654,
+   "created_at": "2026-03-08T10:01:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-03-08T10:01:00Z",
+   "end_exclusive": "2026-03-08T10:02:00Z",
+   "total_count": 57,
+   "incomplete_results": false,
+   "enumerated": 57
+  }
+ ]
+}

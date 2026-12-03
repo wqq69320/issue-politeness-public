@@ -1,0 +1,37 @@
+{
+ "repo": "smallprogram/OpenWrtAction",
+ "repo_id": 582867736,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 582867736,
+  "nameWithOwner": "smallprogram/OpenWrtAction",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-12-28T04:53:24Z",
+  "description": "Openwrt automatic compilation project of github action,include immrotalwrt openwrt lean platforms, Support x86 R2S R2C R4S R5S R5C H66K H68K H69K R66S R68S RPi3 RPi4 etc.",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edde601e2bbdc27b59863b4894d8fed41a89f622"
+   }
+  },
+  "recent": {
+   "totalCount": 17
+  }
+ }
+}

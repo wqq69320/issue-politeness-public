@@ -1,0 +1,46 @@
+{
+ "repo": "JoaoRuaCardoso/devops-24-25-1241911",
+ "repo_id": 945033564,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 945033564,
+  "nameWithOwner": "JoaoRuaCardoso/devops-24-25-1241911",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-08T14:03:13Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0d7f824957d3373cf176242ffaf1c364446da144"
+   }
+  },
+  "recent": {
+   "totalCount": 43
+  }
+ },
+ "frame_path": "screen-cache-v1/945033564/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 43
+}

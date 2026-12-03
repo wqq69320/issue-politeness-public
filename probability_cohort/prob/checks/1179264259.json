@@ -1,0 +1,76 @@
+{
+ "repo": "garrytan/gstack",
+ "repo_id": 1179264259,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 155,
+  "2026Q2": 394,
+  "2026Q3": 288
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "garrytan/gstack",
+  "databaseId": 1179264259,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "createdAt": "2026-03-11T21:22:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1337
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent-skills"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-review"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "880ff81e1778adc9176c52af47f65f25b35afd1d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1179264259/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1070
+}

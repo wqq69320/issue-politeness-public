@@ -1,0 +1,35 @@
+{
+ "repo": "DearCaat/MHIM-MIL",
+ "repo_id": 612858475,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 612858475,
+  "nameWithOwner": "DearCaat/MHIM-MIL",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-03-12T07:25:03Z",
+  "description": "[ICCV 2023 Oral, IJCV 2025] Multiple Instance Learning Framework with Masked Hard Instance Mining for Whole Slide Image Classification",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9d0c91abeb1b39f91c161b47cf14bc44f5a89da3"
+   }
+  },
+  "recent": {
+   "totalCount": 15
+  }
+ }
+}

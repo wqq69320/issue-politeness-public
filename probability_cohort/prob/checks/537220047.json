@@ -1,0 +1,50 @@
+{
+ "repo": "manualdousuario/orbita-wp",
+ "repo_id": 537220047,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "manualdousuario/orbita-wp",
+  "databaseId": 537220047,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Plugin de Wordpress para criar um Hacker News-like para o ManualdoUsuario.net",
+  "createdAt": "2022-09-15T22:04:01Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 95
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "934823eb5b83cc767a1c2145d4e8196d4651eaab"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/537220047/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 41
+}

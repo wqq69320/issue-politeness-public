@@ -1,0 +1,48 @@
+{
+ "repo": "Cordonnier-Software/Android-Nestarr",
+ "repo_id": 1109385073,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Cordonnier-Software/Android-Nestarr",
+  "databaseId": 1109385073,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A compain App for the NesVentory program.",
+  "createdAt": "2025-12-03T18:21:14Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 32
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "97fbfb4d88285eeb730e69ee7dca28bccd0892d5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1109385073/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

@@ -1,0 +1,380 @@
+{
+ "window": {
+  "window_id": "2025Q4-05",
+  "stratum": "2025Q4",
+  "offset_minute": 101341,
+  "start": "2025-12-10T09:01:00Z",
+  "end_exclusive": "2025-12-10T09:02:00Z"
+ },
+ "rows": [
+  {
+   "repo": "davmac314/dinit",
+   "number": 519,
+   "issue_id": 3714241727,
+   "created_at": "2025-12-10T09:01:00Z"
+  },
+  {
+   "repo": "tiekoettercom/searx-instances-uptime",
+   "number": 20699,
+   "issue_id": 3714241789,
+   "created_at": "2025-12-10T09:01:01Z"
+  },
+  {
+   "repo": "ICT-4-A/Frontend",
+   "number": 13,
+   "issue_id": 3714242047,
+   "created_at": "2025-12-10T09:01:05Z"
+  },
+  {
+   "repo": "Kas-tle/java2bedrock.sh",
+   "number": 63941,
+   "issue_id": 3714242198,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "espressif/esp-idf",
+   "number": 18005,
+   "issue_id": 3714242235,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "nf-core/pathogensurveillance",
+   "number": 187,
+   "issue_id": 3714242201,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "RoseauTechnologies/Roseau_Load_Flow",
+   "number": 422,
+   "issue_id": 3714242213,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "Ryoukhi/connect_express",
+   "number": 10,
+   "issue_id": 3714242219,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 782,
+   "issue_id": 3714242186,
+   "created_at": "2025-12-10T09:01:07Z"
+  },
+  {
+   "repo": "flutter/flutter",
+   "number": 179664,
+   "issue_id": 3714242265,
+   "created_at": "2025-12-10T09:01:08Z"
+  },
+  {
+   "repo": "WouterOnGithub/Waystone",
+   "number": 39,
+   "issue_id": 3714242425,
+   "created_at": "2025-12-10T09:01:10Z"
+  },
+  {
+   "repo": "flutter/flutter",
+   "number": 179665,
+   "issue_id": 3714242411,
+   "created_at": "2025-12-10T09:01:10Z"
+  },
+  {
+   "repo": "mephi-team/admin-bot",
+   "number": 10,
+   "issue_id": 3714242384,
+   "created_at": "2025-12-10T09:01:10Z"
+  },
+  {
+   "repo": "tikv/pd",
+   "number": 10036,
+   "issue_id": 3714242472,
+   "created_at": "2025-12-10T09:01:11Z"
+  },
+  {
+   "repo": "klikli-dev/modonomicon",
+   "number": 317,
+   "issue_id": 3714242511,
+   "created_at": "2025-12-10T09:01:12Z"
+  },
+  {
+   "repo": "langgenius/dify",
+   "number": 29418,
+   "issue_id": 3714242522,
+   "created_at": "2025-12-10T09:01:12Z"
+  },
+  {
+   "repo": "jedi-ani/skills-introduction-to-github",
+   "number": 1,
+   "issue_id": 3714242739,
+   "created_at": "2025-12-10T09:01:15Z"
+  },
+  {
+   "repo": "abuzarmahmood/pytau",
+   "number": 178,
+   "issue_id": 3714242712,
+   "created_at": "2025-12-10T09:01:15Z"
+  },
+  {
+   "repo": "camunda/camunda",
+   "number": 42368,
+   "issue_id": 3714242995,
+   "created_at": "2025-12-10T09:01:18Z"
+  },
+  {
+   "repo": "EGC-FoodHub/foodhub",
+   "number": 56,
+   "issue_id": 3714243180,
+   "created_at": "2025-12-10T09:01:20Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 783,
+   "issue_id": 3714243228,
+   "created_at": "2025-12-10T09:01:21Z"
+  },
+  {
+   "repo": "agajdosi/artificial_witness",
+   "number": 40,
+   "issue_id": 3714243330,
+   "created_at": "2025-12-10T09:01:23Z"
+  },
+  {
+   "repo": "openbraininstitute/MultiscaleRun",
+   "number": 33,
+   "issue_id": 3714243408,
+   "created_at": "2025-12-10T09:01:24Z"
+  },
+  {
+   "repo": "AstrBotDevs/AstrBot",
+   "number": 3989,
+   "issue_id": 3714243549,
+   "created_at": "2025-12-10T09:01:26Z"
+  },
+  {
+   "repo": "Roni-Aba/SH-Safe",
+   "number": 18,
+   "issue_id": 3714243542,
+   "created_at": "2025-12-10T09:01:26Z"
+  },
+  {
+   "repo": "mdidomizio/StarWarsGarage",
+   "number": 53,
+   "issue_id": 3714243593,
+   "created_at": "2025-12-10T09:01:27Z"
+  },
+  {
+   "repo": "stepfun-ai/StepMesh",
+   "number": 45,
+   "issue_id": 3714243604,
+   "created_at": "2025-12-10T09:01:27Z"
+  },
+  {
+   "repo": "mephi-team/admin-bot",
+   "number": 11,
+   "issue_id": 3714243618,
+   "created_at": "2025-12-10T09:01:27Z"
+  },
+  {
+   "repo": "organicmaps/organicmaps",
+   "number": 11857,
+   "issue_id": 3714243672,
+   "created_at": "2025-12-10T09:01:28Z"
+  },
+  {
+   "repo": "equinor/flotilla",
+   "number": 2514,
+   "issue_id": 3714243660,
+   "created_at": "2025-12-10T09:01:28Z"
+  },
+  {
+   "repo": "HumanSignal/label-studio",
+   "number": 8977,
+   "issue_id": 3714243706,
+   "created_at": "2025-12-10T09:01:29Z"
+  },
+  {
+   "repo": "Auden-Musulin-Papers/amp-entities",
+   "number": 18,
+   "issue_id": 3714243796,
+   "created_at": "2025-12-10T09:01:30Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 784,
+   "issue_id": 3714243754,
+   "created_at": "2025-12-10T09:01:30Z"
+  },
+  {
+   "repo": "AdrianRydin/fullstack-dd",
+   "number": 91,
+   "issue_id": 3714243812,
+   "created_at": "2025-12-10T09:01:31Z"
+  },
+  {
+   "repo": "mind-inria/hidimstat",
+   "number": 560,
+   "issue_id": 3714243880,
+   "created_at": "2025-12-10T09:01:32Z"
+  },
+  {
+   "repo": "amcharts/amcharts5",
+   "number": 2006,
+   "issue_id": 3714243958,
+   "created_at": "2025-12-10T09:01:33Z"
+  },
+  {
+   "repo": "eamat-dot/GoogleTransOSD",
+   "number": 1,
+   "issue_id": 3714243946,
+   "created_at": "2025-12-10T09:01:33Z"
+  },
+  {
+   "repo": "GintaBilinska/faro-mobile",
+   "number": 46,
+   "issue_id": 3714243940,
+   "created_at": "2025-12-10T09:01:33Z"
+  },
+  {
+   "repo": "molgenis/molgenis-emx2",
+   "number": 5644,
+   "issue_id": 3714244056,
+   "created_at": "2025-12-10T09:01:35Z"
+  },
+  {
+   "repo": "danglefeet/Qlik2Quick",
+   "number": 202,
+   "issue_id": 3714244184,
+   "created_at": "2025-12-10T09:01:37Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 785,
+   "issue_id": 3714244232,
+   "created_at": "2025-12-10T09:01:37Z"
+  },
+  {
+   "repo": "theDesConnet/AniDesk",
+   "number": 19,
+   "issue_id": 3714244325,
+   "created_at": "2025-12-10T09:01:39Z"
+  },
+  {
+   "repo": "seatonjiang/gitmoji-vscode",
+   "number": 74,
+   "issue_id": 3714244426,
+   "created_at": "2025-12-10T09:01:40Z"
+  },
+  {
+   "repo": "monkeyWie/gopeed-extension-baiduwp",
+   "number": 41,
+   "issue_id": 3714244382,
+   "created_at": "2025-12-10T09:01:40Z"
+  },
+  {
+   "repo": "nbbrd/sdmx-upptime",
+   "number": 60430,
+   "issue_id": 3714244582,
+   "created_at": "2025-12-10T09:01:43Z"
+  },
+  {
+   "repo": "dice-group/dice-template-library",
+   "number": 133,
+   "issue_id": 3714244616,
+   "created_at": "2025-12-10T09:01:44Z"
+  },
+  {
+   "repo": "im-perativa/stis-uptime",
+   "number": 4451,
+   "issue_id": 3714244670,
+   "created_at": "2025-12-10T09:01:45Z"
+  },
+  {
+   "repo": "mephi-team/admin-bot",
+   "number": 12,
+   "issue_id": 3714244698,
+   "created_at": "2025-12-10T09:01:45Z"
+  },
+  {
+   "repo": "OpenBoardView/OpenBoardView",
+   "number": 342,
+   "issue_id": 3714244820,
+   "created_at": "2025-12-10T09:01:47Z"
+  },
+  {
+   "repo": "jqno/equalsverifier",
+   "number": 1160,
+   "issue_id": 3714244803,
+   "created_at": "2025-12-10T09:01:47Z"
+  },
+  {
+   "repo": "uniab/upptime",
+   "number": 871,
+   "issue_id": 3714244829,
+   "created_at": "2025-12-10T09:01:47Z"
+  },
+  {
+   "repo": "Eliina111/minimal-disclosure-identity-wallet",
+   "number": 35,
+   "issue_id": 3714244933,
+   "created_at": "2025-12-10T09:01:49Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 786,
+   "issue_id": 3714244919,
+   "created_at": "2025-12-10T09:01:49Z"
+  },
+  {
+   "repo": "Franiueue/CSS_FlexBox",
+   "number": 1,
+   "issue_id": 3714245000,
+   "created_at": "2025-12-10T09:01:50Z"
+  },
+  {
+   "repo": "anshbest921-png/Project-1",
+   "number": 1,
+   "issue_id": 3714244967,
+   "created_at": "2025-12-10T09:01:50Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 13821,
+   "issue_id": 3714245019,
+   "created_at": "2025-12-10T09:01:50Z"
+  },
+  {
+   "repo": "Da-sii/Backend",
+   "number": 124,
+   "issue_id": 3714245063,
+   "created_at": "2025-12-10T09:01:51Z"
+  },
+  {
+   "repo": "genlm/genlm-bytes",
+   "number": 13,
+   "issue_id": 3714245422,
+   "created_at": "2025-12-10T09:01:57Z"
+  },
+  {
+   "repo": "zowe/zowe-explorer-vscode",
+   "number": 3977,
+   "issue_id": 3714245558,
+   "created_at": "2025-12-10T09:01:59Z"
+  },
+  {
+   "repo": "SATVILab/projr",
+   "number": 787,
+   "issue_id": 3714245552,
+   "created_at": "2025-12-10T09:01:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-12-10T09:01:00Z",
+   "end_exclusive": "2025-12-10T09:02:00Z",
+   "total_count": 60,
+   "incomplete_results": false,
+   "enumerated": 60
+  }
+ ]
+}

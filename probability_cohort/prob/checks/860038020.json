@@ -1,0 +1,48 @@
+{
+ "repo": "Abhishek2634/Foodie",
+ "repo_id": 860038020,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 41,
+  "2025Q4": 54,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 860038020,
+  "nameWithOwner": "Abhishek2634/Foodie",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-19T17:54:19Z",
+  "description": "A full-stack web application for browsing, listing, and managing a variety of food items. Built using React (Frontend), Express.js (Backend), and MongoDB (GSSOC 2025)",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e50ff01a80f3eeb957b5cbb0e3ab9a38b176f8a5"
+   }
+  },
+  "recent": {
+   "totalCount": 478
+  }
+ },
+ "frame_path": "screen-cache-v1/860038020/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

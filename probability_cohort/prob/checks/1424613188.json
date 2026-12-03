@@ -1,0 +1,101 @@
+{
+ "repo": "humblemuzzu/dumbtv",
+ "repo_id": 1424613188,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "humblemuzzu/dumbtv",
+  "databaseId": 1424613188,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen.",
+  "createdAt": "2026-10-18T17:04:12Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 62
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ad-blocking"
+     }
+    },
+    {
+     "topic": {
+      "name": "adb"
+     }
+    },
+    {
+     "topic": {
+      "name": "android-tv"
+     }
+    },
+    {
+     "topic": {
+      "name": "debloat"
+     }
+    },
+    {
+     "topic": {
+      "name": "dns-filter"
+     }
+    },
+    {
+     "topic": {
+      "name": "fire-os"
+     }
+    },
+    {
+     "topic": {
+      "name": "fire-tv"
+     }
+    },
+    {
+     "topic": {
+      "name": "firetv"
+     }
+    },
+    {
+     "topic": {
+      "name": "launcher"
+     }
+    },
+    {
+     "topic": {
+      "name": "privacy"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c958e1b78bdc64441fd2d5e14a5954e1b909818d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1424613188/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26
+}

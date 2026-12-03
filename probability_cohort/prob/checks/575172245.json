@@ -1,0 +1,50 @@
+{
+ "repo": "gdsfactory/kfactory",
+ "repo_id": 575172245,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 2,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 7,
+  "2026Q2": 10,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gdsfactory/kfactory",
+  "databaseId": 575172245,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "gdsfactory with a klayout backend",
+  "createdAt": "2022-12-06T23:09:13Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 232
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "380796e9b38d8461869cc3e8e93d0f5aa3ff8c1c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/575172245/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 72
+}

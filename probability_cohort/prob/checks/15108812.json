@@ -1,0 +1,505 @@
+{
+ "repo": "Mudlet/Mudlet",
+ "repo_id": 15108812,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 401,
+ "quarter_counts": {
+  "2025Q1": 25,
+  "2025Q2": 30,
+  "2025Q3": 93,
+  "2025Q4": 58,
+  "2026Q1": 51,
+  "2026Q2": 47,
+  "2026Q3": 93
+ },
+ "pi_issue_given_repo": 0.24937655860349128,
+ "selected": [
+  {
+   "number": 8498,
+   "created_at": "2025-11-10T20:14:45Z"
+  },
+  {
+   "number": 9372,
+   "created_at": "2026-06-28T12:17:54Z"
+  },
+  {
+   "number": 8164,
+   "created_at": "2025-09-02T21:08:49Z"
+  },
+  {
+   "number": 7845,
+   "created_at": "2025-05-16T11:45:12Z"
+  },
+  {
+   "number": 7983,
+   "created_at": "2025-08-05T18:10:21Z"
+  },
+  {
+   "number": 8810,
+   "created_at": "2026-01-22T02:20:31Z"
+  },
+  {
+   "number": 8163,
+   "created_at": "2025-09-02T20:12:58Z"
+  },
+  {
+   "number": 8077,
+   "created_at": "2025-08-21T08:45:57Z"
+  },
+  {
+   "number": 8155,
+   "created_at": "2025-09-01T00:04:43Z"
+  },
+  {
+   "number": 8427,
+   "created_at": "2025-10-22T04:54:38Z"
+  },
+  {
+   "number": 8110,
+   "created_at": "2025-08-26T09:06:32Z"
+  },
+  {
+   "number": 9223,
+   "created_at": "2026-04-25T00:53:22Z"
+  },
+  {
+   "number": 7672,
+   "created_at": "2025-01-18T21:02:17Z"
+  },
+  {
+   "number": 8296,
+   "created_at": "2025-10-01T12:07:57Z"
+  },
+  {
+   "number": 8932,
+   "created_at": "2026-02-11T15:20:18Z"
+  },
+  {
+   "number": 8152,
+   "created_at": "2025-08-31T08:31:15Z"
+  },
+  {
+   "number": 8187,
+   "created_at": "2025-09-06T18:24:06Z"
+  },
+  {
+   "number": 9247,
+   "created_at": "2026-05-01T18:04:05Z"
+  },
+  {
+   "number": 10082,
+   "created_at": "2026-08-19T18:14:11Z"
+  },
+  {
+   "number": 9219,
+   "created_at": "2026-04-24T13:22:21Z"
+  },
+  {
+   "number": 8227,
+   "created_at": "2025-09-16T11:33:03Z"
+  },
+  {
+   "number": 9314,
+   "created_at": "2026-06-03T19:51:36Z"
+  },
+  {
+   "number": 8269,
+   "created_at": "2025-09-23T08:29:53Z"
+  },
+  {
+   "number": 9245,
+   "created_at": "2026-04-28T08:59:27Z"
+  },
+  {
+   "number": 9915,
+   "created_at": "2026-08-14T20:15:41Z"
+  },
+  {
+   "number": 8070,
+   "created_at": "2025-08-19T16:00:54Z"
+  },
+  {
+   "number": 12174,
+   "created_at": "2026-10-27T13:57:05Z"
+  },
+  {
+   "number": 9187,
+   "created_at": "2026-04-11T16:24:35Z"
+  },
+  {
+   "number": 7777,
+   "created_at": "2025-03-07T16:58:56Z"
+  },
+  {
+   "number": 7966,
+   "created_at": "2025-07-26T16:28:54Z"
+  },
+  {
+   "number": 10007,
+   "created_at": "2026-08-18T00:42:09Z"
+  },
+  {
+   "number": 10305,
+   "created_at": "2026-08-31T19:46:52Z"
+  },
+  {
+   "number": 8154,
+   "created_at": "2025-08-31T23:46:35Z"
+  },
+  {
+   "number": 9261,
+   "created_at": "2026-05-08T18:19:17Z"
+  },
+  {
+   "number": 8069,
+   "created_at": "2025-08-19T15:40:21Z"
+  },
+  {
+   "number": 9719,
+   "created_at": "2026-08-07T02:07:11Z"
+  },
+  {
+   "number": 7820,
+   "created_at": "2025-04-24T19:21:09Z"
+  },
+  {
+   "number": 8235,
+   "created_at": "2025-09-17T19:50:10Z"
+  },
+  {
+   "number": 8516,
+   "created_at": "2025-11-12T15:49:44Z"
+  },
+  {
+   "number": 8219,
+   "created_at": "2025-09-14T10:30:50Z"
+  },
+  {
+   "number": 8172,
+   "created_at": "2025-09-03T18:03:36Z"
+  },
+  {
+   "number": 10009,
+   "created_at": "2026-08-18T08:37:17Z"
+  },
+  {
+   "number": 9199,
+   "created_at": "2026-04-17T00:30:07Z"
+  },
+  {
+   "number": 8635,
+   "created_at": "2025-12-12T15:36:36Z"
+  },
+  {
+   "number": 7632,
+   "created_at": "2025-01-02T03:35:53Z"
+  },
+  {
+   "number": 8149,
+   "created_at": "2025-08-30T11:46:20Z"
+  },
+  {
+   "number": 9147,
+   "created_at": "2026-04-04T17:54:51Z"
+  },
+  {
+   "number": 10967,
+   "created_at": "2026-09-20T19:17:58Z"
+  },
+  {
+   "number": 10095,
+   "created_at": "2026-08-20T05:11:03Z"
+  },
+  {
+   "number": 10172,
+   "created_at": "2026-08-23T19:33:19Z"
+  },
+  {
+   "number": 10342,
+   "created_at": "2026-09-03T06:38:40Z"
+  },
+  {
+   "number": 9157,
+   "created_at": "2026-04-07T13:49:08Z"
+  },
+  {
+   "number": 8600,
+   "created_at": "2025-11-30T01:30:37Z"
+  },
+  {
+   "number": 8911,
+   "created_at": "2026-02-06T13:44:22Z"
+  },
+  {
+   "number": 10326,
+   "created_at": "2026-09-01T12:35:06Z"
+  },
+  {
+   "number": 7735,
+   "created_at": "2025-02-21T22:58:14Z"
+  },
+  {
+   "number": 8324,
+   "created_at": "2025-10-14T02:37:53Z"
+  },
+  {
+   "number": 7912,
+   "created_at": "2025-06-19T19:36:09Z"
+  },
+  {
+   "number": 8157,
+   "created_at": "2025-09-01T10:07:01Z"
+  },
+  {
+   "number": 10038,
+   "created_at": "2026-08-19T08:45:38Z"
+  },
+  {
+   "number": 9975,
+   "created_at": "2026-08-16T21:03:42Z"
+  },
+  {
+   "number": 8159,
+   "created_at": "2025-09-01T11:42:59Z"
+  },
+  {
+   "number": 10100,
+   "created_at": "2026-08-20T09:08:17Z"
+  },
+  {
+   "number": 11974,
+   "created_at": "2026-10-13T16:18:03Z"
+  },
+  {
+   "number": 8981,
+   "created_at": "2026-02-22T16:12:09Z"
+  },
+  {
+   "number": 9446,
+   "created_at": "2026-07-15T01:40:08Z"
+  },
+  {
+   "number": 9258,
+   "created_at": "2026-05-08T14:41:47Z"
+  },
+  {
+   "number": 8160,
+   "created_at": "2025-09-01T18:16:55Z"
+  },
+  {
+   "number": 7937,
+   "created_at": "2025-07-06T00:36:00Z"
+  },
+  {
+   "number": 8997,
+   "created_at": "2026-03-03T09:34:19Z"
+  },
+  {
+   "number": 8025,
+   "created_at": "2025-08-15T06:37:49Z"
+  },
+  {
+   "number": 8484,
+   "created_at": "2025-11-08T17:20:24Z"
+  },
+  {
+   "number": 9270,
+   "created_at": "2026-05-14T05:29:13Z"
+  },
+  {
+   "number": 8481,
+   "created_at": "2025-11-07T22:48:57Z"
+  },
+  {
+   "number": 10118,
+   "created_at": "2026-08-20T22:37:41Z"
+  },
+  {
+   "number": 7751,
+   "created_at": "2025-02-27T11:50:18Z"
+  },
+  {
+   "number": 9434,
+   "created_at": "2026-07-14T03:41:48Z"
+  },
+  {
+   "number": 10335,
+   "created_at": "2026-09-02T14:45:32Z"
+  },
+  {
+   "number": 7812,
+   "created_at": "2025-04-13T10:16:27Z"
+  },
+  {
+   "number": 10006,
+   "created_at": "2026-08-18T00:05:56Z"
+  },
+  {
+   "number": 10824,
+   "created_at": "2026-09-16T22:47:25Z"
+  },
+  {
+   "number": 7823,
+   "created_at": "2025-04-26T16:53:47Z"
+  },
+  {
+   "number": 8931,
+   "created_at": "2026-02-11T15:16:34Z"
+  },
+  {
+   "number": 12039,
+   "created_at": "2026-10-20T06:54:10Z"
+  },
+  {
+   "number": 8008,
+   "created_at": "2025-08-10T20:19:18Z"
+  },
+  {
+   "number": 7641,
+   "created_at": "2025-01-04T14:41:55Z"
+  },
+  {
+   "number": 7745,
+   "created_at": "2025-02-25T21:55:19Z"
+  },
+  {
+   "number": 9291,
+   "created_at": "2026-05-23T10:44:33Z"
+  },
+  {
+   "number": 8068,
+   "created_at": "2025-08-19T13:06:43Z"
+  },
+  {
+   "number": 8272,
+   "created_at": "2025-09-23T12:49:05Z"
+  },
+  {
+   "number": 8261,
+   "created_at": "2025-09-21T19:50:44Z"
+  },
+  {
+   "number": 8453,
+   "created_at": "2025-10-27T03:48:52Z"
+  },
+  {
+   "number": 8765,
+   "created_at": "2026-01-06T20:13:17Z"
+  },
+  {
+   "number": 7698,
+   "created_at": "2025-02-08T04:03:36Z"
+  },
+  {
+   "number": 8265,
+   "created_at": "2025-09-22T18:14:48Z"
+  },
+  {
+   "number": 9994,
+   "created_at": "2026-08-17T16:03:21Z"
+  },
+  {
+   "number": 9991,
+   "created_at": "2026-08-17T15:53:10Z"
+  },
+  {
+   "number": 9269,
+   "created_at": "2026-05-14T05:17:55Z"
+  },
+  {
+   "number": 9214,
+   "created_at": "2026-04-21T03:43:32Z"
+  },
+  {
+   "number": 9344,
+   "created_at": "2026-06-18T05:25:04Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Mudlet/Mudlet",
+  "databaseId": 15108812,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "⚔️ A cross-platform, open source, and super fast MUD client with scripting in Lua",
+  "createdAt": "2013-12-11T14:04:21Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 4294
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "mudlet"
+     }
+    },
+    {
+     "topic": {
+      "name": "lua"
+     }
+    },
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "mud"
+     }
+    },
+    {
+     "topic": {
+      "name": "game"
+     }
+    },
+    {
+     "topic": {
+      "name": "text-based"
+     }
+    },
+    {
+     "topic": {
+      "name": "text-adventure"
+     }
+    },
+    {
+     "topic": {
+      "name": "lua-script"
+     }
+    },
+    {
+     "topic": {
+      "name": "qt"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-user-dungeon"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "433521ff2d39b08aaac288d4a6b599e52131add6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/15108812/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1273,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

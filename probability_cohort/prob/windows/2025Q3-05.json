@@ -1,0 +1,236 @@
+{
+ "window": {
+  "window_id": "2025Q3-05",
+  "stratum": "2025Q3",
+  "offset_minute": 55801,
+  "start": "2025-08-08T18:01:00Z",
+  "end_exclusive": "2025-08-08T18:02:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Adarsh-Chaubey03/TravelGrid",
+   "number": 684,
+   "issue_id": 3304821895,
+   "created_at": "2025-08-08T18:01:02Z"
+  },
+  {
+   "repo": "Su-informatics-lab/ccdi-api",
+   "number": 1,
+   "issue_id": 3304821986,
+   "created_at": "2025-08-08T18:01:05Z"
+  },
+  {
+   "repo": "v0lt99/Volt-Site",
+   "number": 4,
+   "issue_id": 3304822048,
+   "created_at": "2025-08-08T18:01:06Z"
+  },
+  {
+   "repo": "PixiEditor/PixiEditor",
+   "number": 1053,
+   "issue_id": 3304822058,
+   "created_at": "2025-08-08T18:01:06Z"
+  },
+  {
+   "repo": "frequency-chain/gateway",
+   "number": 919,
+   "issue_id": 3304822107,
+   "created_at": "2025-08-08T18:01:07Z"
+  },
+  {
+   "repo": "Moulinette-Craft/moulinette-foundryvtt-module",
+   "number": 12,
+   "issue_id": 3304822270,
+   "created_at": "2025-08-08T18:01:12Z"
+  },
+  {
+   "repo": "obentoo/bentoo",
+   "number": 10,
+   "issue_id": 3304822386,
+   "created_at": "2025-08-08T18:01:15Z"
+  },
+  {
+   "repo": "czimaginginstitute/czii_cryoet_mlchallenge_winning_models",
+   "number": 11,
+   "issue_id": 3304822436,
+   "created_at": "2025-08-08T18:01:17Z"
+  },
+  {
+   "repo": "kubewarden/community",
+   "number": 74,
+   "issue_id": 3304822478,
+   "created_at": "2025-08-08T18:01:18Z"
+  },
+  {
+   "repo": "Cacti/cacti",
+   "number": 6294,
+   "issue_id": 3304822643,
+   "created_at": "2025-08-08T18:01:23Z"
+  },
+  {
+   "repo": "liatrio/engineering-bootcamp",
+   "number": 750,
+   "issue_id": 3304822669,
+   "created_at": "2025-08-08T18:01:24Z"
+  },
+  {
+   "repo": "step-security-experiments/canary-tls",
+   "number": 6913,
+   "issue_id": 3304822662,
+   "created_at": "2025-08-08T18:01:24Z"
+  },
+  {
+   "repo": "lengxitiger/new",
+   "number": 2,
+   "issue_id": 3304822732,
+   "created_at": "2025-08-08T18:01:26Z"
+  },
+  {
+   "repo": "ctcpip/meet",
+   "number": 79,
+   "issue_id": 3304822874,
+   "created_at": "2025-08-08T18:01:30Z"
+  },
+  {
+   "repo": "danielrozenberg/amphtml",
+   "number": 19,
+   "issue_id": 3304822894,
+   "created_at": "2025-08-08T18:01:31Z"
+  },
+  {
+   "repo": "Qubinode/qubinode_kvmhost_setup_collection",
+   "number": 38,
+   "issue_id": 3304822959,
+   "created_at": "2025-08-08T18:01:33Z"
+  },
+  {
+   "repo": "ShaneBeee/SkNMS",
+   "number": 11,
+   "issue_id": 3304823009,
+   "created_at": "2025-08-08T18:01:34Z"
+  },
+  {
+   "repo": "kubernetes/org",
+   "number": 5762,
+   "issue_id": 3304823010,
+   "created_at": "2025-08-08T18:01:34Z"
+  },
+  {
+   "repo": "Merit-Systems/notifications-staging",
+   "number": 6,
+   "issue_id": 3304823098,
+   "created_at": "2025-08-08T18:01:37Z"
+  },
+  {
+   "repo": "Notenoughmail/KubeJS-TFC",
+   "number": 28,
+   "issue_id": 3304823119,
+   "created_at": "2025-08-08T18:01:38Z"
+  },
+  {
+   "repo": "naveentheog/Black-Scholes-Model",
+   "number": 2,
+   "issue_id": 3304823141,
+   "created_at": "2025-08-08T18:01:38Z"
+  },
+  {
+   "repo": "Lucidreline/ocdLifts",
+   "number": 21,
+   "issue_id": 3304823169,
+   "created_at": "2025-08-08T18:01:40Z"
+  },
+  {
+   "repo": "Marian97a/literalura",
+   "number": 1,
+   "issue_id": 3304823345,
+   "created_at": "2025-08-08T18:01:45Z"
+  },
+  {
+   "repo": "rmartin-msft/workflow-testing",
+   "number": 3,
+   "issue_id": 3304823338,
+   "created_at": "2025-08-08T18:01:45Z"
+  },
+  {
+   "repo": "Luracasmus/grindstone",
+   "number": 10,
+   "issue_id": 3304823329,
+   "created_at": "2025-08-08T18:01:45Z"
+  },
+  {
+   "repo": "zzmtsvv/papers-feed",
+   "number": 1,
+   "issue_id": 3304823408,
+   "created_at": "2025-08-08T18:01:47Z"
+  },
+  {
+   "repo": "duckdb/duckdb-postgres",
+   "number": 360,
+   "issue_id": 3304823554,
+   "created_at": "2025-08-08T18:01:52Z"
+  },
+  {
+   "repo": "cloudposse/github-action-atmos-terraform-drift-detection",
+   "number": 2593,
+   "issue_id": 3304823644,
+   "created_at": "2025-08-08T18:01:54Z"
+  },
+  {
+   "repo": "cloudposse/github-action-atmos-terraform-drift-detection",
+   "number": 2594,
+   "issue_id": 3304823647,
+   "created_at": "2025-08-08T18:01:54Z"
+  },
+  {
+   "repo": "cloudposse/github-action-atmos-terraform-drift-detection",
+   "number": 2595,
+   "issue_id": 3304823649,
+   "created_at": "2025-08-08T18:01:54Z"
+  },
+  {
+   "repo": "cloudposse/github-action-atmos-terraform-drift-detection",
+   "number": 2596,
+   "issue_id": 3304823651,
+   "created_at": "2025-08-08T18:01:54Z"
+  },
+  {
+   "repo": "Koromix/koffi",
+   "number": 248,
+   "issue_id": 3305995655,
+   "created_at": "2025-08-08T18:01:57Z"
+  },
+  {
+   "repo": "Qubinode/qubinode_kvmhost_setup_collection",
+   "number": 39,
+   "issue_id": 3304823783,
+   "created_at": "2025-08-08T18:01:57Z"
+  },
+  {
+   "repo": "breatheco-de/breatheco-de",
+   "number": 9564,
+   "issue_id": 3304823784,
+   "created_at": "2025-08-08T18:01:57Z"
+  },
+  {
+   "repo": "pezware/mirubato",
+   "number": 452,
+   "issue_id": 3304823810,
+   "created_at": "2025-08-08T18:01:58Z"
+  },
+  {
+   "repo": "interfasys/piwik-yourls",
+   "number": 12,
+   "issue_id": 3304823825,
+   "created_at": "2025-08-08T18:01:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-08-08T18:01:00Z",
+   "end_exclusive": "2025-08-08T18:02:00Z",
+   "total_count": 36,
+   "incomplete_results": false,
+   "enumerated": 36
+  }
+ ]
+}

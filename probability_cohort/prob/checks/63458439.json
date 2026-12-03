@@ -1,0 +1,48 @@
+{
+ "repo": "mozilla/FoxPuppet",
+ "repo_id": 63458439,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 63458439,
+  "nameWithOwner": "mozilla/FoxPuppet",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2016-07-16T00:44:38Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3a785552d8813e28a6dafc0866181d98c299a348"
+   }
+  },
+  "recent": {
+   "totalCount": 23
+  }
+ },
+ "frame_path": "screen-cache-v1/63458439/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 19
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "yuxino/Mimi",
+ "repo_id": 1308836501,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yuxino/Mimi",
+  "databaseId": 1308836501,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.",
+  "createdAt": "2026-07-22T13:06:57Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "subtitles"
+     }
+    },
+    {
+     "topic": {
+      "name": "tauri"
+     }
+    },
+    {
+     "topic": {
+      "name": "audio-capture"
+     }
+    },
+    {
+     "topic": {
+      "name": "live-captions"
+     }
+    },
+    {
+     "topic": {
+      "name": "speech-recognition"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "live-translation"
+     }
+    },
+    {
+     "topic": {
+      "name": "system-audio"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e3a84325abb305490ce1646c10ec2809f290f485"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1308836501/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

@@ -1,0 +1,65 @@
+{
+  "00-bug.yml": [
+    "Go version",
+    "Output of `go env` in your module/workspace:",
+    "What did you do?",
+    "What did you see happen?",
+    "What did you expect to see?",
+    "How did you discover this issue?"
+  ],
+  "01-pkgsite.yml": [
+    "What is the URL of the page with the issue?",
+    "What is your user agent?",
+    "Screenshot",
+    "What did you do?",
+    "What did you see happen?",
+    "What did you expect to see?"
+  ],
+  "02-pkgsite-removal.yml": [
+    "What is the path of the package that you would like to have removed?",
+    "Are you the owner of this package?",
+    "What is the reason that you could not retract this package instead?"
+  ],
+  "03-gopls.yml": [
+    "gopls version",
+    "go env",
+    "What did you do?",
+    "What did you see happen?",
+    "What did you expect to see?",
+    "Editor and settings",
+    "Logs"
+  ],
+  "04-vuln.yml": [
+    "govulncheck version",
+    "Does this issue reproduce at the latest version of golang.org/x/vuln?",
+    "Output of `go env` in your module/workspace:",
+    "What did you do?",
+    "What did you see happen?",
+    "What did you expect to see?"
+  ],
+  "10-proposal.yml": [
+    "Proposal Details"
+  ],
+  "11-language-change.yml": [
+    "Go Programming Experience",
+    "Other Languages Experience",
+    "Related Idea",
+    "Has this idea, or one like it, been proposed before?",
+    "Does this affect error handling?",
+    "Is this about generics?",
+    "Proposal",
+    "Language Spec Changes",
+    "Informal Change",
+    "Is this change backward compatible?",
+    "Orthogonality: How does this change interact or overlap with existing features?",
+    "Would this change make Go easier or harder to learn, and why?",
+    "Cost Description",
+    "Changes to Go ToolChain",
+    "Performance Costs",
+    "Prototype"
+  ],
+  "12-telemetry.yml": [
+    "Summary",
+    "Proposed Config Change"
+  ]
+}

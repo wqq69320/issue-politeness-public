@@ -1,0 +1,48 @@
+{
+ "repo": "LoadGuardInc/loadguard-dashboard",
+ "repo_id": 1039904805,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "LoadGuardInc/loadguard-dashboard",
+  "databaseId": 1039904805,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "dashboard for loadguard's AI-enabled proactive alerting and supply chain risk assesment systems",
+  "createdAt": "2025-08-18T06:54:17Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 339
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "869e689223b23bcb27a70d9fd948542cae57b99e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1039904805/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 265
+}

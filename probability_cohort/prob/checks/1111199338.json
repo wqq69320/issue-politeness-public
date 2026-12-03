@@ -1,0 +1,48 @@
+{
+ "repo": "meggarmind/RESIDIO",
+ "repo_id": 1111199338,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "meggarmind/RESIDIO",
+  "databaseId": 1111199338,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-12-06T13:23:51Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 728
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42623c8d8ae75a852ee71b3e01ce85cd1920baf9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1111199338/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 624
+}

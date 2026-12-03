@@ -1,0 +1,452 @@
+{
+ "repo": "microsoft/site-admin",
+ "repo_id": 883223864,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 211,
+ "quarter_counts": {
+  "2025Q1": 66,
+  "2025Q2": 16,
+  "2025Q3": 11,
+  "2025Q4": 15,
+  "2026Q1": 30,
+  "2026Q2": 21,
+  "2026Q3": 39
+ },
+ "pi_issue_given_repo": 0.47393364928909953,
+ "selected": [
+  {
+   "number": 75,
+   "created_at": "2025-03-19T19:50:26Z"
+  },
+  {
+   "number": 319,
+   "created_at": "2026-07-31T17:27:43Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-03-13T14:28:58Z"
+  },
+  {
+   "number": 58,
+   "created_at": "2025-03-10T19:21:46Z"
+  },
+  {
+   "number": 23,
+   "created_at": "2025-01-13T16:49:07Z"
+  },
+  {
+   "number": 171,
+   "created_at": "2025-11-10T19:15:24Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2026-04-15T14:29:12Z"
+  },
+  {
+   "number": 34,
+   "created_at": "2025-01-24T15:56:51Z"
+  },
+  {
+   "number": 230,
+   "created_at": "2026-03-12T17:30:37Z"
+  },
+  {
+   "number": 18,
+   "created_at": "2025-01-07T16:54:21Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-10-09T12:20:10Z"
+  },
+  {
+   "number": 392,
+   "created_at": "2026-10-23T19:15:50Z"
+  },
+  {
+   "number": 69,
+   "created_at": "2025-03-17T15:59:23Z"
+  },
+  {
+   "number": 24,
+   "created_at": "2025-01-17T17:49:47Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2026-03-12T17:33:48Z"
+  },
+  {
+   "number": 36,
+   "created_at": "2025-01-30T21:32:59Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2025-04-25T14:16:48Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2025-07-10T15:12:08Z"
+  },
+  {
+   "number": 25,
+   "created_at": "2025-01-17T17:50:10Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-03-20T19:36:45Z"
+  },
+  {
+   "number": 47,
+   "created_at": "2025-02-21T00:24:52Z"
+  },
+  {
+   "number": 91,
+   "created_at": "2025-03-27T21:14:01Z"
+  },
+  {
+   "number": 207,
+   "created_at": "2026-02-06T19:36:58Z"
+  },
+  {
+   "number": 297,
+   "created_at": "2026-07-09T18:24:40Z"
+  },
+  {
+   "number": 15,
+   "created_at": "2025-01-07T16:38:41Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2026-09-29T17:10:45Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2026-05-04T20:10:42Z"
+  },
+  {
+   "number": 367,
+   "created_at": "2026-09-29T15:46:36Z"
+  },
+  {
+   "number": 57,
+   "created_at": "2025-03-10T16:10:41Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2026-03-16T14:20:43Z"
+  },
+  {
+   "number": 38,
+   "created_at": "2025-01-31T21:36:30Z"
+  },
+  {
+   "number": 279,
+   "created_at": "2026-05-04T15:32:34Z"
+  },
+  {
+   "number": 54,
+   "created_at": "2025-03-10T14:54:31Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2025-05-02T16:35:36Z"
+  },
+  {
+   "number": 64,
+   "created_at": "2025-03-13T15:39:19Z"
+  },
+  {
+   "number": 322,
+   "created_at": "2026-08-02T16:57:13Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2026-03-12T17:33:20Z"
+  },
+  {
+   "number": 27,
+   "created_at": "2025-01-23T21:44:21Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2025-08-28T20:40:51Z"
+  },
+  {
+   "number": 120,
+   "created_at": "2025-05-09T16:50:04Z"
+  },
+  {
+   "number": 333,
+   "created_at": "2026-08-20T14:57:41Z"
+  },
+  {
+   "number": 89,
+   "created_at": "2025-03-27T21:11:56Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2025-11-13T15:43:19Z"
+  },
+  {
+   "number": 50,
+   "created_at": "2025-02-24T18:21:23Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2026-10-15T21:57:07Z"
+  },
+  {
+   "number": 104,
+   "created_at": "2025-04-08T19:54:30Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2025-06-13T14:00:00Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2025-08-27T19:28:29Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-04-08T18:09:01Z"
+  },
+  {
+   "number": 46,
+   "created_at": "2025-02-19T20:33:31Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-03-26T21:44:17Z"
+  },
+  {
+   "number": 17,
+   "created_at": "2025-01-07T16:46:14Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2025-03-31T13:58:40Z"
+  },
+  {
+   "number": 345,
+   "created_at": "2026-09-03T17:46:21Z"
+  },
+  {
+   "number": 62,
+   "created_at": "2025-03-13T14:44:10Z"
+  },
+  {
+   "number": 211,
+   "created_at": "2026-02-20T02:42:54Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2026-06-23T15:41:01Z"
+  },
+  {
+   "number": 371,
+   "created_at": "2026-10-08T19:19:11Z"
+  },
+  {
+   "number": 60,
+   "created_at": "2025-03-11T23:37:08Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2025-07-01T18:45:40Z"
+  },
+  {
+   "number": 350,
+   "created_at": "2026-09-10T16:14:53Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2026-01-23T14:40:17Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2026-07-28T18:11:19Z"
+  },
+  {
+   "number": 321,
+   "created_at": "2026-08-02T16:12:12Z"
+  },
+  {
+   "number": 289,
+   "created_at": "2026-06-18T15:32:08Z"
+  },
+  {
+   "number": 300,
+   "created_at": "2026-07-21T18:35:53Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2026-04-13T14:56:33Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2025-12-08T17:36:06Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2026-03-05T21:30:16Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-04-22T13:04:49Z"
+  },
+  {
+   "number": 182,
+   "created_at": "2025-11-14T17:09:08Z"
+  },
+  {
+   "number": 391,
+   "created_at": "2026-10-23T18:40:43Z"
+  },
+  {
+   "number": 386,
+   "created_at": "2026-10-19T14:46:58Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2026-04-22T19:27:41Z"
+  },
+  {
+   "number": 52,
+   "created_at": "2025-03-08T19:42:21Z"
+  },
+  {
+   "number": 388,
+   "created_at": "2026-10-22T19:39:15Z"
+  },
+  {
+   "number": 307,
+   "created_at": "2026-07-27T15:26:06Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2026-03-06T15:12:05Z"
+  },
+  {
+   "number": 237,
+   "created_at": "2026-03-13T19:51:04Z"
+  },
+  {
+   "number": 22,
+   "created_at": "2025-01-13T16:03:45Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2025-11-13T17:38:55Z"
+  },
+  {
+   "number": 383,
+   "created_at": "2026-10-15T22:27:16Z"
+  },
+  {
+   "number": 63,
+   "created_at": "2025-03-13T14:44:48Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2026-03-13T20:03:22Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2026-03-03T22:39:06Z"
+  },
+  {
+   "number": 88,
+   "created_at": "2025-03-27T20:18:05Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-03-31T19:52:09Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2026-04-28T13:22:12Z"
+  },
+  {
+   "number": 293,
+   "created_at": "2026-07-08T22:50:04Z"
+  },
+  {
+   "number": 329,
+   "created_at": "2026-08-13T12:49:14Z"
+  },
+  {
+   "number": 341,
+   "created_at": "2026-08-25T16:29:45Z"
+  },
+  {
+   "number": 376,
+   "created_at": "2026-10-14T18:00:20Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-08-25T15:23:10Z"
+  },
+  {
+   "number": 187,
+   "created_at": "2025-12-08T17:37:11Z"
+  },
+  {
+   "number": 56,
+   "created_at": "2025-03-10T15:50:40Z"
+  },
+  {
+   "number": 90,
+   "created_at": "2025-03-27T21:13:12Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2026-06-04T17:22:58Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-03-27T16:27:36Z"
+  },
+  {
+   "number": 70,
+   "created_at": "2025-03-17T20:27:00Z"
+  },
+  {
+   "number": 285,
+   "created_at": "2026-05-27T18:17:50Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 883223864,
+  "nameWithOwner": "microsoft/site-admin",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-11-04T15:34:46Z",
+  "description": "An automation tool for tenant admins to use for automation of features/enhancements.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5db63810ceb5c155ab1453d902091664ff8345ff"
+   }
+  },
+  "recent": {
+   "totalCount": 227
+  }
+ },
+ "frame_path": "screen-cache-v1/883223864/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 218,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

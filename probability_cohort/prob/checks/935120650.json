@@ -1,0 +1,46 @@
+{
+ "repo": "ICEI-PUC-Minas-PMV-SI/pmv-si-2025-1-pe1-t4-start",
+ "repo_id": 935120650,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 935120650,
+  "nameWithOwner": "ICEI-PUC-Minas-PMV-SI/pmv-si-2025-1-pe1-t4-start",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-18T23:56:49Z",
+  "description": "pmv-si-2025-1-pe1-t4-pmv-si-2025-1-pe1-t4-WebApplicationProject-Template created by GitHub Classroom",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "993d3dc642ac51744b2305bce429ec54363849e3"
+   }
+  },
+  "recent": {
+   "totalCount": 98
+  }
+ },
+ "frame_path": "screen-cache-v1/935120650/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98
+}

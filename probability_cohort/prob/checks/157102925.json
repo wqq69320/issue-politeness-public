@@ -1,0 +1,91 @@
+{
+ "repo": "boisgera/control-engineering-with-python",
+ "repo_id": 157102925,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "boisgera/control-engineering-with-python",
+  "databaseId": 157102925,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Control Engineering with Python",
+  "createdAt": "2018-11-11T17:23:31Z",
+  "licenseInfo": {
+   "spdxId": "CC-BY-4.0"
+  },
+  "issues": {
+   "totalCount": 58
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "control-theory"
+     }
+    },
+    {
+     "topic": {
+      "name": "dynamical-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "matplotlib"
+     }
+    },
+    {
+     "topic": {
+      "name": "numpy"
+     }
+    },
+    {
+     "topic": {
+      "name": "odes"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "scipy"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ec251a2196f6b906a527a7c4718e87e37b65ce87"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/157102925/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 6
+}

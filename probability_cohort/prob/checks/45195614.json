@@ -1,0 +1,452 @@
+{
+ "repo": "Jackett/Jackett",
+ "repo_id": 45195614,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-2.0",
+ "N_eligible": 497,
+ "quarter_counts": {
+  "2025Q1": 81,
+  "2025Q2": 55,
+  "2025Q3": 59,
+  "2025Q4": 71,
+  "2026Q1": 89,
+  "2026Q2": 60,
+  "2026Q3": 50
+ },
+ "pi_issue_given_repo": 0.2012072434607646,
+ "selected": [
+  {
+   "number": 16905,
+   "created_at": "2026-06-15T13:36:30Z"
+  },
+  {
+   "number": 16903,
+   "created_at": "2026-06-13T17:04:48Z"
+  },
+  {
+   "number": 16668,
+   "created_at": "2026-03-14T11:27:50Z"
+  },
+  {
+   "number": 16146,
+   "created_at": "2025-08-25T01:54:13Z"
+  },
+  {
+   "number": 16446,
+   "created_at": "2026-01-08T07:42:35Z"
+  },
+  {
+   "number": 16706,
+   "created_at": "2026-03-24T16:06:25Z"
+  },
+  {
+   "number": 15933,
+   "created_at": "2025-03-23T06:45:51Z"
+  },
+  {
+   "number": 15944,
+   "created_at": "2025-04-01T14:57:54Z"
+  },
+  {
+   "number": 16000,
+   "created_at": "2025-05-18T18:51:35Z"
+  },
+  {
+   "number": 17042,
+   "created_at": "2026-09-01T06:38:44Z"
+  },
+  {
+   "number": 16534,
+   "created_at": "2026-01-31T06:51:52Z"
+  },
+  {
+   "number": 17173,
+   "created_at": "2026-10-04T08:44:37Z"
+  },
+  {
+   "number": 17049,
+   "created_at": "2026-09-03T13:34:04Z"
+  },
+  {
+   "number": 17171,
+   "created_at": "2026-10-04T06:46:40Z"
+  },
+  {
+   "number": 15828,
+   "created_at": "2025-01-21T15:58:31Z"
+  },
+  {
+   "number": 17229,
+   "created_at": "2026-10-27T16:03:03Z"
+  },
+  {
+   "number": 16896,
+   "created_at": "2026-06-09T19:50:10Z"
+  },
+  {
+   "number": 16144,
+   "created_at": "2025-08-24T17:05:36Z"
+  },
+  {
+   "number": 16410,
+   "created_at": "2025-12-31T09:10:53Z"
+  },
+  {
+   "number": 16164,
+   "created_at": "2025-09-03T22:26:30Z"
+  },
+  {
+   "number": 15909,
+   "created_at": "2025-03-12T21:00:32Z"
+  },
+  {
+   "number": 15961,
+   "created_at": "2025-04-20T04:17:56Z"
+  },
+  {
+   "number": 16003,
+   "created_at": "2025-05-21T21:01:06Z"
+  },
+  {
+   "number": 16887,
+   "created_at": "2026-06-04T22:14:06Z"
+  },
+  {
+   "number": 17212,
+   "created_at": "2026-10-19T16:19:21Z"
+  },
+  {
+   "number": 16662,
+   "created_at": "2026-03-12T09:34:08Z"
+  },
+  {
+   "number": 15801,
+   "created_at": "2025-01-06T06:04:57Z"
+  },
+  {
+   "number": 15990,
+   "created_at": "2025-05-14T10:47:23Z"
+  },
+  {
+   "number": 16486,
+   "created_at": "2026-01-15T15:23:56Z"
+  },
+  {
+   "number": 16655,
+   "created_at": "2026-03-09T05:25:17Z"
+  },
+  {
+   "number": 16197,
+   "created_at": "2025-09-30T11:56:26Z"
+  },
+  {
+   "number": 17075,
+   "created_at": "2026-09-19T14:58:15Z"
+  },
+  {
+   "number": 16485,
+   "created_at": "2026-01-15T07:39:09Z"
+  },
+  {
+   "number": 16418,
+   "created_at": "2026-01-02T22:14:25Z"
+  },
+  {
+   "number": 15844,
+   "created_at": "2025-02-05T04:47:58Z"
+  },
+  {
+   "number": 17056,
+   "created_at": "2026-09-08T17:24:24Z"
+  },
+  {
+   "number": 16360,
+   "created_at": "2025-12-21T04:59:58Z"
+  },
+  {
+   "number": 15927,
+   "created_at": "2025-03-18T15:51:16Z"
+  },
+  {
+   "number": 16269,
+   "created_at": "2025-10-31T11:59:38Z"
+  },
+  {
+   "number": 15943,
+   "created_at": "2025-03-31T16:45:13Z"
+  },
+  {
+   "number": 16178,
+   "created_at": "2025-09-09T05:38:26Z"
+  },
+  {
+   "number": 16921,
+   "created_at": "2026-06-25T07:04:01Z"
+  },
+  {
+   "number": 16013,
+   "created_at": "2025-05-31T14:33:15Z"
+  },
+  {
+   "number": 16574,
+   "created_at": "2026-02-12T01:04:15Z"
+  },
+  {
+   "number": 15962,
+   "created_at": "2025-04-21T14:38:28Z"
+  },
+  {
+   "number": 16140,
+   "created_at": "2025-08-22T06:14:38Z"
+  },
+  {
+   "number": 17162,
+   "created_at": "2026-10-02T12:52:26Z"
+  },
+  {
+   "number": 16788,
+   "created_at": "2026-05-03T11:46:57Z"
+  },
+  {
+   "number": 16703,
+   "created_at": "2026-03-24T07:03:57Z"
+  },
+  {
+   "number": 16608,
+   "created_at": "2026-02-21T15:54:47Z"
+  },
+  {
+   "number": 16192,
+   "created_at": "2025-09-24T04:07:19Z"
+  },
+  {
+   "number": 16329,
+   "created_at": "2025-12-10T10:24:58Z"
+  },
+  {
+   "number": 15836,
+   "created_at": "2025-01-28T12:02:54Z"
+  },
+  {
+   "number": 16271,
+   "created_at": "2025-11-04T09:28:00Z"
+  },
+  {
+   "number": 16158,
+   "created_at": "2025-09-01T20:51:55Z"
+  },
+  {
+   "number": 16800,
+   "created_at": "2026-05-07T12:37:02Z"
+  },
+  {
+   "number": 16307,
+   "created_at": "2025-11-22T11:15:12Z"
+  },
+  {
+   "number": 17175,
+   "created_at": "2026-10-05T15:32:37Z"
+  },
+  {
+   "number": 16492,
+   "created_at": "2026-01-16T19:13:30Z"
+  },
+  {
+   "number": 17002,
+   "created_at": "2026-08-10T10:08:38Z"
+  },
+  {
+   "number": 16322,
+   "created_at": "2025-12-04T01:59:59Z"
+  },
+  {
+   "number": 16606,
+   "created_at": "2026-02-20T16:17:38Z"
+  },
+  {
+   "number": 15860,
+   "created_at": "2025-02-13T17:51:15Z"
+  },
+  {
+   "number": 16443,
+   "created_at": "2026-01-08T05:27:24Z"
+  },
+  {
+   "number": 16155,
+   "created_at": "2025-08-29T17:51:43Z"
+  },
+  {
+   "number": 16368,
+   "created_at": "2025-12-23T00:59:28Z"
+  },
+  {
+   "number": 15905,
+   "created_at": "2025-03-10T21:49:12Z"
+  },
+  {
+   "number": 16607,
+   "created_at": "2026-02-21T07:06:57Z"
+  },
+  {
+   "number": 15993,
+   "created_at": "2025-05-15T01:49:57Z"
+  },
+  {
+   "number": 16300,
+   "created_at": "2025-11-19T16:01:53Z"
+  },
+  {
+   "number": 16205,
+   "created_at": "2025-10-04T10:43:21Z"
+  },
+  {
+   "number": 16333,
+   "created_at": "2025-12-12T18:42:10Z"
+  },
+  {
+   "number": 17097,
+   "created_at": "2026-09-26T19:49:20Z"
+  },
+  {
+   "number": 16594,
+   "created_at": "2026-02-16T07:57:56Z"
+  },
+  {
+   "number": 16982,
+   "created_at": "2026-08-02T10:24:40Z"
+  },
+  {
+   "number": 16823,
+   "created_at": "2026-05-15T00:42:12Z"
+  },
+  {
+   "number": 16260,
+   "created_at": "2025-10-26T11:50:20Z"
+  },
+  {
+   "number": 16795,
+   "created_at": "2026-05-05T12:49:09Z"
+  },
+  {
+   "number": 15881,
+   "created_at": "2025-03-01T01:12:46Z"
+  },
+  {
+   "number": 16549,
+   "created_at": "2026-02-04T00:59:54Z"
+  },
+  {
+   "number": 15963,
+   "created_at": "2025-04-21T15:52:31Z"
+  },
+  {
+   "number": 16658,
+   "created_at": "2026-03-10T11:17:51Z"
+  },
+  {
+   "number": 16507,
+   "created_at": "2026-01-21T20:24:07Z"
+  },
+  {
+   "number": 16468,
+   "created_at": "2026-01-11T09:03:13Z"
+  },
+  {
+   "number": 15864,
+   "created_at": "2025-02-15T19:03:22Z"
+  },
+  {
+   "number": 15986,
+   "created_at": "2025-05-09T18:28:46Z"
+  },
+  {
+   "number": 16638,
+   "created_at": "2026-03-03T06:39:52Z"
+  },
+  {
+   "number": 15813,
+   "created_at": "2025-01-14T00:44:10Z"
+  },
+  {
+   "number": 16752,
+   "created_at": "2026-04-19T13:37:55Z"
+  },
+  {
+   "number": 15936,
+   "created_at": "2025-03-29T07:58:19Z"
+  },
+  {
+   "number": 16128,
+   "created_at": "2025-08-12T17:40:17Z"
+  },
+  {
+   "number": 15941,
+   "created_at": "2025-03-31T07:26:53Z"
+  },
+  {
+   "number": 16331,
+   "created_at": "2025-12-12T11:52:14Z"
+  },
+  {
+   "number": 16115,
+   "created_at": "2025-08-11T07:50:24Z"
+  },
+  {
+   "number": 16200,
+   "created_at": "2025-09-30T20:32:49Z"
+  },
+  {
+   "number": 17185,
+   "created_at": "2026-10-09T17:34:46Z"
+  },
+  {
+   "number": 16193,
+   "created_at": "2025-09-25T16:02:41Z"
+  },
+  {
+   "number": 16242,
+   "created_at": "2025-10-15T06:14:19Z"
+  },
+  {
+   "number": 16874,
+   "created_at": "2026-05-30T22:02:05Z"
+  },
+  {
+   "number": 17222,
+   "created_at": "2026-10-24T16:49:53Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 45195614,
+  "nameWithOwner": "Jackett/Jackett",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2015-10-29T16:23:19Z",
+  "description": "API Support for your favorite torrent trackers",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9b6cc9d22ae0ed2cee7d1420078d563ff9cf80a4"
+   }
+  },
+  "recent": {
+   "totalCount": 2057
+  }
+ },
+ "frame_path": "screen-cache-v1/45195614/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 804,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

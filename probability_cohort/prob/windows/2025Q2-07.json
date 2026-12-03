@@ -1,0 +1,278 @@
+{
+ "window": {
+  "window_id": "2025Q2-07",
+  "stratum": "2025Q2",
+  "offset_minute": 91284,
+  "start": "2025-06-03T09:24:00Z",
+  "end_exclusive": "2025-06-03T09:25:00Z"
+ },
+ "rows": [
+  {
+   "repo": "langfuse/langfuse",
+   "number": 7118,
+   "issue_id": 3113163267,
+   "created_at": "2025-06-03T09:24:01Z"
+  },
+  {
+   "repo": "dingo/api",
+   "number": 1817,
+   "issue_id": 3113163310,
+   "created_at": "2025-06-03T09:24:02Z"
+  },
+  {
+   "repo": "Incrementis/IE-AutoSpriter-",
+   "number": 4,
+   "issue_id": 3113163782,
+   "created_at": "2025-06-03T09:24:06Z"
+  },
+  {
+   "repo": "No-Chicken/Demo4Echo",
+   "number": 3,
+   "issue_id": 3113163835,
+   "created_at": "2025-06-03T09:24:07Z"
+  },
+  {
+   "repo": "eclipsesource/theia",
+   "number": 224,
+   "issue_id": 3113163817,
+   "created_at": "2025-06-03T09:24:07Z"
+  },
+  {
+   "repo": "certimate-go/certimate",
+   "number": 759,
+   "issue_id": 3113163834,
+   "created_at": "2025-06-03T09:24:07Z"
+  },
+  {
+   "repo": "pygments/pygments",
+   "number": 2906,
+   "issue_id": 3113163838,
+   "created_at": "2025-06-03T09:24:07Z"
+  },
+  {
+   "repo": "Skelmis/Hermes",
+   "number": 33,
+   "issue_id": 3113164093,
+   "created_at": "2025-06-03T09:24:12Z"
+  },
+  {
+   "repo": "ziling0410/Orbital-25",
+   "number": 16,
+   "issue_id": 3113164218,
+   "created_at": "2025-06-03T09:24:15Z"
+  },
+  {
+   "repo": "ClickHouse/clickhouse-java",
+   "number": 2408,
+   "issue_id": 3113164318,
+   "created_at": "2025-06-03T09:24:17Z"
+  },
+  {
+   "repo": "LevinFischer/FischerLevinLB-324",
+   "number": 7,
+   "issue_id": 3113164514,
+   "created_at": "2025-06-03T09:24:21Z"
+  },
+  {
+   "repo": "Hettrick1/Aigues-Mortes",
+   "number": 165,
+   "issue_id": 3113164813,
+   "created_at": "2025-06-03T09:24:22Z"
+  },
+  {
+   "repo": "acdh-oeaw/status",
+   "number": 1502,
+   "issue_id": 3113164817,
+   "created_at": "2025-06-03T09:24:22Z"
+  },
+  {
+   "repo": "KGU-HouseOfChoi/houseofchoi-FE",
+   "number": 68,
+   "issue_id": 3113164964,
+   "created_at": "2025-06-03T09:24:24Z"
+  },
+  {
+   "repo": "ValveSoftware/Dota2-Gameplay",
+   "number": 26282,
+   "issue_id": 3113164995,
+   "created_at": "2025-06-03T09:24:25Z"
+  },
+  {
+   "repo": "astrocamp/19th-FitCal",
+   "number": 168,
+   "issue_id": 3113165041,
+   "created_at": "2025-06-03T09:24:26Z"
+  },
+  {
+   "repo": "clarin-eric/ParlaMint",
+   "number": 904,
+   "issue_id": 3113165075,
+   "created_at": "2025-06-03T09:24:27Z"
+  },
+  {
+   "repo": "microsoft/vscode-copilot-release",
+   "number": 11462,
+   "issue_id": 3113165617,
+   "created_at": "2025-06-03T09:24:32Z"
+  },
+  {
+   "repo": "ew8bak/ewlog",
+   "number": 22,
+   "issue_id": 3113165673,
+   "created_at": "2025-06-03T09:24:33Z"
+  },
+  {
+   "repo": "ziling0410/Orbital-25",
+   "number": 17,
+   "issue_id": 3113165693,
+   "created_at": "2025-06-03T09:24:33Z"
+  },
+  {
+   "repo": "sagar040/proot-distro-nethunter",
+   "number": 8,
+   "issue_id": 3113165779,
+   "created_at": "2025-06-03T09:24:35Z"
+  },
+  {
+   "repo": "kyma-project/kyma-environment-broker",
+   "number": 2081,
+   "issue_id": 3113165822,
+   "created_at": "2025-06-03T09:24:36Z"
+  },
+  {
+   "repo": "magellan2/magellan2",
+   "number": 80,
+   "issue_id": 3113165984,
+   "created_at": "2025-06-03T09:24:39Z"
+  },
+  {
+   "repo": "IST-DASLab/Quartet",
+   "number": 2,
+   "issue_id": 3113166023,
+   "created_at": "2025-06-03T09:24:40Z"
+  },
+  {
+   "repo": "IGNF/cartes.gouv.fr-entree-carto",
+   "number": 613,
+   "issue_id": 3113166069,
+   "created_at": "2025-06-03T09:24:41Z"
+  },
+  {
+   "repo": "zeon256/solid-markdown-wasm",
+   "number": 6,
+   "issue_id": 3113166057,
+   "created_at": "2025-06-03T09:24:41Z"
+  },
+  {
+   "repo": "AvdLee/Swift-Concurrency-Course",
+   "number": 23,
+   "issue_id": 3113166062,
+   "created_at": "2025-06-03T09:24:41Z"
+  },
+  {
+   "repo": "Project-HAMi/community",
+   "number": 19,
+   "issue_id": 3113166182,
+   "created_at": "2025-06-03T09:24:43Z"
+  },
+  {
+   "repo": "BankApp-Org/UBB-SE-2025-Banking",
+   "number": 12,
+   "issue_id": 3113166165,
+   "created_at": "2025-06-03T09:24:43Z"
+  },
+  {
+   "repo": "RobM687/software_mini_project",
+   "number": 11,
+   "issue_id": 3113166256,
+   "created_at": "2025-06-03T09:24:44Z"
+  },
+  {
+   "repo": "JoinBar-project/joinbar-backend",
+   "number": 21,
+   "issue_id": 3113166737,
+   "created_at": "2025-06-03T09:24:47Z"
+  },
+  {
+   "repo": "DFE-Digital/accessibility-manual",
+   "number": 128,
+   "issue_id": 3113166845,
+   "created_at": "2025-06-03T09:24:50Z"
+  },
+  {
+   "repo": "ministero-salute/it-fse-support",
+   "number": 1822,
+   "issue_id": 3113166858,
+   "created_at": "2025-06-03T09:24:50Z"
+  },
+  {
+   "repo": "frymash/unfpa-bystander-intervention",
+   "number": 2,
+   "issue_id": 3113166878,
+   "created_at": "2025-06-03T09:24:50Z"
+  },
+  {
+   "repo": "Heavrnl/nexus-terminal",
+   "number": 63,
+   "issue_id": 3113166913,
+   "created_at": "2025-06-03T09:24:51Z"
+  },
+  {
+   "repo": "Tommie1236/simple-midi-controller",
+   "number": 3,
+   "issue_id": 3113166938,
+   "created_at": "2025-06-03T09:24:51Z"
+  },
+  {
+   "repo": "elastic/integrations",
+   "number": 14121,
+   "issue_id": 3113167078,
+   "created_at": "2025-06-03T09:24:54Z"
+  },
+  {
+   "repo": "tokiwa-software/fuzion-idioms",
+   "number": 361,
+   "issue_id": 3113167127,
+   "created_at": "2025-06-03T09:24:55Z"
+  },
+  {
+   "repo": "Muhammad-Sajjad/bionic-text-reader-chrome-extension",
+   "number": 4,
+   "issue_id": 3113167162,
+   "created_at": "2025-06-03T09:24:56Z"
+  },
+  {
+   "repo": "ziling0410/Orbital-25",
+   "number": 18,
+   "issue_id": 3113167155,
+   "created_at": "2025-06-03T09:24:56Z"
+  },
+  {
+   "repo": "KGU-HouseOfChoi/houseofchoi-FE",
+   "number": 69,
+   "issue_id": 3113167175,
+   "created_at": "2025-06-03T09:24:56Z"
+  },
+  {
+   "repo": "Azure/sonic-mgmt.msft",
+   "number": 357,
+   "issue_id": 3113167237,
+   "created_at": "2025-06-03T09:24:57Z"
+  },
+  {
+   "repo": "trandat27jk/GoTravel",
+   "number": 3,
+   "issue_id": 3113167389,
+   "created_at": "2025-06-03T09:24:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-06-03T09:24:00Z",
+   "end_exclusive": "2025-06-03T09:25:00Z",
+   "total_count": 43,
+   "incomplete_results": false,
+   "enumerated": 43
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "repo": "onegunsamurai/OpenLearning",
+ "repo_id": 1174107868,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "onegunsamurai/OpenLearning",
+  "databaseId": 1174107868,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI-powered learning platform that identifies skill gaps and generates personalized learning plans",
+  "createdAt": "2026-03-06T04:32:03Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 84
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude"
+     }
+    },
+    {
+     "topic": {
+      "name": "education"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "langchain"
+     }
+    },
+    {
+     "topic": {
+      "name": "learning-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2bc0012c08aa80a3ebc97185ec0a11cf8b03c224"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1174107868/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 84
+}

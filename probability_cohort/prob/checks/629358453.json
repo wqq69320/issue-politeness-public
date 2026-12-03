@@ -1,0 +1,17 @@
+{
+ "repo": "VipassanaTech/tipitaka-xml",
+ "repo_id": 629358453,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "VipassanaTech/tipitaka-xml",
+  "exclude": true,
+  "reason": "Religious text corpus. The issue tracker records line corrections for specific XML files.",
+  "url": "https://github.com/VipassanaTech/tipitaka-xml",
+  "evidence_urls": [
+   "https://github.com/VipassanaTech/tipitaka-xml/issues/1433",
+   "https://github.com/VipassanaTech/tipitaka-xml/issues/1434",
+   "https://github.com/VipassanaTech/tipitaka-xml/issues/1435"
+  ]
+ }
+}

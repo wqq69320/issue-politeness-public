@@ -1,0 +1,296 @@
+{
+ "window": {
+  "window_id": "2025Q4-03",
+  "stratum": "2025Q4",
+  "offset_minute": 87622,
+  "start": "2025-11-30T20:22:00Z",
+  "end_exclusive": "2025-11-30T20:23:00Z"
+ },
+ "rows": [
+  {
+   "repo": "QuantumHope/JAIMES-AF",
+   "number": 32,
+   "issue_id": 3678343722,
+   "created_at": "2025-11-30T20:22:00Z"
+  },
+  {
+   "repo": "TU-CSCI2322-FL25/p5-connect-6-7",
+   "number": 13,
+   "issue_id": 3678343720,
+   "created_at": "2025-11-30T20:22:00Z"
+  },
+  {
+   "repo": "Isacnb23/Proyecto-Clinica-Analisis-y-Modelado-Frontend",
+   "number": 28,
+   "issue_id": 3678343730,
+   "created_at": "2025-11-30T20:22:01Z"
+  },
+  {
+   "repo": "Felipe-aprendiendo/Mobile_Mr_Pastel",
+   "number": 98,
+   "issue_id": 3678343733,
+   "created_at": "2025-11-30T20:22:01Z"
+  },
+  {
+   "repo": "montge/Spin",
+   "number": 23,
+   "issue_id": 3678343749,
+   "created_at": "2025-11-30T20:22:02Z"
+  },
+  {
+   "repo": "IAMJehovah1/Gold-Star",
+   "number": 1,
+   "issue_id": 3678343769,
+   "created_at": "2025-11-30T20:22:04Z"
+  },
+  {
+   "repo": "Anassm/software-construction",
+   "number": 167,
+   "issue_id": 3678343794,
+   "created_at": "2025-11-30T20:22:06Z"
+  },
+  {
+   "repo": "scttfrdmn/agenkit",
+   "number": 215,
+   "issue_id": 3678343792,
+   "created_at": "2025-11-30T20:22:06Z"
+  },
+  {
+   "repo": "2AMLogic/vibesql",
+   "number": 3085,
+   "issue_id": 3678343805,
+   "created_at": "2025-11-30T20:22:07Z"
+  },
+  {
+   "repo": "eclipse-platform/eclipse.platform",
+   "number": 2295,
+   "issue_id": 3678343985,
+   "created_at": "2025-11-30T20:22:08Z"
+  },
+  {
+   "repo": "9renpoto/upptime",
+   "number": 12552,
+   "issue_id": 3678344173,
+   "created_at": "2025-11-30T20:22:12Z"
+  },
+  {
+   "repo": "agynio/v1",
+   "number": 1068,
+   "issue_id": 3678344183,
+   "created_at": "2025-11-30T20:22:13Z"
+  },
+  {
+   "repo": "Fed-SKaiNET/skainet-fed",
+   "number": 1,
+   "issue_id": 3678344185,
+   "created_at": "2025-11-30T20:22:13Z"
+  },
+  {
+   "repo": "117HD/RLHD",
+   "number": 820,
+   "issue_id": 3678344193,
+   "created_at": "2025-11-30T20:22:14Z"
+  },
+  {
+   "repo": "jeffblankenburg/collectyourcards.com",
+   "number": 61,
+   "issue_id": 3678344204,
+   "created_at": "2025-11-30T20:22:15Z"
+  },
+  {
+   "repo": "tommyn4ik/EverlightRPSite",
+   "number": 1,
+   "issue_id": 3678344216,
+   "created_at": "2025-11-30T20:22:16Z"
+  },
+  {
+   "repo": "Gabrielcarmop/robot-tests",
+   "number": 196,
+   "issue_id": 3678344220,
+   "created_at": "2025-11-30T20:22:16Z"
+  },
+  {
+   "repo": "CSCE331-Fall2025-900-911/Project3_group51",
+   "number": 124,
+   "issue_id": 3678344214,
+   "created_at": "2025-11-30T20:22:16Z"
+  },
+  {
+   "repo": "2AMLogic/vibesql",
+   "number": 3086,
+   "issue_id": 3678344243,
+   "created_at": "2025-11-30T20:22:18Z"
+  },
+  {
+   "repo": "open-webui/open-webui",
+   "number": 19610,
+   "issue_id": 3678344264,
+   "created_at": "2025-11-30T20:22:21Z"
+  },
+  {
+   "repo": "BDBKCompany/Controle-Financeiro-Pessoal",
+   "number": 17,
+   "issue_id": 3678344289,
+   "created_at": "2025-11-30T20:22:22Z"
+  },
+  {
+   "repo": "CyberTimon/RapidRAW",
+   "number": 484,
+   "issue_id": 3678344313,
+   "created_at": "2025-11-30T20:22:23Z"
+  },
+  {
+   "repo": "rclone/rclone-ui",
+   "number": 94,
+   "issue_id": 3678344353,
+   "created_at": "2025-11-30T20:22:26Z"
+  },
+  {
+   "repo": "JohnMonteir0/eks-with-cilium",
+   "number": 226,
+   "issue_id": 3678344346,
+   "created_at": "2025-11-30T20:22:26Z"
+  },
+  {
+   "repo": "coccinella-labs/browser",
+   "number": 61,
+   "issue_id": 3678344382,
+   "created_at": "2025-11-30T20:22:29Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 62251,
+   "issue_id": 3678344381,
+   "created_at": "2025-11-30T20:22:29Z"
+  },
+  {
+   "repo": "orbstack/orbstack",
+   "number": 2257,
+   "issue_id": 3678344419,
+   "created_at": "2025-11-30T20:22:32Z"
+  },
+  {
+   "repo": "motormetrics/motormetrics",
+   "number": 595,
+   "issue_id": 3678344462,
+   "created_at": "2025-11-30T20:22:36Z"
+  },
+  {
+   "repo": "Diffuse-fi/prime-frontend-monorepo",
+   "number": 116,
+   "issue_id": 3678344812,
+   "created_at": "2025-11-30T20:22:40Z"
+  },
+  {
+   "repo": "Gabrielcarmop/robot-tests",
+   "number": 197,
+   "issue_id": 3678344814,
+   "created_at": "2025-11-30T20:22:40Z"
+  },
+  {
+   "repo": "scttfrdmn/agenkit",
+   "number": 216,
+   "issue_id": 3678344828,
+   "created_at": "2025-11-30T20:22:42Z"
+  },
+  {
+   "repo": "sudoswap/upptime",
+   "number": 3622,
+   "issue_id": 3678344840,
+   "created_at": "2025-11-30T20:22:43Z"
+  },
+  {
+   "repo": "mizarc/waystone-warps",
+   "number": 74,
+   "issue_id": 3678344856,
+   "created_at": "2025-11-30T20:22:44Z"
+  },
+  {
+   "repo": "GESA-KNUST/countenance",
+   "number": 39,
+   "issue_id": 3678344864,
+   "created_at": "2025-11-30T20:22:45Z"
+  },
+  {
+   "repo": "Isacnb23/Proyecto-Clinica-Analisis-y-Modelado-Frontend",
+   "number": 29,
+   "issue_id": 3678344873,
+   "created_at": "2025-11-30T20:22:46Z"
+  },
+  {
+   "repo": "Gabrielcarmop/robot-tests",
+   "number": 198,
+   "issue_id": 3678344897,
+   "created_at": "2025-11-30T20:22:48Z"
+  },
+  {
+   "repo": "WorqHat/worqhat",
+   "number": 43,
+   "issue_id": 3678344921,
+   "created_at": "2025-11-30T20:22:49Z"
+  },
+  {
+   "repo": "bnkglu/Token13-tuw-nlp-ie-2025WS",
+   "number": 1,
+   "issue_id": 3678344925,
+   "created_at": "2025-11-30T20:22:50Z"
+  },
+  {
+   "repo": "octokit/create-octokit-project.js",
+   "number": 428,
+   "issue_id": 3678344946,
+   "created_at": "2025-11-30T20:22:52Z"
+  },
+  {
+   "repo": "scttfrdmn/prism",
+   "number": 326,
+   "issue_id": 3678344982,
+   "created_at": "2025-11-30T20:22:54Z"
+  },
+  {
+   "repo": "beyond-sw-camp/be18-fin-FIVEGUYS-RIA-BE",
+   "number": 83,
+   "issue_id": 3678344979,
+   "created_at": "2025-11-30T20:22:54Z"
+  },
+  {
+   "repo": "Gabrielcarmop/robot-tests",
+   "number": 199,
+   "issue_id": 3678344992,
+   "created_at": "2025-11-30T20:22:55Z"
+  },
+  {
+   "repo": "themesberg/flowbite-svelte",
+   "number": 1867,
+   "issue_id": 3678344997,
+   "created_at": "2025-11-30T20:22:55Z"
+  },
+  {
+   "repo": "vercel/ai",
+   "number": 10730,
+   "issue_id": 3678344999,
+   "created_at": "2025-11-30T20:22:56Z"
+  },
+  {
+   "repo": "jamalbahador65-bit/oeedata-test",
+   "number": 112,
+   "issue_id": 3678345018,
+   "created_at": "2025-11-30T20:22:57Z"
+  },
+  {
+   "repo": "Felipe-aprendiendo/Mobile_Mr_Pastel",
+   "number": 99,
+   "issue_id": 3678345048,
+   "created_at": "2025-11-30T20:22:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-11-30T20:22:00Z",
+   "end_exclusive": "2025-11-30T20:23:00Z",
+   "total_count": 46,
+   "incomplete_results": false,
+   "enumerated": 46
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "repo": "zooniverse/front-end-monorepo",
+ "repo_id": 129710921,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 298,
+ "quarter_counts": {
+  "2025Q1": 44,
+  "2025Q2": 32,
+  "2025Q3": 13,
+  "2025Q4": 48,
+  "2026Q1": 43,
+  "2026Q2": 89,
+  "2026Q3": 18
+ },
+ "pi_issue_given_repo": 0.33557046979865773,
+ "selected": [
+  {
+   "number": 7330,
+   "created_at": "2026-04-20T20:40:16Z"
+  },
+  {
+   "number": 7215,
+   "created_at": "2026-02-03T16:06:13Z"
+  },
+  {
+   "number": 6657,
+   "created_at": "2025-01-30T18:24:30Z"
+  },
+  {
+   "number": 7109,
+   "created_at": "2025-11-11T16:35:11Z"
+  },
+  {
+   "number": 7379,
+   "created_at": "2026-05-04T20:55:29Z"
+  },
+  {
+   "number": 7378,
+   "created_at": "2026-05-04T20:55:22Z"
+  },
+  {
+   "number": 7390,
+   "created_at": "2026-05-04T20:57:06Z"
+  },
+  {
+   "number": 7267,
+   "created_at": "2026-03-10T12:28:14Z"
+  },
+  {
+   "number": 6675,
+   "created_at": "2025-02-10T19:42:58Z"
+  },
+  {
+   "number": 7465,
+   "created_at": "2026-05-28T19:20:21Z"
+  },
+  {
+   "number": 6926,
+   "created_at": "2025-06-09T17:15:32Z"
+  },
+  {
+   "number": 7235,
+   "created_at": "2026-02-22T19:00:10Z"
+  },
+  {
+   "number": 6946,
+   "created_at": "2025-06-27T10:21:26Z"
+  },
+  {
+   "number": 6840,
+   "created_at": "2025-04-15T15:04:14Z"
+  },
+  {
+   "number": 7230,
+   "created_at": "2026-02-19T06:11:17Z"
+  },
+  {
+   "number": 7105,
+   "created_at": "2025-11-09T18:13:28Z"
+  },
+  {
+   "number": 7245,
+   "created_at": "2026-02-25T17:39:14Z"
+  },
+  {
+   "number": 6595,
+   "created_at": "2025-01-01T11:09:46Z"
+  },
+  {
+   "number": 7388,
+   "created_at": "2026-05-04T20:56:52Z"
+  },
+  {
+   "number": 7125,
+   "created_at": "2025-11-29T02:14:50Z"
+  },
+  {
+   "number": 7124,
+   "created_at": "2025-11-28T18:56:59Z"
+  },
+  {
+   "number": 7624,
+   "created_at": "2026-10-01T20:06:57Z"
+  },
+  {
+   "number": 7080,
+   "created_at": "2025-10-24T20:26:10Z"
+  },
+  {
+   "number": 6676,
+   "created_at": "2025-02-10T20:15:26Z"
+  },
+  {
+   "number": 7115,
+   "created_at": "2025-11-19T17:30:15Z"
+  },
+  {
+   "number": 7160,
+   "created_at": "2025-12-17T16:25:21Z"
+  },
+  {
+   "number": 7619,
+   "created_at": "2026-09-30T16:24:55Z"
+  },
+  {
+   "number": 7528,
+   "created_at": "2026-07-30T18:14:58Z"
+  },
+  {
+   "number": 6888,
+   "created_at": "2025-05-10T08:55:41Z"
+  },
+  {
+   "number": 7250,
+   "created_at": "2026-02-26T15:10:56Z"
+  },
+  {
+   "number": 7103,
+   "created_at": "2025-11-09T16:38:31Z"
+  },
+  {
+   "number": 7168,
+   "created_at": "2025-12-18T20:29:25Z"
+  },
+  {
+   "number": 7387,
+   "created_at": "2026-05-04T20:56:44Z"
+  },
+  {
+   "number": 7566,
+   "created_at": "2026-08-24T20:02:42Z"
+  },
+  {
+   "number": 6762,
+   "created_at": "2025-03-15T10:14:58Z"
+  },
+  {
+   "number": 7376,
+   "created_at": "2026-05-04T20:55:07Z"
+  },
+  {
+   "number": 7243,
+   "created_at": "2026-02-25T14:08:58Z"
+  },
+  {
+   "number": 6823,
+   "created_at": "2025-04-04T18:45:39Z"
+  },
+  {
+   "number": 7231,
+   "created_at": "2026-02-19T15:49:43Z"
+  },
+  {
+   "number": 7361,
+   "created_at": "2026-05-04T20:52:56Z"
+  },
+  {
+   "number": 7266,
+   "created_at": "2026-03-10T01:40:13Z"
+  },
+  {
+   "number": 7450,
+   "created_at": "2026-05-21T19:52:26Z"
+  },
+  {
+   "number": 7366,
+   "created_at": "2026-05-04T20:53:31Z"
+  },
+  {
+   "number": 7195,
+   "created_at": "2026-01-23T21:45:07Z"
+  },
+  {
+   "number": 7357,
+   "created_at": "2026-05-01T06:53:25Z"
+  },
+  {
+   "number": 7360,
+   "created_at": "2026-05-04T20:52:44Z"
+  },
+  {
+   "number": 6998,
+   "created_at": "2025-08-22T04:25:23Z"
+  },
+  {
+   "number": 6919,
+   "created_at": "2025-06-03T16:31:41Z"
+  },
+  {
+   "number": 7247,
+   "created_at": "2026-02-25T21:18:05Z"
+  },
+  {
+   "number": 6751,
+   "created_at": "2025-03-11T01:28:23Z"
+  },
+  {
+   "number": 6672,
+   "created_at": "2025-02-07T22:45:08Z"
+  },
+  {
+   "number": 7622,
+   "created_at": "2026-10-01T16:10:47Z"
+  },
+  {
+   "number": 6820,
+   "created_at": "2025-04-04T08:37:08Z"
+  },
+  {
+   "number": 7202,
+   "created_at": "2026-01-28T16:48:40Z"
+  },
+  {
+   "number": 6881,
+   "created_at": "2025-05-07T20:23:47Z"
+  },
+  {
+   "number": 7472,
+   "created_at": "2026-06-02T21:00:45Z"
+  },
+  {
+   "number": 7395,
+   "created_at": "2026-05-04T20:57:41Z"
+  },
+  {
+   "number": 7003,
+   "created_at": "2025-08-24T07:06:24Z"
+  },
+  {
+   "number": 7367,
+   "created_at": "2026-05-04T20:53:38Z"
+  },
+  {
+   "number": 7200,
+   "created_at": "2026-01-28T00:08:05Z"
+  },
+  {
+   "number": 7371,
+   "created_at": "2026-05-04T20:54:15Z"
+  },
+  {
+   "number": 7307,
+   "created_at": "2026-04-09T16:29:54Z"
+  },
+  {
+   "number": 7257,
+   "created_at": "2026-03-05T19:08:25Z"
+  },
+  {
+   "number": 6927,
+   "created_at": "2025-06-10T15:14:12Z"
+  },
+  {
+   "number": 6847,
+   "created_at": "2025-04-17T13:01:48Z"
+  },
+  {
+   "number": 6723,
+   "created_at": "2025-02-27T19:14:17Z"
+  },
+  {
+   "number": 7102,
+   "created_at": "2025-11-09T16:20:46Z"
+  },
+  {
+   "number": 7104,
+   "created_at": "2025-11-09T16:43:37Z"
+  },
+  {
+   "number": 6745,
+   "created_at": "2025-03-08T08:14:19Z"
+  },
+  {
+   "number": 7652,
+   "created_at": "2026-10-21T03:07:20Z"
+  },
+  {
+   "number": 7131,
+   "created_at": "2025-12-03T20:11:17Z"
+  },
+  {
+   "number": 7370,
+   "created_at": "2026-05-04T20:54:08Z"
+  },
+  {
+   "number": 6641,
+   "created_at": "2025-01-22T12:17:38Z"
+  },
+  {
+   "number": 6818,
+   "created_at": "2025-04-03T09:01:41Z"
+  },
+  {
+   "number": 6665,
+   "created_at": "2025-02-04T22:08:24Z"
+  },
+  {
+   "number": 7343,
+   "created_at": "2026-04-23T19:18:52Z"
+  },
+  {
+   "number": 7088,
+   "created_at": "2025-10-30T17:04:30Z"
+  },
+  {
+   "number": 6779,
+   "created_at": "2025-03-19T21:53:07Z"
+  },
+  {
+   "number": 7246,
+   "created_at": "2026-02-25T17:45:07Z"
+  },
+  {
+   "number": 7625,
+   "created_at": "2026-10-01T20:14:55Z"
+  },
+  {
+   "number": 6786,
+   "created_at": "2025-03-21T15:50:16Z"
+  },
+  {
+   "number": 7164,
+   "created_at": "2025-12-18T06:06:03Z"
+  },
+  {
+   "number": 6760,
+   "created_at": "2025-03-14T08:42:27Z"
+  },
+  {
+   "number": 7372,
+   "created_at": "2026-05-04T20:54:32Z"
+  },
+  {
+   "number": 6747,
+   "created_at": "2025-03-08T15:13:53Z"
+  },
+  {
+   "number": 7358,
+   "created_at": "2026-05-04T20:35:02Z"
+  },
+  {
+   "number": 6705,
+   "created_at": "2025-02-20T17:39:08Z"
+  },
+  {
+   "number": 7377,
+   "created_at": "2026-05-04T20:55:15Z"
+  },
+  {
+   "number": 7592,
+   "created_at": "2026-09-16T03:13:03Z"
+  },
+  {
+   "number": 7338,
+   "created_at": "2026-04-22T18:24:13Z"
+  },
+  {
+   "number": 7165,
+   "created_at": "2025-12-18T17:04:04Z"
+  },
+  {
+   "number": 6924,
+   "created_at": "2025-06-04T16:59:13Z"
+  },
+  {
+   "number": 7591,
+   "created_at": "2026-09-16T03:10:06Z"
+  },
+  {
+   "number": 6837,
+   "created_at": "2025-04-13T11:40:45Z"
+  },
+  {
+   "number": 7362,
+   "created_at": "2026-05-04T20:53:03Z"
+  },
+  {
+   "number": 7467,
+   "created_at": "2026-05-29T11:21:33Z"
+  },
+  {
+   "number": 7283,
+   "created_at": "2026-03-25T10:37:04Z"
+  },
+  {
+   "number": 7359,
+   "created_at": "2026-05-04T20:48:28Z"
+  },
+  {
+   "number": 7512,
+   "created_at": "2026-07-07T09:20:12Z"
+  },
+  {
+   "number": 7382,
+   "created_at": "2026-05-04T20:55:54Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 129710921,
+  "nameWithOwner": "zooniverse/front-end-monorepo",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-04-16T08:34:38Z",
+  "description": "A rebuild of the front-end for zooniverse.org",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "952dcd9211fc414af15f395eff44cb03b7ec6339"
+   }
+  },
+  "recent": {
+   "totalCount": 542
+  }
+ },
+ "frame_path": "screen-cache-v1/129710921/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 341,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

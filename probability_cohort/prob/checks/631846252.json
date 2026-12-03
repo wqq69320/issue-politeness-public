@@ -1,0 +1,46 @@
+{
+ "repo": "amaybaum-dev/vprofile-project",
+ "repo_id": 631846252,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 631846252,
+  "nameWithOwner": "amaybaum-dev/vprofile-project",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-04-24T07:26:05Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "80eb1448744dcd3ab7e403f5f4f723c4c6760ae9"
+   }
+  },
+  "recent": {
+   "totalCount": 205
+  }
+ },
+ "frame_path": "screen-cache-v1/631846252/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 56
+}

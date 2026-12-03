@@ -1,0 +1,454 @@
+{
+ "repo": "microsoft/azure-devops-mcp",
+ "repo_id": 984142834,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 671,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 66,
+  "2025Q3": 148,
+  "2025Q4": 89,
+  "2026Q1": 93,
+  "2026Q2": 128,
+  "2026Q3": 109
+ },
+ "pi_issue_given_repo": 0.14903129657228018,
+ "selected": [
+  {
+   "number": 1037,
+   "created_at": "2026-03-19T13:24:13Z"
+  },
+  {
+   "number": 927,
+   "created_at": "2026-02-25T16:58:09Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-06-24T01:48:26Z"
+  },
+  {
+   "number": 1560,
+   "created_at": "2026-08-28T15:47:51Z"
+  },
+  {
+   "number": 1424,
+   "created_at": "2026-07-15T09:54:35Z"
+  },
+  {
+   "number": 1556,
+   "created_at": "2026-08-27T14:57:20Z"
+  },
+  {
+   "number": 1395,
+   "created_at": "2026-06-30T19:59:39Z"
+  },
+  {
+   "number": 635,
+   "created_at": "2025-10-28T07:04:53Z"
+  },
+  {
+   "number": 1067,
+   "created_at": "2026-03-26T10:31:06Z"
+  },
+  {
+   "number": 1577,
+   "created_at": "2026-09-04T03:09:07Z"
+  },
+  {
+   "number": 1260,
+   "created_at": "2026-05-19T07:47:01Z"
+  },
+  {
+   "number": 1639,
+   "created_at": "2026-09-25T13:56:32Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2025-07-10T08:28:41Z"
+  },
+  {
+   "number": 1663,
+   "created_at": "2026-10-04T08:24:18Z"
+  },
+  {
+   "number": 396,
+   "created_at": "2025-08-04T16:53:35Z"
+  },
+  {
+   "number": 493,
+   "created_at": "2025-09-10T09:27:35Z"
+  },
+  {
+   "number": 397,
+   "created_at": "2025-08-04T23:16:17Z"
+  },
+  {
+   "number": 644,
+   "created_at": "2025-10-30T17:26:28Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2025-07-03T10:02:40Z"
+  },
+  {
+   "number": 533,
+   "created_at": "2025-09-26T10:05:15Z"
+  },
+  {
+   "number": 1111,
+   "created_at": "2026-04-07T11:58:54Z"
+  },
+  {
+   "number": 86,
+   "created_at": "2025-06-20T07:43:12Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2026-10-26T16:13:33Z"
+  },
+  {
+   "number": 1348,
+   "created_at": "2026-06-11T21:48:00Z"
+  },
+  {
+   "number": 1555,
+   "created_at": "2026-08-27T06:45:29Z"
+  },
+  {
+   "number": 1132,
+   "created_at": "2026-04-09T11:15:57Z"
+  },
+  {
+   "number": 666,
+   "created_at": "2025-11-05T10:30:28Z"
+  },
+  {
+   "number": 1293,
+   "created_at": "2026-05-28T02:44:23Z"
+  },
+  {
+   "number": 1163,
+   "created_at": "2026-04-19T20:25:56Z"
+  },
+  {
+   "number": 1561,
+   "created_at": "2026-08-28T16:25:20Z"
+  },
+  {
+   "number": 1666,
+   "created_at": "2026-10-06T08:04:39Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2025-07-15T17:21:44Z"
+  },
+  {
+   "number": 753,
+   "created_at": "2025-11-27T13:59:27Z"
+  },
+  {
+   "number": 1265,
+   "created_at": "2026-05-20T07:52:00Z"
+  },
+  {
+   "number": 1634,
+   "created_at": "2026-09-24T05:48:25Z"
+  },
+  {
+   "number": 289,
+   "created_at": "2025-07-16T20:01:31Z"
+  },
+  {
+   "number": 475,
+   "created_at": "2025-08-30T16:34:03Z"
+  },
+  {
+   "number": 755,
+   "created_at": "2025-11-27T16:18:43Z"
+  },
+  {
+   "number": 1000,
+   "created_at": "2026-03-14T00:04:39Z"
+  },
+  {
+   "number": 1406,
+   "created_at": "2026-07-07T13:46:25Z"
+  },
+  {
+   "number": 1398,
+   "created_at": "2026-07-01T13:36:56Z"
+  },
+  {
+   "number": 41,
+   "created_at": "2025-06-12T23:58:41Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2025-07-16T20:36:38Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-07-14T07:24:44Z"
+  },
+  {
+   "number": 1340,
+   "created_at": "2026-06-09T16:57:17Z"
+  },
+  {
+   "number": 1633,
+   "created_at": "2026-09-23T13:53:37Z"
+  },
+  {
+   "number": 1702,
+   "created_at": "2026-10-15T14:30:03Z"
+  },
+  {
+   "number": 1237,
+   "created_at": "2026-05-07T18:29:02Z"
+  },
+  {
+   "number": 1234,
+   "created_at": "2026-05-06T17:05:54Z"
+  },
+  {
+   "number": 748,
+   "created_at": "2025-11-26T05:05:06Z"
+  },
+  {
+   "number": 540,
+   "created_at": "2025-09-30T06:55:24Z"
+  },
+  {
+   "number": 1272,
+   "created_at": "2026-05-22T07:41:27Z"
+  },
+  {
+   "number": 1165,
+   "created_at": "2026-04-20T08:46:27Z"
+  },
+  {
+   "number": 334,
+   "created_at": "2025-07-23T16:46:59Z"
+  },
+  {
+   "number": 1040,
+   "created_at": "2026-03-19T13:28:57Z"
+  },
+  {
+   "number": 794,
+   "created_at": "2025-12-12T15:03:47Z"
+  },
+  {
+   "number": 1223,
+   "created_at": "2026-05-03T04:18:23Z"
+  },
+  {
+   "number": 1036,
+   "created_at": "2026-03-19T13:07:20Z"
+  },
+  {
+   "number": 1605,
+   "created_at": "2026-09-16T15:58:37Z"
+  },
+  {
+   "number": 603,
+   "created_at": "2025-10-16T18:49:28Z"
+  },
+  {
+   "number": 1585,
+   "created_at": "2026-09-07T16:16:07Z"
+  },
+  {
+   "number": 1659,
+   "created_at": "2026-10-01T21:23:38Z"
+  },
+  {
+   "number": 1448,
+   "created_at": "2026-07-23T21:21:08Z"
+  },
+  {
+   "number": 1321,
+   "created_at": "2026-06-03T02:45:59Z"
+  },
+  {
+   "number": 1486,
+   "created_at": "2026-08-03T08:59:27Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-06-19T14:01:15Z"
+  },
+  {
+   "number": 494,
+   "created_at": "2025-09-10T10:15:29Z"
+  },
+  {
+   "number": 682,
+   "created_at": "2025-11-06T11:43:02Z"
+  },
+  {
+   "number": 471,
+   "created_at": "2025-08-27T20:38:02Z"
+  },
+  {
+   "number": 871,
+   "created_at": "2026-01-31T08:30:54Z"
+  },
+  {
+   "number": 353,
+   "created_at": "2025-07-26T14:50:53Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2026-02-18T21:47:52Z"
+  },
+  {
+   "number": 1625,
+   "created_at": "2026-09-22T03:16:57Z"
+  },
+  {
+   "number": 1292,
+   "created_at": "2026-05-27T19:08:46Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-06-19T15:43:49Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-07-07T08:51:55Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2025-07-16T16:14:48Z"
+  },
+  {
+   "number": 1521,
+   "created_at": "2026-08-14T08:32:32Z"
+  },
+  {
+   "number": 1532,
+   "created_at": "2026-08-18T18:17:31Z"
+  },
+  {
+   "number": 790,
+   "created_at": "2025-12-11T08:27:08Z"
+  },
+  {
+   "number": 1142,
+   "created_at": "2026-04-13T23:22:24Z"
+  },
+  {
+   "number": 399,
+   "created_at": "2025-08-05T16:06:52Z"
+  },
+  {
+   "number": 412,
+   "created_at": "2025-08-07T18:53:25Z"
+  },
+  {
+   "number": 1139,
+   "created_at": "2026-04-11T10:45:05Z"
+  },
+  {
+   "number": 892,
+   "created_at": "2026-02-08T05:09:13Z"
+  },
+  {
+   "number": 1096,
+   "created_at": "2026-04-02T06:58:28Z"
+  },
+  {
+   "number": 355,
+   "created_at": "2025-07-28T20:48:18Z"
+  },
+  {
+   "number": 581,
+   "created_at": "2025-10-11T09:12:14Z"
+  },
+  {
+   "number": 1162,
+   "created_at": "2026-04-19T13:11:36Z"
+  },
+  {
+   "number": 523,
+   "created_at": "2025-09-24T08:17:46Z"
+  },
+  {
+   "number": 561,
+   "created_at": "2025-10-05T14:32:56Z"
+  },
+  {
+   "number": 1276,
+   "created_at": "2026-05-23T01:29:57Z"
+  },
+  {
+   "number": 768,
+   "created_at": "2025-12-04T02:31:59Z"
+  },
+  {
+   "number": 903,
+   "created_at": "2026-02-11T20:03:52Z"
+  },
+  {
+   "number": 1131,
+   "created_at": "2026-04-09T11:08:03Z"
+  },
+  {
+   "number": 1318,
+   "created_at": "2026-06-02T17:29:45Z"
+  },
+  {
+   "number": 1262,
+   "created_at": "2026-05-19T16:54:16Z"
+  },
+  {
+   "number": 451,
+   "created_at": "2025-08-21T20:11:56Z"
+  },
+  {
+   "number": 40,
+   "created_at": "2025-06-12T23:53:19Z"
+  },
+  {
+   "number": 1508,
+   "created_at": "2026-08-10T15:58:36Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "microsoft/azure-devops-mcp",
+  "databaseId": 984142834,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.",
+  "createdAt": "2025-05-15T13:12:42Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 791
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c20a169de143d496d6b6ca94f06f99316998890e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/984142834/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 768,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

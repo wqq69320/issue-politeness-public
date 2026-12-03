@@ -1,0 +1,50 @@
+{
+ "repo": "saparj/cisco-ip-phone-selfservice",
+ "repo_id": 1158872107,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "saparj/cisco-ip-phone-selfservice",
+  "databaseId": 1158872107,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Flask-based Cisco IP Phone XML self-service platform for UC requests with approval workflows, tracking, and admin dashboard.",
+  "createdAt": "2026-02-16T02:51:46Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 19
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d44c2d713317836324758f8549add5fae92105fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1158872107/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 19
+}

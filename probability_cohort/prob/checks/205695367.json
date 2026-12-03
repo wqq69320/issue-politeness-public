@@ -1,0 +1,46 @@
+{
+ "repo": "b8809040/Codesee-Sticker",
+ "repo_id": 205695367,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 205695367,
+  "nameWithOwner": "b8809040/Codesee-Sticker",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-09-01T15:25:38Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "96bb603c26908aeca042f954e67bfc48f6a1793b"
+   }
+  },
+  "recent": {
+   "totalCount": 31
+  }
+ },
+ "frame_path": "screen-cache-v1/205695367/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 31
+}

@@ -1,0 +1,485 @@
+{
+ "repo": "typescript-eslint/typescript-eslint",
+ "repo_id": 165536154,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 646,
+ "quarter_counts": {
+  "2025Q1": 118,
+  "2025Q2": 108,
+  "2025Q3": 87,
+  "2025Q4": 75,
+  "2026Q1": 63,
+  "2026Q2": 68,
+  "2026Q3": 101
+ },
+ "pi_issue_given_repo": 0.15479876160990713,
+ "selected": [
+  {
+   "number": 11395,
+   "created_at": "2025-07-14T10:28:11Z"
+  },
+  {
+   "number": 11233,
+   "created_at": "2025-05-21T17:20:01Z"
+  },
+  {
+   "number": 11472,
+   "created_at": "2025-08-11T03:46:46Z"
+  },
+  {
+   "number": 12129,
+   "created_at": "2026-03-12T00:09:00Z"
+  },
+  {
+   "number": 11097,
+   "created_at": "2025-04-23T18:19:06Z"
+  },
+  {
+   "number": 11343,
+   "created_at": "2025-06-25T12:48:42Z"
+  },
+  {
+   "number": 12322,
+   "created_at": "2026-05-10T23:56:51Z"
+  },
+  {
+   "number": 13108,
+   "created_at": "2026-10-26T21:10:50Z"
+  },
+  {
+   "number": 11192,
+   "created_at": "2025-05-08T11:48:44Z"
+  },
+  {
+   "number": 12693,
+   "created_at": "2026-08-12T13:42:18Z"
+  },
+  {
+   "number": 12636,
+   "created_at": "2026-07-30T14:55:50Z"
+  },
+  {
+   "number": 10905,
+   "created_at": "2025-03-01T21:28:36Z"
+  },
+  {
+   "number": 12848,
+   "created_at": "2026-09-08T13:06:41Z"
+  },
+  {
+   "number": 11577,
+   "created_at": "2025-09-07T09:09:53Z"
+  },
+  {
+   "number": 10996,
+   "created_at": "2025-03-25T23:01:15Z"
+  },
+  {
+   "number": 11839,
+   "created_at": "2025-12-11T16:00:32Z"
+  },
+  {
+   "number": 12811,
+   "created_at": "2026-09-02T14:12:18Z"
+  },
+  {
+   "number": 12237,
+   "created_at": "2026-04-17T13:25:00Z"
+  },
+  {
+   "number": 10687,
+   "created_at": "2025-01-20T12:13:00Z"
+  },
+  {
+   "number": 12286,
+   "created_at": "2026-04-27T14:27:08Z"
+  },
+  {
+   "number": 11687,
+   "created_at": "2025-10-09T05:38:15Z"
+  },
+  {
+   "number": 12229,
+   "created_at": "2026-04-17T13:18:35Z"
+  },
+  {
+   "number": 11033,
+   "created_at": "2025-04-07T10:17:27Z"
+  },
+  {
+   "number": 11521,
+   "created_at": "2025-08-21T09:05:13Z"
+  },
+  {
+   "number": 11722,
+   "created_at": "2025-10-27T10:41:09Z"
+  },
+  {
+   "number": 11761,
+   "created_at": "2025-11-14T22:43:47Z"
+  },
+  {
+   "number": 12842,
+   "created_at": "2026-09-07T15:08:38Z"
+  },
+  {
+   "number": 11102,
+   "created_at": "2025-04-25T19:54:46Z"
+  },
+  {
+   "number": 12170,
+   "created_at": "2026-03-26T07:13:45Z"
+  },
+  {
+   "number": 12715,
+   "created_at": "2026-08-16T15:31:07Z"
+  },
+  {
+   "number": 12160,
+   "created_at": "2026-03-24T08:53:53Z"
+  },
+  {
+   "number": 10793,
+   "created_at": "2025-02-05T10:29:21Z"
+  },
+  {
+   "number": 11629,
+   "created_at": "2025-09-24T15:06:45Z"
+  },
+  {
+   "number": 11010,
+   "created_at": "2025-03-29T17:19:07Z"
+  },
+  {
+   "number": 11455,
+   "created_at": "2025-08-05T01:34:35Z"
+  },
+  {
+   "number": 10754,
+   "created_at": "2025-02-01T02:07:09Z"
+  },
+  {
+   "number": 12210,
+   "created_at": "2026-04-10T01:08:45Z"
+  },
+  {
+   "number": 11121,
+   "created_at": "2025-04-30T22:11:59Z"
+  },
+  {
+   "number": 10885,
+   "created_at": "2025-02-25T15:01:27Z"
+  },
+  {
+   "number": 10740,
+   "created_at": "2025-01-29T11:48:01Z"
+  },
+  {
+   "number": 11944,
+   "created_at": "2026-01-08T10:18:53Z"
+  },
+  {
+   "number": 11289,
+   "created_at": "2025-06-09T16:15:18Z"
+  },
+  {
+   "number": 12308,
+   "created_at": "2026-05-04T21:35:29Z"
+  },
+  {
+   "number": 11872,
+   "created_at": "2025-12-26T18:58:25Z"
+  },
+  {
+   "number": 11090,
+   "created_at": "2025-04-19T21:36:29Z"
+  },
+  {
+   "number": 12496,
+   "created_at": "2026-07-06T11:56:28Z"
+  },
+  {
+   "number": 11356,
+   "created_at": "2025-06-30T05:06:05Z"
+  },
+  {
+   "number": 12228,
+   "created_at": "2026-04-17T13:17:55Z"
+  },
+  {
+   "number": 11530,
+   "created_at": "2025-08-25T19:21:53Z"
+  },
+  {
+   "number": 11331,
+   "created_at": "2025-06-22T17:43:18Z"
+  },
+  {
+   "number": 11257,
+   "created_at": "2025-05-30T08:03:30Z"
+  },
+  {
+   "number": 12172,
+   "created_at": "2026-03-28T00:46:00Z"
+  },
+  {
+   "number": 12240,
+   "created_at": "2026-04-17T13:26:37Z"
+  },
+  {
+   "number": 11911,
+   "created_at": "2025-12-31T08:44:15Z"
+  },
+  {
+   "number": 12966,
+   "created_at": "2026-10-04T18:31:07Z"
+  },
+  {
+   "number": 12270,
+   "created_at": "2026-04-23T15:56:31Z"
+  },
+  {
+   "number": 12008,
+   "created_at": "2026-01-29T00:47:20Z"
+  },
+  {
+   "number": 10669,
+   "created_at": "2025-01-17T12:13:53Z"
+  },
+  {
+   "number": 13002,
+   "created_at": "2026-10-10T10:08:27Z"
+  },
+  {
+   "number": 12767,
+   "created_at": "2026-08-26T04:18:41Z"
+  },
+  {
+   "number": 11238,
+   "created_at": "2025-05-21T18:27:39Z"
+  },
+  {
+   "number": 11123,
+   "created_at": "2025-05-01T10:17:22Z"
+  },
+  {
+   "number": 12063,
+   "created_at": "2026-02-14T18:49:19Z"
+  },
+  {
+   "number": 10757,
+   "created_at": "2025-02-01T10:08:21Z"
+  },
+  {
+   "number": 12309,
+   "created_at": "2026-05-05T09:59:43Z"
+  },
+  {
+   "number": 11423,
+   "created_at": "2025-07-24T16:40:54Z"
+  },
+  {
+   "number": 11697,
+   "created_at": "2025-10-13T07:50:34Z"
+  },
+  {
+   "number": 10943,
+   "created_at": "2025-03-12T20:57:45Z"
+  },
+  {
+   "number": 12720,
+   "created_at": "2026-08-18T18:04:35Z"
+  },
+  {
+   "number": 12263,
+   "created_at": "2026-04-21T16:22:05Z"
+  },
+  {
+   "number": 11281,
+   "created_at": "2025-06-07T00:09:38Z"
+  },
+  {
+   "number": 10722,
+   "created_at": "2025-01-28T09:36:16Z"
+  },
+  {
+   "number": 11201,
+   "created_at": "2025-05-11T17:17:21Z"
+  },
+  {
+   "number": 12820,
+   "created_at": "2026-09-04T09:54:20Z"
+  },
+  {
+   "number": 12143,
+   "created_at": "2026-03-18T17:24:32Z"
+  },
+  {
+   "number": 12420,
+   "created_at": "2026-06-10T14:23:44Z"
+  },
+  {
+   "number": 10862,
+   "created_at": "2025-02-21T15:17:09Z"
+  },
+  {
+   "number": 10962,
+   "created_at": "2025-03-17T09:15:36Z"
+  },
+  {
+   "number": 10611,
+   "created_at": "2025-01-05T01:08:20Z"
+  },
+  {
+   "number": 12851,
+   "created_at": "2026-09-09T12:11:47Z"
+  },
+  {
+   "number": 11516,
+   "created_at": "2025-08-20T13:01:02Z"
+  },
+  {
+   "number": 12081,
+   "created_at": "2026-02-24T08:01:01Z"
+  },
+  {
+   "number": 10749,
+   "created_at": "2025-01-31T00:03:50Z"
+  },
+  {
+   "number": 10747,
+   "created_at": "2025-01-30T16:59:10Z"
+  },
+  {
+   "number": 11758,
+   "created_at": "2025-11-14T00:49:49Z"
+  },
+  {
+   "number": 12813,
+   "created_at": "2026-09-02T17:12:54Z"
+  },
+  {
+   "number": 11695,
+   "created_at": "2025-10-11T10:06:52Z"
+  },
+  {
+   "number": 11398,
+   "created_at": "2025-07-15T06:19:20Z"
+  },
+  {
+   "number": 12146,
+   "created_at": "2026-03-19T10:44:33Z"
+  },
+  {
+   "number": 11650,
+   "created_at": "2025-09-27T01:14:47Z"
+  },
+  {
+   "number": 12407,
+   "created_at": "2026-06-06T02:29:55Z"
+  },
+  {
+   "number": 12518,
+   "created_at": "2026-07-08T20:07:26Z"
+  },
+  {
+   "number": 12662,
+   "created_at": "2026-08-05T03:01:15Z"
+  },
+  {
+   "number": 12481,
+   "created_at": "2026-07-02T22:58:41Z"
+  },
+  {
+   "number": 10937,
+   "created_at": "2025-03-10T23:47:14Z"
+  },
+  {
+   "number": 12556,
+   "created_at": "2026-07-16T02:09:54Z"
+  },
+  {
+   "number": 12005,
+   "created_at": "2026-01-28T18:25:41Z"
+  },
+  {
+   "number": 10641,
+   "created_at": "2025-01-13T01:03:08Z"
+  },
+  {
+   "number": 12812,
+   "created_at": "2026-09-02T15:42:33Z"
+  },
+  {
+   "number": 11494,
+   "created_at": "2025-08-18T16:57:59Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "typescript-eslint/typescript-eslint",
+  "databaseId": 165536154,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ":sparkles: Monorepo for all the tooling which enables ESLint to support TypeScript",
+  "createdAt": "2019-01-13T17:52:15Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 6137
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "eslint"
+     }
+    },
+    {
+     "topic": {
+      "name": "eslint-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "tslint"
+     }
+    },
+    {
+     "topic": {
+      "name": "eslintplugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "plugin"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "904973196321a8b480ae4da7414c7dfbd2dbc9ac"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/165536154/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 933,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

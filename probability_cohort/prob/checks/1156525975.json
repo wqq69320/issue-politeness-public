@@ -1,0 +1,48 @@
+{
+ "repo": "EMOD-Hub/issues-and-discussions",
+ "repo_id": 1156525975,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "EMOD-Hub/issues-and-discussions",
+  "databaseId": 1156525975,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A central hub for issues and discussions across the EMOD software ecosystem, covering all projects within this organization and their applications.",
+  "createdAt": "2026-02-12T18:44:51Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 311
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "87ce4481034545830ba24ed0de5d7a33d296ad08"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1156525975/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

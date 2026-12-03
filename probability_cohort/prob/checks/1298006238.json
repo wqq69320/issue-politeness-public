@@ -1,0 +1,101 @@
+{
+ "repo": "PATILYASHH/XPENC",
+ "repo_id": 1298006238,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 87
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "PATILYASHH/XPENC",
+  "databaseId": 1298006238,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "XPENC — Money, tracked honestly. Offline-first personal finance for Android: income, expenses, budgets, dues & on-device bank-SMS auto-capture. No server, no sign-up. Flutter + Drift.",
+  "createdAt": "2026-07-12T05:26:34Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 191
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "budgeting"
+     }
+    },
+    {
+     "topic": {
+      "name": "dart"
+     }
+    },
+    {
+     "topic": {
+      "name": "drift"
+     }
+    },
+    {
+     "topic": {
+      "name": "expense-tracker"
+     }
+    },
+    {
+     "topic": {
+      "name": "flutter"
+     }
+    },
+    {
+     "topic": {
+      "name": "money-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "offline-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "personal-finance"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "df6002b721a62d0339fbea9fecd0f8205d220862"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1298006238/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 149
+}

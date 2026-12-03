@@ -1,0 +1,25 @@
+{
+  "recorded_at_utc": "2026-12-02T00:11:39.401976+00:00",
+  "decision": "Include every certified eligible project in the completed first- and second-phase sample for the primary analysis.",
+  "status": "Post-draw amendment. Recorded after the original 80-project draw. This amendment was not preregistered.",
+  "basis": {
+    "initial_draw_projects": 80,
+    "largest_eligible_issue_inventory_in_initial_draw": 969,
+    "certified_projects_with_more_than_1000_eligible_issues": 15,
+    "certified_projects_total": 156,
+    "reason": "The initial draw omitted all 15 projects with more than 1,000 eligible issues. Including the full certified set retains those projects and removes phase-three sampling variability."
+  },
+  "outcome_blinding": "Outcome retrieval for the original 80 projects had already begun. No outcome values were inspected for, or used to make, this amendment. The observed inputs to the decision were project membership and eligible issue inventory counts.",
+  "amended_phase3": {
+    "rule": "Include all 156 certified projects, without further selection. This is a census conditional on the upstream probability sample.",
+    "conditional_project_inclusion_probability": 1.0
+  },
+  "phase4": {
+    "rule": "Retain the same frozen, outcome-blind within-project draw of up to 100 eligible issues.",
+    "maximum_issues_per_project": 100,
+    "planned_selected_issues": 13733
+  },
+  "weights": "Retain the original project discovery and phase-two inclusion probabilities and the within-project issue inclusion probabilities. Set the conditional phase-three factor to one for the census. Keep the original probabilities for any analysis explicitly using the original 80-project design.",
+  "stopping_rule": "Retrieve the predetermined full issue sample. No continuation, replacement or stopping decision is based on response results.",
+  "audit_trail": "The initial project-draw design and its earlier amendment remain in design.json for audit and comparison."
+}

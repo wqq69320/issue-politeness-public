@@ -1,0 +1,50 @@
+{
+ "repo": "shuttheirprayer/FastChunkGen",
+ "repo_id": 1314663911,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 24
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "shuttheirprayer/FastChunkGen",
+  "databaseId": 1314663911,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "FastChunkGen is forge port of C2ME port with fixes, stability and performance improvements.",
+  "createdAt": "2026-07-28T07:07:43Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 42
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3db2208fed6253dafd7183b8756136c5f9eba564"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1314663911/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 28
+}

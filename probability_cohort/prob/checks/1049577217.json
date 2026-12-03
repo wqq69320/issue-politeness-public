@@ -1,0 +1,66 @@
+{
+ "repo": "opatiny/fawami",
+ "repo_id": 1049577217,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "opatiny/fawami",
+  "databaseId": 1049577217,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Custom genetic algorithm to optimize the placement of textile pattern pieces on fabric in order to reduce waste",
+  "createdAt": "2025-09-03T07:25:19Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 63
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "genetic-algorithm"
+     }
+    },
+    {
+     "topic": {
+      "name": "nesting"
+     }
+    },
+    {
+     "topic": {
+      "name": "textile-waste"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ed014eae4891d744ee12d2df77b4f939dd81a8f8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1049577217/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 63
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "JamesMoriartyDecripto/flow-tower",
+ "repo_id": 1411685313,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "JamesMoriartyDecripto/flow-tower",
+  "databaseId": 1411685313,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Interactive 3D tower of flowchart layers to visualize and inspect AI agents and complex agentic systems.",
+  "createdAt": "2026-10-09T10:46:04Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 205
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edf0aa97c31f87ae01462068ba49b26de729d5a7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1411685313/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 137
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "MMTIS/badger",
+ "repo_id": 946565340,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 4,
+  "2025Q4": 1,
+  "2026Q1": 4,
+  "2026Q2": 1,
+  "2026Q3": 18
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 946565340,
+  "nameWithOwner": "MMTIS/badger",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-11T10:41:02Z",
+  "description": "Timetable conversions",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b19000c3935ec866e150155a32fac62a06fb5e69"
+   }
+  },
+  "recent": {
+   "totalCount": 138
+  }
+ },
+ "frame_path": "screen-cache-v1/946565340/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 97
+}

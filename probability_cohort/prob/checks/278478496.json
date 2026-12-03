@@ -1,0 +1,18 @@
+{
+ "repo": "KATO-Hiro/AtCoderClans",
+ "repo_id": 278478496,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "KATO-Hiro/AtCoderClans",
+  "exclude": true,
+  "reason": "Directory of links/articles; tickets catalogue external resources and changelogs.",
+  "url": "https://github.com/KATO-Hiro/AtCoderClans",
+  "evidence_urls": [
+   "https://github.com/KATO-Hiro/AtCoderClans/issues/9791",
+   "https://github.com/KATO-Hiro/AtCoderClans/issues/13090",
+   "https://github.com/KATO-Hiro/AtCoderClans/issues/13087"
+  ]
+ },
+ "frame_path": "screen-cache-v1/278478496/inventory.json"
+}

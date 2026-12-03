@@ -1,0 +1,50 @@
+{
+ "repo": "jgong5/ATOM",
+ "repo_id": 1351953483,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jgong5/ATOM",
+  "databaseId": 1351953483,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AiTer Optimized Model",
+  "createdAt": "2026-08-31T03:37:17Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2484
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "83daf636d6f55aff1c407725849c504788cef06d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1351953483/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1286
+}

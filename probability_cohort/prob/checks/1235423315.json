@@ -1,0 +1,101 @@
+{
+ "repo": "slopworks-org/any_talker",
+ "repo_id": 1235423315,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 5,
+  "2026Q3": 14
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "slopworks-org/any_talker",
+  "databaseId": 1235423315,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Telegram AI assistant on any OpenRouter model, with spend limits and an admin Web App.",
+  "createdAt": "2026-05-11T10:04:44Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 22
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-sdk"
+     }
+    },
+    {
+     "topic": {
+      "name": "bun"
+     }
+    },
+    {
+     "topic": {
+      "name": "chatbot"
+     }
+    },
+    {
+     "topic": {
+      "name": "grammy"
+     }
+    },
+    {
+     "topic": {
+      "name": "keydb"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "observability"
+     }
+    },
+    {
+     "topic": {
+      "name": "openrouter"
+     }
+    },
+    {
+     "topic": {
+      "name": "prometheus"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a3de315e8a7adec66479c94cf38eb34fc97faa15"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1235423315/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

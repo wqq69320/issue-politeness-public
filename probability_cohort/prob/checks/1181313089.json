@@ -1,0 +1,48 @@
+{
+ "repo": "adybag14-cyber/Zigux",
+ "repo_id": 1181313089,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "adybag14-cyber/Zigux",
+  "databaseId": 1181313089,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Linux kernel re-written in zig ",
+  "createdAt": "2026-03-14T01:33:28Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 13281
+  },
+  "primaryLanguage": {
+   "name": "Zig"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c5f7d3fd6fb1882459ae9daa7bdb64f26576fa9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1181313089/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 13281
+}

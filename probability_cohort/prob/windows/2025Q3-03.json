@@ -1,0 +1,390 @@
+{
+ "window": {
+  "window_id": "2025Q3-03",
+  "stratum": "2025Q3",
+  "offset_minute": 45307,
+  "start": "2025-08-01T11:07:00Z",
+  "end_exclusive": "2025-08-01T11:08:00Z"
+ },
+ "rows": [
+  {
+   "repo": "pattonwebz/accessibility-checker",
+   "number": 4,
+   "issue_id": 3283528035,
+   "created_at": "2025-08-01T11:07:00Z"
+  },
+  {
+   "repo": "deprekate/PHANOTATE",
+   "number": 43,
+   "issue_id": 3283528022,
+   "created_at": "2025-08-01T11:07:00Z"
+  },
+  {
+   "repo": "pythonhealthdatascience/pydesrap_mms",
+   "number": 66,
+   "issue_id": 3283528073,
+   "created_at": "2025-08-01T11:07:01Z"
+  },
+  {
+   "repo": "jonas-grgt/ktea",
+   "number": 75,
+   "issue_id": 3283528067,
+   "created_at": "2025-08-01T11:07:01Z"
+  },
+  {
+   "repo": "betagouv/mon-entreprise",
+   "number": 3877,
+   "issue_id": 3283528216,
+   "created_at": "2025-08-01T11:07:04Z"
+  },
+  {
+   "repo": "expirationrelaymagnitude/nycfuneralhitting",
+   "number": 257,
+   "issue_id": 3283528195,
+   "created_at": "2025-08-01T11:07:04Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 985,
+   "issue_id": 3283528260,
+   "created_at": "2025-08-01T11:07:05Z"
+  },
+  {
+   "repo": "Nexters/tuk-server",
+   "number": 19,
+   "issue_id": 3283528362,
+   "created_at": "2025-08-01T11:07:07Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 986,
+   "issue_id": 3283528448,
+   "created_at": "2025-08-01T11:07:10Z"
+  },
+  {
+   "repo": "blackwhitehere/acme-portal-sdk",
+   "number": 11,
+   "issue_id": 3283528537,
+   "created_at": "2025-08-01T11:07:12Z"
+  },
+  {
+   "repo": "dotrosedotnet/planner-generator",
+   "number": 2,
+   "issue_id": 3283528659,
+   "created_at": "2025-08-01T11:07:15Z"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "number": 259191,
+   "issue_id": 3283528679,
+   "created_at": "2025-08-01T11:07:16Z"
+  },
+  {
+   "repo": "LFDT-Lineth/zkc",
+   "number": 1072,
+   "issue_id": 3283528767,
+   "created_at": "2025-08-01T11:07:18Z"
+  },
+  {
+   "repo": "expirationrelaymagnitude/nycfuneralhitting",
+   "number": 258,
+   "issue_id": 3283528755,
+   "created_at": "2025-08-01T11:07:18Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 987,
+   "issue_id": 3283528804,
+   "created_at": "2025-08-01T11:07:19Z"
+  },
+  {
+   "repo": "gazerofx/airwalk",
+   "number": 2,
+   "issue_id": 3283528815,
+   "created_at": "2025-08-01T11:07:19Z"
+  },
+  {
+   "repo": "ChipaDevTeam/BinaryOptionsTools-v2",
+   "number": 26,
+   "issue_id": 3283528785,
+   "created_at": "2025-08-01T11:07:19Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 988,
+   "issue_id": 3283529049,
+   "created_at": "2025-08-01T11:07:25Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 31660,
+   "issue_id": 3283529124,
+   "created_at": "2025-08-01T11:07:26Z"
+  },
+  {
+   "repo": "vitest-community/vitest-browser-react",
+   "number": 26,
+   "issue_id": 3283529215,
+   "created_at": "2025-08-01T11:07:28Z"
+  },
+  {
+   "repo": "mikerouse/cfc",
+   "number": 95,
+   "issue_id": 3283529208,
+   "created_at": "2025-08-01T11:07:28Z"
+  },
+  {
+   "repo": "grblHAL/core",
+   "number": 786,
+   "issue_id": 3283529243,
+   "created_at": "2025-08-01T11:07:29Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 989,
+   "issue_id": 3283529286,
+   "created_at": "2025-08-01T11:07:30Z"
+  },
+  {
+   "repo": "NytrixFM/nytrixfm-website",
+   "number": 1,
+   "issue_id": 3283529272,
+   "created_at": "2025-08-01T11:07:30Z"
+  },
+  {
+   "repo": "NV-Phong/NV-Phong",
+   "number": 9,
+   "issue_id": 3283529316,
+   "created_at": "2025-08-01T11:07:31Z"
+  },
+  {
+   "repo": "expirationrelaymagnitude/nycfuneralhitting",
+   "number": 259,
+   "issue_id": 3283529365,
+   "created_at": "2025-08-01T11:07:33Z"
+  },
+  {
+   "repo": "bhengu-olwethu1/streets-theory-group",
+   "number": 1,
+   "issue_id": 3283529361,
+   "created_at": "2025-08-01T11:07:33Z"
+  },
+  {
+   "repo": "TwitchRecover/TwitchRecover",
+   "number": 700,
+   "issue_id": 3283529410,
+   "created_at": "2025-08-01T11:07:34Z"
+  },
+  {
+   "repo": "ilpanich/jirust-cli",
+   "number": 39,
+   "issue_id": 3283529413,
+   "created_at": "2025-08-01T11:07:34Z"
+  },
+  {
+   "repo": "marcusrbrown/vbs",
+   "number": 54,
+   "issue_id": 3283529415,
+   "created_at": "2025-08-01T11:07:34Z"
+  },
+  {
+   "repo": "godotengine/godot",
+   "number": 109191,
+   "issue_id": 3283529508,
+   "created_at": "2025-08-01T11:07:35Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 990,
+   "issue_id": 3283529566,
+   "created_at": "2025-08-01T11:07:36Z"
+  },
+  {
+   "repo": "LNVPS/api",
+   "number": 33,
+   "issue_id": 3283529592,
+   "created_at": "2025-08-01T11:07:36Z"
+  },
+  {
+   "repo": "pythonhealthdatascience/rdesrap_mms",
+   "number": 83,
+   "issue_id": 3283529733,
+   "created_at": "2025-08-01T11:07:40Z"
+  },
+  {
+   "repo": "vdslab/theme2025-eucalyptus",
+   "number": 61,
+   "issue_id": 3283529772,
+   "created_at": "2025-08-01T11:07:41Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 991,
+   "issue_id": 3283529843,
+   "created_at": "2025-08-01T11:07:42Z"
+  },
+  {
+   "repo": "eminaldas/Portfolyo",
+   "number": 5,
+   "issue_id": 3283529893,
+   "created_at": "2025-08-01T11:07:43Z"
+  },
+  {
+   "repo": "IntensiveCoLearning/Web3_Internship_Program",
+   "number": 550,
+   "issue_id": 3283529964,
+   "created_at": "2025-08-01T11:07:45Z"
+  },
+  {
+   "repo": "ResearchObject/ro-crate-py",
+   "number": 232,
+   "issue_id": 3283529968,
+   "created_at": "2025-08-01T11:07:45Z"
+  },
+  {
+   "repo": "mantidproject/mantid",
+   "number": 39763,
+   "issue_id": 3283529977,
+   "created_at": "2025-08-01T11:07:46Z"
+  },
+  {
+   "repo": "WhatYouThing/NoFrills",
+   "number": 33,
+   "issue_id": 3283530049,
+   "created_at": "2025-08-01T11:07:47Z"
+  },
+  {
+   "repo": "BfArM-MVH/grz-tools",
+   "number": 318,
+   "issue_id": 3283530075,
+   "created_at": "2025-08-01T11:07:48Z"
+  },
+  {
+   "repo": "mburakunuvar/skills-communicate-using-markdown",
+   "number": 1,
+   "issue_id": 3283530069,
+   "created_at": "2025-08-01T11:07:48Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 992,
+   "issue_id": 3283530086,
+   "created_at": "2025-08-01T11:07:48Z"
+  },
+  {
+   "repo": "expirationrelaymagnitude/nycfuneralhitting",
+   "number": 260,
+   "issue_id": 3283530090,
+   "created_at": "2025-08-01T11:07:48Z"
+  },
+  {
+   "repo": "marcusrbrown/vbs",
+   "number": 55,
+   "issue_id": 3283530093,
+   "created_at": "2025-08-01T11:07:48Z"
+  },
+  {
+   "repo": "bluekyeet/BluedBot",
+   "number": 1,
+   "issue_id": 3283530111,
+   "created_at": "2025-08-01T11:07:49Z"
+  },
+  {
+   "repo": "kestra-io/kestra",
+   "number": 10522,
+   "issue_id": 3283530169,
+   "created_at": "2025-08-01T11:07:50Z"
+  },
+  {
+   "repo": "CFPAOrg/cfpaorg.github.io",
+   "number": 317,
+   "issue_id": 3283530196,
+   "created_at": "2025-08-01T11:07:51Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 993,
+   "issue_id": 3283530284,
+   "created_at": "2025-08-01T11:07:53Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 148781,
+   "issue_id": 3283530361,
+   "created_at": "2025-08-01T11:07:55Z"
+  },
+  {
+   "repo": "pokemon-tabletop-reunited/issues",
+   "number": 994,
+   "issue_id": 3283530484,
+   "created_at": "2025-08-01T11:07:58Z"
+  },
+  {
+   "repo": "peer-observer/peer-observer",
+   "number": 201,
+   "issue_id": 3283530500,
+   "created_at": "2025-08-01T11:07:59Z"
+  },
+  {
+   "repo": "Team-Fwaiya/Back-Princess",
+   "number": 42,
+   "issue_id": 3283530513,
+   "created_at": "2025-08-01T11:07:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-08-01T11:07:00Z",
+   "end_exclusive": "2025-08-01T11:07:03Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 4
+  },
+  {
+   "start": "2025-08-01T11:07:03Z",
+   "end_exclusive": "2025-08-01T11:07:05Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 2
+  },
+  {
+   "start": "2025-08-01T11:07:05Z",
+   "end_exclusive": "2025-08-01T11:07:06Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 1,
+   "graphql_issue_count": 2,
+   "graphql_visible_count": 1,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2025-08-01T11:07:06Z",
+   "end_exclusive": "2025-08-01T11:07:07Z",
+   "total_count": 0,
+   "incomplete_results": false,
+   "enumerated": 0
+  },
+  {
+   "start": "2025-08-01T11:07:07Z",
+   "end_exclusive": "2025-08-01T11:07:15Z",
+   "total_count": 3,
+   "incomplete_results": false,
+   "enumerated": 3
+  },
+  {
+   "start": "2025-08-01T11:07:15Z",
+   "end_exclusive": "2025-08-01T11:07:30Z",
+   "total_count": 12,
+   "incomplete_results": false,
+   "enumerated": 12
+  },
+  {
+   "start": "2025-08-01T11:07:30Z",
+   "end_exclusive": "2025-08-01T11:08:00Z",
+   "total_count": 32,
+   "incomplete_results": false,
+   "enumerated": 32
+  }
+ ]
+}

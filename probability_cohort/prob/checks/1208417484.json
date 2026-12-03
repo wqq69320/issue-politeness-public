@@ -1,0 +1,101 @@
+{
+ "repo": "yschimke/compose-ai-tools",
+ "repo_id": 1208417484,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yschimke/compose-ai-tools",
+  "databaseId": 1208417484,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Helping the Agents Compose the Things",
+  "createdAt": "2026-04-12T08:49:11Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 900
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent-skills"
+     }
+    },
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-skills"
+     }
+    },
+    {
+     "topic": {
+      "name": "compose-multiplatform"
+     }
+    },
+    {
+     "topic": {
+      "name": "gradle-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "jetpack-compose"
+     }
+    },
+    {
+     "topic": {
+      "name": "kotlin"
+     }
+    },
+    {
+     "topic": {
+      "name": "skill-md"
+     }
+    },
+    {
+     "topic": {
+      "name": "vscode-extension"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "840bc4410a05bdcca30fdf319a9e8a8481362df3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1208417484/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 867
+}

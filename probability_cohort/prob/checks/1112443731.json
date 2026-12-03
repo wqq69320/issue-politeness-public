@@ -1,0 +1,101 @@
+{
+ "repo": "oakwood-commons/scafctl",
+ "repo_id": 1112443731,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 4,
+  "2026Q2": 197,
+  "2026Q3": 62
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "oakwood-commons/scafctl",
+  "databaseId": 1112443731,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Declaratively discover data, shape configuration, and run portable workflows for humans and AI agents",
+  "createdAt": "2025-12-08T16:23:47Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 434
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cel"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "configuration"
+     }
+    },
+    {
+     "topic": {
+      "name": "devtools"
+     }
+    },
+    {
+     "topic": {
+      "name": "go"
+     }
+    },
+    {
+     "topic": {
+      "name": "oci"
+     }
+    },
+    {
+     "topic": {
+      "name": "scaffolding"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39aac53f591892ffdea838b61795736333db57d2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1112443731/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 367
+}

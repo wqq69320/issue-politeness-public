@@ -1,0 +1,48 @@
+{
+ "repo": "Torehirth/Holidaze",
+ "repo_id": 1247432354,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Torehirth/Holidaze",
+  "databaseId": 1247432354,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Holidaze is a responsive venue booking platform built with React, TypeScript, Vite and Tailwind CSS for Noroff Project Exam 2.",
+  "createdAt": "2026-05-23T10:02:11Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 34
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "380a6202655aa519fc4d485ec21c64a4a00be4e3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1247432354/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

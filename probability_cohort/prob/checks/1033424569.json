@@ -1,0 +1,44 @@
+{
+ "repo": "Merit-Systems/notifications-staging",
+ "repo_id": 1033424569,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 17,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1033424569,
+  "nameWithOwner": "Merit-Systems/notifications-staging",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-08-06T19:47:08Z",
+  "description": "Merit Notifications",
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "491b33cda623d9b9cae9ce52cf996e6668a77a63"
+   }
+  },
+  "recent": {
+   "totalCount": 23
+  }
+ },
+ "frame_path": "screen-cache-v1/1033424569/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "beinsiculous/insiculous_2d",
+ "repo_id": 968109850,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "beinsiculous/insiculous_2d",
+  "databaseId": 968109850,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-04-17T14:21:00Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 254
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3ae538f214230cae96770efbe3b9633818f40198"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/968109850/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 229
+}

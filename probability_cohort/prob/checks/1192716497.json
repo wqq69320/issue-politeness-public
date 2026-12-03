@@ -1,0 +1,50 @@
+{
+ "repo": "handldigital/ai-not",
+ "repo_id": 1192716497,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 19
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "handldigital/ai-not",
+  "databaseId": 1192716497,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-26T13:48:04Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 275
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "624ac5a9ef78193474df9249eb5d6562b028d367"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1192716497/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 259
+}

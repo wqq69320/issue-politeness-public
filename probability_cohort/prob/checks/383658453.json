@@ -1,0 +1,17 @@
+{
+ "repo": "Sulstice/Uptime-Cheminformatics",
+ "repo_id": 383658453,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "Sulstice/Uptime-Cheminformatics",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/Sulstice/Uptime-Cheminformatics",
+  "evidence_urls": [
+   "https://github.com/Sulstice/Uptime-Cheminformatics/issues/64903",
+   "https://github.com/Sulstice/Uptime-Cheminformatics/issues/66901",
+   "https://github.com/Sulstice/Uptime-Cheminformatics/issues/66900"
+  ]
+ }
+}

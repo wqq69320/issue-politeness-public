@@ -1,0 +1,76 @@
+{
+ "repo": "casehubio/engine",
+ "repo_id": 1155753604,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "casehubio/engine",
+  "databaseId": 1155753604,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "CaseHub Engine is a lightweight backend engine for case management, lifecycle handling, and business workflow logic with a modular and extensible architecture",
+  "createdAt": "2026-02-11T21:36:17Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1144
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "mesh"
+     }
+    },
+    {
+     "topic": {
+      "name": "quarkus"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6645a4a890598ee85844462b6b553594e57be45e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1155753604/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 993
+}

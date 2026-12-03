@@ -1,0 +1,48 @@
+{
+ "repo": "Mardudi55/ParkUZpp",
+ "repo_id": 1185446443,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Mardudi55/ParkUZpp",
+  "databaseId": 1185446443,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-18T15:37:31Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 25
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "044b5b1e9c22827a297c6411976c8079e000d04d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1185446443/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

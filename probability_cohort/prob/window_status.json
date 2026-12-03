@@ -1,0 +1,1109 @@
+{
+ "bins_completed": 58,
+ "bins_planned": 58,
+ "issue_count": 3645,
+ "repo_count": 2590,
+ "results": [
+  {
+   "window_id": "2025Q1-01",
+   "count": 38,
+   "subqueries": [
+    {
+     "start": "2025-01-10T16:13:00Z",
+     "end_exclusive": "2025-01-10T16:14:00Z",
+     "total_count": 38,
+     "incomplete_results": false,
+     "enumerated": 38
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-02",
+   "count": 36,
+   "subqueries": [
+    {
+     "start": "2025-01-13T17:24:00Z",
+     "end_exclusive": "2025-01-13T17:25:00Z",
+     "total_count": 36,
+     "incomplete_results": false,
+     "enumerated": 36
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-03",
+   "count": 54,
+   "subqueries": [
+    {
+     "start": "2025-01-16T17:52:00Z",
+     "end_exclusive": "2025-01-16T17:53:00Z",
+     "total_count": 54,
+     "incomplete_results": false,
+     "enumerated": 54
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-04",
+   "count": 44,
+   "subqueries": [
+    {
+     "start": "2025-01-24T02:49:00Z",
+     "end_exclusive": "2025-01-24T02:50:00Z",
+     "total_count": 44,
+     "incomplete_results": false,
+     "enumerated": 44
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-05",
+   "count": 48,
+   "subqueries": [
+    {
+     "start": "2025-03-04T14:34:00Z",
+     "end_exclusive": "2025-03-04T14:35:00Z",
+     "total_count": 48,
+     "incomplete_results": false,
+     "enumerated": 48
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-06",
+   "count": 20,
+   "subqueries": [
+    {
+     "start": "2025-03-08T15:13:00Z",
+     "end_exclusive": "2025-03-08T15:14:00Z",
+     "total_count": 20,
+     "incomplete_results": false,
+     "enumerated": 20
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-07",
+   "count": 62,
+   "subqueries": [
+    {
+     "start": "2025-03-13T15:39:00Z",
+     "end_exclusive": "2025-03-13T15:40:00Z",
+     "total_count": 62,
+     "incomplete_results": false,
+     "enumerated": 62
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q1-08",
+   "count": 75,
+   "subqueries": [
+    {
+     "start": "2025-03-17T12:58:00Z",
+     "end_exclusive": "2025-03-17T12:59:00Z",
+     "total_count": 75,
+     "incomplete_results": false,
+     "enumerated": 75
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-01",
+   "count": 33,
+   "subqueries": [
+    {
+     "start": "2025-04-01T04:50:00Z",
+     "end_exclusive": "2025-04-01T04:51:00Z",
+     "total_count": 33,
+     "incomplete_results": false,
+     "enumerated": 33
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-02",
+   "count": 29,
+   "subqueries": [
+    {
+     "start": "2025-05-08T01:51:00Z",
+     "end_exclusive": "2025-05-08T01:52:00Z",
+     "total_count": 29,
+     "incomplete_results": false,
+     "enumerated": 29
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-03",
+   "count": 45,
+   "subqueries": [
+    {
+     "start": "2025-05-08T11:57:00Z",
+     "end_exclusive": "2025-05-08T11:58:00Z",
+     "total_count": 45,
+     "incomplete_results": false,
+     "enumerated": 45
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-04",
+   "count": 42,
+   "subqueries": [
+    {
+     "start": "2025-05-08T13:54:00Z",
+     "end_exclusive": "2025-05-08T13:55:00Z",
+     "total_count": 42,
+     "incomplete_results": false,
+     "enumerated": 42
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-05",
+   "count": 43,
+   "subqueries": [
+    {
+     "start": "2025-05-12T18:27:00Z",
+     "end_exclusive": "2025-05-12T18:28:00Z",
+     "total_count": 43,
+     "incomplete_results": false,
+     "enumerated": 43
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-06",
+   "count": 27,
+   "subqueries": [
+    {
+     "start": "2025-05-29T10:18:00Z",
+     "end_exclusive": "2025-05-29T10:18:30Z",
+     "total_count": 18,
+     "incomplete_results": false,
+     "enumerated": 18
+    },
+    {
+     "start": "2025-05-29T10:18:30Z",
+     "end_exclusive": "2025-05-29T10:18:37Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2025-05-29T10:18:37Z",
+     "end_exclusive": "2025-05-29T10:18:38Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 3,
+     "graphql_issue_count": 4,
+     "graphql_visible_count": 3,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2025-05-29T10:18:38Z",
+     "end_exclusive": "2025-05-29T10:18:39Z",
+     "total_count": 0,
+     "incomplete_results": false,
+     "enumerated": 0
+    },
+    {
+     "start": "2025-05-29T10:18:39Z",
+     "end_exclusive": "2025-05-29T10:18:41Z",
+     "total_count": 0,
+     "incomplete_results": false,
+     "enumerated": 0
+    },
+    {
+     "start": "2025-05-29T10:18:41Z",
+     "end_exclusive": "2025-05-29T10:18:45Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2025-05-29T10:18:45Z",
+     "end_exclusive": "2025-05-29T10:19:00Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 4
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-07",
+   "count": 43,
+   "subqueries": [
+    {
+     "start": "2025-06-03T09:24:00Z",
+     "end_exclusive": "2025-06-03T09:25:00Z",
+     "total_count": 43,
+     "incomplete_results": false,
+     "enumerated": 43
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q2-08",
+   "count": 20,
+   "subqueries": [
+    {
+     "start": "2025-06-21T04:42:00Z",
+     "end_exclusive": "2025-06-21T04:43:00Z",
+     "total_count": 20,
+     "incomplete_results": false,
+     "enumerated": 20
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-01",
+   "count": 42,
+   "subqueries": [
+    {
+     "start": "2025-07-17T05:24:00Z",
+     "end_exclusive": "2025-07-17T05:25:00Z",
+     "total_count": 42,
+     "incomplete_results": false,
+     "enumerated": 42
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-02",
+   "count": 22,
+   "subqueries": [
+    {
+     "start": "2025-07-19T14:35:00Z",
+     "end_exclusive": "2025-07-19T14:36:00Z",
+     "total_count": 22,
+     "incomplete_results": false,
+     "enumerated": 22
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-03",
+   "count": 54,
+   "subqueries": [
+    {
+     "start": "2025-08-01T11:07:00Z",
+     "end_exclusive": "2025-08-01T11:07:03Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 4
+    },
+    {
+     "start": "2025-08-01T11:07:03Z",
+     "end_exclusive": "2025-08-01T11:07:05Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 2
+    },
+    {
+     "start": "2025-08-01T11:07:05Z",
+     "end_exclusive": "2025-08-01T11:07:06Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 1,
+     "graphql_issue_count": 2,
+     "graphql_visible_count": 1,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2025-08-01T11:07:06Z",
+     "end_exclusive": "2025-08-01T11:07:07Z",
+     "total_count": 0,
+     "incomplete_results": false,
+     "enumerated": 0
+    },
+    {
+     "start": "2025-08-01T11:07:07Z",
+     "end_exclusive": "2025-08-01T11:07:15Z",
+     "total_count": 3,
+     "incomplete_results": false,
+     "enumerated": 3
+    },
+    {
+     "start": "2025-08-01T11:07:15Z",
+     "end_exclusive": "2025-08-01T11:07:30Z",
+     "total_count": 12,
+     "incomplete_results": false,
+     "enumerated": 12
+    },
+    {
+     "start": "2025-08-01T11:07:30Z",
+     "end_exclusive": "2025-08-01T11:08:00Z",
+     "total_count": 32,
+     "incomplete_results": false,
+     "enumerated": 32
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-04",
+   "count": 32,
+   "subqueries": [
+    {
+     "start": "2025-08-06T23:30:00Z",
+     "end_exclusive": "2025-08-06T23:31:00Z",
+     "total_count": 32,
+     "incomplete_results": false,
+     "enumerated": 32
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-05",
+   "count": 36,
+   "subqueries": [
+    {
+     "start": "2025-08-08T18:01:00Z",
+     "end_exclusive": "2025-08-08T18:02:00Z",
+     "total_count": 36,
+     "incomplete_results": false,
+     "enumerated": 36
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-06",
+   "count": 39,
+   "subqueries": [
+    {
+     "start": "2025-09-05T10:12:00Z",
+     "end_exclusive": "2025-09-05T10:13:00Z",
+     "total_count": 39,
+     "incomplete_results": false,
+     "enumerated": 39
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-07",
+   "count": 35,
+   "subqueries": [
+    {
+     "start": "2025-09-07T18:41:00Z",
+     "end_exclusive": "2025-09-07T18:42:00Z",
+     "total_count": 35,
+     "incomplete_results": false,
+     "enumerated": 35
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q3-08",
+   "count": 19,
+   "subqueries": [
+    {
+     "start": "2025-09-25T05:41:00Z",
+     "end_exclusive": "2025-09-25T05:42:00Z",
+     "total_count": 19,
+     "incomplete_results": false,
+     "enumerated": 19
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-01",
+   "count": 49,
+   "subqueries": [
+    {
+     "start": "2025-10-15T03:01:00Z",
+     "end_exclusive": "2025-10-15T03:01:15Z",
+     "total_count": 14,
+     "incomplete_results": false,
+     "enumerated": 14
+    },
+    {
+     "start": "2025-10-15T03:01:15Z",
+     "end_exclusive": "2025-10-15T03:01:16Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 0,
+     "graphql_issue_count": 1,
+     "graphql_visible_count": 0,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2025-10-15T03:01:16Z",
+     "end_exclusive": "2025-10-15T03:01:18Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 2
+    },
+    {
+     "start": "2025-10-15T03:01:18Z",
+     "end_exclusive": "2025-10-15T03:01:22Z",
+     "total_count": 6,
+     "incomplete_results": false,
+     "enumerated": 6
+    },
+    {
+     "start": "2025-10-15T03:01:22Z",
+     "end_exclusive": "2025-10-15T03:01:30Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 2
+    },
+    {
+     "start": "2025-10-15T03:01:30Z",
+     "end_exclusive": "2025-10-15T03:01:37Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2025-10-15T03:01:37Z",
+     "end_exclusive": "2025-10-15T03:01:39Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2025-10-15T03:01:39Z",
+     "end_exclusive": "2025-10-15T03:01:40Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 2
+    },
+    {
+     "start": "2025-10-15T03:01:40Z",
+     "end_exclusive": "2025-10-15T03:01:41Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 0,
+     "graphql_issue_count": 1,
+     "graphql_visible_count": 0,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2025-10-15T03:01:41Z",
+     "end_exclusive": "2025-10-15T03:01:45Z",
+     "total_count": 0,
+     "incomplete_results": false,
+     "enumerated": 0
+    },
+    {
+     "start": "2025-10-15T03:01:45Z",
+     "end_exclusive": "2025-10-15T03:02:00Z",
+     "total_count": 21,
+     "incomplete_results": false,
+     "enumerated": 21
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-02",
+   "count": 20,
+   "subqueries": [
+    {
+     "start": "2025-10-27T05:04:00Z",
+     "end_exclusive": "2025-10-27T05:05:00Z",
+     "total_count": 20,
+     "incomplete_results": false,
+     "enumerated": 20
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-03",
+   "count": 46,
+   "subqueries": [
+    {
+     "start": "2025-11-30T20:22:00Z",
+     "end_exclusive": "2025-11-30T20:23:00Z",
+     "total_count": 46,
+     "incomplete_results": false,
+     "enumerated": 46
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-04",
+   "count": 71,
+   "subqueries": [
+    {
+     "start": "2025-12-03T10:18:00Z",
+     "end_exclusive": "2025-12-03T10:19:00Z",
+     "total_count": 71,
+     "incomplete_results": false,
+     "enumerated": 71
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-05",
+   "count": 60,
+   "subqueries": [
+    {
+     "start": "2025-12-10T09:01:00Z",
+     "end_exclusive": "2025-12-10T09:02:00Z",
+     "total_count": 60,
+     "incomplete_results": false,
+     "enumerated": 60
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-06",
+   "count": 42,
+   "subqueries": [
+    {
+     "start": "2025-12-10T18:13:00Z",
+     "end_exclusive": "2025-12-10T18:13:15Z",
+     "total_count": 8,
+     "incomplete_results": false,
+     "enumerated": 8
+    },
+    {
+     "start": "2025-12-10T18:13:15Z",
+     "end_exclusive": "2025-12-10T18:13:16Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 0,
+     "graphql_issue_count": 1,
+     "graphql_visible_count": 0,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2025-12-10T18:13:16Z",
+     "end_exclusive": "2025-12-10T18:13:18Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2025-12-10T18:13:18Z",
+     "end_exclusive": "2025-12-10T18:13:22Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 4
+    },
+    {
+     "start": "2025-12-10T18:13:22Z",
+     "end_exclusive": "2025-12-10T18:13:30Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 4
+    },
+    {
+     "start": "2025-12-10T18:13:30Z",
+     "end_exclusive": "2025-12-10T18:14:00Z",
+     "total_count": 25,
+     "incomplete_results": false,
+     "enumerated": 25
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-07",
+   "count": 23,
+   "subqueries": [
+    {
+     "start": "2025-12-21T18:08:00Z",
+     "end_exclusive": "2025-12-21T18:09:00Z",
+     "total_count": 23,
+     "incomplete_results": false,
+     "enumerated": 23
+    }
+   ]
+  },
+  {
+   "window_id": "2025Q4-08",
+   "count": 33,
+   "subqueries": [
+    {
+     "start": "2025-12-23T21:02:00Z",
+     "end_exclusive": "2025-12-23T21:03:00Z",
+     "total_count": 33,
+     "incomplete_results": false,
+     "enumerated": 33
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-01",
+   "count": 29,
+   "subqueries": [
+    {
+     "start": "2026-01-19T00:27:00Z",
+     "end_exclusive": "2026-01-19T00:28:00Z",
+     "total_count": 29,
+     "incomplete_results": false,
+     "enumerated": 29
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-02",
+   "count": 49,
+   "subqueries": [
+    {
+     "start": "2026-01-25T20:22:00Z",
+     "end_exclusive": "2026-01-25T20:23:00Z",
+     "total_count": 49,
+     "incomplete_results": false,
+     "enumerated": 49
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-03",
+   "count": 48,
+   "subqueries": [
+    {
+     "start": "2026-02-07T13:14:00Z",
+     "end_exclusive": "2026-02-07T13:15:00Z",
+     "total_count": 48,
+     "incomplete_results": false,
+     "enumerated": 48
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-04",
+   "count": 42,
+   "subqueries": [
+    {
+     "start": "2026-02-28T11:46:00Z",
+     "end_exclusive": "2026-02-28T11:47:00Z",
+     "total_count": 42,
+     "incomplete_results": false,
+     "enumerated": 42
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-05",
+   "count": 57,
+   "subqueries": [
+    {
+     "start": "2026-03-08T10:01:00Z",
+     "end_exclusive": "2026-03-08T10:02:00Z",
+     "total_count": 57,
+     "incomplete_results": false,
+     "enumerated": 57
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-06",
+   "count": 49,
+   "subqueries": [
+    {
+     "start": "2026-03-08T21:13:00Z",
+     "end_exclusive": "2026-03-08T21:14:00Z",
+     "total_count": 49,
+     "incomplete_results": false,
+     "enumerated": 49
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-07",
+   "count": 69,
+   "subqueries": [
+    {
+     "start": "2026-03-19T10:44:00Z",
+     "end_exclusive": "2026-03-19T10:45:00Z",
+     "total_count": 69,
+     "incomplete_results": false,
+     "enumerated": 69
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q1-08",
+   "count": 61,
+   "subqueries": [
+    {
+     "start": "2026-03-29T16:59:00Z",
+     "end_exclusive": "2026-03-29T17:00:00Z",
+     "total_count": 61,
+     "incomplete_results": false,
+     "enumerated": 61
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-01",
+   "count": 72,
+   "subqueries": [
+    {
+     "start": "2026-04-08T16:11:00Z",
+     "end_exclusive": "2026-04-08T16:12:00Z",
+     "total_count": 72,
+     "incomplete_results": false,
+     "enumerated": 72
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-02",
+   "count": 100,
+   "subqueries": [
+    {
+     "start": "2026-04-12T17:49:00Z",
+     "end_exclusive": "2026-04-12T17:50:00Z",
+     "total_count": 100,
+     "incomplete_results": false,
+     "enumerated": 100
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-03",
+   "count": 55,
+   "subqueries": [
+    {
+     "start": "2026-04-21T05:12:00Z",
+     "end_exclusive": "2026-04-21T05:13:00Z",
+     "total_count": 55,
+     "incomplete_results": false,
+     "enumerated": 55
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-04",
+   "count": 44,
+   "subqueries": [
+    {
+     "start": "2026-05-03T00:25:00Z",
+     "end_exclusive": "2026-05-03T00:26:00Z",
+     "total_count": 44,
+     "incomplete_results": false,
+     "enumerated": 44
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-05",
+   "count": 80,
+   "subqueries": [
+    {
+     "start": "2026-05-12T19:10:00Z",
+     "end_exclusive": "2026-05-12T19:11:00Z",
+     "total_count": 80,
+     "incomplete_results": false,
+     "enumerated": 80
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-06",
+   "count": 60,
+   "subqueries": [
+    {
+     "start": "2026-05-23T10:21:00Z",
+     "end_exclusive": "2026-05-23T10:22:00Z",
+     "total_count": 60,
+     "incomplete_results": false,
+     "enumerated": 60
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-07",
+   "count": 126,
+   "subqueries": [
+    {
+     "start": "2026-06-02T16:52:00Z",
+     "end_exclusive": "2026-06-02T16:53:00Z",
+     "total_count": 126,
+     "incomplete_results": false,
+     "enumerated": 126
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q2-08",
+   "count": 58,
+   "subqueries": [
+    {
+     "start": "2026-06-03T23:17:00Z",
+     "end_exclusive": "2026-06-03T23:18:00Z",
+     "total_count": 58,
+     "incomplete_results": false,
+     "enumerated": 58
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-01",
+   "count": 140,
+   "subqueries": [
+    {
+     "start": "2026-08-02T16:57:00Z",
+     "end_exclusive": "2026-08-02T16:58:00Z",
+     "total_count": 140,
+     "incomplete_results": false,
+     "enumerated": 140
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-02",
+   "count": 97,
+   "subqueries": [
+    {
+     "start": "2026-08-16T08:06:00Z",
+     "end_exclusive": "2026-08-16T08:06:30Z",
+     "total_count": 38,
+     "incomplete_results": false,
+     "enumerated": 38
+    },
+    {
+     "start": "2026-08-16T08:06:30Z",
+     "end_exclusive": "2026-08-16T08:06:37Z",
+     "total_count": 11,
+     "incomplete_results": false,
+     "enumerated": 11
+    },
+    {
+     "start": "2026-08-16T08:06:37Z",
+     "end_exclusive": "2026-08-16T08:06:39Z",
+     "total_count": 5,
+     "incomplete_results": false,
+     "enumerated": 5
+    },
+    {
+     "start": "2026-08-16T08:06:39Z",
+     "end_exclusive": "2026-08-16T08:06:40Z",
+     "total_count": 2,
+     "incomplete_results": false,
+     "enumerated": 1,
+     "graphql_issue_count": 2,
+     "graphql_visible_count": 1,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2026-08-16T08:06:40Z",
+     "end_exclusive": "2026-08-16T08:06:41Z",
+     "total_count": 3,
+     "incomplete_results": false,
+     "enumerated": 3
+    },
+    {
+     "start": "2026-08-16T08:06:41Z",
+     "end_exclusive": "2026-08-16T08:06:45Z",
+     "total_count": 6,
+     "incomplete_results": false,
+     "enumerated": 6
+    },
+    {
+     "start": "2026-08-16T08:06:45Z",
+     "end_exclusive": "2026-08-16T08:07:00Z",
+     "total_count": 33,
+     "incomplete_results": false,
+     "enumerated": 33
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-03",
+   "count": 148,
+   "subqueries": [
+    {
+     "start": "2026-08-19T08:41:00Z",
+     "end_exclusive": "2026-08-19T08:42:00Z",
+     "total_count": 148,
+     "incomplete_results": false,
+     "enumerated": 148
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-04",
+   "count": 81,
+   "subqueries": [
+    {
+     "start": "2026-08-26T06:14:00Z",
+     "end_exclusive": "2026-08-26T06:15:00Z",
+     "total_count": 81,
+     "incomplete_results": false,
+     "enumerated": 81
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-05",
+   "count": 89,
+   "subqueries": [
+    {
+     "start": "2026-09-07T03:15:00Z",
+     "end_exclusive": "2026-09-07T03:16:00Z",
+     "total_count": 89,
+     "incomplete_results": false,
+     "enumerated": 89
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-06",
+   "count": 135,
+   "subqueries": [
+    {
+     "start": "2026-09-08T21:47:00Z",
+     "end_exclusive": "2026-09-08T21:47:03Z",
+     "total_count": 11,
+     "incomplete_results": false,
+     "enumerated": 11
+    },
+    {
+     "start": "2026-09-08T21:47:03Z",
+     "end_exclusive": "2026-09-08T21:47:05Z",
+     "total_count": 3,
+     "incomplete_results": false,
+     "enumerated": 3
+    },
+    {
+     "start": "2026-09-08T21:47:05Z",
+     "end_exclusive": "2026-09-08T21:47:06Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2026-09-08T21:47:06Z",
+     "end_exclusive": "2026-09-08T21:47:07Z",
+     "total_count": 4,
+     "incomplete_results": false,
+     "enumerated": 3,
+     "graphql_issue_count": 4,
+     "graphql_visible_count": 3,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2026-09-08T21:47:07Z",
+     "end_exclusive": "2026-09-08T21:47:15Z",
+     "total_count": 20,
+     "incomplete_results": false,
+     "enumerated": 20
+    },
+    {
+     "start": "2026-09-08T21:47:15Z",
+     "end_exclusive": "2026-09-08T21:47:30Z",
+     "total_count": 28,
+     "incomplete_results": false,
+     "enumerated": 28
+    },
+    {
+     "start": "2026-09-08T21:47:30Z",
+     "end_exclusive": "2026-09-08T21:48:00Z",
+     "total_count": 69,
+     "incomplete_results": false,
+     "enumerated": 69
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-07",
+   "count": 105,
+   "subqueries": [
+    {
+     "start": "2026-09-11T18:21:00Z",
+     "end_exclusive": "2026-09-11T18:22:00Z",
+     "total_count": 105,
+     "incomplete_results": false,
+     "enumerated": 105
+    }
+   ]
+  },
+  {
+   "window_id": "2026Q3-08",
+   "count": 172,
+   "subqueries": [
+    {
+     "start": "2026-09-24T09:15:00Z",
+     "end_exclusive": "2026-09-24T09:16:00Z",
+     "total_count": 172,
+     "incomplete_results": false,
+     "enumerated": 172
+    }
+   ]
+  },
+  {
+   "window_id": "2026Oct-01",
+   "count": 233,
+   "subqueries": [
+    {
+     "start": "2026-10-10T15:49:00Z",
+     "end_exclusive": "2026-10-10T15:49:01Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2026-10-10T15:49:01Z",
+     "end_exclusive": "2026-10-10T15:49:02Z",
+     "total_count": 1,
+     "incomplete_results": false,
+     "enumerated": 1
+    },
+    {
+     "start": "2026-10-10T15:49:02Z",
+     "end_exclusive": "2026-10-10T15:49:03Z",
+     "total_count": 3,
+     "incomplete_results": false,
+     "enumerated": 2,
+     "graphql_issue_count": 3,
+     "graphql_visible_count": 2,
+     "graphql_has_next_page": false,
+     "rest_graphql_visible_ids_equal": true
+    },
+    {
+     "start": "2026-10-10T15:49:03Z",
+     "end_exclusive": "2026-10-10T15:49:07Z",
+     "total_count": 11,
+     "incomplete_results": false,
+     "enumerated": 11
+    },
+    {
+     "start": "2026-10-10T15:49:07Z",
+     "end_exclusive": "2026-10-10T15:49:15Z",
+     "total_count": 29,
+     "incomplete_results": false,
+     "enumerated": 29
+    },
+    {
+     "start": "2026-10-10T15:49:15Z",
+     "end_exclusive": "2026-10-10T15:49:30Z",
+     "total_count": 63,
+     "incomplete_results": false,
+     "enumerated": 63
+    },
+    {
+     "start": "2026-10-10T15:49:30Z",
+     "end_exclusive": "2026-10-10T15:50:00Z",
+     "total_count": 126,
+     "incomplete_results": false,
+     "enumerated": 126
+    }
+   ]
+  },
+  {
+   "window_id": "2026Oct-02",
+   "count": 164,
+   "subqueries": [
+    {
+     "start": "2026-10-19T23:37:00Z",
+     "end_exclusive": "2026-10-19T23:38:00Z",
+     "total_count": 164,
+     "incomplete_results": false,
+     "enumerated": 164
+    }
+   ]
+  }
+ ]
+}

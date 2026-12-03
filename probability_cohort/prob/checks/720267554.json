@@ -1,0 +1,452 @@
+{
+ "repo": "dotenvx/dotenvx",
+ "repo_id": 720267554,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 205,
+ "quarter_counts": {
+  "2025Q1": 34,
+  "2025Q2": 45,
+  "2025Q3": 27,
+  "2025Q4": 25,
+  "2026Q1": 26,
+  "2026Q2": 12,
+  "2026Q3": 29
+ },
+ "pi_issue_given_repo": 0.4878048780487805,
+ "selected": [
+  {
+   "number": 695,
+   "created_at": "2025-11-04T00:27:17Z"
+  },
+  {
+   "number": 924,
+   "created_at": "2026-07-25T08:46:56Z"
+  },
+  {
+   "number": 741,
+   "created_at": "2026-03-02T07:54:50Z"
+  },
+  {
+   "number": 596,
+   "created_at": "2025-05-15T20:55:27Z"
+  },
+  {
+   "number": 515,
+   "created_at": "2025-01-25T07:04:34Z"
+  },
+  {
+   "number": 557,
+   "created_at": "2025-04-01T03:48:22Z"
+  },
+  {
+   "number": 1005,
+   "created_at": "2026-10-04T18:28:19Z"
+  },
+  {
+   "number": 676,
+   "created_at": "2025-09-17T13:59:59Z"
+  },
+  {
+   "number": 911,
+   "created_at": "2026-07-20T21:00:32Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2026-07-21T14:50:31Z"
+  },
+  {
+   "number": 669,
+   "created_at": "2025-09-01T14:10:31Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2025-02-17T12:59:33Z"
+  },
+  {
+   "number": 783,
+   "created_at": "2026-04-10T17:29:13Z"
+  },
+  {
+   "number": 578,
+   "created_at": "2025-05-02T22:04:37Z"
+  },
+  {
+   "number": 964,
+   "created_at": "2026-09-10T08:52:12Z"
+  },
+  {
+   "number": 752,
+   "created_at": "2026-03-18T21:25:11Z"
+  },
+  {
+   "number": 760,
+   "created_at": "2026-03-20T23:01:56Z"
+  },
+  {
+   "number": 525,
+   "created_at": "2025-02-07T06:11:24Z"
+  },
+  {
+   "number": 963,
+   "created_at": "2026-08-31T16:44:19Z"
+  },
+  {
+   "number": 608,
+   "created_at": "2025-06-13T15:55:50Z"
+  },
+  {
+   "number": 672,
+   "created_at": "2025-09-11T14:17:18Z"
+  },
+  {
+   "number": 507,
+   "created_at": "2025-01-09T23:04:44Z"
+  },
+  {
+   "number": 594,
+   "created_at": "2025-05-12T21:21:29Z"
+  },
+  {
+   "number": 719,
+   "created_at": "2025-12-27T16:55:38Z"
+  },
+  {
+   "number": 876,
+   "created_at": "2026-07-09T11:54:15Z"
+  },
+  {
+   "number": 716,
+   "created_at": "2025-12-17T14:14:10Z"
+  },
+  {
+   "number": 989,
+   "created_at": "2026-09-27T12:38:38Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2025-05-05T19:39:17Z"
+  },
+  {
+   "number": 647,
+   "created_at": "2025-07-19T23:39:52Z"
+  },
+  {
+   "number": 726,
+   "created_at": "2026-01-07T18:55:30Z"
+  },
+  {
+   "number": 595,
+   "created_at": "2025-05-15T05:15:45Z"
+  },
+  {
+   "number": 566,
+   "created_at": "2025-04-11T18:58:25Z"
+  },
+  {
+   "number": 1027,
+   "created_at": "2026-10-16T17:32:12Z"
+  },
+  {
+   "number": 816,
+   "created_at": "2026-05-18T06:22:15Z"
+  },
+  {
+   "number": 622,
+   "created_at": "2025-07-07T18:51:20Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2026-04-16T08:44:08Z"
+  },
+  {
+   "number": 761,
+   "created_at": "2026-03-21T01:45:34Z"
+  },
+  {
+   "number": 895,
+   "created_at": "2026-07-15T01:32:38Z"
+  },
+  {
+   "number": 664,
+   "created_at": "2025-08-19T00:02:15Z"
+  },
+  {
+   "number": 535,
+   "created_at": "2025-02-24T22:06:50Z"
+  },
+  {
+   "number": 556,
+   "created_at": "2025-03-30T04:48:03Z"
+  },
+  {
+   "number": 865,
+   "created_at": "2026-07-02T19:42:58Z"
+  },
+  {
+   "number": 730,
+   "created_at": "2026-01-21T04:33:42Z"
+  },
+  {
+   "number": 713,
+   "created_at": "2025-12-10T11:16:58Z"
+  },
+  {
+   "number": 704,
+   "created_at": "2025-11-17T09:07:48Z"
+  },
+  {
+   "number": 941,
+   "created_at": "2026-08-10T16:14:31Z"
+  },
+  {
+   "number": 682,
+   "created_at": "2025-10-07T05:04:01Z"
+  },
+  {
+   "number": 1018,
+   "created_at": "2026-10-09T22:44:37Z"
+  },
+  {
+   "number": 600,
+   "created_at": "2025-05-22T01:58:45Z"
+  },
+  {
+   "number": 636,
+   "created_at": "2025-07-10T07:30:37Z"
+  },
+  {
+   "number": 1012,
+   "created_at": "2026-10-09T07:28:07Z"
+  },
+  {
+   "number": 832,
+   "created_at": "2026-06-03T03:13:36Z"
+  },
+  {
+   "number": 522,
+   "created_at": "2025-02-06T13:10:57Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2026-08-18T02:31:15Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2026-08-18T02:31:32Z"
+  },
+  {
+   "number": 637,
+   "created_at": "2025-07-10T15:01:10Z"
+  },
+  {
+   "number": 736,
+   "created_at": "2026-02-17T00:55:23Z"
+  },
+  {
+   "number": 699,
+   "created_at": "2025-11-09T18:10:36Z"
+  },
+  {
+   "number": 717,
+   "created_at": "2025-12-19T17:58:15Z"
+  },
+  {
+   "number": 503,
+   "created_at": "2025-01-03T00:00:35Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2025-09-12T19:56:51Z"
+  },
+  {
+   "number": 737,
+   "created_at": "2026-02-17T04:27:25Z"
+  },
+  {
+   "number": 671,
+   "created_at": "2025-09-10T05:26:19Z"
+  },
+  {
+   "number": 1016,
+   "created_at": "2026-10-09T22:44:27Z"
+  },
+  {
+   "number": 757,
+   "created_at": "2026-03-20T22:56:15Z"
+  },
+  {
+   "number": 510,
+   "created_at": "2025-01-13T19:30:36Z"
+  },
+  {
+   "number": 633,
+   "created_at": "2025-07-09T21:05:52Z"
+  },
+  {
+   "number": 546,
+   "created_at": "2025-03-10T11:37:50Z"
+  },
+  {
+   "number": 665,
+   "created_at": "2025-08-19T00:19:31Z"
+  },
+  {
+   "number": 776,
+   "created_at": "2026-04-05T00:34:29Z"
+  },
+  {
+   "number": 710,
+   "created_at": "2025-12-02T09:27:11Z"
+  },
+  {
+   "number": 537,
+   "created_at": "2025-02-26T11:55:03Z"
+  },
+  {
+   "number": 628,
+   "created_at": "2025-07-09T16:11:30Z"
+  },
+  {
+   "number": 703,
+   "created_at": "2025-11-13T13:16:02Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2025-02-14T19:58:41Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2026-01-18T16:59:45Z"
+  },
+  {
+   "number": 580,
+   "created_at": "2025-05-02T22:10:46Z"
+  },
+  {
+   "number": 861,
+   "created_at": "2026-07-01T08:23:20Z"
+  },
+  {
+   "number": 748,
+   "created_at": "2026-03-12T12:00:44Z"
+  },
+  {
+   "number": 949,
+   "created_at": "2026-08-17T13:24:12Z"
+  },
+  {
+   "number": 921,
+   "created_at": "2026-07-23T10:29:38Z"
+  },
+  {
+   "number": 640,
+   "created_at": "2025-07-11T18:34:37Z"
+  },
+  {
+   "number": 548,
+   "created_at": "2025-03-12T21:56:17Z"
+  },
+  {
+   "number": 615,
+   "created_at": "2025-06-21T09:49:35Z"
+  },
+  {
+   "number": 684,
+   "created_at": "2025-10-09T18:05:21Z"
+  },
+  {
+   "number": 660,
+   "created_at": "2025-08-07T09:12:33Z"
+  },
+  {
+   "number": 721,
+   "created_at": "2025-12-29T18:44:54Z"
+  },
+  {
+   "number": 667,
+   "created_at": "2025-08-25T10:40:40Z"
+  },
+  {
+   "number": 568,
+   "created_at": "2025-04-15T19:32:28Z"
+  },
+  {
+   "number": 650,
+   "created_at": "2025-07-24T19:30:50Z"
+  },
+  {
+   "number": 735,
+   "created_at": "2026-02-16T12:27:13Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-07-16T22:07:06Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2025-08-18T23:32:03Z"
+  },
+  {
+   "number": 711,
+   "created_at": "2025-12-04T06:02:54Z"
+  },
+  {
+   "number": 610,
+   "created_at": "2025-06-17T17:05:28Z"
+  },
+  {
+   "number": 616,
+   "created_at": "2025-06-21T11:08:20Z"
+  },
+  {
+   "number": 659,
+   "created_at": "2025-08-04T05:35:15Z"
+  },
+  {
+   "number": 779,
+   "created_at": "2026-04-08T03:34:58Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2025-05-05T17:00:26Z"
+  },
+  {
+   "number": 588,
+   "created_at": "2025-05-05T17:55:54Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 720267554,
+  "nameWithOwner": "dotenvx/dotenvx",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-11-18T00:55:16Z",
+  "description": "a secure dotenv—from the creator of `dotenv`",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4a836754a98355fcfaf54cb0cd470f916c90466d"
+   }
+  },
+  "recent": {
+   "totalCount": 256
+  }
+ },
+ "frame_path": "screen-cache-v1/720267554/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 223,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

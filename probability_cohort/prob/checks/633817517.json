@@ -1,0 +1,500 @@
+{
+ "repo": "prefix-dev/pixi",
+ "repo_id": 633817517,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 1304,
+ "quarter_counts": {
+  "2025Q1": 272,
+  "2025Q2": 174,
+  "2025Q3": 188,
+  "2025Q4": 172,
+  "2026Q1": 154,
+  "2026Q2": 158,
+  "2026Q3": 145
+ },
+ "pi_issue_given_repo": 0.07668711656441718,
+ "selected": [
+  {
+   "number": 4768,
+   "created_at": "2025-10-16T12:15:01Z"
+  },
+  {
+   "number": 2859,
+   "created_at": "2025-01-08T17:02:55Z"
+  },
+  {
+   "number": 4591,
+   "created_at": "2025-09-15T17:41:51Z"
+  },
+  {
+   "number": 6416,
+   "created_at": "2026-06-22T16:09:10Z"
+  },
+  {
+   "number": 4831,
+   "created_at": "2025-10-26T01:17:00Z"
+  },
+  {
+   "number": 6891,
+   "created_at": "2026-08-25T15:21:13Z"
+  },
+  {
+   "number": 6994,
+   "created_at": "2026-09-11T17:49:44Z"
+  },
+  {
+   "number": 3995,
+   "created_at": "2025-06-23T13:26:28Z"
+  },
+  {
+   "number": 3856,
+   "created_at": "2025-05-27T21:15:03Z"
+  },
+  {
+   "number": 4418,
+   "created_at": "2025-08-22T15:37:29Z"
+  },
+  {
+   "number": 6584,
+   "created_at": "2026-07-11T20:43:45Z"
+  },
+  {
+   "number": 5556,
+   "created_at": "2026-02-25T04:07:44Z"
+  },
+  {
+   "number": 5604,
+   "created_at": "2026-03-04T13:55:44Z"
+  },
+  {
+   "number": 4623,
+   "created_at": "2025-09-19T14:25:03Z"
+  },
+  {
+   "number": 3340,
+   "created_at": "2025-03-12T14:51:25Z"
+  },
+  {
+   "number": 3539,
+   "created_at": "2025-04-07T20:53:02Z"
+  },
+  {
+   "number": 4954,
+   "created_at": "2025-11-20T18:31:32Z"
+  },
+  {
+   "number": 5639,
+   "created_at": "2026-03-10T10:36:09Z"
+  },
+  {
+   "number": 3532,
+   "created_at": "2025-04-07T15:04:26Z"
+  },
+  {
+   "number": 4722,
+   "created_at": "2025-10-09T14:54:26Z"
+  },
+  {
+   "number": 4162,
+   "created_at": "2025-07-18T09:39:19Z"
+  },
+  {
+   "number": 4293,
+   "created_at": "2025-08-08T12:42:26Z"
+  },
+  {
+   "number": 5053,
+   "created_at": "2025-12-03T14:58:40Z"
+  },
+  {
+   "number": 6496,
+   "created_at": "2026-07-02T08:24:38Z"
+  },
+  {
+   "number": 6024,
+   "created_at": "2026-05-06T12:29:35Z"
+  },
+  {
+   "number": 5433,
+   "created_at": "2026-02-02T18:08:33Z"
+  },
+  {
+   "number": 3937,
+   "created_at": "2025-06-12T13:51:31Z"
+  },
+  {
+   "number": 6288,
+   "created_at": "2026-06-05T06:01:55Z"
+  },
+  {
+   "number": 5667,
+   "created_at": "2026-03-13T11:28:31Z"
+  },
+  {
+   "number": 3324,
+   "created_at": "2025-03-11T11:02:34Z"
+  },
+  {
+   "number": 6649,
+   "created_at": "2026-07-22T19:20:50Z"
+  },
+  {
+   "number": 6160,
+   "created_at": "2026-05-20T10:48:49Z"
+  },
+  {
+   "number": 5382,
+   "created_at": "2026-01-21T09:20:32Z"
+  },
+  {
+   "number": 6159,
+   "created_at": "2026-05-20T10:33:57Z"
+  },
+  {
+   "number": 4131,
+   "created_at": "2025-07-12T19:05:19Z"
+  },
+  {
+   "number": 2972,
+   "created_at": "2025-01-21T13:58:53Z"
+  },
+  {
+   "number": 4715,
+   "created_at": "2025-10-09T06:34:23Z"
+  },
+  {
+   "number": 3753,
+   "created_at": "2025-05-12T19:51:03Z"
+  },
+  {
+   "number": 7214,
+   "created_at": "2026-10-08T23:34:59Z"
+  },
+  {
+   "number": 4878,
+   "created_at": "2025-11-03T16:30:22Z"
+  },
+  {
+   "number": 6057,
+   "created_at": "2026-05-08T23:53:09Z"
+  },
+  {
+   "number": 3022,
+   "created_at": "2025-01-28T08:44:02Z"
+  },
+  {
+   "number": 6493,
+   "created_at": "2026-07-01T18:00:41Z"
+  },
+  {
+   "number": 6530,
+   "created_at": "2026-07-06T07:56:39Z"
+  },
+  {
+   "number": 4237,
+   "created_at": "2025-07-30T09:34:16Z"
+  },
+  {
+   "number": 6020,
+   "created_at": "2026-05-05T18:23:54Z"
+  },
+  {
+   "number": 4334,
+   "created_at": "2025-08-13T12:58:48Z"
+  },
+  {
+   "number": 5200,
+   "created_at": "2025-12-24T08:10:24Z"
+  },
+  {
+   "number": 4474,
+   "created_at": "2025-08-30T12:24:51Z"
+  },
+  {
+   "number": 5906,
+   "created_at": "2026-04-14T16:03:26Z"
+  },
+  {
+   "number": 2816,
+   "created_at": "2025-01-03T09:18:30Z"
+  },
+  {
+   "number": 4909,
+   "created_at": "2025-11-11T10:18:23Z"
+  },
+  {
+   "number": 5928,
+   "created_at": "2026-04-20T15:32:40Z"
+  },
+  {
+   "number": 5976,
+   "created_at": "2026-04-29T10:09:04Z"
+  },
+  {
+   "number": 3546,
+   "created_at": "2025-04-08T13:41:12Z"
+  },
+  {
+   "number": 3625,
+   "created_at": "2025-04-16T15:33:24Z"
+  },
+  {
+   "number": 4185,
+   "created_at": "2025-07-24T02:25:26Z"
+  },
+  {
+   "number": 5865,
+   "created_at": "2026-04-10T01:21:40Z"
+  },
+  {
+   "number": 5125,
+   "created_at": "2025-12-13T13:14:54Z"
+  },
+  {
+   "number": 6557,
+   "created_at": "2026-07-08T09:38:52Z"
+  },
+  {
+   "number": 3517,
+   "created_at": "2025-04-06T03:30:34Z"
+  },
+  {
+   "number": 3003,
+   "created_at": "2025-01-24T13:52:01Z"
+  },
+  {
+   "number": 5079,
+   "created_at": "2025-12-08T17:17:46Z"
+  },
+  {
+   "number": 3990,
+   "created_at": "2025-06-23T08:31:23Z"
+  },
+  {
+   "number": 7337,
+   "created_at": "2026-10-21T19:05:30Z"
+  },
+  {
+   "number": 4856,
+   "created_at": "2025-10-30T10:33:25Z"
+  },
+  {
+   "number": 5077,
+   "created_at": "2025-12-08T14:45:39Z"
+  },
+  {
+   "number": 4216,
+   "created_at": "2025-07-28T11:14:34Z"
+  },
+  {
+   "number": 3160,
+   "created_at": "2025-02-18T12:26:37Z"
+  },
+  {
+   "number": 3743,
+   "created_at": "2025-05-08T23:42:03Z"
+  },
+  {
+   "number": 3199,
+   "created_at": "2025-02-24T13:51:13Z"
+  },
+  {
+   "number": 6439,
+   "created_at": "2026-06-25T07:47:37Z"
+  },
+  {
+   "number": 6490,
+   "created_at": "2026-07-01T13:07:52Z"
+  },
+  {
+   "number": 4588,
+   "created_at": "2025-09-15T14:26:23Z"
+  },
+  {
+   "number": 2977,
+   "created_at": "2025-01-21T16:58:02Z"
+  },
+  {
+   "number": 7165,
+   "created_at": "2026-10-05T09:07:35Z"
+  },
+  {
+   "number": 3028,
+   "created_at": "2025-01-29T11:25:00Z"
+  },
+  {
+   "number": 6390,
+   "created_at": "2026-06-18T09:00:10Z"
+  },
+  {
+   "number": 5245,
+   "created_at": "2026-01-07T14:32:17Z"
+  },
+  {
+   "number": 5724,
+   "created_at": "2026-03-19T00:56:14Z"
+  },
+  {
+   "number": 4042,
+   "created_at": "2025-06-27T14:56:28Z"
+  },
+  {
+   "number": 4081,
+   "created_at": "2025-07-04T08:02:11Z"
+  },
+  {
+   "number": 6431,
+   "created_at": "2026-06-23T21:23:47Z"
+  },
+  {
+   "number": 2820,
+   "created_at": "2025-01-03T09:27:28Z"
+  },
+  {
+   "number": 5212,
+   "created_at": "2025-12-29T10:59:03Z"
+  },
+  {
+   "number": 5743,
+   "created_at": "2026-03-20T21:25:33Z"
+  },
+  {
+   "number": 3887,
+   "created_at": "2025-06-03T07:37:41Z"
+  },
+  {
+   "number": 6155,
+   "created_at": "2026-05-19T14:40:37Z"
+  },
+  {
+   "number": 5343,
+   "created_at": "2025-11-19T04:18:55Z"
+  },
+  {
+   "number": 2794,
+   "created_at": "2025-01-02T14:44:19Z"
+  },
+  {
+   "number": 6126,
+   "created_at": "2026-05-15T04:40:26Z"
+  },
+  {
+   "number": 3150,
+   "created_at": "2025-02-17T09:49:44Z"
+  },
+  {
+   "number": 6185,
+   "created_at": "2026-05-22T14:42:13Z"
+  },
+  {
+   "number": 6238,
+   "created_at": "2026-05-29T08:23:23Z"
+  },
+  {
+   "number": 4576,
+   "created_at": "2025-09-12T05:16:43Z"
+  },
+  {
+   "number": 5285,
+   "created_at": "2026-01-13T13:30:46Z"
+  },
+  {
+   "number": 7040,
+   "created_at": "2026-09-17T14:06:44Z"
+  },
+  {
+   "number": 6689,
+   "created_at": "2026-07-28T05:09:51Z"
+  },
+  {
+   "number": 4761,
+   "created_at": "2025-10-15T09:03:44Z"
+  },
+  {
+   "number": 3585,
+   "created_at": "2025-04-14T06:55:27Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "prefix-dev/pixi",
+  "databaseId": 633817517,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem.",
+  "createdAt": "2023-04-28T10:51:16Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 2823
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "conda"
+     }
+    },
+    {
+     "topic": {
+      "name": "conda-environment"
+     }
+    },
+    {
+     "topic": {
+      "name": "conda-packages"
+     }
+    },
+    {
+     "topic": {
+      "name": "package-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "package-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "package-manager-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "python-virtual-environment"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust-lang"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5222ecf540aefad9362c4aabd2028f6bd154d315"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/633817517/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1628,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

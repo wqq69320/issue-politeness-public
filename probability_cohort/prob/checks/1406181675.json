@@ -1,0 +1,81 @@
+{
+ "repo": "lean-pkg/lean-pkg",
+ "repo_id": 1406181675,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lean-pkg/lean-pkg",
+  "databaseId": 1406181675,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "lean-pkg: lifecycle registry and trust gate for Lean 4 verification packages (comparator/nanoda acceptance bar)",
+  "createdAt": "2026-10-05T17:54:51Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 113
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "formal-verification"
+     }
+    },
+    {
+     "topic": {
+      "name": "lean"
+     }
+    },
+    {
+     "topic": {
+      "name": "lean4"
+     }
+    },
+    {
+     "topic": {
+      "name": "mathlib"
+     }
+    },
+    {
+     "topic": {
+      "name": "package-registry"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducibility"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b64bf2dff673fcafc540edd37b801a2a7dc97b7f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1406181675/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 101
+}

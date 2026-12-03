@@ -1,0 +1,356 @@
+{
+ "repo": "the-via/app",
+ "repo_id": 386837003,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 76,
+ "quarter_counts": {
+  "2025Q1": 23,
+  "2025Q2": 10,
+  "2025Q3": 12,
+  "2025Q4": 9,
+  "2026Q1": 4,
+  "2026Q2": 12,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 319,
+   "created_at": "2025-04-04T15:51:24Z"
+  },
+  {
+   "number": 292,
+   "created_at": "2025-01-24T10:48:36Z"
+  },
+  {
+   "number": 389,
+   "created_at": "2026-04-14T20:08:45Z"
+  },
+  {
+   "number": 297,
+   "created_at": "2025-02-06T16:10:14Z"
+  },
+  {
+   "number": 361,
+   "created_at": "2025-12-27T09:28:31Z"
+  },
+  {
+   "number": 332,
+   "created_at": "2025-06-10T08:51:46Z"
+  },
+  {
+   "number": 348,
+   "created_at": "2025-08-30T06:21:34Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2025-03-04T21:07:16Z"
+  },
+  {
+   "number": 377,
+   "created_at": "2026-03-16T14:19:14Z"
+  },
+  {
+   "number": 437,
+   "created_at": "2026-09-27T11:47:16Z"
+  },
+  {
+   "number": 313,
+   "created_at": "2025-03-11T12:45:43Z"
+  },
+  {
+   "number": 406,
+   "created_at": "2026-05-28T04:57:17Z"
+  },
+  {
+   "number": 346,
+   "created_at": "2025-08-20T17:10:41Z"
+  },
+  {
+   "number": 326,
+   "created_at": "2025-05-19T14:56:00Z"
+  },
+  {
+   "number": 330,
+   "created_at": "2025-06-06T07:02:01Z"
+  },
+  {
+   "number": 289,
+   "created_at": "2025-01-15T06:53:00Z"
+  },
+  {
+   "number": 341,
+   "created_at": "2025-07-21T23:07:58Z"
+  },
+  {
+   "number": 345,
+   "created_at": "2025-08-05T11:17:50Z"
+  },
+  {
+   "number": 302,
+   "created_at": "2025-02-14T10:51:29Z"
+  },
+  {
+   "number": 331,
+   "created_at": "2025-06-09T21:15:24Z"
+  },
+  {
+   "number": 394,
+   "created_at": "2026-04-22T13:39:21Z"
+  },
+  {
+   "number": 305,
+   "created_at": "2025-02-28T20:18:04Z"
+  },
+  {
+   "number": 404,
+   "created_at": "2026-05-24T16:52:57Z"
+  },
+  {
+   "number": 344,
+   "created_at": "2025-08-05T03:26:25Z"
+  },
+  {
+   "number": 303,
+   "created_at": "2025-02-16T21:14:38Z"
+  },
+  {
+   "number": 293,
+   "created_at": "2025-01-28T01:09:16Z"
+  },
+  {
+   "number": 294,
+   "created_at": "2025-01-29T14:15:47Z"
+  },
+  {
+   "number": 388,
+   "created_at": "2026-04-11T17:32:14Z"
+  },
+  {
+   "number": 403,
+   "created_at": "2026-05-19T19:38:56Z"
+  },
+  {
+   "number": 354,
+   "created_at": "2025-10-23T18:53:05Z"
+  },
+  {
+   "number": 402,
+   "created_at": "2026-05-19T02:36:01Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2025-03-07T20:16:13Z"
+  },
+  {
+   "number": 427,
+   "created_at": "2026-07-14T13:04:55Z"
+  },
+  {
+   "number": 291,
+   "created_at": "2025-01-20T06:59:52Z"
+  },
+  {
+   "number": 355,
+   "created_at": "2025-10-31T19:00:59Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2025-12-29T10:40:33Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-01-26T08:10:22Z"
+  },
+  {
+   "number": 321,
+   "created_at": "2025-04-10T14:53:41Z"
+  },
+  {
+   "number": 393,
+   "created_at": "2026-04-21T02:46:16Z"
+  },
+  {
+   "number": 323,
+   "created_at": "2025-05-01T23:33:57Z"
+  },
+  {
+   "number": 395,
+   "created_at": "2026-04-25T13:27:44Z"
+  },
+  {
+   "number": 349,
+   "created_at": "2025-09-18T14:43:58Z"
+  },
+  {
+   "number": 398,
+   "created_at": "2026-05-02T15:32:28Z"
+  },
+  {
+   "number": 315,
+   "created_at": "2025-03-23T00:28:42Z"
+  },
+  {
+   "number": 400,
+   "created_at": "2026-05-15T13:13:38Z"
+  },
+  {
+   "number": 431,
+   "created_at": "2026-07-27T18:16:13Z"
+  },
+  {
+   "number": 287,
+   "created_at": "2025-01-09T02:16:53Z"
+  },
+  {
+   "number": 320,
+   "created_at": "2025-04-08T13:38:00Z"
+  },
+  {
+   "number": 322,
+   "created_at": "2025-04-11T09:02:33Z"
+  },
+  {
+   "number": 357,
+   "created_at": "2025-11-14T02:18:31Z"
+  },
+  {
+   "number": 336,
+   "created_at": "2025-07-09T12:51:30Z"
+  },
+  {
+   "number": 311,
+   "created_at": "2025-03-08T03:08:06Z"
+  },
+  {
+   "number": 422,
+   "created_at": "2026-07-12T23:48:58Z"
+  },
+  {
+   "number": 301,
+   "created_at": "2025-02-13T02:40:07Z"
+  },
+  {
+   "number": 387,
+   "created_at": "2026-04-02T17:24:35Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2025-01-16T17:52:36Z"
+  },
+  {
+   "number": 438,
+   "created_at": "2026-10-11T13:54:33Z"
+  },
+  {
+   "number": 306,
+   "created_at": "2025-03-03T10:29:14Z"
+  },
+  {
+   "number": 343,
+   "created_at": "2025-07-27T15:27:54Z"
+  },
+  {
+   "number": 304,
+   "created_at": "2025-02-19T14:07:58Z"
+  },
+  {
+   "number": 433,
+   "created_at": "2026-08-24T05:47:38Z"
+  },
+  {
+   "number": 340,
+   "created_at": "2025-07-21T23:05:56Z"
+  },
+  {
+   "number": 288,
+   "created_at": "2025-01-10T21:39:14Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2025-02-06T16:25:32Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2025-03-04T20:45:17Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2025-03-21T03:29:36Z"
+  },
+  {
+   "number": 380,
+   "created_at": "2026-03-20T07:15:33Z"
+  },
+  {
+   "number": 359,
+   "created_at": "2025-12-25T03:43:49Z"
+  },
+  {
+   "number": 356,
+   "created_at": "2025-10-31T19:43:43Z"
+  },
+  {
+   "number": 386,
+   "created_at": "2026-03-31T14:58:43Z"
+  },
+  {
+   "number": 347,
+   "created_at": "2025-08-26T11:18:25Z"
+  },
+  {
+   "number": 335,
+   "created_at": "2025-07-07T16:24:37Z"
+  },
+  {
+   "number": 342,
+   "created_at": "2025-07-26T17:58:40Z"
+  },
+  {
+   "number": 324,
+   "created_at": "2025-05-13T22:11:14Z"
+  },
+  {
+   "number": 363,
+   "created_at": "2025-12-30T22:23:02Z"
+  },
+  {
+   "number": 353,
+   "created_at": "2025-10-05T11:39:07Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 386837003,
+  "nameWithOwner": "the-via/app",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-07-17T04:36:08Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "75a7275fd4e13b20f6d646583c5b6cbac8a9e92d"
+   }
+  },
+  "recent": {
+   "totalCount": 103
+  }
+ },
+ "frame_path": "screen-cache-v1/386837003/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 81,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

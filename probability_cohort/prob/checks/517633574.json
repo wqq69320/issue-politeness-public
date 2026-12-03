@@ -1,0 +1,101 @@
+{
+ "repo": "RoseauTechnologies/Roseau_Load_Flow",
+ "repo_id": 517633574,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "RoseauTechnologies/Roseau_Load_Flow",
+  "databaseId": 517633574,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A powerful multi-phase load flow solver, by Roseau Technologies",
+  "createdAt": "2022-07-25T11:16:07Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 113
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "load-flow"
+     }
+    },
+    {
+     "topic": {
+      "name": "loadflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "newton-raphson"
+     }
+    },
+    {
+     "topic": {
+      "name": "power"
+     }
+    },
+    {
+     "topic": {
+      "name": "powerflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "state-estimation"
+     }
+    },
+    {
+     "topic": {
+      "name": "3-phase"
+     }
+    },
+    {
+     "topic": {
+      "name": "three-phase"
+     }
+    },
+    {
+     "topic": {
+      "name": "power-flow"
+     }
+    },
+    {
+     "topic": {
+      "name": "power-systems"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1ed864c272099e5c584083498da3961ba81a24c5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/517633574/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 28
+}

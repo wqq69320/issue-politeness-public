@@ -1,0 +1,48 @@
+{
+ "repo": "fjure/idle-factory-game",
+ "repo_id": 1367704050,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "fjure/idle-factory-game",
+  "databaseId": 1367704050,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-12T21:31:29Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 390
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2a257a67c0fc3a96b8b9b50d72f35f921c84fcbf"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1367704050/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 270
+}

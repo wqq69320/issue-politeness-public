@@ -1,0 +1,46 @@
+{
+ "repo": "v79/ProjectKuiper",
+ "repo_id": 915942659,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 915942659,
+  "nameWithOwner": "v79/ProjectKuiper",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-13T06:35:52Z",
+  "description": "A 2D, turn based solar system exploration game with a strong focus on research and a technology web. Build using the Godot engine and scripted in Kotlin.",
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d37b06fdc71adff425e153f61a8946b0b67b0902"
+   }
+  },
+  "recent": {
+   "totalCount": 43
+  }
+ },
+ "frame_path": "screen-cache-v1/915942659/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 43
+}

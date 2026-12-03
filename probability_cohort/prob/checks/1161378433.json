@@ -1,0 +1,101 @@
+{
+ "repo": "LeanAndMean/mach10",
+ "repo_id": 1161378433,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "LeanAndMean/mach10",
+  "databaseId": 1161378433,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Claude Code plugin for structured, AI-driven software development. Orchestrates complex workflows -- from issue assessment to staged implementation to review and merge -- giving developers the speed of full automation with the control of human-in-the-loop checkpoints.",
+  "createdAt": "2026-02-19T03:19:53Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 94
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agentic-coding"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-review"
+     }
+    },
+    {
+     "topic": {
+      "name": "context-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-workflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "issue-to-pr"
+     }
+    },
+    {
+     "topic": {
+      "name": "productivity"
+     }
+    },
+    {
+     "topic": {
+      "name": "pull-request"
+     }
+    },
+    {
+     "topic": {
+      "name": "spec-driven-development"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c369608c4a2314cbf604201fe7cfdbc3372f34fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1161378433/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 94
+}

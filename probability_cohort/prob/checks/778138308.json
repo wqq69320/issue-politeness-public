@@ -1,0 +1,48 @@
+{
+ "repo": "fessionalpro/professional-razor",
+ "repo_id": 778138308,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 778138308,
+  "nameWithOwner": "fessionalpro/professional-razor",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-27T06:36:14Z",
+  "description": "Use front-end tech (Vue/Css/Ts) to build multi-platform from one codebase, suitable for small team and app to write logic once, run anywhere.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ae176c04518c190e67945db78dbf644764fd9aea"
+   }
+  },
+  "recent": {
+   "totalCount": 69
+  }
+ },
+ "frame_path": "screen-cache-v1/778138308/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 56
+}

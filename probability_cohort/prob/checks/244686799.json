@@ -1,0 +1,50 @@
+{
+ "repo": "OWASP/IoT-Security-Verification-Standard-ISVS",
+ "repo_id": 244686799,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "OWASP/IoT-Security-Verification-Standard-ISVS",
+  "databaseId": 244686799,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OWASP IoT Security Verification Standard (ISVS)",
+  "createdAt": "2020-03-03T16:30:59Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 55
+  },
+  "primaryLanguage": {
+   "name": "TeX"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edfda29ba88bd6397aff3709f9c166f7b3b2db3a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/244686799/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 14
+}

@@ -1,0 +1,76 @@
+{
+ "repo": "openwallet-foundation-labs/identity-common-ts",
+ "repo_id": 1149978351,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 14,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 6,
+  "2026Q1": 7,
+  "2026Q2": 8,
+  "2026Q3": 24
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "openwallet-foundation-labs/identity-common-ts",
+  "databaseId": 1149978351,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Identity Common TypeScript provides a shared library of TypeScript types and utilities for identity-related projects, promoting consistency and reducing duplication across the ecosystem.",
+  "createdAt": "2026-02-04T18:35:44Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 89
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "oauth2"
+     }
+    },
+    {
+     "topic": {
+      "name": "openid4vci"
+     }
+    },
+    {
+     "topic": {
+      "name": "openid4vp"
+     }
+    },
+    {
+     "topic": {
+      "name": "dcql"
+     }
+    },
+    {
+     "topic": {
+      "name": "eudi"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2734f4af9b18896256cb94ece254e9a8b2b5acf8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1149978351/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78
+}

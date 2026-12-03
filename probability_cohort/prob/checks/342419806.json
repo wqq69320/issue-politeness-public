@@ -1,0 +1,48 @@
+{
+ "repo": "HDFGroup/hdfview",
+ "repo_id": 342419806,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 5,
+  "2025Q3": 1,
+  "2025Q4": 8,
+  "2026Q1": 3,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 342419806,
+  "nameWithOwner": "HDFGroup/hdfview",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-02-26T00:44:42Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f504f44dd2bcb7738b3625cf4572a7d5c6322c30"
+   }
+  },
+  "recent": {
+   "totalCount": 79
+  }
+ },
+ "frame_path": "screen-cache-v1/342419806/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 49
+}

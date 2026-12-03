@@ -1,0 +1,50 @@
+{
+ "repo": "clioo/drogon",
+ "repo_id": 1358475089,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "clioo/drogon",
+  "databaseId": 1358475089,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The open-source ADE for ambitious builds. Coordinate agents across the vendors you already pay for, inspect their work graph, and track token usage. Available for Mac, Developer ID signed and notarized.",
+  "createdAt": "2026-09-05T18:51:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 146
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "de1639f18aece711f3fb5cbb17449a420ceabb1d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1358475089/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 146
+}

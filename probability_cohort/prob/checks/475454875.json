@@ -1,0 +1,17 @@
+{
+ "repo": "tiekoettercom/searx-instances-uptime",
+ "repo_id": 475454875,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "tiekoettercom/searx-instances-uptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/tiekoettercom/searx-instances-uptime",
+  "evidence_urls": [
+   "https://github.com/tiekoettercom/searx-instances-uptime/issues/20699",
+   "https://github.com/tiekoettercom/searx-instances-uptime/issues/28584",
+   "https://github.com/tiekoettercom/searx-instances-uptime/issues/28583"
+  ]
+ }
+}

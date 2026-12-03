@@ -1,0 +1,101 @@
+{
+ "repo": "aws-samples/sample-aws-genai-db-modernizer",
+ "repo_id": 985010962,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 4,
+  "2026Q3": 38
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "aws-samples/sample-aws-genai-db-modernizer",
+  "databaseId": 985010962,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Assess a relational database for modernization on AWS. Analyzes your real schema and queries, scores each query pattern against purpose-built engines (DynamoDB, DocumentDB, Aurora, OpenSearch, ElastiCache), and produces schema designs, migration waves and cost estimates. Runs locally with Claude Code.",
+  "createdAt": "2025-05-16T22:43:34Z",
+  "licenseInfo": {
+   "spdxId": "MIT-0"
+  },
+  "issues": {
+   "totalCount": 1385
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "aurora"
+     }
+    },
+    {
+     "topic": {
+      "name": "aws"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-migration"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-modernization"
+     }
+    },
+    {
+     "topic": {
+      "name": "documentdb"
+     }
+    },
+    {
+     "topic": {
+      "name": "dynamodb"
+     }
+    },
+    {
+     "topic": {
+      "name": "elasticache"
+     }
+    },
+    {
+     "topic": {
+      "name": "generative-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "mysql"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6a4dbc615a113a212db9345c1f0cdeee5bb0b6eb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/985010962/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 835
+}

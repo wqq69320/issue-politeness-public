@@ -1,0 +1,46 @@
+{
+ "repo": "daniego2/minishell",
+ "repo_id": 931019900,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 931019900,
+  "nameWithOwner": "daniego2/minishell",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-11T15:39:06Z",
+  "description": "minishell 42 project developed by daniego2 and cargonz2",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6c2579b92d62cc0c65babb7bb4581f78c2a7793a"
+   }
+  },
+  "recent": {
+   "totalCount": 65
+  }
+ },
+ "frame_path": "screen-cache-v1/931019900/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65
+}

@@ -1,0 +1,96 @@
+{
+ "repo": "RDM3DC/TopEquations",
+ "repo_id": 1162145533,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "RDM3DC/TopEquations",
+  "databaseId": 1162145533,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open leaderboard ranking equations. Prompt-injection-hardened scoring, blockchain certificates.",
+  "createdAt": "2026-02-19T23:15:27Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 36
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "blockchain"
+     }
+    },
+    {
+     "topic": {
+      "name": "equations"
+     }
+    },
+    {
+     "topic": {
+      "name": "latex"
+     }
+    },
+    {
+     "topic": {
+      "name": "leaderboard"
+     }
+    },
+    {
+     "topic": {
+      "name": "math"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "physics"
+     }
+    },
+    {
+     "topic": {
+      "name": "scoring"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "23fb50b64f11ec442ea1e865a5c780b6980b64f6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1162145533/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 36
+}

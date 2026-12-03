@@ -1,0 +1,1464 @@
+{
+ "window": {
+  "window_id": "2026Oct-01",
+  "stratum": "2026Oct",
+  "offset_minute": 13909,
+  "start": "2026-10-10T15:49:00Z",
+  "end_exclusive": "2026-10-10T15:50:00Z"
+ },
+ "rows": [
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2119,
+   "issue_id": 5792798775,
+   "created_at": "2026-10-10T15:49:00Z"
+  },
+  {
+   "repo": "Fandhe-AI/fandhe-silicon",
+   "number": 6107,
+   "issue_id": 5792799060,
+   "created_at": "2026-10-10T15:49:01Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 459,
+   "issue_id": 5792799166,
+   "created_at": "2026-10-10T15:49:02Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 15,
+   "issue_id": 5792799145,
+   "created_at": "2026-10-10T15:49:02Z"
+  },
+  {
+   "repo": "oaliso/taskdorah",
+   "number": 4,
+   "issue_id": 5792799290,
+   "created_at": "2026-10-10T15:49:03Z"
+  },
+  {
+   "repo": "nithinmathewjoji/LiteWave-full-sine-wav-inverter",
+   "number": 1,
+   "issue_id": 5792799281,
+   "created_at": "2026-10-10T15:49:03Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 109,
+   "issue_id": 5792799364,
+   "created_at": "2026-10-10T15:49:03Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 16,
+   "issue_id": 5792799505,
+   "created_at": "2026-10-10T15:49:04Z"
+  },
+  {
+   "repo": "jjw2004/Gym-Android-App",
+   "number": 5,
+   "issue_id": 5792799378,
+   "created_at": "2026-10-10T15:49:04Z"
+  },
+  {
+   "repo": "uberblick-ai/uberblick-2",
+   "number": 1561,
+   "issue_id": 5792799491,
+   "created_at": "2026-10-10T15:49:04Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2120,
+   "issue_id": 5792799612,
+   "created_at": "2026-10-10T15:49:05Z"
+  },
+  {
+   "repo": "chromaui/chromatic-cli",
+   "number": 1518,
+   "issue_id": 5792799594,
+   "created_at": "2026-10-10T15:49:05Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 89,
+   "issue_id": 5792799547,
+   "created_at": "2026-10-10T15:49:05Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 460,
+   "issue_id": 5792799826,
+   "created_at": "2026-10-10T15:49:06Z"
+  },
+  {
+   "repo": "sakuradairong/RustPanel",
+   "number": 31,
+   "issue_id": 5792799678,
+   "created_at": "2026-10-10T15:49:06Z"
+  },
+  {
+   "repo": "the-omega-institute/trureturing",
+   "number": 15148,
+   "issue_id": 5792799916,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "zkaelxz/U00",
+   "number": 1094,
+   "issue_id": 5792799925,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 17,
+   "issue_id": 5792799904,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "291-Group/LAN-Orangutan",
+   "number": 52,
+   "issue_id": 5792799936,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "jaunder-org/jaunder",
+   "number": 1731,
+   "issue_id": 5792799895,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "apache/pulsar",
+   "number": 26849,
+   "issue_id": 5792799870,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "kiongahq/sdk-python",
+   "number": 15,
+   "issue_id": 5792799958,
+   "created_at": "2026-10-10T15:49:07Z"
+  },
+  {
+   "repo": "JeromeBarthelemy/transcendence",
+   "number": 236,
+   "issue_id": 5792800087,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "leocavalcante/pi-tmux",
+   "number": 340,
+   "issue_id": 5792800042,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "Ben-Whetstone/SEMCode",
+   "number": 18,
+   "issue_id": 5792800074,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "MeteorDevelopment/meteor-client",
+   "number": 6702,
+   "issue_id": 5792800007,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "barnalbe/daolujiuyuan",
+   "number": 1026,
+   "issue_id": 5792800097,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "raycast/extensions",
+   "number": 32158,
+   "issue_id": 5792800037,
+   "created_at": "2026-10-10T15:49:08Z"
+  },
+  {
+   "repo": "RickMageddon/HU-3D-Grass",
+   "number": 64,
+   "issue_id": 5792800254,
+   "created_at": "2026-10-10T15:49:09Z"
+  },
+  {
+   "repo": "daniel1zz/lore",
+   "number": 137,
+   "issue_id": 5792800239,
+   "created_at": "2026-10-10T15:49:09Z"
+  },
+  {
+   "repo": "mengyuefeitian/xiaoanhome",
+   "number": 5,
+   "issue_id": 5792800428,
+   "created_at": "2026-10-10T15:49:10Z"
+  },
+  {
+   "repo": "Dev10x-Guru/Dev10x-Claude",
+   "number": 1522,
+   "issue_id": 5792800435,
+   "created_at": "2026-10-10T15:49:10Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 18,
+   "issue_id": 5792800322,
+   "created_at": "2026-10-10T15:49:10Z"
+  },
+  {
+   "repo": "the-cloud-clockwork/agentihooks",
+   "number": 2437,
+   "issue_id": 5792800392,
+   "created_at": "2026-10-10T15:49:10Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2121,
+   "issue_id": 5792800445,
+   "created_at": "2026-10-10T15:49:11Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 19,
+   "issue_id": 5792800529,
+   "created_at": "2026-10-10T15:49:11Z"
+  },
+  {
+   "repo": "huggingface/lighteval",
+   "number": 1424,
+   "issue_id": 5792800464,
+   "created_at": "2026-10-10T15:49:11Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 110,
+   "issue_id": 5792800473,
+   "created_at": "2026-10-10T15:49:11Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 90,
+   "issue_id": 5792800586,
+   "created_at": "2026-10-10T15:49:11Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 461,
+   "issue_id": 5792800655,
+   "created_at": "2026-10-10T15:49:12Z"
+  },
+  {
+   "repo": "hirusha-03/J26-DS-329",
+   "number": 7,
+   "issue_id": 5792800776,
+   "created_at": "2026-10-10T15:49:12Z"
+  },
+  {
+   "repo": "ArsanyLowise/Multi_Radar_Scenario_Generator",
+   "number": 1,
+   "issue_id": 5792800942,
+   "created_at": "2026-10-10T15:49:13Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 20,
+   "issue_id": 5792800997,
+   "created_at": "2026-10-10T15:49:14Z"
+  },
+  {
+   "repo": "skerishKang/ai-revenue-lab",
+   "number": 4220,
+   "issue_id": 5792800996,
+   "created_at": "2026-10-10T15:49:14Z"
+  },
+  {
+   "repo": "SpencerAWill/ucmc.spencerwill.com",
+   "number": 284,
+   "issue_id": 5792801168,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "suellenalvesgregorio/skills-introduction-to-github",
+   "number": 1,
+   "issue_id": 5792801118,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "marian-m12l/studio",
+   "number": 616,
+   "issue_id": 5792801180,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 530,
+   "issue_id": 5792801202,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "ValveSoftware/Proton",
+   "number": 10239,
+   "issue_id": 5792801104,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "booondenz/kada",
+   "number": 19,
+   "issue_id": 5792801218,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "kiongahq/sdk-python",
+   "number": 16,
+   "issue_id": 5792801240,
+   "created_at": "2026-10-10T15:49:15Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 462,
+   "issue_id": 5792801306,
+   "created_at": "2026-10-10T15:49:16Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2122,
+   "issue_id": 5792801329,
+   "created_at": "2026-10-10T15:49:16Z"
+  },
+  {
+   "repo": "ranveer828/managing-work",
+   "number": 21,
+   "issue_id": 5792801334,
+   "created_at": "2026-10-10T15:49:16Z"
+  },
+  {
+   "repo": "AllStar95/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 5792801287,
+   "created_at": "2026-10-10T15:49:16Z"
+  },
+  {
+   "repo": "steven-zhc/lingtai",
+   "number": 438,
+   "issue_id": 5792801426,
+   "created_at": "2026-10-10T15:49:17Z"
+  },
+  {
+   "repo": "forks-felickz/github-changelog-reader",
+   "number": 718,
+   "issue_id": 5792801480,
+   "created_at": "2026-10-10T15:49:17Z"
+  },
+  {
+   "repo": "BHoM/BHoM_Datasets",
+   "number": 191,
+   "issue_id": 5792801672,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "kovidgoyal/kitty",
+   "number": 10646,
+   "issue_id": 5792801727,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "WazoAkaRapace/table-sync",
+   "number": 168,
+   "issue_id": 5792801691,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "Fandhe-AI/fandhe-silicon",
+   "number": 6108,
+   "issue_id": 5792801581,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "oaliso/taskdorah",
+   "number": 5,
+   "issue_id": 5792801623,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "Klas96/echoes-of-elysium",
+   "number": 46,
+   "issue_id": 5792801608,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "al-teamaot-com/jason",
+   "number": 1201,
+   "issue_id": 5792801640,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 91,
+   "issue_id": 5792801612,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "forks-felickz/github-changelog-reader",
+   "number": 719,
+   "issue_id": 5792801613,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "kolenkainc/cowlic",
+   "number": 93,
+   "issue_id": 5792801632,
+   "created_at": "2026-10-10T15:49:18Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 7,
+   "issue_id": 5792801753,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "adautoaraujo414-pixel/Arqueiro-measure",
+   "number": 144,
+   "issue_id": 5792801783,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 463,
+   "issue_id": 5792801913,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "Klas96/echoes-of-elysium",
+   "number": 47,
+   "issue_id": 5792801867,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 111,
+   "issue_id": 5792801776,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "markhoiland/grubify",
+   "number": 51,
+   "issue_id": 5792801816,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "forks-felickz/github-changelog-reader",
+   "number": 720,
+   "issue_id": 5792801746,
+   "created_at": "2026-10-10T15:49:19Z"
+  },
+  {
+   "repo": "adautoaraujo414-pixel/Arqueiro-measure",
+   "number": 145,
+   "issue_id": 5792801972,
+   "created_at": "2026-10-10T15:49:20Z"
+  },
+  {
+   "repo": "krazyfencerfrog/stratum-if-generation",
+   "number": 27,
+   "issue_id": 5792802087,
+   "created_at": "2026-10-10T15:49:20Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2123,
+   "issue_id": 5792802273,
+   "created_at": "2026-10-10T15:49:21Z"
+  },
+  {
+   "repo": "TMHSDigital/Unity-Developer-Tools",
+   "number": 54,
+   "issue_id": 5792802286,
+   "created_at": "2026-10-10T15:49:21Z"
+  },
+  {
+   "repo": "Klas96/echoes-of-elysium",
+   "number": 48,
+   "issue_id": 5792802256,
+   "created_at": "2026-10-10T15:49:21Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 8,
+   "issue_id": 5792802329,
+   "created_at": "2026-10-10T15:49:22Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 531,
+   "issue_id": 5792802318,
+   "created_at": "2026-10-10T15:49:22Z"
+  },
+  {
+   "repo": "barnalbe/daolujiuyuan",
+   "number": 1027,
+   "issue_id": 5792802325,
+   "created_at": "2026-10-10T15:49:22Z"
+  },
+  {
+   "repo": "ekerzendorfer/GC_LAB",
+   "number": 6,
+   "issue_id": 5792802395,
+   "created_at": "2026-10-10T15:49:22Z"
+  },
+  {
+   "repo": "SKNETWORKS-FAMILY-AICAMP/SKN34-4th-1Team",
+   "number": 884,
+   "issue_id": 5792802339,
+   "created_at": "2026-10-10T15:49:22Z"
+  },
+  {
+   "repo": "TMHSDigital/Unity-Developer-Tools",
+   "number": 55,
+   "issue_id": 5792802429,
+   "created_at": "2026-10-10T15:49:23Z"
+  },
+  {
+   "repo": "jgong5/ATOM",
+   "number": 758,
+   "issue_id": 5792802544,
+   "created_at": "2026-10-10T15:49:23Z"
+  },
+  {
+   "repo": "yiftahb/landrace",
+   "number": 147,
+   "issue_id": 5792802442,
+   "created_at": "2026-10-10T15:49:23Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 9,
+   "issue_id": 5792802648,
+   "created_at": "2026-10-10T15:49:24Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 464,
+   "issue_id": 5792802607,
+   "created_at": "2026-10-10T15:49:24Z"
+  },
+  {
+   "repo": "TMHSDigital/Unity-Developer-Tools",
+   "number": 56,
+   "issue_id": 5792802615,
+   "created_at": "2026-10-10T15:49:24Z"
+  },
+  {
+   "repo": "nhangen/cronbird",
+   "number": 51,
+   "issue_id": 5792802700,
+   "created_at": "2026-10-10T15:49:24Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 92,
+   "issue_id": 5792802661,
+   "created_at": "2026-10-10T15:49:24Z"
+  },
+  {
+   "repo": "nhangen/cronbird",
+   "number": 52,
+   "issue_id": 5792802841,
+   "created_at": "2026-10-10T15:49:25Z"
+  },
+  {
+   "repo": "maxh8086/tokenfrugal",
+   "number": 13,
+   "issue_id": 5792802793,
+   "created_at": "2026-10-10T15:49:25Z"
+  },
+  {
+   "repo": "IoannisPan11/banking-loan-portofolio-analytics",
+   "number": 58,
+   "issue_id": 5792802839,
+   "created_at": "2026-10-10T15:49:25Z"
+  },
+  {
+   "repo": "rinchao0721/Melodia",
+   "number": 70,
+   "issue_id": 5792802781,
+   "created_at": "2026-10-10T15:49:25Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 10,
+   "issue_id": 5792802950,
+   "created_at": "2026-10-10T15:49:26Z"
+  },
+  {
+   "repo": "nhangen/cronbird",
+   "number": 53,
+   "issue_id": 5792802938,
+   "created_at": "2026-10-10T15:49:26Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 112,
+   "issue_id": 5792803016,
+   "created_at": "2026-10-10T15:49:26Z"
+  },
+  {
+   "repo": "RX-7-GTC/inca",
+   "number": 3,
+   "issue_id": 5792802905,
+   "created_at": "2026-10-10T15:49:26Z"
+  },
+  {
+   "repo": "nickytonline/mcp-typescript-template",
+   "number": 124,
+   "issue_id": 5792802885,
+   "created_at": "2026-10-10T15:49:26Z"
+  },
+  {
+   "repo": "JDonaghy/quadraui",
+   "number": 1437,
+   "issue_id": 5792803101,
+   "created_at": "2026-10-10T15:49:27Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2124,
+   "issue_id": 5792803035,
+   "created_at": "2026-10-10T15:49:27Z"
+  },
+  {
+   "repo": "nhangen/cronbird",
+   "number": 54,
+   "issue_id": 5792803054,
+   "created_at": "2026-10-10T15:49:27Z"
+  },
+  {
+   "repo": "mitchi-0719/refinear",
+   "number": 202,
+   "issue_id": 5792803151,
+   "created_at": "2026-10-10T15:49:27Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 11,
+   "issue_id": 5792803292,
+   "created_at": "2026-10-10T15:49:28Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 532,
+   "issue_id": 5792803248,
+   "created_at": "2026-10-10T15:49:28Z"
+  },
+  {
+   "repo": "muhammadbayoumi/ScrapeX",
+   "number": 1669,
+   "issue_id": 5792803578,
+   "created_at": "2026-10-10T15:49:30Z"
+  },
+  {
+   "repo": "Xyrox47/Aromachemical-Safety-Formula-Tracker",
+   "number": 12,
+   "issue_id": 5792803558,
+   "created_at": "2026-10-10T15:49:30Z"
+  },
+  {
+   "repo": "ValveSoftware/Dota2-Gameplay",
+   "number": 36047,
+   "issue_id": 5792803472,
+   "created_at": "2026-10-10T15:49:30Z"
+  },
+  {
+   "repo": "SKNETWORKS-FAMILY-AICAMP/SKN34-4th-1Team",
+   "number": 885,
+   "issue_id": 5792803505,
+   "created_at": "2026-10-10T15:49:30Z"
+  },
+  {
+   "repo": "may-journal/apple-ui-testing-library",
+   "number": 12,
+   "issue_id": 5792803652,
+   "created_at": "2026-10-10T15:49:31Z"
+  },
+  {
+   "repo": "alielsokary/CaskHub",
+   "number": 289,
+   "issue_id": 5792803656,
+   "created_at": "2026-10-10T15:49:31Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 93,
+   "issue_id": 5792803602,
+   "created_at": "2026-10-10T15:49:31Z"
+  },
+  {
+   "repo": "tayande/campusflow-pd",
+   "number": 6,
+   "issue_id": 5792803592,
+   "created_at": "2026-10-10T15:49:31Z"
+  },
+  {
+   "repo": "JDonaghy/quadraui",
+   "number": 1438,
+   "issue_id": 5792803756,
+   "created_at": "2026-10-10T15:49:32Z"
+  },
+  {
+   "repo": "topcheer/ggcode",
+   "number": 3916,
+   "issue_id": 5792803822,
+   "created_at": "2026-10-10T15:49:32Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2125,
+   "issue_id": 5792803789,
+   "created_at": "2026-10-10T15:49:32Z"
+  },
+  {
+   "repo": "QueryaHub/Querya-Desktop",
+   "number": 1373,
+   "issue_id": 5792803884,
+   "created_at": "2026-10-10T15:49:32Z"
+  },
+  {
+   "repo": "mudozenrelax12345-jpg/Allie",
+   "number": 76,
+   "issue_id": 5792803887,
+   "created_at": "2026-10-10T15:49:32Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 465,
+   "issue_id": 5792803955,
+   "created_at": "2026-10-10T15:49:33Z"
+  },
+  {
+   "repo": "Fandhe-AI/fandhe-silicon",
+   "number": 6109,
+   "issue_id": 5792804105,
+   "created_at": "2026-10-10T15:49:34Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 113,
+   "issue_id": 5792804121,
+   "created_at": "2026-10-10T15:49:34Z"
+  },
+  {
+   "repo": "the-cloud-clockwork/agentihooks",
+   "number": 2438,
+   "issue_id": 5792804048,
+   "created_at": "2026-10-10T15:49:34Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 533,
+   "issue_id": 5792804158,
+   "created_at": "2026-10-10T15:49:35Z"
+  },
+  {
+   "repo": "oaliso/taskdorah",
+   "number": 6,
+   "issue_id": 5792804280,
+   "created_at": "2026-10-10T15:49:35Z"
+  },
+  {
+   "repo": "barnalbe/daolujiuyuan",
+   "number": 1028,
+   "issue_id": 5792804187,
+   "created_at": "2026-10-10T15:49:35Z"
+  },
+  {
+   "repo": "JDonaghy/quadraui",
+   "number": 1439,
+   "issue_id": 5792804352,
+   "created_at": "2026-10-10T15:49:36Z"
+  },
+  {
+   "repo": "krishn-exe/Kisekae-backend",
+   "number": 22,
+   "issue_id": 5792804446,
+   "created_at": "2026-10-10T15:49:36Z"
+  },
+  {
+   "repo": "Harish-here/maddog",
+   "number": 73,
+   "issue_id": 5792804588,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 466,
+   "issue_id": 5792804526,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2126,
+   "issue_id": 5792804510,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "maciejnadzieja/cost-calc",
+   "number": 1,
+   "issue_id": 5792804554,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "mistralai/mistral-vibe",
+   "number": 1226,
+   "issue_id": 5792804575,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 94,
+   "issue_id": 5792804463,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "Flo0806/nuxt-pigeon",
+   "number": 1,
+   "issue_id": 5792804491,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "SKNETWORKS-FAMILY-AICAMP/SKN34-4th-1Team",
+   "number": 886,
+   "issue_id": 5792804461,
+   "created_at": "2026-10-10T15:49:37Z"
+  },
+  {
+   "repo": "HiromiShikata/test-repository",
+   "number": 4357,
+   "issue_id": 5792804691,
+   "created_at": "2026-10-10T15:49:38Z"
+  },
+  {
+   "repo": "scaffoldry-io/scaffoldry",
+   "number": 51,
+   "issue_id": 5792804735,
+   "created_at": "2026-10-10T15:49:39Z"
+  },
+  {
+   "repo": "SpencerAWill/ucmc.spencerwill.com",
+   "number": 286,
+   "issue_id": 5792804964,
+   "created_at": "2026-10-10T15:49:40Z"
+  },
+  {
+   "repo": "JDonaghy/quadraui",
+   "number": 1440,
+   "issue_id": 5792804937,
+   "created_at": "2026-10-10T15:49:40Z"
+  },
+  {
+   "repo": "omacom/omarchy-plugin-marketplace",
+   "number": 10925,
+   "issue_id": 5792805063,
+   "created_at": "2026-10-10T15:49:41Z"
+  },
+  {
+   "repo": "masa-san-jp/100-times-ai-world-building",
+   "number": 91,
+   "issue_id": 5792805076,
+   "created_at": "2026-10-10T15:49:41Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 534,
+   "issue_id": 5792805042,
+   "created_at": "2026-10-10T15:49:41Z"
+  },
+  {
+   "repo": "nickderobertis/printobserver",
+   "number": 177,
+   "issue_id": 5792805087,
+   "created_at": "2026-10-10T15:49:41Z"
+  },
+  {
+   "repo": "HiromiShikata/ast-to-entity-definitions",
+   "number": 528,
+   "issue_id": 5792805094,
+   "created_at": "2026-10-10T15:49:41Z"
+  },
+  {
+   "repo": "lean-pkg/lean-pkg",
+   "number": 59,
+   "issue_id": 5792805236,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 467,
+   "issue_id": 5792805181,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2127,
+   "issue_id": 5792805180,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "Oblikovati/Oblikovati",
+   "number": 3610,
+   "issue_id": 5792805134,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "jeetrex17/TDrive",
+   "number": 148,
+   "issue_id": 5792805224,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 1,
+   "issue_id": 5792805209,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 114,
+   "issue_id": 5792805158,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "daskinnyman/granada-release",
+   "number": 3,
+   "issue_id": 5792805225,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "unified-systems-com/administrivia-tap",
+   "number": 30,
+   "issue_id": 5792805176,
+   "created_at": "2026-10-10T15:49:42Z"
+  },
+  {
+   "repo": "Harish-here/maddog",
+   "number": 74,
+   "issue_id": 5792805275,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 183224,
+   "issue_id": 5792805356,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 122,
+   "issue_id": 5792805363,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 2,
+   "issue_id": 5792805359,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 95,
+   "issue_id": 5792805308,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "HiromiShikata/test-repository",
+   "number": 4358,
+   "issue_id": 5792805380,
+   "created_at": "2026-10-10T15:49:43Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 3,
+   "issue_id": 5792805546,
+   "created_at": "2026-10-10T15:49:44Z"
+  },
+  {
+   "repo": "daskinnyman/granada-release",
+   "number": 4,
+   "issue_id": 5792805427,
+   "created_at": "2026-10-10T15:49:44Z"
+  },
+  {
+   "repo": "keyboard-studio/keyboard-studio",
+   "number": 2007,
+   "issue_id": 5792805716,
+   "created_at": "2026-10-10T15:49:45Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 123,
+   "issue_id": 5792805613,
+   "created_at": "2026-10-10T15:49:45Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 4,
+   "issue_id": 5792805688,
+   "created_at": "2026-10-10T15:49:45Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 468,
+   "issue_id": 5792805809,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "viamin/paid",
+   "number": 4260,
+   "issue_id": 5792805719,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 124,
+   "issue_id": 5792805776,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 5,
+   "issue_id": 5792805813,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "Whocares66-Dev/DAOTurnBased",
+   "number": 101,
+   "issue_id": 5792805802,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "ericruizmolero/inspo",
+   "number": 133,
+   "issue_id": 5792805768,
+   "created_at": "2026-10-10T15:49:46Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2128,
+   "issue_id": 5792805909,
+   "created_at": "2026-10-10T15:49:47Z"
+  },
+  {
+   "repo": "nlibjs/changelog",
+   "number": 535,
+   "issue_id": 5792805963,
+   "created_at": "2026-10-10T15:49:47Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 125,
+   "issue_id": 5792805948,
+   "created_at": "2026-10-10T15:49:47Z"
+  },
+  {
+   "repo": "Good-Ground-Collective/flight-rules",
+   "number": 198,
+   "issue_id": 5792805905,
+   "created_at": "2026-10-10T15:49:47Z"
+  },
+  {
+   "repo": "Harish-here/maddog",
+   "number": 75,
+   "issue_id": 5792806010,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "Ben-Whetstone/SEMCode",
+   "number": 19,
+   "issue_id": 5792806053,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "rust-lang/rust",
+   "number": 164098,
+   "issue_id": 5792806113,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "barnalbe/daolujiuyuan",
+   "number": 1029,
+   "issue_id": 5792806046,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 6,
+   "issue_id": 5792806034,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "Pacheco95/sonnet",
+   "number": 149,
+   "issue_id": 5792806152,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "ericruizmolero/inspo",
+   "number": 134,
+   "issue_id": 5792806047,
+   "created_at": "2026-10-10T15:49:48Z"
+  },
+  {
+   "repo": "QueryaHub/Querya-Desktop",
+   "number": 1374,
+   "issue_id": 5792806258,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "JeriC4o/agent-harness",
+   "number": 113,
+   "issue_id": 5792806186,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 126,
+   "issue_id": 5792806185,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 7,
+   "issue_id": 5792806305,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 115,
+   "issue_id": 5792806311,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 96,
+   "issue_id": 5792806326,
+   "created_at": "2026-10-10T15:49:49Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 469,
+   "issue_id": 5792806403,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "Fandhe-AI/fandhe-silicon",
+   "number": 6110,
+   "issue_id": 5792806476,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 127,
+   "issue_id": 5792806436,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 8,
+   "issue_id": 5792806466,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "ericruizmolero/inspo",
+   "number": 135,
+   "issue_id": 5792806362,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "gravel-project/gravel",
+   "number": 106,
+   "issue_id": 5792806363,
+   "created_at": "2026-10-10T15:49:50Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 128,
+   "issue_id": 5792806612,
+   "created_at": "2026-10-10T15:49:51Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 9,
+   "issue_id": 5792806583,
+   "created_at": "2026-10-10T15:49:51Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2129,
+   "issue_id": 5792806753,
+   "created_at": "2026-10-10T15:49:52Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 10,
+   "issue_id": 5792806826,
+   "created_at": "2026-10-10T15:49:52Z"
+  },
+  {
+   "repo": "JamesMoriartyDecripto/flow-tower",
+   "number": 69,
+   "issue_id": 5792806629,
+   "created_at": "2026-10-10T15:49:52Z"
+  },
+  {
+   "repo": "gyro-lang/gyro",
+   "number": 150,
+   "issue_id": 5792806646,
+   "created_at": "2026-10-10T15:49:52Z"
+  },
+  {
+   "repo": "HawyHoWingYam/JOB_SCRAPER",
+   "number": 269,
+   "issue_id": 5792806641,
+   "created_at": "2026-10-10T15:49:52Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 129,
+   "issue_id": 5792806908,
+   "created_at": "2026-10-10T15:49:53Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 11,
+   "issue_id": 5792807011,
+   "created_at": "2026-10-10T15:49:53Z"
+  },
+  {
+   "repo": "dredfearn74-star/dwr-music-bot",
+   "number": 63,
+   "issue_id": 5792806883,
+   "created_at": "2026-10-10T15:49:53Z"
+  },
+  {
+   "repo": "JamesMoriartyDecripto/flow-tower",
+   "number": 70,
+   "issue_id": 5792806982,
+   "created_at": "2026-10-10T15:49:53Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 130,
+   "issue_id": 5792807091,
+   "created_at": "2026-10-10T15:49:54Z"
+  },
+  {
+   "repo": "elaqueo/ejercicios-trazos",
+   "number": 97,
+   "issue_id": 5792807114,
+   "created_at": "2026-10-10T15:49:54Z"
+  },
+  {
+   "repo": "HiromiShikata/test-repository",
+   "number": 4359,
+   "issue_id": 5792807076,
+   "created_at": "2026-10-10T15:49:54Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 470,
+   "issue_id": 5792807239,
+   "created_at": "2026-10-10T15:49:55Z"
+  },
+  {
+   "repo": "tochi-mba/rexplayer",
+   "number": 30,
+   "issue_id": 5792807195,
+   "created_at": "2026-10-10T15:49:55Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 131,
+   "issue_id": 5792807261,
+   "created_at": "2026-10-10T15:49:55Z"
+  },
+  {
+   "repo": "fdpeiter/bellwright-mcp",
+   "number": 12,
+   "issue_id": 5792807159,
+   "created_at": "2026-10-10T15:49:55Z"
+  },
+  {
+   "repo": "soyboqueronpacomac/api-rest",
+   "number": 19,
+   "issue_id": 5792807270,
+   "created_at": "2026-10-10T15:49:56Z"
+  },
+  {
+   "repo": "vicanso/zedis",
+   "number": 180,
+   "issue_id": 5792807369,
+   "created_at": "2026-10-10T15:49:56Z"
+  },
+  {
+   "repo": "messagecrate/message-crate",
+   "number": 2130,
+   "issue_id": 5792807577,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "QueryaHub/Querya-Desktop",
+   "number": 1375,
+   "issue_id": 5792807527,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 132,
+   "issue_id": 5792807525,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "zaratan/chiro-dvr",
+   "number": 116,
+   "issue_id": 5792807569,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "codeliftsleep2/Clean-CTX",
+   "number": 132,
+   "issue_id": 5792807601,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "vicanso/zedis",
+   "number": 181,
+   "issue_id": 5792807548,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "pagorainvestmentss/aura-nupcial",
+   "number": 25,
+   "issue_id": 5792807567,
+   "created_at": "2026-10-10T15:49:57Z"
+  },
+  {
+   "repo": "akira-io/ui",
+   "number": 264,
+   "issue_id": 5792807733,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "mruhacks/mruhacks2026",
+   "number": 133,
+   "issue_id": 5792807717,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "mayurchhajed-commits/skills-introduction-to-git",
+   "number": 1,
+   "issue_id": 5792807655,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "timo-jakob/timos-claude-code-plugins",
+   "number": 2299,
+   "issue_id": 5792807669,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "vicanso/zedis",
+   "number": 182,
+   "issue_id": 5792807686,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "ToffelsKater/X4_VR",
+   "number": 25,
+   "issue_id": 5792807739,
+   "created_at": "2026-10-10T15:49:58Z"
+  },
+  {
+   "repo": "JDonaghy/quadraui",
+   "number": 1441,
+   "issue_id": 5792807829,
+   "created_at": "2026-10-10T15:49:59Z"
+  },
+  {
+   "repo": "Broco98/atelier",
+   "number": 471,
+   "issue_id": 5792807806,
+   "created_at": "2026-10-10T15:49:59Z"
+  },
+  {
+   "repo": "pandeynikhilone/linkedin-ai-automation",
+   "number": 3,
+   "issue_id": 5792807857,
+   "created_at": "2026-10-10T15:49:59Z"
+  },
+  {
+   "repo": "NhiBuaa/knora-agent",
+   "number": 156,
+   "issue_id": 5792807870,
+   "created_at": "2026-10-10T15:49:59Z"
+  },
+  {
+   "repo": "ZeeDunlap/Weather-App",
+   "number": 11,
+   "issue_id": 5792807865,
+   "created_at": "2026-10-10T15:49:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-10-10T15:49:00Z",
+   "end_exclusive": "2026-10-10T15:49:01Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2026-10-10T15:49:01Z",
+   "end_exclusive": "2026-10-10T15:49:02Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2026-10-10T15:49:02Z",
+   "end_exclusive": "2026-10-10T15:49:03Z",
+   "total_count": 3,
+   "incomplete_results": false,
+   "enumerated": 2,
+   "graphql_issue_count": 3,
+   "graphql_visible_count": 2,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2026-10-10T15:49:03Z",
+   "end_exclusive": "2026-10-10T15:49:07Z",
+   "total_count": 11,
+   "incomplete_results": false,
+   "enumerated": 11
+  },
+  {
+   "start": "2026-10-10T15:49:07Z",
+   "end_exclusive": "2026-10-10T15:49:15Z",
+   "total_count": 29,
+   "incomplete_results": false,
+   "enumerated": 29
+  },
+  {
+   "start": "2026-10-10T15:49:15Z",
+   "end_exclusive": "2026-10-10T15:49:30Z",
+   "total_count": 63,
+   "incomplete_results": false,
+   "enumerated": 63
+  },
+  {
+   "start": "2026-10-10T15:49:30Z",
+   "end_exclusive": "2026-10-10T15:50:00Z",
+   "total_count": 126,
+   "incomplete_results": false,
+   "enumerated": 126
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "freegantt/freegantt",
+ "repo_id": 1341984063,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "freegantt/freegantt",
+  "databaseId": 1341984063,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-08-21T15:55:58Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 402
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a30c5a0d5d2cf3e6ba0436b3f02229991cfc4e4e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1341984063/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 399
+}

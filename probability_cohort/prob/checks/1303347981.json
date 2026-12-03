@@ -1,0 +1,50 @@
+{
+ "repo": "millZach/Sotto",
+ "repo_id": 1303347981,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "millZach/Sotto",
+  "databaseId": 1303347981,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Dictation and Agent Threads in One Application",
+  "createdAt": "2026-07-16T23:28:27Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1309
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3ec3dcc299b19fedca055a7dbdbc6d06a933c0fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1303347981/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 804
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "s-hirano-ist/s-private",
+ "repo_id": 773201949,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "s-hirano-ist/s-private",
+  "databaseId": 773201949,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Contents dumper and viewer for s-hirano-ist",
+  "createdAt": "2024-03-17T02:20:42Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1148
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "625dd0c22af842347ac8a4dd3338f261413b67ea"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/773201949/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 247
+}

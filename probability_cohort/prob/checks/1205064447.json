@@ -1,0 +1,48 @@
+{
+ "repo": "mrpavelow/iOS-FakeNFT-StarterProject-Extended-Public",
+ "repo_id": 1205064447,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mrpavelow/iOS-FakeNFT-StarterProject-Extended-Public",
+  "databaseId": 1205064447,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-08T15:46:09Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7dc454605274c1d644e7c71e30e92cb8f2268206"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1205064447/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 51
+}

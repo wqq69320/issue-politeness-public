@@ -1,0 +1,46 @@
+{
+ "repo": "GiveYouMe/GymAccount",
+ "repo_id": 345106181,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "GiveYouMe/GymAccount",
+  "databaseId": 345106181,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2021-03-06T13:55:05Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 415
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "52007ead39067efe3e689b10f8f86a420f6af429"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/345106181/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 182
+}

@@ -1,0 +1,452 @@
+{
+ "repo": "k2-fsa/icefall",
+ "repo_id": 380467096,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 126,
+ "quarter_counts": {
+  "2025Q1": 32,
+  "2025Q2": 32,
+  "2025Q3": 28,
+  "2025Q4": 15,
+  "2026Q1": 8,
+  "2026Q2": 6,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 0.7936507936507936,
+ "selected": [
+  {
+   "number": 1908,
+   "created_at": "2025-04-03T12:06:08Z"
+  },
+  {
+   "number": 1994,
+   "created_at": "2025-07-18T02:39:06Z"
+  },
+  {
+   "number": 1899,
+   "created_at": "2025-03-30T06:36:02Z"
+  },
+  {
+   "number": 1921,
+   "created_at": "2025-04-17T10:00:09Z"
+  },
+  {
+   "number": 2007,
+   "created_at": "2025-08-20T14:48:53Z"
+  },
+  {
+   "number": 1864,
+   "created_at": "2025-01-15T15:19:22Z"
+  },
+  {
+   "number": 1877,
+   "created_at": "2025-02-15T17:35:51Z"
+  },
+  {
+   "number": 1856,
+   "created_at": "2025-01-03T03:49:45Z"
+  },
+  {
+   "number": 1903,
+   "created_at": "2025-04-01T09:04:42Z"
+  },
+  {
+   "number": 1879,
+   "created_at": "2025-02-19T12:29:27Z"
+  },
+  {
+   "number": 1945,
+   "created_at": "2025-05-17T19:07:42Z"
+  },
+  {
+   "number": 2050,
+   "created_at": "2025-12-10T09:56:20Z"
+  },
+  {
+   "number": 2064,
+   "created_at": "2026-01-30T09:14:45Z"
+  },
+  {
+   "number": 2011,
+   "created_at": "2025-08-26T02:35:08Z"
+  },
+  {
+   "number": 2073,
+   "created_at": "2026-03-04T05:44:18Z"
+  },
+  {
+   "number": 1983,
+   "created_at": "2025-07-08T08:06:30Z"
+  },
+  {
+   "number": 2119,
+   "created_at": "2026-10-26T01:05:46Z"
+  },
+  {
+   "number": 1890,
+   "created_at": "2025-03-12T02:06:30Z"
+  },
+  {
+   "number": 2025,
+   "created_at": "2025-09-17T07:05:33Z"
+  },
+  {
+   "number": 1918,
+   "created_at": "2025-04-11T04:43:16Z"
+  },
+  {
+   "number": 2059,
+   "created_at": "2026-01-09T07:32:57Z"
+  },
+  {
+   "number": 2091,
+   "created_at": "2026-06-23T08:57:07Z"
+  },
+  {
+   "number": 1993,
+   "created_at": "2025-07-17T08:09:26Z"
+  },
+  {
+   "number": 1981,
+   "created_at": "2025-07-07T06:24:05Z"
+  },
+  {
+   "number": 2003,
+   "created_at": "2025-08-18T07:47:19Z"
+  },
+  {
+   "number": 1948,
+   "created_at": "2025-05-21T12:44:35Z"
+  },
+  {
+   "number": 2071,
+   "created_at": "2026-02-26T13:37:16Z"
+  },
+  {
+   "number": 1913,
+   "created_at": "2025-04-08T02:39:57Z"
+  },
+  {
+   "number": 1922,
+   "created_at": "2025-04-18T07:21:43Z"
+  },
+  {
+   "number": 1907,
+   "created_at": "2025-04-03T12:02:56Z"
+  },
+  {
+   "number": 2043,
+   "created_at": "2025-11-16T03:52:29Z"
+  },
+  {
+   "number": 2065,
+   "created_at": "2026-02-01T13:49:57Z"
+  },
+  {
+   "number": 1911,
+   "created_at": "2025-04-07T23:18:03Z"
+  },
+  {
+   "number": 2077,
+   "created_at": "2026-04-02T02:53:16Z"
+  },
+  {
+   "number": 1867,
+   "created_at": "2025-01-18T09:40:14Z"
+  },
+  {
+   "number": 1951,
+   "created_at": "2025-05-22T19:25:56Z"
+  },
+  {
+   "number": 1871,
+   "created_at": "2025-01-29T10:55:25Z"
+  },
+  {
+   "number": 1989,
+   "created_at": "2025-07-14T08:59:28Z"
+  },
+  {
+   "number": 2009,
+   "created_at": "2025-08-21T10:02:14Z"
+  },
+  {
+   "number": 1931,
+   "created_at": "2025-04-25T09:41:07Z"
+  },
+  {
+   "number": 2000,
+   "created_at": "2025-08-07T12:48:30Z"
+  },
+  {
+   "number": 2022,
+   "created_at": "2025-09-11T13:17:19Z"
+  },
+  {
+   "number": 1891,
+   "created_at": "2025-03-12T04:05:06Z"
+  },
+  {
+   "number": 2042,
+   "created_at": "2025-11-10T12:11:35Z"
+  },
+  {
+   "number": 1927,
+   "created_at": "2025-04-23T13:29:35Z"
+  },
+  {
+   "number": 1870,
+   "created_at": "2025-01-28T11:06:02Z"
+  },
+  {
+   "number": 1963,
+   "created_at": "2025-06-11T11:29:27Z"
+  },
+  {
+   "number": 1924,
+   "created_at": "2025-04-20T19:45:18Z"
+  },
+  {
+   "number": 1998,
+   "created_at": "2025-08-02T20:52:04Z"
+  },
+  {
+   "number": 1875,
+   "created_at": "2025-02-09T17:36:20Z"
+  },
+  {
+   "number": 2044,
+   "created_at": "2025-11-27T15:32:07Z"
+  },
+  {
+   "number": 1884,
+   "created_at": "2025-02-26T08:17:48Z"
+  },
+  {
+   "number": 2010,
+   "created_at": "2025-08-22T08:55:03Z"
+  },
+  {
+   "number": 1881,
+   "created_at": "2025-02-24T11:54:06Z"
+  },
+  {
+   "number": 1923,
+   "created_at": "2025-04-19T17:52:25Z"
+  },
+  {
+   "number": 2069,
+   "created_at": "2026-02-15T10:55:13Z"
+  },
+  {
+   "number": 1985,
+   "created_at": "2025-07-09T11:08:53Z"
+  },
+  {
+   "number": 2017,
+   "created_at": "2025-09-02T15:23:07Z"
+  },
+  {
+   "number": 1883,
+   "created_at": "2025-02-26T02:37:08Z"
+  },
+  {
+   "number": 1925,
+   "created_at": "2025-04-21T12:01:38Z"
+  },
+  {
+   "number": 2102,
+   "created_at": "2026-08-07T05:53:00Z"
+  },
+  {
+   "number": 1874,
+   "created_at": "2025-02-05T06:22:38Z"
+  },
+  {
+   "number": 1895,
+   "created_at": "2025-03-23T12:41:59Z"
+  },
+  {
+   "number": 1861,
+   "created_at": "2025-01-08T14:05:22Z"
+  },
+  {
+   "number": 1878,
+   "created_at": "2025-02-19T08:24:24Z"
+  },
+  {
+   "number": 1956,
+   "created_at": "2025-05-28T08:58:32Z"
+  },
+  {
+   "number": 1904,
+   "created_at": "2025-04-01T11:06:48Z"
+  },
+  {
+   "number": 2047,
+   "created_at": "2025-12-02T09:38:39Z"
+  },
+  {
+   "number": 1910,
+   "created_at": "2025-04-05T09:35:37Z"
+  },
+  {
+   "number": 2018,
+   "created_at": "2025-09-05T10:12:38Z"
+  },
+  {
+   "number": 1946,
+   "created_at": "2025-05-19T18:56:11Z"
+  },
+  {
+   "number": 1876,
+   "created_at": "2025-02-13T03:47:20Z"
+  },
+  {
+   "number": 1898,
+   "created_at": "2025-03-26T08:19:56Z"
+  },
+  {
+   "number": 2012,
+   "created_at": "2025-08-26T15:14:54Z"
+  },
+  {
+   "number": 2049,
+   "created_at": "2025-12-08T03:34:33Z"
+  },
+  {
+   "number": 1960,
+   "created_at": "2025-06-06T12:01:13Z"
+  },
+  {
+   "number": 2037,
+   "created_at": "2025-10-27T07:55:05Z"
+  },
+  {
+   "number": 2052,
+   "created_at": "2025-12-23T16:29:06Z"
+  },
+  {
+   "number": 1893,
+   "created_at": "2025-03-14T02:55:46Z"
+  },
+  {
+   "number": 1885,
+   "created_at": "2025-02-27T08:29:59Z"
+  },
+  {
+   "number": 2038,
+   "created_at": "2025-10-28T02:38:22Z"
+  },
+  {
+   "number": 1937,
+   "created_at": "2025-05-01T18:16:23Z"
+  },
+  {
+   "number": 2005,
+   "created_at": "2025-08-19T22:13:16Z"
+  },
+  {
+   "number": 2029,
+   "created_at": "2025-09-30T18:07:21Z"
+  },
+  {
+   "number": 1889,
+   "created_at": "2025-03-11T12:57:31Z"
+  },
+  {
+   "number": 1855,
+   "created_at": "2025-01-02T11:42:15Z"
+  },
+  {
+   "number": 2066,
+   "created_at": "2026-02-06T06:45:04Z"
+  },
+  {
+   "number": 1928,
+   "created_at": "2025-04-23T18:51:34Z"
+  },
+  {
+   "number": 2092,
+   "created_at": "2026-06-23T14:59:44Z"
+  },
+  {
+   "number": 2004,
+   "created_at": "2025-08-18T12:27:25Z"
+  },
+  {
+   "number": 1900,
+   "created_at": "2025-03-31T09:49:28Z"
+  },
+  {
+   "number": 1920,
+   "created_at": "2025-04-17T09:13:01Z"
+  },
+  {
+   "number": 1938,
+   "created_at": "2025-05-07T09:41:27Z"
+  },
+  {
+   "number": 1961,
+   "created_at": "2025-06-08T13:03:53Z"
+  },
+  {
+   "number": 2030,
+   "created_at": "2025-10-02T08:20:32Z"
+  },
+  {
+   "number": 2008,
+   "created_at": "2025-08-21T09:11:17Z"
+  },
+  {
+   "number": 2036,
+   "created_at": "2025-10-27T07:04:03Z"
+  },
+  {
+   "number": 2006,
+   "created_at": "2025-08-20T10:14:35Z"
+  },
+  {
+   "number": 1886,
+   "created_at": "2025-03-01T10:00:15Z"
+  },
+  {
+   "number": 1930,
+   "created_at": "2025-04-25T06:22:25Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 380467096,
+  "nameWithOwner": "k2-fsa/icefall",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-06-26T09:48:12Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "380850824ac01049cedcc6cd667fdbc6fd372496"
+   }
+  },
+  "recent": {
+   "totalCount": 189
+  }
+ },
+ "frame_path": "screen-cache-v1/380467096/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 157,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

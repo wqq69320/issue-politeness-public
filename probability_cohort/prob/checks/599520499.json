@@ -1,0 +1,473 @@
+{
+ "repo": "pygame-community/pygame-ce",
+ "repo_id": 599520499,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "LGPL-2.1-or-later",
+ "N_eligible": 95,
+ "quarter_counts": {
+  "2025Q1": 16,
+  "2025Q2": 12,
+  "2025Q3": 12,
+  "2025Q4": 9,
+  "2026Q1": 25,
+  "2026Q2": 9,
+  "2026Q3": 10
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 3823,
+   "created_at": "2026-06-06T18:27:26Z"
+  },
+  {
+   "number": 3463,
+   "created_at": "2025-06-02T22:05:46Z"
+  },
+  {
+   "number": 3611,
+   "created_at": "2025-10-12T23:55:27Z"
+  },
+  {
+   "number": 3719,
+   "created_at": "2026-02-20T16:56:12Z"
+  },
+  {
+   "number": 3931,
+   "created_at": "2026-08-23T14:42:40Z"
+  },
+  {
+   "number": 3749,
+   "created_at": "2026-03-18T18:23:13Z"
+  },
+  {
+   "number": 3621,
+   "created_at": "2025-10-21T18:11:10Z"
+  },
+  {
+   "number": 3755,
+   "created_at": "2026-03-22T17:16:04Z"
+  },
+  {
+   "number": 3595,
+   "created_at": "2025-09-29T12:57:14Z"
+  },
+  {
+   "number": 3491,
+   "created_at": "2025-06-09T12:27:32Z"
+  },
+  {
+   "number": 3702,
+   "created_at": "2026-02-05T09:13:22Z"
+  },
+  {
+   "number": 3634,
+   "created_at": "2025-11-02T17:03:12Z"
+  },
+  {
+   "number": 3729,
+   "created_at": "2026-03-04T03:45:25Z"
+  },
+  {
+   "number": 3914,
+   "created_at": "2026-08-10T04:29:53Z"
+  },
+  {
+   "number": 3411,
+   "created_at": "2025-04-24T18:24:11Z"
+  },
+  {
+   "number": 3565,
+   "created_at": "2025-08-20T14:40:13Z"
+  },
+  {
+   "number": 3815,
+   "created_at": "2026-05-29T14:13:47Z"
+  },
+  {
+   "number": 3764,
+   "created_at": "2026-04-09T21:02:16Z"
+  },
+  {
+   "number": 3851,
+   "created_at": "2026-07-25T13:14:04Z"
+  },
+  {
+   "number": 3601,
+   "created_at": "2025-10-07T04:19:55Z"
+  },
+  {
+   "number": 3682,
+   "created_at": "2026-01-22T13:31:58Z"
+  },
+  {
+   "number": 3539,
+   "created_at": "2025-07-24T13:39:16Z"
+  },
+  {
+   "number": 3711,
+   "created_at": "2026-02-10T10:12:48Z"
+  },
+  {
+   "number": 3396,
+   "created_at": "2025-04-05T17:35:33Z"
+  },
+  {
+   "number": 3329,
+   "created_at": "2025-02-05T08:31:31Z"
+  },
+  {
+   "number": 3651,
+   "created_at": "2025-11-25T16:10:58Z"
+  },
+  {
+   "number": 3448,
+   "created_at": "2025-05-29T19:21:52Z"
+  },
+  {
+   "number": 3468,
+   "created_at": "2025-06-03T12:17:06Z"
+  },
+  {
+   "number": 3850,
+   "created_at": "2026-07-23T13:37:19Z"
+  },
+  {
+   "number": 3684,
+   "created_at": "2026-01-24T08:26:13Z"
+  },
+  {
+   "number": 3350,
+   "created_at": "2025-02-25T14:38:39Z"
+  },
+  {
+   "number": 3796,
+   "created_at": "2026-05-12T22:07:41Z"
+  },
+  {
+   "number": 3563,
+   "created_at": "2025-08-19T14:32:54Z"
+  },
+  {
+   "number": 3668,
+   "created_at": "2026-01-01T18:54:25Z"
+  },
+  {
+   "number": 3306,
+   "created_at": "2025-01-25T09:41:41Z"
+  },
+  {
+   "number": 3758,
+   "created_at": "2026-03-27T18:20:12Z"
+  },
+  {
+   "number": 3819,
+   "created_at": "2026-06-03T00:32:30Z"
+  },
+  {
+   "number": 3886,
+   "created_at": "2026-08-04T20:44:54Z"
+  },
+  {
+   "number": 3592,
+   "created_at": "2025-09-27T05:15:19Z"
+  },
+  {
+   "number": 3743,
+   "created_at": "2026-03-16T01:14:07Z"
+  },
+  {
+   "number": 3818,
+   "created_at": "2026-06-02T17:21:14Z"
+  },
+  {
+   "number": 3839,
+   "created_at": "2026-07-01T21:18:17Z"
+  },
+  {
+   "number": 3469,
+   "created_at": "2025-06-04T13:57:00Z"
+  },
+  {
+   "number": 3555,
+   "created_at": "2025-08-10T00:33:26Z"
+  },
+  {
+   "number": 3506,
+   "created_at": "2025-06-16T19:58:40Z"
+  },
+  {
+   "number": 3748,
+   "created_at": "2026-03-18T18:15:53Z"
+  },
+  {
+   "number": 3319,
+   "created_at": "2025-01-28T22:16:49Z"
+  },
+  {
+   "number": 3973,
+   "created_at": "2026-09-07T15:16:01Z"
+  },
+  {
+   "number": 3423,
+   "created_at": "2025-05-05T18:58:40Z"
+  },
+  {
+   "number": 3674,
+   "created_at": "2026-01-05T08:03:51Z"
+  },
+  {
+   "number": 3943,
+   "created_at": "2026-08-26T18:06:21Z"
+  },
+  {
+   "number": 3289,
+   "created_at": "2025-01-10T18:02:21Z"
+  },
+  {
+   "number": 3683,
+   "created_at": "2026-01-23T02:52:11Z"
+  },
+  {
+   "number": 3589,
+   "created_at": "2025-09-14T16:15:04Z"
+  },
+  {
+   "number": 3703,
+   "created_at": "2026-02-06T12:00:03Z"
+  },
+  {
+   "number": 3420,
+   "created_at": "2025-04-29T05:53:19Z"
+  },
+  {
+   "number": 3353,
+   "created_at": "2025-02-28T05:41:51Z"
+  },
+  {
+   "number": 3792,
+   "created_at": "2026-05-10T10:09:27Z"
+  },
+  {
+   "number": 3807,
+   "created_at": "2026-05-21T12:17:37Z"
+  },
+  {
+   "number": 3638,
+   "created_at": "2025-11-08T18:01:22Z"
+  },
+  {
+   "number": 3698,
+   "created_at": "2026-02-02T21:03:01Z"
+  },
+  {
+   "number": 3521,
+   "created_at": "2025-07-01T02:57:06Z"
+  },
+  {
+   "number": 3390,
+   "created_at": "2025-03-20T03:59:41Z"
+  },
+  {
+   "number": 3707,
+   "created_at": "2026-02-09T03:50:51Z"
+  },
+  {
+   "number": 3688,
+   "created_at": "2026-01-30T03:40:53Z"
+  },
+  {
+   "number": 3528,
+   "created_at": "2025-07-11T17:43:59Z"
+  },
+  {
+   "number": 3320,
+   "created_at": "2025-01-31T02:36:54Z"
+  },
+  {
+   "number": 3747,
+   "created_at": "2026-03-18T18:04:01Z"
+  },
+  {
+   "number": 3704,
+   "created_at": "2026-02-07T21:23:45Z"
+  },
+  {
+   "number": 3393,
+   "created_at": "2025-03-27T09:35:19Z"
+  },
+  {
+   "number": 3381,
+   "created_at": "2025-03-12T11:27:56Z"
+  },
+  {
+   "number": 4000,
+   "created_at": "2026-09-21T01:42:52Z"
+  },
+  {
+   "number": 3746,
+   "created_at": "2026-03-16T14:27:46Z"
+  },
+  {
+   "number": 3531,
+   "created_at": "2025-07-13T21:05:33Z"
+  },
+  {
+   "number": 3693,
+   "created_at": "2026-02-01T12:28:31Z"
+  },
+  {
+   "number": 3585,
+   "created_at": "2025-09-08T12:59:44Z"
+  },
+  {
+   "number": 3284,
+   "created_at": "2025-01-07T16:07:17Z"
+  },
+  {
+   "number": 3460,
+   "created_at": "2025-06-02T16:26:07Z"
+  },
+  {
+   "number": 3880,
+   "created_at": "2026-08-02T13:12:21Z"
+  },
+  {
+   "number": 3646,
+   "created_at": "2025-11-16T23:59:53Z"
+  },
+  {
+   "number": 3671,
+   "created_at": "2026-01-03T21:51:11Z"
+  },
+  {
+   "number": 3700,
+   "created_at": "2026-02-04T14:58:38Z"
+  },
+  {
+   "number": 3742,
+   "created_at": "2026-03-14T12:19:37Z"
+  },
+  {
+   "number": 4006,
+   "created_at": "2026-10-15T18:22:47Z"
+  },
+  {
+   "number": 3560,
+   "created_at": "2025-08-16T06:21:33Z"
+  },
+  {
+   "number": 4015,
+   "created_at": "2026-10-23T13:56:48Z"
+  },
+  {
+   "number": 3336,
+   "created_at": "2025-02-16T12:24:02Z"
+  },
+  {
+   "number": 3813,
+   "created_at": "2026-05-27T01:50:39Z"
+  },
+  {
+   "number": 3392,
+   "created_at": "2025-03-26T20:00:24Z"
+  },
+  {
+   "number": 3291,
+   "created_at": "2025-01-15T23:13:41Z"
+  },
+  {
+   "number": 3516,
+   "created_at": "2025-06-24T23:51:58Z"
+  },
+  {
+   "number": 3305,
+   "created_at": "2025-01-25T03:02:26Z"
+  },
+  {
+   "number": 3648,
+   "created_at": "2025-11-23T00:55:41Z"
+  },
+  {
+   "number": 3645,
+   "created_at": "2025-11-12T22:46:17Z"
+  },
+  {
+   "number": 3385,
+   "created_at": "2025-03-14T22:42:41Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "pygame-community/pygame-ce",
+  "databaseId": 599520499,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🐍🎮 pygame - Community Edition is a FOSS Python library for multimedia applications (like games). Built on top of the excellent SDL library.",
+  "createdAt": "2023-02-09T10:09:28Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2381
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "game-dev"
+     }
+    },
+    {
+     "topic": {
+      "name": "game-development"
+     }
+    },
+    {
+     "topic": {
+      "name": "gamedev"
+     }
+    },
+    {
+     "topic": {
+      "name": "pygame"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdl"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdl2"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "58ea8496d51563f2b98a72e16bf13e8c0b080058"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/599520499/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 180,
+ "license_evidence": {
+  "spdx_id": "LGPL-2.1-or-later",
+  "repo": "pygame-community/pygame-ce",
+  "note": "Library license identifier explicitly LGPL-2.1-or-later, with examples designated public domain and separate dependency notices.",
+  "source": "Manually inspected project grant",
+  "git_oid": "6195d4fd9adfcfdf9a0907003486954f379d89e1",
+  "evidence": "https://github.com/pygame-community/pygame-ce/blob/58ea8496d51563f2b98a72e16bf13e8c0b080058/README.rst"
+ }
+}

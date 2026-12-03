@@ -1,0 +1,490 @@
+{
+ "repo": "backstage/community-plugins",
+ "repo_id": 749897908,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 410,
+ "quarter_counts": {
+  "2025Q1": 79,
+  "2025Q2": 79,
+  "2025Q3": 58,
+  "2025Q4": 47,
+  "2026Q1": 72,
+  "2026Q2": 28,
+  "2026Q3": 38
+ },
+ "pi_issue_given_repo": 0.24390243902439024,
+ "selected": [
+  {
+   "number": 4569,
+   "created_at": "2025-07-10T08:31:17Z"
+  },
+  {
+   "number": 4900,
+   "created_at": "2025-08-11T07:56:36Z"
+  },
+  {
+   "number": 6074,
+   "created_at": "2025-11-18T15:57:29Z"
+  },
+  {
+   "number": 9764,
+   "created_at": "2026-07-07T14:06:35Z"
+  },
+  {
+   "number": 4016,
+   "created_at": "2025-05-19T07:14:15Z"
+  },
+  {
+   "number": 4763,
+   "created_at": "2025-07-24T22:55:25Z"
+  },
+  {
+   "number": 10991,
+   "created_at": "2026-09-15T10:13:01Z"
+  },
+  {
+   "number": 6060,
+   "created_at": "2025-11-17T11:08:53Z"
+  },
+  {
+   "number": 7784,
+   "created_at": "2026-02-25T15:52:19Z"
+  },
+  {
+   "number": 7536,
+   "created_at": "2026-02-08T15:40:40Z"
+  },
+  {
+   "number": 3894,
+   "created_at": "2025-05-02T20:34:50Z"
+  },
+  {
+   "number": 6122,
+   "created_at": "2025-11-23T14:39:34Z"
+  },
+  {
+   "number": 7905,
+   "created_at": "2026-03-03T17:16:36Z"
+  },
+  {
+   "number": 4995,
+   "created_at": "2025-08-19T15:25:48Z"
+  },
+  {
+   "number": 6700,
+   "created_at": "2026-01-01T13:16:26Z"
+  },
+  {
+   "number": 4828,
+   "created_at": "2025-08-01T15:59:51Z"
+  },
+  {
+   "number": 6921,
+   "created_at": "2026-01-15T13:12:35Z"
+  },
+  {
+   "number": 8402,
+   "created_at": "2026-04-02T10:43:33Z"
+  },
+  {
+   "number": 2818,
+   "created_at": "2025-02-05T17:49:30Z"
+  },
+  {
+   "number": 7898,
+   "created_at": "2026-03-03T07:51:05Z"
+  },
+  {
+   "number": 9774,
+   "created_at": "2026-07-09T07:55:10Z"
+  },
+  {
+   "number": 4356,
+   "created_at": "2025-06-24T17:42:17Z"
+  },
+  {
+   "number": 11453,
+   "created_at": "2026-10-06T11:29:23Z"
+  },
+  {
+   "number": 10387,
+   "created_at": "2026-08-25T15:27:17Z"
+  },
+  {
+   "number": 3873,
+   "created_at": "2025-04-30T06:48:58Z"
+  },
+  {
+   "number": 4381,
+   "created_at": "2025-06-27T18:10:44Z"
+  },
+  {
+   "number": 2792,
+   "created_at": "2025-02-02T19:47:51Z"
+  },
+  {
+   "number": 6037,
+   "created_at": "2025-11-13T12:36:05Z"
+  },
+  {
+   "number": 3648,
+   "created_at": "2025-04-14T14:11:31Z"
+  },
+  {
+   "number": 2477,
+   "created_at": "2025-01-10T18:48:25Z"
+  },
+  {
+   "number": 3446,
+   "created_at": "2025-03-24T01:11:42Z"
+  },
+  {
+   "number": 4568,
+   "created_at": "2025-07-10T07:50:38Z"
+  },
+  {
+   "number": 9834,
+   "created_at": "2026-07-19T16:41:45Z"
+  },
+  {
+   "number": 3231,
+   "created_at": "2025-03-13T05:01:26Z"
+  },
+  {
+   "number": 8972,
+   "created_at": "2026-05-04T14:50:39Z"
+  },
+  {
+   "number": 10043,
+   "created_at": "2026-07-22T11:43:33Z"
+  },
+  {
+   "number": 9801,
+   "created_at": "2026-07-14T15:02:36Z"
+  },
+  {
+   "number": 5234,
+   "created_at": "2025-09-05T02:21:11Z"
+  },
+  {
+   "number": 7574,
+   "created_at": "2026-02-11T18:01:52Z"
+  },
+  {
+   "number": 7539,
+   "created_at": "2026-02-08T15:45:01Z"
+  },
+  {
+   "number": 3881,
+   "created_at": "2025-04-30T20:41:08Z"
+  },
+  {
+   "number": 7389,
+   "created_at": "2026-01-30T10:07:48Z"
+  },
+  {
+   "number": 3976,
+   "created_at": "2025-05-10T18:21:12Z"
+  },
+  {
+   "number": 6245,
+   "created_at": "2025-11-26T13:31:58Z"
+  },
+  {
+   "number": 2952,
+   "created_at": "2025-02-19T14:02:07Z"
+  },
+  {
+   "number": 5135,
+   "created_at": "2025-08-29T08:42:06Z"
+  },
+  {
+   "number": 6125,
+   "created_at": "2025-11-23T21:15:29Z"
+  },
+  {
+   "number": 4379,
+   "created_at": "2025-06-27T16:10:22Z"
+  },
+  {
+   "number": 10197,
+   "created_at": "2026-07-29T11:48:20Z"
+  },
+  {
+   "number": 7968,
+   "created_at": "2026-03-05T09:21:00Z"
+  },
+  {
+   "number": 7005,
+   "created_at": "2026-01-22T08:47:59Z"
+  },
+  {
+   "number": 2891,
+   "created_at": "2025-02-13T13:33:07Z"
+  },
+  {
+   "number": 7538,
+   "created_at": "2026-02-08T15:43:38Z"
+  },
+  {
+   "number": 3800,
+   "created_at": "2025-04-22T12:17:19Z"
+  },
+  {
+   "number": 2972,
+   "created_at": "2025-02-23T09:07:01Z"
+  },
+  {
+   "number": 4169,
+   "created_at": "2025-05-31T13:13:57Z"
+  },
+  {
+   "number": 7537,
+   "created_at": "2026-02-08T15:42:19Z"
+  },
+  {
+   "number": 3975,
+   "created_at": "2025-05-10T09:17:29Z"
+  },
+  {
+   "number": 5235,
+   "created_at": "2025-09-05T08:13:25Z"
+  },
+  {
+   "number": 4822,
+   "created_at": "2025-07-31T14:17:45Z"
+  },
+  {
+   "number": 3174,
+   "created_at": "2025-03-06T23:27:28Z"
+  },
+  {
+   "number": 4315,
+   "created_at": "2025-06-23T03:24:56Z"
+  },
+  {
+   "number": 2913,
+   "created_at": "2025-02-14T22:13:07Z"
+  },
+  {
+   "number": 11740,
+   "created_at": "2026-10-27T14:58:36Z"
+  },
+  {
+   "number": 4034,
+   "created_at": "2025-05-22T05:02:48Z"
+  },
+  {
+   "number": 3903,
+   "created_at": "2025-05-02T20:53:53Z"
+  },
+  {
+   "number": 4849,
+   "created_at": "2025-08-05T11:53:26Z"
+  },
+  {
+   "number": 9755,
+   "created_at": "2026-07-03T21:12:55Z"
+  },
+  {
+   "number": 9814,
+   "created_at": "2026-07-16T16:15:19Z"
+  },
+  {
+   "number": 5798,
+   "created_at": "2025-10-16T10:02:56Z"
+  },
+  {
+   "number": 6064,
+   "created_at": "2025-11-17T16:11:27Z"
+  },
+  {
+   "number": 6754,
+   "created_at": "2026-01-06T15:00:42Z"
+  },
+  {
+   "number": 8375,
+   "created_at": "2026-03-31T11:54:04Z"
+  },
+  {
+   "number": 2868,
+   "created_at": "2025-02-11T12:16:49Z"
+  },
+  {
+   "number": 5906,
+   "created_at": "2025-10-23T06:21:19Z"
+  },
+  {
+   "number": 6314,
+   "created_at": "2025-12-02T21:50:48Z"
+  },
+  {
+   "number": 6809,
+   "created_at": "2026-01-08T13:17:30Z"
+  },
+  {
+   "number": 3182,
+   "created_at": "2025-03-07T09:04:00Z"
+  },
+  {
+   "number": 2552,
+   "created_at": "2025-01-20T18:07:50Z"
+  },
+  {
+   "number": 2540,
+   "created_at": "2025-01-17T13:59:38Z"
+  },
+  {
+   "number": 3448,
+   "created_at": "2025-03-24T06:34:21Z"
+  },
+  {
+   "number": 8387,
+   "created_at": "2026-04-01T14:33:38Z"
+  },
+  {
+   "number": 5319,
+   "created_at": "2025-09-11T19:05:49Z"
+  },
+  {
+   "number": 5880,
+   "created_at": "2025-10-20T07:25:33Z"
+  },
+  {
+   "number": 5534,
+   "created_at": "2025-09-29T17:15:14Z"
+  },
+  {
+   "number": 3546,
+   "created_at": "2025-04-07T18:46:46Z"
+  },
+  {
+   "number": 2496,
+   "created_at": "2025-01-14T13:55:02Z"
+  },
+  {
+   "number": 9694,
+   "created_at": "2026-06-24T15:29:38Z"
+  },
+  {
+   "number": 6694,
+   "created_at": "2025-12-29T09:23:43Z"
+  },
+  {
+   "number": 4871,
+   "created_at": "2025-08-08T09:12:37Z"
+  },
+  {
+   "number": 8461,
+   "created_at": "2026-04-07T20:03:50Z"
+  },
+  {
+   "number": 3901,
+   "created_at": "2025-05-02T20:51:20Z"
+  },
+  {
+   "number": 9808,
+   "created_at": "2026-07-16T01:38:19Z"
+  },
+  {
+   "number": 3253,
+   "created_at": "2025-03-15T19:31:47Z"
+  },
+  {
+   "number": 3652,
+   "created_at": "2025-04-15T09:56:11Z"
+  },
+  {
+   "number": 7783,
+   "created_at": "2026-02-25T15:35:32Z"
+  },
+  {
+   "number": 6408,
+   "created_at": "2025-12-11T06:55:52Z"
+  },
+  {
+   "number": 7881,
+   "created_at": "2026-03-02T08:06:26Z"
+  },
+  {
+   "number": 4378,
+   "created_at": "2025-06-26T21:21:17Z"
+  },
+  {
+   "number": 4174,
+   "created_at": "2025-06-02T13:35:48Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "backstage/community-plugins",
+  "databaseId": 749897908,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Community plugins for Backstage",
+  "createdAt": "2024-01-29T16:05:20Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 768
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "backstage"
+     }
+    },
+    {
+     "topic": {
+      "name": "cncf"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-experience"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-portal"
+     }
+    },
+    {
+     "topic": {
+      "name": "infrastructure"
+     }
+    },
+    {
+     "topic": {
+      "name": "microservices"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "aa19cfc4a31b7ff63d5146c4afce55bec96b6fe1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/749897908/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 457,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

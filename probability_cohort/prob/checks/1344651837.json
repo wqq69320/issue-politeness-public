@@ -1,0 +1,48 @@
+{
+ "repo": "100-hours-a-week/KTB4-4th-FE",
+ "repo_id": 1344651837,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "100-hours-a-week/KTB4-4th-FE",
+  "databaseId": 1344651837,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🎁 AI 채팅 기반 맞춤형 상품·선물 추천 모바일 웹 서비스 🎁",
+  "createdAt": "2026-08-24T07:10:20Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 381
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a5e6957adc256fb5732b041659c1fc41addc27fe"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1344651837/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 324
+}

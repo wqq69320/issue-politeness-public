@@ -1,0 +1,50 @@
+{
+ "repo": "dougburks/ohmydebn",
+ "repo_id": 1035386395,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dougburks/ohmydebn",
+  "databaseId": 1035386395,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OhMyDebn is a debonair Linux desktop for power users. It gives you the stability of a Debian-based distro, the ease of use of the Cinnamon desktop, and the power of AI, containers, and virtualization.",
+  "createdAt": "2025-08-10T09:37:24Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 299
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "da4ba0183264a578b77ae797d393fb95d831aec0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1035386395/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 199
+}

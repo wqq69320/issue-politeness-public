@@ -1,0 +1,101 @@
+{
+ "repo": "saitoomituru/ZeroRoomLab-manifest",
+ "repo_id": 1279791261,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "saitoomituru/ZeroRoomLab-manifest",
+  "databaseId": 1279791261,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ZeroRoomLab — ふさもふ／齋藤みつるが山形の古民家で営む独立R&D寺子屋。Spiritual Engineering・情報子工学・FAM・SphereOS・800シリーズ・贈与コモンズと、fork可能なPortable Civilizationを結ぶ公開Manifest／AI共有コンテキスト。",
+  "createdAt": "2026-06-25T02:44:59Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 54
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "edge-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "fam"
+     }
+    },
+    {
+     "topic": {
+      "name": "gift-economy"
+     }
+    },
+    {
+     "topic": {
+      "name": "japan"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-hardware"
+     }
+    },
+    {
+     "topic": {
+      "name": "techno-animism"
+     }
+    },
+    {
+     "topic": {
+      "name": "gaming-cosmology"
+     }
+    },
+    {
+     "topic": {
+      "name": "infoton-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "sphereos"
+     }
+    },
+    {
+     "topic": {
+      "name": "yamagata"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "95d3a9f68dd2d8ef30a88107f025af372d069308"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1279791261/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

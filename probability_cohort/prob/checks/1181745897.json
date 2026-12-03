@@ -1,0 +1,66 @@
+{
+ "repo": "jfmeyers/roslyn-lens",
+ "repo_id": 1181745897,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jfmeyers/roslyn-lens",
+  "databaseId": 1181745897,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Token-efficient MCP server for .NET codebase navigation via Roslyn semantic analysis — designed for Claude Code.",
+  "createdAt": "2026-03-14T15:12:07Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 76
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "roslyn-analyzer"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "493d868f7d3ad2bde486835009b82711625ef8f9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1181745897/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 76
+}

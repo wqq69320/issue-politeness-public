@@ -1,0 +1,101 @@
+{
+ "repo": "0sec-labs/foxguard",
+ "repo_id": 1196232857,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "0sec-labs/foxguard",
+  "databaseId": 1196232857,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Moved: foxguard is now part of 0security (github.com/0sec-labs/0security, crates/foxguard). Development, issues and releases happen there.",
+  "createdAt": "2026-03-30T13:55:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 221
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "opengrep"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "sarif"
+     }
+    },
+    {
+     "topic": {
+      "name": "sast"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    },
+    {
+     "topic": {
+      "name": "semgrep"
+     }
+    },
+    {
+     "topic": {
+      "name": "static-analysis"
+     }
+    },
+    {
+     "topic": {
+      "name": "tree-sitter"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-security"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2668a13c94af296a67bd14d4773eda0d88f09b6e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1196232857/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 201
+}

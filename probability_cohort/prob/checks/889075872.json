@@ -1,0 +1,48 @@
+{
+ "repo": "onconova/onconova",
+ "repo_id": 889075872,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 889075872,
+  "nameWithOwner": "onconova/onconova",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-11-15T15:06:32Z",
+  "description": "Onconova is an open-source data platform aiming to enable reliable, structured data collection and analysis in precision oncology.",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "98383b904a83446d93c628f0d2847ef762dd094e"
+   }
+  },
+  "recent": {
+   "totalCount": 128
+  }
+ },
+ "frame_path": "screen-cache-v1/889075872/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

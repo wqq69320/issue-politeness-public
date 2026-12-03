@@ -1,0 +1,48 @@
+{
+ "repo": "SCKelemen/oak",
+ "repo_id": 194451582,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SCKelemen/oak",
+  "databaseId": 194451582,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2019-06-29T21:56:05Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 25
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "32538666a8972f42db6a75c29893a189ee5cf21c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/194451582/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

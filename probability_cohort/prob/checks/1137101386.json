@@ -1,0 +1,101 @@
+{
+ "repo": "git-stunts/git-warp",
+ "repo_id": 1137101386,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "git-stunts/git-warp",
+  "databaseId": 1137101386,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A causal, multi-writer graph database that uses Git as a substrate Distributed, conflict-free graph storage that lives orthogonally to your source tree.",
+  "createdAt": "2026-01-18T22:55:21Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 839
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "content-addressable-storage"
+     }
+    },
+    {
+     "topic": {
+      "name": "dag"
+     }
+    },
+    {
+     "topic": {
+      "name": "distributed-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "git"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-internals"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-native"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-plumbing"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-stunts"
+     }
+    },
+    {
+     "topic": {
+      "name": "graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "graph-algorithms"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e66b88ce41ea758b0a292753b41ef992a54f7d5c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1137101386/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 703
+}

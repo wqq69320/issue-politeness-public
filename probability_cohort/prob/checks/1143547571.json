@@ -1,0 +1,48 @@
+{
+ "repo": "Maria-Olaya/Rallye-proyect",
+ "repo_id": 1143547571,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Maria-Olaya/Rallye-proyect",
+  "databaseId": 1143547571,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-01-27T18:01:57Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 45
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "eedb565bff1b4718cdd6a4a2a6443372d7611091"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1143547571/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 45
+}

@@ -1,0 +1,53 @@
+{
+ "repo": "ebi-ait/submissions-workstream",
+ "repo_id": 605984477,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 9,
+  "2025Q2": 14,
+  "2025Q3": 14,
+  "2025Q4": 17,
+  "2026Q1": 4,
+  "2026Q2": 5,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 605984477,
+  "nameWithOwner": "ebi-ait/submissions-workstream",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-02-24T10:34:28Z",
+  "description": "A repository dedicated to the submissions workstreams - All code, materials and services go here.",
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7a3305591f5bf3e9140ef4b3083f47f106f87f0c"
+   }
+  },
+  "recent": {
+   "totalCount": 113
+  }
+ },
+ "frame_path": "screen-cache-v1/605984477/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "7a3305591f5bf3e9140ef4b3083f47f106f87f0c",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

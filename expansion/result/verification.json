@@ -1,0 +1,80 @@
+{
+  "activity_band": {
+    "large": 3333,
+    "medium": 3333,
+    "small": 3334
+  },
+  "author_associations": {
+    "CONTRIBUTOR": 2776,
+    "NONE": 7224
+  },
+  "earliest": "2025-01-01",
+  "example_failures": [],
+  "failed_checks": {},
+  "largest_projects": [
+    [
+      "mattfiler/opencage",
+      200
+    ],
+    [
+      "modsetter/surfsense",
+      200
+    ],
+    [
+      "marketcalls/openalgo",
+      200
+    ],
+    [
+      "googleapis/google-cloud-node",
+      200
+    ],
+    [
+      "kieronquinn/utag",
+      200
+    ]
+  ],
+  "latest": "2026-10-27",
+  "max_per_project": 200,
+  "notes": [],
+  "ok": true,
+  "optional_fields_verified": {
+    "author_known": true,
+    "collected_at": true,
+    "response_complete": true,
+    "state_reason": true
+  },
+  "per_month": {
+    "2025-01": 424,
+    "2025-02": 408,
+    "2025-03": 440,
+    "2025-04": 427,
+    "2025-05": 450,
+    "2025-06": 454,
+    "2025-07": 435,
+    "2025-08": 465,
+    "2025-09": 489,
+    "2025-10": 495,
+    "2025-11": 425,
+    "2025-12": 401,
+    "2026-01": 446,
+    "2026-02": 441,
+    "2026-03": 455,
+    "2026-04": 492,
+    "2026-05": 415,
+    "2026-06": 404,
+    "2026-07": 448,
+    "2026-08": 491,
+    "2026-09": 525,
+    "2026-10": 570
+  },
+  "positive": {
+    "resp_24h": 4073,
+    "resp_30d": 5906,
+    "resp_7d": 5259
+  },
+  "projects": 57,
+  "rows": 10000,
+  "sha256": "e8f78f2e72efb88973060d3eacb34562bdea17639cb6a2f13924f6038767e09a",
+  "unique_issues": 10000,
+  "unique_node_ids": 10000
+}

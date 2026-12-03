@@ -1,0 +1,18 @@
+{
+ "repo": "liquibase/liquibase-io-status",
+ "repo_id": 930730441,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "liquibase/liquibase-io-status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/liquibase/liquibase-io-status",
+  "evidence_urls": [
+   "https://github.com/liquibase/liquibase-io-status/issues/99",
+   "https://github.com/liquibase/liquibase-io-status/issues/290",
+   "https://github.com/liquibase/liquibase-io-status/issues/289"
+  ]
+ },
+ "frame_path": "screen-cache-v1/930730441/inventory.json"
+}

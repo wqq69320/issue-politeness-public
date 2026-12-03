@@ -1,0 +1,48 @@
+{
+ "repo": "Notenoughmail/KubeJS-TFC",
+ "repo_id": 595453446,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 1,
+  "2025Q3": 7,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 595453446,
+  "nameWithOwner": "Notenoughmail/KubeJS-TFC",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-01-31T05:20:33Z",
+  "description": "KubeJS integration for TFC",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "77cfb1f224fb89153da22733942d6ae86109485a"
+   }
+  },
+  "recent": {
+   "totalCount": 26
+  }
+ },
+ "frame_path": "screen-cache-v1/595453446/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

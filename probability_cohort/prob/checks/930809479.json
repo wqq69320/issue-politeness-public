@@ -1,0 +1,101 @@
+{
+ "repo": "Ocean-Industries-Concept-Lab/openbridge-webcomponents",
+ "repo_id": 930809479,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 2,
+  "2026Q2": 17,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Ocean-Industries-Concept-Lab/openbridge-webcomponents",
+  "databaseId": 930809479,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OpenBridge design system implemented as Lit-based web components with support for all major frontend frameworks.",
+  "createdAt": "2025-02-11T08:49:39Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 309
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "angular"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "design-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "lit"
+     }
+    },
+    {
+     "topic": {
+      "name": "maritime"
+     }
+    },
+    {
+     "topic": {
+      "name": "openbridge"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "svelte"
+     }
+    },
+    {
+     "topic": {
+      "name": "ui-components"
+     }
+    },
+    {
+     "topic": {
+      "name": "vue"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "002ff2672592a9ea4a0337ff23742108f58f26b7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/930809479/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 277
+}

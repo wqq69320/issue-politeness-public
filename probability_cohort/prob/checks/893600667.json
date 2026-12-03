@@ -1,0 +1,101 @@
+{
+ "repo": "relmer/Casso",
+ "repo_id": 893600667,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "relmer/Casso",
+  "databaseId": 893600667,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Your Apple II Swiss Army knife: Apple II family emulator, 6502/65C02 assembler, and disk manager, all in one Windows app.",
+  "createdAt": "2024-11-24T21:10:09Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 163
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "6502"
+     }
+    },
+    {
+     "topic": {
+      "name": "6502-assembly"
+     }
+    },
+    {
+     "topic": {
+      "name": "6502-emulation"
+     }
+    },
+    {
+     "topic": {
+      "name": "6502-emulator"
+     }
+    },
+    {
+     "topic": {
+      "name": "6502-processor"
+     }
+    },
+    {
+     "topic": {
+      "name": "cplusplus"
+     }
+    },
+    {
+     "topic": {
+      "name": "cpp"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "apple2"
+     }
+    },
+    {
+     "topic": {
+      "name": "apple2c"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9530ec5f33e484e48c9ede0f6b5013708024143d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/893600667/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 149
+}

@@ -1,0 +1,308 @@
+{
+ "window": {
+  "window_id": "2025Q1-05",
+  "stratum": "2025Q1",
+  "offset_minute": 90154,
+  "start": "2025-03-04T14:34:00Z",
+  "end_exclusive": "2025-03-04T14:35:00Z"
+ },
+ "rows": [
+  {
+   "repo": "dblanque/opnsense-zabbix",
+   "number": 13,
+   "issue_id": 2894494001,
+   "created_at": "2025-03-04T14:34:00Z"
+  },
+  {
+   "repo": "microsoft/vscode-copilot-release",
+   "number": 6044,
+   "issue_id": 2894494005,
+   "created_at": "2025-03-04T14:34:00Z"
+  },
+  {
+   "repo": "anoma/anoma-apps",
+   "number": 36,
+   "issue_id": 2894494004,
+   "created_at": "2025-03-04T14:34:00Z"
+  },
+  {
+   "repo": "Lord-Sheldon/Inheritors-Knowledge",
+   "number": 3,
+   "issue_id": 2894494075,
+   "created_at": "2025-03-04T14:34:02Z"
+  },
+  {
+   "repo": "EOEPCA/resource-discovery",
+   "number": 131,
+   "issue_id": 2894494081,
+   "created_at": "2025-03-04T14:34:02Z"
+  },
+  {
+   "repo": "ocbe-uio/BayesSurvive",
+   "number": 25,
+   "issue_id": 2894494090,
+   "created_at": "2025-03-04T14:34:03Z"
+  },
+  {
+   "repo": "helidon-io/helidon",
+   "number": 9863,
+   "issue_id": 2894494085,
+   "created_at": "2025-03-04T14:34:03Z"
+  },
+  {
+   "repo": "KATO-Hiro/AtCoderClans",
+   "number": 9791,
+   "issue_id": 2894494093,
+   "created_at": "2025-03-04T14:34:03Z"
+  },
+  {
+   "repo": "langdoc/UPA",
+   "number": 2,
+   "issue_id": 2894494214,
+   "created_at": "2025-03-04T14:34:06Z"
+  },
+  {
+   "repo": "CS3028-Charlie/Card-Website",
+   "number": 17,
+   "issue_id": 2894494250,
+   "created_at": "2025-03-04T14:34:07Z"
+  },
+  {
+   "repo": "o-x-e-y/oxeylyzer",
+   "number": 18,
+   "issue_id": 2894494359,
+   "created_at": "2025-03-04T14:34:09Z"
+  },
+  {
+   "repo": "carport1223/newrepo2345",
+   "number": 716,
+   "issue_id": 2894494477,
+   "created_at": "2025-03-04T14:34:12Z"
+  },
+  {
+   "repo": "victormar1/PubMatcher",
+   "number": 63,
+   "issue_id": 2894494465,
+   "created_at": "2025-03-04T14:34:12Z"
+  },
+  {
+   "repo": "Tasshack/dreame-vacuum",
+   "number": 871,
+   "issue_id": 2894494480,
+   "created_at": "2025-03-04T14:34:13Z"
+  },
+  {
+   "repo": "gr3enarr0w/aiclass",
+   "number": 3,
+   "issue_id": 2894494517,
+   "created_at": "2025-03-04T14:34:14Z"
+  },
+  {
+   "repo": "stackabletech/nifi-opa-plugin",
+   "number": 2,
+   "issue_id": 2894494735,
+   "created_at": "2025-03-04T14:34:19Z"
+  },
+  {
+   "repo": "voxten/voxten.github.io",
+   "number": 16,
+   "issue_id": 2894494789,
+   "created_at": "2025-03-04T14:34:20Z"
+  },
+  {
+   "repo": "DreamingJohnny/Lab1-and-2--Continuous-Integration",
+   "number": 74,
+   "issue_id": 2894494858,
+   "created_at": "2025-03-04T14:34:22Z"
+  },
+  {
+   "repo": "DearCaat/MHIM-MIL",
+   "number": 27,
+   "issue_id": 2894494990,
+   "created_at": "2025-03-04T14:34:26Z"
+  },
+  {
+   "repo": "AdrianMaj/payload-lexical-typography",
+   "number": 11,
+   "issue_id": 2894494992,
+   "created_at": "2025-03-04T14:34:26Z"
+  },
+  {
+   "repo": "johansolbakken/benchmark",
+   "number": 16,
+   "issue_id": 2894494968,
+   "created_at": "2025-03-04T14:34:26Z"
+  },
+  {
+   "repo": "mpi-forum/mpi-issues",
+   "number": 918,
+   "issue_id": 2894495136,
+   "created_at": "2025-03-04T14:34:29Z"
+  },
+  {
+   "repo": "openfrontio/OpenFrontIO",
+   "number": 141,
+   "issue_id": 2894495202,
+   "created_at": "2025-03-04T14:34:31Z"
+  },
+  {
+   "repo": "best-collaborators/minishell",
+   "number": 20,
+   "issue_id": 2894495182,
+   "created_at": "2025-03-04T14:34:31Z"
+  },
+  {
+   "repo": "carport1223/newrepo2345",
+   "number": 718,
+   "issue_id": 2894495208,
+   "created_at": "2025-03-04T14:34:32Z"
+  },
+  {
+   "repo": "KPanchal-kalki/KP923",
+   "number": 2,
+   "issue_id": 2894495240,
+   "created_at": "2025-03-04T14:34:33Z"
+  },
+  {
+   "repo": "ngoctrung05/IT3180_2024II_SE_06",
+   "number": 19,
+   "issue_id": 2894495305,
+   "created_at": "2025-03-04T14:34:35Z"
+  },
+  {
+   "repo": "suitenumerique/ui-kit",
+   "number": 15,
+   "issue_id": 2894495328,
+   "created_at": "2025-03-04T14:34:36Z"
+  },
+  {
+   "repo": "Binus-Design-Competition/Freyja",
+   "number": 20,
+   "issue_id": 2894495406,
+   "created_at": "2025-03-04T14:34:38Z"
+  },
+  {
+   "repo": "beer-garden/beer-garden",
+   "number": 1807,
+   "issue_id": 2894495466,
+   "created_at": "2025-03-04T14:34:39Z"
+  },
+  {
+   "repo": "prowler-cloud/prowler",
+   "number": 7114,
+   "issue_id": 2894495522,
+   "created_at": "2025-03-04T14:34:41Z"
+  },
+  {
+   "repo": "ak-0283/Coding_Club",
+   "number": 538,
+   "issue_id": 2894495518,
+   "created_at": "2025-03-04T14:34:41Z"
+  },
+  {
+   "repo": "IgniteUI/igniteui-theming",
+   "number": 393,
+   "issue_id": 2894495644,
+   "created_at": "2025-03-04T14:34:42Z"
+  },
+  {
+   "repo": "ICEI-PUC-Minas-PMV-SI/pmv-si-2025-1-pe1-t4-start",
+   "number": 47,
+   "issue_id": 2894495670,
+   "created_at": "2025-03-04T14:34:43Z"
+  },
+  {
+   "repo": "aemsites/ingredion",
+   "number": 117,
+   "issue_id": 2894495681,
+   "created_at": "2025-03-04T14:34:43Z"
+  },
+  {
+   "repo": "kazewong/flowMC",
+   "number": 194,
+   "issue_id": 2894495662,
+   "created_at": "2025-03-04T14:34:43Z"
+  },
+  {
+   "repo": "elna-ai/ELNA-DApp",
+   "number": 327,
+   "issue_id": 2894495740,
+   "created_at": "2025-03-04T14:34:45Z"
+  },
+  {
+   "repo": "PS2-Localization-JP/PlanetSide2-nihongo-mod-ui",
+   "number": 2,
+   "issue_id": 2894495960,
+   "created_at": "2025-03-04T14:34:51Z"
+  },
+  {
+   "repo": "thisjam/comfyui-sixgod_prompt",
+   "number": 31,
+   "issue_id": 2894496002,
+   "created_at": "2025-03-04T14:34:52Z"
+  },
+  {
+   "repo": "carport1223/newrepo2345",
+   "number": 720,
+   "issue_id": 2894496026,
+   "created_at": "2025-03-04T14:34:53Z"
+  },
+  {
+   "repo": "eclipse-openj9/openj9",
+   "number": 21262,
+   "issue_id": 2894496036,
+   "created_at": "2025-03-04T14:34:54Z"
+  },
+  {
+   "repo": "SecOpsNews/news",
+   "number": 39158,
+   "issue_id": 2894496048,
+   "created_at": "2025-03-04T14:34:54Z"
+  },
+  {
+   "repo": "khorcarol/AgentOfThings",
+   "number": 64,
+   "issue_id": 2894496067,
+   "created_at": "2025-03-04T14:34:55Z"
+  },
+  {
+   "repo": "JohanFalt/Foundry_WoD20",
+   "number": 1000,
+   "issue_id": 2894496124,
+   "created_at": "2025-03-04T14:34:56Z"
+  },
+  {
+   "repo": "iNavFlight/inav",
+   "number": 10736,
+   "issue_id": 2894496133,
+   "created_at": "2025-03-04T14:34:56Z"
+  },
+  {
+   "repo": "godotengine/godot",
+   "number": 103575,
+   "issue_id": 2894496168,
+   "created_at": "2025-03-04T14:34:57Z"
+  },
+  {
+   "repo": "Windere/EAS-SNN",
+   "number": 3,
+   "issue_id": 2894496189,
+   "created_at": "2025-03-04T14:34:58Z"
+  },
+  {
+   "repo": "flr/a4adiags",
+   "number": 11,
+   "issue_id": 2894496191,
+   "created_at": "2025-03-04T14:34:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-03-04T14:34:00Z",
+   "end_exclusive": "2025-03-04T14:35:00Z",
+   "total_count": 48,
+   "incomplete_results": false,
+   "enumerated": 48
+  }
+ ]
+}

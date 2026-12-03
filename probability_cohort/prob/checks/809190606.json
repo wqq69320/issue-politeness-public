@@ -1,0 +1,452 @@
+{
+ "repo": "openci-org/openci",
+ "repo_id": 809190606,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 455,
+ "quarter_counts": {
+  "2025Q1": 16,
+  "2025Q2": 0,
+  "2025Q3": 8,
+  "2025Q4": 5,
+  "2026Q1": 74,
+  "2026Q2": 17,
+  "2026Q3": 127
+ },
+ "pi_issue_given_repo": 0.21978021978021978,
+ "selected": [
+  {
+   "number": 2877,
+   "created_at": "2026-09-21T07:39:44Z"
+  },
+  {
+   "number": 2508,
+   "created_at": "2026-08-12T02:22:41Z"
+  },
+  {
+   "number": 2873,
+   "created_at": "2026-09-21T07:00:36Z"
+  },
+  {
+   "number": 2887,
+   "created_at": "2026-09-21T10:11:10Z"
+  },
+  {
+   "number": 3563,
+   "created_at": "2026-10-21T13:49:49Z"
+  },
+  {
+   "number": 3363,
+   "created_at": "2026-10-19T20:29:11Z"
+  },
+  {
+   "number": 3410,
+   "created_at": "2026-10-21T01:16:29Z"
+  },
+  {
+   "number": 2802,
+   "created_at": "2026-09-18T03:09:02Z"
+  },
+  {
+   "number": 417,
+   "created_at": "2025-09-15T06:37:43Z"
+  },
+  {
+   "number": 3342,
+   "created_at": "2026-10-19T07:30:43Z"
+  },
+  {
+   "number": 1174,
+   "created_at": "2026-02-16T02:30:27Z"
+  },
+  {
+   "number": 3610,
+   "created_at": "2026-10-24T15:35:33Z"
+  },
+  {
+   "number": 921,
+   "created_at": "2026-01-28T09:28:27Z"
+  },
+  {
+   "number": 2892,
+   "created_at": "2026-09-22T02:25:01Z"
+  },
+  {
+   "number": 2834,
+   "created_at": "2026-09-19T10:18:36Z"
+  },
+  {
+   "number": 2751,
+   "created_at": "2026-09-17T02:17:21Z"
+  },
+  {
+   "number": 2862,
+   "created_at": "2026-09-20T16:31:19Z"
+  },
+  {
+   "number": 2758,
+   "created_at": "2026-09-17T03:35:26Z"
+  },
+  {
+   "number": 2805,
+   "created_at": "2026-09-18T04:23:55Z"
+  },
+  {
+   "number": 3612,
+   "created_at": "2026-10-24T15:35:40Z"
+  },
+  {
+   "number": 3003,
+   "created_at": "2026-10-01T06:31:26Z"
+  },
+  {
+   "number": 2911,
+   "created_at": "2026-09-24T11:34:07Z"
+  },
+  {
+   "number": 2852,
+   "created_at": "2026-09-20T14:30:04Z"
+  },
+  {
+   "number": 2808,
+   "created_at": "2026-09-18T06:38:06Z"
+  },
+  {
+   "number": 1207,
+   "created_at": "2026-02-18T06:24:41Z"
+  },
+  {
+   "number": 3393,
+   "created_at": "2026-10-20T07:19:42Z"
+  },
+  {
+   "number": 3032,
+   "created_at": "2026-10-02T15:01:02Z"
+  },
+  {
+   "number": 2866,
+   "created_at": "2026-09-21T05:56:16Z"
+  },
+  {
+   "number": 784,
+   "created_at": "2026-01-19T00:47:39Z"
+  },
+  {
+   "number": 2809,
+   "created_at": "2026-09-18T06:44:18Z"
+  },
+  {
+   "number": 3435,
+   "created_at": "2026-10-21T07:14:33Z"
+  },
+  {
+   "number": 1029,
+   "created_at": "2026-02-03T11:41:08Z"
+  },
+  {
+   "number": 3203,
+   "created_at": "2026-10-16T06:25:06Z"
+  },
+  {
+   "number": 2864,
+   "created_at": "2026-09-21T04:45:54Z"
+  },
+  {
+   "number": 695,
+   "created_at": "2025-12-23T11:21:39Z"
+  },
+  {
+   "number": 3008,
+   "created_at": "2026-10-01T06:31:37Z"
+  },
+  {
+   "number": 3529,
+   "created_at": "2026-10-21T13:10:32Z"
+  },
+  {
+   "number": 1508,
+   "created_at": "2026-04-22T07:58:01Z"
+  },
+  {
+   "number": 2813,
+   "created_at": "2026-09-18T06:44:39Z"
+  },
+  {
+   "number": 993,
+   "created_at": "2026-02-02T08:32:07Z"
+  },
+  {
+   "number": 3475,
+   "created_at": "2026-10-21T12:03:41Z"
+  },
+  {
+   "number": 1201,
+   "created_at": "2026-02-17T07:47:25Z"
+  },
+  {
+   "number": 3623,
+   "created_at": "2026-10-24T17:45:04Z"
+  },
+  {
+   "number": 3372,
+   "created_at": "2026-10-19T21:02:21Z"
+  },
+  {
+   "number": 3571,
+   "created_at": "2026-10-21T14:02:40Z"
+  },
+  {
+   "number": 3491,
+   "created_at": "2026-10-21T12:21:16Z"
+  },
+  {
+   "number": 2971,
+   "created_at": "2026-09-27T16:27:44Z"
+  },
+  {
+   "number": 1851,
+   "created_at": "2026-05-10T06:56:44Z"
+  },
+  {
+   "number": 2738,
+   "created_at": "2026-09-16T03:53:56Z"
+  },
+  {
+   "number": 3543,
+   "created_at": "2026-10-21T13:25:44Z"
+  },
+  {
+   "number": 1096,
+   "created_at": "2026-02-09T01:36:35Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2025-08-24T07:04:14Z"
+  },
+  {
+   "number": 1030,
+   "created_at": "2026-02-03T11:41:11Z"
+  },
+  {
+   "number": 3370,
+   "created_at": "2026-10-19T20:55:59Z"
+  },
+  {
+   "number": 3354,
+   "created_at": "2026-10-19T08:42:34Z"
+  },
+  {
+   "number": 2988,
+   "created_at": "2026-09-29T16:26:40Z"
+  },
+  {
+   "number": 3493,
+   "created_at": "2026-10-21T12:22:17Z"
+  },
+  {
+   "number": 2923,
+   "created_at": "2026-09-24T16:25:15Z"
+  },
+  {
+   "number": 2806,
+   "created_at": "2026-09-18T04:23:58Z"
+  },
+  {
+   "number": 3035,
+   "created_at": "2026-10-02T15:01:09Z"
+  },
+  {
+   "number": 986,
+   "created_at": "2026-02-02T03:12:45Z"
+  },
+  {
+   "number": 3193,
+   "created_at": "2026-10-15T15:48:17Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-01-02T08:16:13Z"
+  },
+  {
+   "number": 3535,
+   "created_at": "2026-10-21T13:16:59Z"
+  },
+  {
+   "number": 3447,
+   "created_at": "2026-10-21T11:15:33Z"
+  },
+  {
+   "number": 2878,
+   "created_at": "2026-09-21T07:39:57Z"
+  },
+  {
+   "number": 3465,
+   "created_at": "2026-10-21T11:55:05Z"
+  },
+  {
+   "number": 2814,
+   "created_at": "2026-09-18T06:44:41Z"
+  },
+  {
+   "number": 2935,
+   "created_at": "2026-09-25T03:17:52Z"
+  },
+  {
+   "number": 2902,
+   "created_at": "2026-09-24T05:45:56Z"
+  },
+  {
+   "number": 1339,
+   "created_at": "2026-03-06T07:18:26Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2025-01-06T02:28:02Z"
+  },
+  {
+   "number": 2835,
+   "created_at": "2026-09-19T10:19:10Z"
+  },
+  {
+   "number": 3225,
+   "created_at": "2026-10-16T09:31:07Z"
+  },
+  {
+   "number": 3549,
+   "created_at": "2026-10-21T13:30:05Z"
+  },
+  {
+   "number": 1172,
+   "created_at": "2026-02-15T08:45:39Z"
+  },
+  {
+   "number": 3374,
+   "created_at": "2026-10-19T21:10:16Z"
+  },
+  {
+   "number": 3455,
+   "created_at": "2026-10-21T11:43:30Z"
+  },
+  {
+   "number": 2916,
+   "created_at": "2026-09-24T14:27:53Z"
+  },
+  {
+   "number": 838,
+   "created_at": "2026-01-24T04:58:13Z"
+  },
+  {
+   "number": 3467,
+   "created_at": "2026-10-21T11:57:34Z"
+  },
+  {
+   "number": 2867,
+   "created_at": "2026-09-21T05:56:20Z"
+  },
+  {
+   "number": 3404,
+   "created_at": "2026-10-20T14:34:46Z"
+  },
+  {
+   "number": 3045,
+   "created_at": "2026-10-03T00:01:29Z"
+  },
+  {
+   "number": 1055,
+   "created_at": "2026-02-07T06:32:57Z"
+  },
+  {
+   "number": 2891,
+   "created_at": "2026-09-21T16:59:02Z"
+  },
+  {
+   "number": 3483,
+   "created_at": "2026-10-21T12:11:24Z"
+  },
+  {
+   "number": 3503,
+   "created_at": "2026-10-21T12:34:41Z"
+  },
+  {
+   "number": 3513,
+   "created_at": "2026-10-21T12:47:01Z"
+  },
+  {
+   "number": 3389,
+   "created_at": "2026-10-20T02:13:22Z"
+  },
+  {
+   "number": 2964,
+   "created_at": "2026-09-27T08:14:22Z"
+  },
+  {
+   "number": 3659,
+   "created_at": "2026-10-27T02:14:08Z"
+  },
+  {
+   "number": 2863,
+   "created_at": "2026-09-20T16:41:15Z"
+  },
+  {
+   "number": 3539,
+   "created_at": "2026-10-21T13:22:27Z"
+  },
+  {
+   "number": 3607,
+   "created_at": "2026-10-24T15:34:47Z"
+  },
+  {
+   "number": 3427,
+   "created_at": "2026-10-21T06:50:47Z"
+  },
+  {
+   "number": 3495,
+   "created_at": "2026-10-21T12:23:20Z"
+  },
+  {
+   "number": 2952,
+   "created_at": "2026-09-25T10:33:16Z"
+  },
+  {
+   "number": 1526,
+   "created_at": "2026-04-28T09:29:06Z"
+  },
+  {
+   "number": 3625,
+   "created_at": "2026-10-25T09:03:00Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 809190606,
+  "nameWithOwner": "openci-org/openci",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-06-02T00:58:27Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f706d8058a46a9821f5e908b9aa80ed0b8ddbd05"
+   }
+  },
+  "recent": {
+   "totalCount": 2017
+  }
+ },
+ "frame_path": "screen-cache-v1/809190606/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1884,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

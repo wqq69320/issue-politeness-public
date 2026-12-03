@@ -1,0 +1,60 @@
+{
+ "repo": "CaffeineMC/sodium",
+ "repo_id": 237553513,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 93,
+  "2025Q2": 62,
+  "2025Q3": 56,
+  "2025Q4": 91,
+  "2026Q1": 67,
+  "2026Q2": 128,
+  "2026Q3": 84
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 237553513,
+  "nameWithOwner": "CaffeineMC/sodium",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-02-01T03:04:09Z",
+  "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4ee27b1f8a41774c09a07a7d35c4967f43ad60f3"
+   }
+  },
+  "recent": {
+   "totalCount": 944
+  }
+ },
+ "frame_path": "screen-cache-v1/237553513/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 711,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "4ee27b1f8a41774c09a07a7d35c4967f43ad60f3",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "3f09b052c0f43515fb760d742a901fe715ce235e",
+    "spdx_id": null
+   }
+  }
+ }
+}

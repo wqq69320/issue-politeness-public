@@ -1,0 +1,50 @@
+{
+ "repo": "NBISweden/psc-atlas",
+ "repo_id": 1066466102,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 31,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NBISweden/psc-atlas",
+  "databaseId": 1066466102,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-29T14:19:04Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 42
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f636453d06bc52d6563d1f210de74ff9fd178cd0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1066466102/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 42
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "FaolanBig/DB-Matcher-v5",
+ "repo_id": 810671236,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 810671236,
+  "nameWithOwner": "FaolanBig/DB-Matcher-v5",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-06-05T06:34:33Z",
+  "description": "Easy to use database (Excel) matching program (terminal) written in C# with .NET-Framework using nPoi",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "210bed6f099c723c34703c3834ad38ae5a35b414"
+   }
+  },
+  "recent": {
+   "totalCount": 20
+  }
+ },
+ "frame_path": "screen-cache-v1/810671236/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 5
+}

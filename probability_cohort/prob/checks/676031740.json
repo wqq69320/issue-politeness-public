@@ -1,0 +1,50 @@
+{
+ "repo": "eu-digital-identity-wallet/eudi-lib-sdjwt-swift",
+ "repo_id": 676031740,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 4,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "eu-digital-identity-wallet/eudi-lib-sdjwt-swift",
+  "databaseId": 676031740,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A library for issuing and verifying SD-JWT",
+  "createdAt": "2023-08-08T09:23:25Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "Swift"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "97b3ad8c636875a48173936dd8b82fd85aaefb48"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/676031740/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "oasisprotocol/sapphire-paratime",
+ "repo_id": 483157350,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 19,
+  "2025Q2": 6,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 483157350,
+  "nameWithOwner": "oasisprotocol/sapphire-paratime",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-04-19T08:18:50Z",
+  "description": "Oasis Sapphire - the confidential EVM-compatible ParaTime for the Oasis Network",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "38e7377a0415b9b061a63ad2ca429d2b372706af"
+   }
+  },
+  "recent": {
+   "totalCount": 85
+  }
+ },
+ "frame_path": "screen-cache-v1/483157350/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 60
+}

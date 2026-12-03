@@ -1,0 +1,50 @@
+{
+ "repo": "engerlab/brachyutils",
+ "repo_id": 717150355,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 19,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "engerlab/brachyutils",
+  "databaseId": 717150355,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2023-11-10T17:12:17Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 39
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e065b774d9129f7acad07910cc3ac1d9f57a3124"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/717150355/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

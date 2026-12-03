@@ -1,0 +1,76 @@
+{
+ "repo": "ottolink-dev/HighMap",
+ "repo_id": 666130865,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ottolink-dev/HighMap",
+  "databaseId": 666130865,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A C++ library to generate two-dimensional terrain heightmaps for software rendering or video games.",
+  "createdAt": "2023-07-13T19:34:47Z",
+  "licenseInfo": {
+   "spdxId": "LGPL-2.1"
+  },
+  "issues": {
+   "totalCount": 507
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "heightmap"
+     }
+    },
+    {
+     "topic": {
+      "name": "procedural-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "terrain-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "gpu-acceleration"
+     }
+    },
+    {
+     "topic": {
+      "name": "opencl"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "609d6f2316d83b32a727b0e720312d1d88031702"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/666130865/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 161
+}

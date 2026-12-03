@@ -1,0 +1,392 @@
+{
+ "window": {
+  "window_id": "2025Q1-07",
+  "stratum": "2025Q1",
+  "offset_minute": 103179,
+  "start": "2025-03-13T15:39:00Z",
+  "end_exclusive": "2025-03-13T15:40:00Z"
+ },
+ "rows": [
+  {
+   "repo": "iptv-org/database",
+   "number": 16861,
+   "issue_id": 2917603233,
+   "created_at": "2025-03-13T15:39:00Z"
+  },
+  {
+   "repo": "viralemergence/wddsWizard",
+   "number": 16,
+   "issue_id": 2917603345,
+   "created_at": "2025-03-13T15:39:02Z"
+  },
+  {
+   "repo": "pawel-mackiewicz/BankApp",
+   "number": 115,
+   "issue_id": 2917603425,
+   "created_at": "2025-03-13T15:39:04Z"
+  },
+  {
+   "repo": "alexis1007/Project_1_Revature",
+   "number": 17,
+   "issue_id": 2917603433,
+   "created_at": "2025-03-13T15:39:04Z"
+  },
+  {
+   "repo": "JACart2/Hardware-Electronics",
+   "number": 42,
+   "issue_id": 2917603563,
+   "created_at": "2025-03-13T15:39:07Z"
+  },
+  {
+   "repo": "MeowNowApp/webapp",
+   "number": 10,
+   "issue_id": 2917603588,
+   "created_at": "2025-03-13T15:39:08Z"
+  },
+  {
+   "repo": "ptidejteam/ptidej-Ptidej",
+   "number": 448,
+   "issue_id": 2917603709,
+   "created_at": "2025-03-13T15:39:11Z"
+  },
+  {
+   "repo": "icefishii/tourplanner",
+   "number": 5,
+   "issue_id": 2917603778,
+   "created_at": "2025-03-13T15:39:12Z"
+  },
+  {
+   "repo": "pandas-dev/pandas-stubs",
+   "number": 1171,
+   "issue_id": 2917603762,
+   "created_at": "2025-03-13T15:39:12Z"
+  },
+  {
+   "repo": "alexis1007/Project_1_Revature",
+   "number": 18,
+   "issue_id": 2917603769,
+   "created_at": "2025-03-13T15:39:12Z"
+  },
+  {
+   "repo": "DARPA-ASKEM/terarium",
+   "number": 6809,
+   "issue_id": 2917603861,
+   "created_at": "2025-03-13T15:39:14Z"
+  },
+  {
+   "repo": "hneemann/Digital",
+   "number": 1407,
+   "issue_id": 2917603873,
+   "created_at": "2025-03-13T15:39:14Z"
+  },
+  {
+   "repo": "FilOzone/filecoin-pay",
+   "number": 22,
+   "issue_id": 2917603892,
+   "created_at": "2025-03-13T15:39:15Z"
+  },
+  {
+   "repo": "RomanSartakov/sdo_mm",
+   "number": 38,
+   "issue_id": 2917603897,
+   "created_at": "2025-03-13T15:39:15Z"
+  },
+  {
+   "repo": "Adyen/adyen-flutter",
+   "number": 375,
+   "issue_id": 2917603923,
+   "created_at": "2025-03-13T15:39:15Z"
+  },
+  {
+   "repo": "openbiox/UCSCXenaShiny",
+   "number": 363,
+   "issue_id": 2917603976,
+   "created_at": "2025-03-13T15:39:16Z"
+  },
+  {
+   "repo": "RellDoesCode/COSC412-SWE-FastTrack",
+   "number": 13,
+   "issue_id": 2917604004,
+   "created_at": "2025-03-13T15:39:17Z"
+  },
+  {
+   "repo": "josemcj/task-manager",
+   "number": 15,
+   "issue_id": 2917603990,
+   "created_at": "2025-03-13T15:39:17Z"
+  },
+  {
+   "repo": "ristovljupcho/vibe_guide",
+   "number": 88,
+   "issue_id": 2917604018,
+   "created_at": "2025-03-13T15:39:17Z"
+  },
+  {
+   "repo": "microsoft/site-admin",
+   "number": 64,
+   "issue_id": 2917604111,
+   "created_at": "2025-03-13T15:39:19Z"
+  },
+  {
+   "repo": "Rod2Cod/SWE",
+   "number": 170,
+   "issue_id": 2917604073,
+   "created_at": "2025-03-13T15:39:19Z"
+  },
+  {
+   "repo": "gnodet/maven4-testing",
+   "number": 3181,
+   "issue_id": 2917604088,
+   "created_at": "2025-03-13T15:39:19Z"
+  },
+  {
+   "repo": "alexis1007/Project_1_Revature",
+   "number": 19,
+   "issue_id": 2917604129,
+   "created_at": "2025-03-13T15:39:20Z"
+  },
+  {
+   "repo": "ScanGov/scangov-com",
+   "number": 4,
+   "issue_id": 2917604185,
+   "created_at": "2025-03-13T15:39:21Z"
+  },
+  {
+   "repo": "Lossfunk/indiaml-tracker",
+   "number": 5,
+   "issue_id": 2917604211,
+   "created_at": "2025-03-13T15:39:22Z"
+  },
+  {
+   "repo": "StarFleetCPTN/GoMFT",
+   "number": 20,
+   "issue_id": 2917604279,
+   "created_at": "2025-03-13T15:39:23Z"
+  },
+  {
+   "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+   "number": 111884,
+   "issue_id": 2917604295,
+   "created_at": "2025-03-13T15:39:24Z"
+  },
+  {
+   "repo": "rerun-io/rerun",
+   "number": 9277,
+   "issue_id": 2917604412,
+   "created_at": "2025-03-13T15:39:26Z"
+  },
+  {
+   "repo": "DependencyTrack/frontend",
+   "number": 1193,
+   "issue_id": 2917604419,
+   "created_at": "2025-03-13T15:39:26Z"
+  },
+  {
+   "repo": "Empormank/RedFlagCreator",
+   "number": 375,
+   "issue_id": 2917604457,
+   "created_at": "2025-03-13T15:39:27Z"
+  },
+  {
+   "repo": "buddy-ya/be",
+   "number": 195,
+   "issue_id": 2917604484,
+   "created_at": "2025-03-13T15:39:28Z"
+  },
+  {
+   "repo": "gnodet/maven4-testing",
+   "number": 3182,
+   "issue_id": 2917604508,
+   "created_at": "2025-03-13T15:39:28Z"
+  },
+  {
+   "repo": "SmartX-Labs/SmartX-Mini",
+   "number": 103,
+   "issue_id": 2917604583,
+   "created_at": "2025-03-13T15:39:30Z"
+  },
+  {
+   "repo": "RellDoesCode/COSC412-SWE-FastTrack",
+   "number": 14,
+   "issue_id": 2917604572,
+   "created_at": "2025-03-13T15:39:30Z"
+  },
+  {
+   "repo": "ImQQiaoO/BubeiDanci_takeout",
+   "number": 5,
+   "issue_id": 2917604558,
+   "created_at": "2025-03-13T15:39:30Z"
+  },
+  {
+   "repo": "shalse/IT4080C_Demo",
+   "number": 2,
+   "issue_id": 2917604609,
+   "created_at": "2025-03-13T15:39:31Z"
+  },
+  {
+   "repo": "MMTIS/badger",
+   "number": 5,
+   "issue_id": 2917604631,
+   "created_at": "2025-03-13T15:39:31Z"
+  },
+  {
+   "repo": "containers/storage",
+   "number": 2281,
+   "issue_id": 2917604642,
+   "created_at": "2025-03-13T15:39:32Z"
+  },
+  {
+   "repo": "opencrvs/opencrvs-core",
+   "number": 8960,
+   "issue_id": 2917604645,
+   "created_at": "2025-03-13T15:39:32Z"
+  },
+  {
+   "repo": "gnodet/maven4-testing",
+   "number": 3183,
+   "issue_id": 2917604705,
+   "created_at": "2025-03-13T15:39:33Z"
+  },
+  {
+   "repo": "onysakura/news-daily",
+   "number": 5489,
+   "issue_id": 2917604740,
+   "created_at": "2025-03-13T15:39:34Z"
+  },
+  {
+   "repo": "amannn/next-intl",
+   "number": 1790,
+   "issue_id": 2917604890,
+   "created_at": "2025-03-13T15:39:37Z"
+  },
+  {
+   "repo": "JiMinL03/deuDataPortal",
+   "number": 1,
+   "issue_id": 2917604978,
+   "created_at": "2025-03-13T15:39:39Z"
+  },
+  {
+   "repo": "PBYetml/PROG_PRJ1_S2_SolusEtudiants",
+   "number": 1,
+   "issue_id": 2917605128,
+   "created_at": "2025-03-13T15:39:43Z"
+  },
+  {
+   "repo": "liquibase/liquibase-io-status",
+   "number": 99,
+   "issue_id": 2917605111,
+   "created_at": "2025-03-13T15:39:43Z"
+  },
+  {
+   "repo": "JACart2/Hardware-Electronics",
+   "number": 43,
+   "issue_id": 2917605166,
+   "created_at": "2025-03-13T15:39:44Z"
+  },
+  {
+   "repo": "spring-attic/spring-authorization-server",
+   "number": 1930,
+   "issue_id": 2917605305,
+   "created_at": "2025-03-13T15:39:47Z"
+  },
+  {
+   "repo": "cdeevfrr/tensorbeasts",
+   "number": 27,
+   "issue_id": 2917605349,
+   "created_at": "2025-03-13T15:39:48Z"
+  },
+  {
+   "repo": "alexis1007/Project_1_Revature",
+   "number": 20,
+   "issue_id": 2917605344,
+   "created_at": "2025-03-13T15:39:48Z"
+  },
+  {
+   "repo": "icefishii/tourplanner",
+   "number": 6,
+   "issue_id": 2917605424,
+   "created_at": "2025-03-13T15:39:50Z"
+  },
+  {
+   "repo": "equinor/fmu-sumo-sim2sumo",
+   "number": 140,
+   "issue_id": 2917605451,
+   "created_at": "2025-03-13T15:39:50Z"
+  },
+  {
+   "repo": "osunyorg/admin",
+   "number": 2790,
+   "issue_id": 2917605605,
+   "created_at": "2025-03-13T15:39:54Z"
+  },
+  {
+   "repo": "NVIDIA/gpu-operator",
+   "number": 1340,
+   "issue_id": 2917605624,
+   "created_at": "2025-03-13T15:39:54Z"
+  },
+  {
+   "repo": "MMTIS/badger",
+   "number": 6,
+   "issue_id": 2917605671,
+   "created_at": "2025-03-13T15:39:55Z"
+  },
+  {
+   "repo": "Evgeniyaedu/Group-project-HSE",
+   "number": 27,
+   "issue_id": 2917605704,
+   "created_at": "2025-03-13T15:39:56Z"
+  },
+  {
+   "repo": "pytorch/pytorch",
+   "number": 149128,
+   "issue_id": 2917605740,
+   "created_at": "2025-03-13T15:39:57Z"
+  },
+  {
+   "repo": "QuentinFuxa/WhisperLiveKit",
+   "number": 86,
+   "issue_id": 2917605754,
+   "created_at": "2025-03-13T15:39:57Z"
+  },
+  {
+   "repo": "hazelgrove/tylr",
+   "number": 138,
+   "issue_id": 2917605748,
+   "created_at": "2025-03-13T15:39:57Z"
+  },
+  {
+   "repo": "RRZE-Webteam/rrze-faudir",
+   "number": 194,
+   "issue_id": 2917605861,
+   "created_at": "2025-03-13T15:39:59Z"
+  },
+  {
+   "repo": "NRCan/GSC-Field-Application",
+   "number": 374,
+   "issue_id": 2917605846,
+   "created_at": "2025-03-13T15:39:59Z"
+  },
+  {
+   "repo": "ValveSoftware/Proton",
+   "number": 8519,
+   "issue_id": 2917605841,
+   "created_at": "2025-03-13T15:39:59Z"
+  },
+  {
+   "repo": "FreeMyXe/FreeMyXe",
+   "number": 20,
+   "issue_id": 2917605870,
+   "created_at": "2025-03-13T15:39:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-03-13T15:39:00Z",
+   "end_exclusive": "2025-03-13T15:40:00Z",
+   "total_count": 62,
+   "incomplete_results": false,
+   "enumerated": 62
+  }
+ ]
+}

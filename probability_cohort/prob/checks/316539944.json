@@ -1,0 +1,48 @@
+{
+ "repo": "projectdiscovery/proxify",
+ "repo_id": 316539944,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 316539944,
+  "nameWithOwner": "projectdiscovery/proxify",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-11-27T15:40:49Z",
+  "description": "A versatile and portable proxy for capturing, manipulating, and replaying HTTP/HTTPS traffic on the go.",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "06d7d0b603832d21c09a8fbddef07c068f8cffc7"
+   }
+  },
+  "recent": {
+   "totalCount": 73
+  }
+ },
+ "frame_path": "screen-cache-v1/316539944/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 13
+}

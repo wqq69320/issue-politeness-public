@@ -1,0 +1,48 @@
+{
+ "repo": "pinecone-studio/team-10",
+ "repo_id": 1174007292,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 10,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pinecone-studio/team-10",
+  "databaseId": 1174007292,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-06T01:14:32Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 130
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3f1a57598c6f763822d57b52773a6ce466714fe4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1174007292/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

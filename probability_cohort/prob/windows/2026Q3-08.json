@@ -1,0 +1,1052 @@
+{
+ "window": {
+  "window_id": "2026Q3-08",
+  "stratum": "2026Q3",
+  "offset_minute": 122955,
+  "start": "2026-09-24T09:15:00Z",
+  "end_exclusive": "2026-09-24T09:16:00Z"
+ },
+ "rows": [
+  {
+   "repo": "paiml/aprender",
+   "number": 4235,
+   "issue_id": 5566060111,
+   "created_at": "2026-09-24T09:15:00Z"
+  },
+  {
+   "repo": "mo9a7i/time_now",
+   "number": 58087,
+   "issue_id": 5566060160,
+   "created_at": "2026-09-24T09:15:00Z"
+  },
+  {
+   "repo": "marko-koljancic/solarxy",
+   "number": 481,
+   "issue_id": 5566060099,
+   "created_at": "2026-09-24T09:15:00Z"
+  },
+  {
+   "repo": "mascor/modelpick",
+   "number": 9,
+   "issue_id": 5566060395,
+   "created_at": "2026-09-24T09:15:01Z"
+  },
+  {
+   "repo": "handsonsupply59-dot/UV-Coating-Mini-House-Theme-Acrylic-Beads-Various-Styles-Random-Mix",
+   "number": 55,
+   "issue_id": 5566060387,
+   "created_at": "2026-09-24T09:15:01Z"
+  },
+  {
+   "repo": "Plushtoast/dsa5-foundryVTT",
+   "number": 2767,
+   "issue_id": 5566060460,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "ottolink-dev/HighMap",
+   "number": 482,
+   "issue_id": 5566060507,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "paiml/aprender",
+   "number": 4236,
+   "issue_id": 5566060533,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "marko-koljancic/solarxy",
+   "number": 482,
+   "issue_id": 5566060502,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "GrigoriadiOdyssey-star/MedicalPassport",
+   "number": 5309,
+   "issue_id": 5566060574,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "nextatlas20/Alpine-Release-Review-2068",
+   "number": 1,
+   "issue_id": 5566060539,
+   "created_at": "2026-09-24T09:15:02Z"
+  },
+  {
+   "repo": "LLM-Dev-Ops/agentics-dream-machine",
+   "number": 38,
+   "issue_id": 5566060711,
+   "created_at": "2026-09-24T09:15:03Z"
+  },
+  {
+   "repo": "fernandolisboa/fetha",
+   "number": 102,
+   "issue_id": 5566060719,
+   "created_at": "2026-09-24T09:15:03Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 22,
+   "issue_id": 5566060746,
+   "created_at": "2026-09-24T09:15:03Z"
+  },
+  {
+   "repo": "NSABATIEN/kasai_central_anopheles_distribution",
+   "number": 27,
+   "issue_id": 5566060672,
+   "created_at": "2026-09-24T09:15:03Z"
+  },
+  {
+   "repo": "OpenIdentityPlatform/OpenDJ",
+   "number": 1088,
+   "issue_id": 5566060892,
+   "created_at": "2026-09-24T09:15:04Z"
+  },
+  {
+   "repo": "marko-koljancic/solarxy",
+   "number": 483,
+   "issue_id": 5566060897,
+   "created_at": "2026-09-24T09:15:04Z"
+  },
+  {
+   "repo": "nextflow-io/language-server",
+   "number": 186,
+   "issue_id": 5566060860,
+   "created_at": "2026-09-24T09:15:04Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 23,
+   "issue_id": 5566061017,
+   "created_at": "2026-09-24T09:15:05Z"
+  },
+  {
+   "repo": "KiminonawaResa/HyperLight",
+   "number": 354,
+   "issue_id": 5566061245,
+   "created_at": "2026-09-24T09:15:06Z"
+  },
+  {
+   "repo": "morikawa976321/duocad",
+   "number": 66,
+   "issue_id": 5566061254,
+   "created_at": "2026-09-24T09:15:06Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 24,
+   "issue_id": 5566061181,
+   "created_at": "2026-09-24T09:15:06Z"
+  },
+  {
+   "repo": "mhdcbusdev/QA-Test",
+   "number": 11,
+   "issue_id": 5566061307,
+   "created_at": "2026-09-24T09:15:07Z"
+  },
+  {
+   "repo": "exceedone/exment",
+   "number": 1734,
+   "issue_id": 5566061446,
+   "created_at": "2026-09-24T09:15:07Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 25,
+   "issue_id": 5566061373,
+   "created_at": "2026-09-24T09:15:07Z"
+  },
+  {
+   "repo": "cagdasai/pax-retail-signal-engine",
+   "number": 133,
+   "issue_id": 5566061794,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "Tibbe90/home-sense",
+   "number": 19,
+   "issue_id": 5566061701,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "okou-ai/okou",
+   "number": 36650,
+   "issue_id": 5566061844,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "mondoohq/mql",
+   "number": 11040,
+   "issue_id": 5566061554,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "inference-sh/sdk-py",
+   "number": 317,
+   "issue_id": 5566061831,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 26,
+   "issue_id": 5566061732,
+   "created_at": "2026-09-24T09:15:08Z"
+  },
+  {
+   "repo": "mondoohq/cnspec",
+   "number": 4080,
+   "issue_id": 5566061958,
+   "created_at": "2026-09-24T09:15:09Z"
+  },
+  {
+   "repo": "SantiagoGonzalez12/Tempomedic",
+   "number": 1,
+   "issue_id": 5566061966,
+   "created_at": "2026-09-24T09:15:09Z"
+  },
+  {
+   "repo": "boisgera/control-engineering-with-python",
+   "number": 60,
+   "issue_id": 5566061940,
+   "created_at": "2026-09-24T09:15:09Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 27,
+   "issue_id": 5566062178,
+   "created_at": "2026-09-24T09:15:09Z"
+  },
+  {
+   "repo": "arn0ld87/agora",
+   "number": 1557,
+   "issue_id": 5566062234,
+   "created_at": "2026-09-24T09:15:10Z"
+  },
+  {
+   "repo": "ankitects/anki",
+   "number": 5682,
+   "issue_id": 5566062356,
+   "created_at": "2026-09-24T09:15:10Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 740,
+   "issue_id": 5566062337,
+   "created_at": "2026-09-24T09:15:10Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 741,
+   "issue_id": 5566062437,
+   "created_at": "2026-09-24T09:15:10Z"
+  },
+  {
+   "repo": "GrigoriadiOdyssey-star/MedicalPassport",
+   "number": 5310,
+   "issue_id": 5566062402,
+   "created_at": "2026-09-24T09:15:10Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 742,
+   "issue_id": 5566062523,
+   "created_at": "2026-09-24T09:15:11Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 743,
+   "issue_id": 5566062636,
+   "created_at": "2026-09-24T09:15:11Z"
+  },
+  {
+   "repo": "tiexuelianhua/prescripts-project",
+   "number": 28,
+   "issue_id": 5566062500,
+   "created_at": "2026-09-24T09:15:11Z"
+  },
+  {
+   "repo": "OpenIdentityPlatform/OpenDJ",
+   "number": 1089,
+   "issue_id": 5566062752,
+   "created_at": "2026-09-24T09:15:12Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 744,
+   "issue_id": 5566062761,
+   "created_at": "2026-09-24T09:15:12Z"
+  },
+  {
+   "repo": "nguyenquangviet271-spec/brithday-card",
+   "number": 3,
+   "issue_id": 5566062787,
+   "created_at": "2026-09-24T09:15:12Z"
+  },
+  {
+   "repo": "Shufflewick/BoardSmith",
+   "number": 361,
+   "issue_id": 5566062923,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "en-wl/wordlist",
+   "number": 536,
+   "issue_id": 5566062957,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 745,
+   "issue_id": 5566062853,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "missingbulb/Shepherd",
+   "number": 746,
+   "issue_id": 5566062929,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "inference-sh/sdk-py",
+   "number": 318,
+   "issue_id": 5566062857,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "number": 337671,
+   "issue_id": 5566062963,
+   "created_at": "2026-09-24T09:15:13Z"
+  },
+  {
+   "repo": "olealgoritme/gddr6",
+   "number": 56,
+   "issue_id": 5566063082,
+   "created_at": "2026-09-24T09:15:14Z"
+  },
+  {
+   "repo": "Shufflewick/BoardSmith",
+   "number": 362,
+   "issue_id": 5566063395,
+   "created_at": "2026-09-24T09:15:15Z"
+  },
+  {
+   "repo": "tina4stack/tina4-python",
+   "number": 145,
+   "issue_id": 5566063445,
+   "created_at": "2026-09-24T09:15:15Z"
+  },
+  {
+   "repo": "openwallet-foundation-labs/identity-common-ts",
+   "number": 285,
+   "issue_id": 5566063422,
+   "created_at": "2026-09-24T09:15:15Z"
+  },
+  {
+   "repo": "elastic/kibana",
+   "number": 293177,
+   "issue_id": 5566063567,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "D-sorganization/UpstreamDrift",
+   "number": 10829,
+   "issue_id": 5566063506,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "shadcn-labs/ogimagecn",
+   "number": 56,
+   "issue_id": 5566063669,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "manaflow-ai/cmux",
+   "number": 14197,
+   "issue_id": 5566063606,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "JInghoeg/face-lora-dataset-selector",
+   "number": 56,
+   "issue_id": 5566063561,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "knilecrack/VSNeo",
+   "number": 5,
+   "issue_id": 5566063645,
+   "created_at": "2026-09-24T09:15:16Z"
+  },
+  {
+   "repo": "langfuse/pi-observability-plugin",
+   "number": 45,
+   "issue_id": 5566063811,
+   "created_at": "2026-09-24T09:15:17Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 32801,
+   "issue_id": 5566063977,
+   "created_at": "2026-09-24T09:15:17Z"
+  },
+  {
+   "repo": "elastic/kibana",
+   "number": 293178,
+   "issue_id": 5566064135,
+   "created_at": "2026-09-24T09:15:18Z"
+  },
+  {
+   "repo": "D-sorganization/UpstreamDrift",
+   "number": 10830,
+   "issue_id": 5566064195,
+   "created_at": "2026-09-24T09:15:18Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 47,
+   "issue_id": 5566064155,
+   "created_at": "2026-09-24T09:15:18Z"
+  },
+  {
+   "repo": "GrigoriadiOdyssey-star/MedicalPassport",
+   "number": 5311,
+   "issue_id": 5566064312,
+   "created_at": "2026-09-24T09:15:19Z"
+  },
+  {
+   "repo": "RaduDiaconeasa/AI",
+   "number": 12,
+   "issue_id": 5566064582,
+   "created_at": "2026-09-24T09:15:20Z"
+  },
+  {
+   "repo": "dennislee928/Smart_Zone",
+   "number": 469,
+   "issue_id": 5566064584,
+   "created_at": "2026-09-24T09:15:20Z"
+  },
+  {
+   "repo": "brockamer/findajob",
+   "number": 1094,
+   "issue_id": 5566064417,
+   "created_at": "2026-09-24T09:15:20Z"
+  },
+  {
+   "repo": "xingkongliang/skills-manager",
+   "number": 485,
+   "issue_id": 5566064455,
+   "created_at": "2026-09-24T09:15:20Z"
+  },
+  {
+   "repo": "siraphopfufu/open_tms",
+   "number": 3,
+   "issue_id": 5566064726,
+   "created_at": "2026-09-24T09:15:21Z"
+  },
+  {
+   "repo": "D-sorganization/UpstreamDrift",
+   "number": 10831,
+   "issue_id": 5566064652,
+   "created_at": "2026-09-24T09:15:21Z"
+  },
+  {
+   "repo": "YaroslavKramarenkoSumDU/Lab3_Python",
+   "number": 1,
+   "issue_id": 5566064695,
+   "created_at": "2026-09-24T09:15:21Z"
+  },
+  {
+   "repo": "millZach/Sotto",
+   "number": 310,
+   "issue_id": 5566064949,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "gianpaj/sexyvoice",
+   "number": 594,
+   "issue_id": 5566064941,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "deanvons/ZombieApocolypseJavaEdition",
+   "number": 5,
+   "issue_id": 5566064932,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "jstoup111/ai-conductor",
+   "number": 2709,
+   "issue_id": 5566064912,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 157,
+   "issue_id": 5566064928,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "Erilla/SlashWho",
+   "number": 454,
+   "issue_id": 5566064946,
+   "created_at": "2026-09-24T09:15:23Z"
+  },
+  {
+   "repo": "morikawa976321/duocad",
+   "number": 67,
+   "issue_id": 5566065130,
+   "created_at": "2026-09-24T09:15:24Z"
+  },
+  {
+   "repo": "epam/ai-dial-quickapps-backend",
+   "number": 587,
+   "issue_id": 5566065311,
+   "created_at": "2026-09-24T09:15:25Z"
+  },
+  {
+   "repo": "django-mvp/django-mvp-compliance",
+   "number": 44,
+   "issue_id": 5566065320,
+   "created_at": "2026-09-24T09:15:25Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 158,
+   "issue_id": 5566065260,
+   "created_at": "2026-09-24T09:15:25Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 48,
+   "issue_id": 5566065276,
+   "created_at": "2026-09-24T09:15:25Z"
+  },
+  {
+   "repo": "MervinPraison/PraisonAI",
+   "number": 5262,
+   "issue_id": 5566065875,
+   "created_at": "2026-09-24T09:15:26Z"
+  },
+  {
+   "repo": "stellar-vortex-protocol/vortex-frontend",
+   "number": 487,
+   "issue_id": 5566065777,
+   "created_at": "2026-09-24T09:15:26Z"
+  },
+  {
+   "repo": "django-mvp/django-mvp-compliance",
+   "number": 45,
+   "issue_id": 5566065800,
+   "created_at": "2026-09-24T09:15:26Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 159,
+   "issue_id": 5566065853,
+   "created_at": "2026-09-24T09:15:26Z"
+  },
+  {
+   "repo": "LuskeRuby/Devops",
+   "number": 7,
+   "issue_id": 5566066005,
+   "created_at": "2026-09-24T09:15:27Z"
+  },
+  {
+   "repo": "django-mvp/django-mvp-compliance",
+   "number": 46,
+   "issue_id": 5566066126,
+   "created_at": "2026-09-24T09:15:27Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 160,
+   "issue_id": 5566066308,
+   "created_at": "2026-09-24T09:15:28Z"
+  },
+  {
+   "repo": "salmahassn584/lab-agile-planning",
+   "number": 1,
+   "issue_id": 5566066246,
+   "created_at": "2026-09-24T09:15:28Z"
+  },
+  {
+   "repo": "pytorch/alerting-infra",
+   "number": 7049,
+   "issue_id": 5566066418,
+   "created_at": "2026-09-24T09:15:29Z"
+  },
+  {
+   "repo": "asergio-marques/f1_league_racing_bot",
+   "number": 426,
+   "issue_id": 5566066474,
+   "created_at": "2026-09-24T09:15:29Z"
+  },
+  {
+   "repo": "ranxianglei/billion-context",
+   "number": 1267,
+   "issue_id": 5566066519,
+   "created_at": "2026-09-24T09:15:29Z"
+  },
+  {
+   "repo": "samueleternity/initium",
+   "number": 25,
+   "issue_id": 5566066390,
+   "created_at": "2026-09-24T09:15:29Z"
+  },
+  {
+   "repo": "martinkoutecky/tine",
+   "number": 597,
+   "issue_id": 5566066608,
+   "created_at": "2026-09-24T09:15:30Z"
+  },
+  {
+   "repo": "Ocean-Industries-Concept-Lab/openbridge-webcomponents",
+   "number": 1307,
+   "issue_id": 5566066669,
+   "created_at": "2026-09-24T09:15:30Z"
+  },
+  {
+   "repo": "samwhosung/benilla",
+   "number": 94,
+   "issue_id": 5566066618,
+   "created_at": "2026-09-24T09:15:30Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 161,
+   "issue_id": 5566066631,
+   "created_at": "2026-09-24T09:15:30Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 49,
+   "issue_id": 5566066625,
+   "created_at": "2026-09-24T09:15:30Z"
+  },
+  {
+   "repo": "stellar-vortex-protocol/vortex-frontend",
+   "number": 488,
+   "issue_id": 5566066756,
+   "created_at": "2026-09-24T09:15:31Z"
+  },
+  {
+   "repo": "joshuafolkken/kit",
+   "number": 2525,
+   "issue_id": 5566066879,
+   "created_at": "2026-09-24T09:15:32Z"
+  },
+  {
+   "repo": "cr-workshop-exercises/centralized-workflow-exercise",
+   "number": 30,
+   "issue_id": 5566067029,
+   "created_at": "2026-09-24T09:15:32Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 162,
+   "issue_id": 5566066948,
+   "created_at": "2026-09-24T09:15:32Z"
+  },
+  {
+   "repo": "zegadb/zega",
+   "number": 44,
+   "issue_id": 5566067168,
+   "created_at": "2026-09-24T09:15:33Z"
+  },
+  {
+   "repo": "2AMLogic/klayout-tools",
+   "number": 2445,
+   "issue_id": 5566067100,
+   "created_at": "2026-09-24T09:15:33Z"
+  },
+  {
+   "repo": "aie-python-26/enroll",
+   "number": 312,
+   "issue_id": 5566067175,
+   "created_at": "2026-09-24T09:15:33Z"
+  },
+  {
+   "repo": "Kerim200222/phone-store-management-system",
+   "number": 62,
+   "issue_id": 5566067273,
+   "created_at": "2026-09-24T09:15:34Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 163,
+   "issue_id": 5566067252,
+   "created_at": "2026-09-24T09:15:34Z"
+  },
+  {
+   "repo": "Die4U23/arcbench-agent",
+   "number": 1,
+   "issue_id": 5566067238,
+   "created_at": "2026-09-24T09:15:34Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 164,
+   "issue_id": 5566067744,
+   "created_at": "2026-09-24T09:15:35Z"
+  },
+  {
+   "repo": "praxec/praxec",
+   "number": 267,
+   "issue_id": 5566067918,
+   "created_at": "2026-09-24T09:15:36Z"
+  },
+  {
+   "repo": "LuskeRuby/Devops",
+   "number": 8,
+   "issue_id": 5566067917,
+   "created_at": "2026-09-24T09:15:36Z"
+  },
+  {
+   "repo": "Nikoheld/fasrv-status",
+   "number": 5757,
+   "issue_id": 5566067825,
+   "created_at": "2026-09-24T09:15:36Z"
+  },
+  {
+   "repo": "stellar-vortex-protocol/vortex-frontend",
+   "number": 489,
+   "issue_id": 5566067794,
+   "created_at": "2026-09-24T09:15:36Z"
+  },
+  {
+   "repo": "oronbz/shepherd",
+   "number": 11,
+   "issue_id": 5566067765,
+   "created_at": "2026-09-24T09:15:36Z"
+  },
+  {
+   "repo": "alptugharun/ai-social-media-toolkit",
+   "number": 8,
+   "issue_id": 5566067995,
+   "created_at": "2026-09-24T09:15:37Z"
+  },
+  {
+   "repo": "ninhhaidang/shopeestatx",
+   "number": 7,
+   "issue_id": 5566068048,
+   "created_at": "2026-09-24T09:15:37Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 165,
+   "issue_id": 5566068072,
+   "created_at": "2026-09-24T09:15:37Z"
+  },
+  {
+   "repo": "mobinpda-lab/Arvin-clean",
+   "number": 1520,
+   "issue_id": 5566068183,
+   "created_at": "2026-09-24T09:15:38Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 50,
+   "issue_id": 5566068151,
+   "created_at": "2026-09-24T09:15:38Z"
+  },
+  {
+   "repo": "deessejs/deessejs",
+   "number": 164,
+   "issue_id": 5566068457,
+   "created_at": "2026-09-24T09:15:39Z"
+  },
+  {
+   "repo": "dasomel/egovframe-launcher",
+   "number": 22,
+   "issue_id": 5566068517,
+   "created_at": "2026-09-24T09:15:39Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 166,
+   "issue_id": 5566068480,
+   "created_at": "2026-09-24T09:15:39Z"
+  },
+  {
+   "repo": "hyperi-io/hyperi-ci",
+   "number": 305,
+   "issue_id": 5566068514,
+   "created_at": "2026-09-24T09:15:39Z"
+  },
+  {
+   "repo": "CrabCityCollective/geestverwantschap",
+   "number": 271,
+   "issue_id": 5566068566,
+   "created_at": "2026-09-24T09:15:40Z"
+  },
+  {
+   "repo": "stellar-vortex-protocol/vortex-frontend",
+   "number": 490,
+   "issue_id": 5566068665,
+   "created_at": "2026-09-24T09:15:40Z"
+  },
+  {
+   "repo": "chariot-group/Chariot",
+   "number": 1412,
+   "issue_id": 5566068599,
+   "created_at": "2026-09-24T09:15:40Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 167,
+   "issue_id": 5566068776,
+   "created_at": "2026-09-24T09:15:41Z"
+  },
+  {
+   "repo": "kubernetes/kubernetes",
+   "number": 142379,
+   "issue_id": 5566069093,
+   "created_at": "2026-09-24T09:15:42Z"
+  },
+  {
+   "repo": "100-hours-a-week/KTB4-4th-FE",
+   "number": 89,
+   "issue_id": 5566069447,
+   "created_at": "2026-09-24T09:15:43Z"
+  },
+  {
+   "repo": "risingwavelabs/risingwave",
+   "number": 27243,
+   "issue_id": 5566069304,
+   "created_at": "2026-09-24T09:15:43Z"
+  },
+  {
+   "repo": "henrikgrubbe/memes",
+   "number": 1459,
+   "issue_id": 5566069317,
+   "created_at": "2026-09-24T09:15:43Z"
+  },
+  {
+   "repo": "ifilot/schoenflies",
+   "number": 3,
+   "issue_id": 5566069644,
+   "created_at": "2026-09-24T09:15:44Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 51,
+   "issue_id": 5566069822,
+   "created_at": "2026-09-24T09:15:44Z"
+  },
+  {
+   "repo": "samdu/topo",
+   "number": 160,
+   "issue_id": 5566070023,
+   "created_at": "2026-09-24T09:15:45Z"
+  },
+  {
+   "repo": "openzim/papers",
+   "number": 17,
+   "issue_id": 5584360905,
+   "created_at": "2026-09-24T09:15:45Z"
+  },
+  {
+   "repo": "stellar-vortex-protocol/vortex-frontend",
+   "number": 491,
+   "issue_id": 5566069969,
+   "created_at": "2026-09-24T09:15:45Z"
+  },
+  {
+   "repo": "franklinbaldo/franklinbaldo.github.io",
+   "number": 2287,
+   "issue_id": 5566070067,
+   "created_at": "2026-09-24T09:15:45Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 168,
+   "issue_id": 5566070019,
+   "created_at": "2026-09-24T09:15:45Z"
+  },
+  {
+   "repo": "morikawa976321/duocad",
+   "number": 68,
+   "issue_id": 5566070223,
+   "created_at": "2026-09-24T09:15:46Z"
+  },
+  {
+   "repo": "maxim-marchenko-bp/pet-connect-be-nestjs",
+   "number": 3,
+   "issue_id": 5566070331,
+   "created_at": "2026-09-24T09:15:46Z"
+  },
+  {
+   "repo": "Kuberwastaken/math-gambling",
+   "number": 41179,
+   "issue_id": 5566070445,
+   "created_at": "2026-09-24T09:15:47Z"
+  },
+  {
+   "repo": "LuskeRuby/Devops",
+   "number": 9,
+   "issue_id": 5566070774,
+   "created_at": "2026-09-24T09:15:48Z"
+  },
+  {
+   "repo": "nilsahekici/recode-example-repository",
+   "number": 1,
+   "issue_id": 5566070683,
+   "created_at": "2026-09-24T09:15:48Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-spaincentral",
+   "number": 441,
+   "issue_id": 5566070746,
+   "created_at": "2026-09-24T09:15:48Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-southindia",
+   "number": 441,
+   "issue_id": 5566070769,
+   "created_at": "2026-09-24T09:15:48Z"
+  },
+  {
+   "repo": "langfuse/claude-observability-plugin",
+   "number": 95,
+   "issue_id": 5566070837,
+   "created_at": "2026-09-24T09:15:49Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 169,
+   "issue_id": 5566070806,
+   "created_at": "2026-09-24T09:15:49Z"
+  },
+  {
+   "repo": "ranxianglei/billion-context",
+   "number": 1268,
+   "issue_id": 5566070935,
+   "created_at": "2026-09-24T09:15:49Z"
+  },
+  {
+   "repo": "screamdayo/stock-screening",
+   "number": 147,
+   "issue_id": 5566070917,
+   "created_at": "2026-09-24T09:15:49Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 52,
+   "issue_id": 5566070978,
+   "created_at": "2026-09-24T09:15:50Z"
+  },
+  {
+   "repo": "LoadGuardInc/loadguard-dashboard",
+   "number": 274,
+   "issue_id": 5566071119,
+   "created_at": "2026-09-24T09:15:51Z"
+  },
+  {
+   "repo": "jonatansoderberg/Maui.Spine",
+   "number": 364,
+   "issue_id": 5566071128,
+   "created_at": "2026-09-24T09:15:51Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-polandcentral",
+   "number": 449,
+   "issue_id": 5566071224,
+   "created_at": "2026-09-24T09:15:51Z"
+  },
+  {
+   "repo": "jasonxu114514/opencode2api",
+   "number": 42,
+   "issue_id": 5566071444,
+   "created_at": "2026-09-24T09:15:52Z"
+  },
+  {
+   "repo": "apache/arrow",
+   "number": 51482,
+   "issue_id": 5566071315,
+   "created_at": "2026-09-24T09:15:52Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 170,
+   "issue_id": 5566071455,
+   "created_at": "2026-09-24T09:15:52Z"
+  },
+  {
+   "repo": "jcfischer/seelite",
+   "number": 514,
+   "issue_id": 5566071630,
+   "created_at": "2026-09-24T09:15:53Z"
+  },
+  {
+   "repo": "auspex-lang/auspex",
+   "number": 85,
+   "issue_id": 5566071616,
+   "created_at": "2026-09-24T09:15:53Z"
+  },
+  {
+   "repo": "sonichi/sutando",
+   "number": 4718,
+   "issue_id": 5566071678,
+   "created_at": "2026-09-24T09:15:54Z"
+  },
+  {
+   "repo": "yuxino/Mimi",
+   "number": 34,
+   "issue_id": 5566071917,
+   "created_at": "2026-09-24T09:15:54Z"
+  },
+  {
+   "repo": "Vanilagy/mediabunny",
+   "number": 527,
+   "issue_id": 5566071770,
+   "created_at": "2026-09-24T09:15:54Z"
+  },
+  {
+   "repo": "jackwener/BrowserMCP",
+   "number": 5,
+   "issue_id": 5566072346,
+   "created_at": "2026-09-24T09:15:57Z"
+  },
+  {
+   "repo": "openwallet-foundation-labs/identity-common-ts",
+   "number": 286,
+   "issue_id": 5566072364,
+   "created_at": "2026-09-24T09:15:57Z"
+  },
+  {
+   "repo": "thiagola92/discord-social-sdk",
+   "number": 32,
+   "issue_id": 5566072618,
+   "created_at": "2026-09-24T09:15:58Z"
+  },
+  {
+   "repo": "Aa-thomas/aaros-evoke",
+   "number": 171,
+   "issue_id": 5566072539,
+   "created_at": "2026-09-24T09:15:58Z"
+  },
+  {
+   "repo": "dbeaver/dbeaver",
+   "number": 42207,
+   "issue_id": 5566072759,
+   "created_at": "2026-09-24T09:15:59Z"
+  },
+  {
+   "repo": "fjure/idle-factory-game",
+   "number": 53,
+   "issue_id": 5566072654,
+   "created_at": "2026-09-24T09:15:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-09-24T09:15:00Z",
+   "end_exclusive": "2026-09-24T09:16:00Z",
+   "total_count": 172,
+   "incomplete_results": false,
+   "enumerated": 172
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "jo-inc/camofox-browser",
+ "repo_id": 1142274728,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 11,
+  "2026Q2": 49,
+  "2026Q3": 49
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jo-inc/camofox-browser",
+  "databaseId": 1142274728,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
+  "createdAt": "2026-01-26T07:31:13Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 14625
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "anti-bot"
+     }
+    },
+    {
+     "topic": {
+      "name": "antidetect-browser"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "bot-detection"
+     }
+    },
+    {
+     "topic": {
+      "name": "browser-automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "cloudflare-bypass"
+     }
+    },
+    {
+     "topic": {
+      "name": "headless-browser"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodejs"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "31376c27db94204ffdc635ae71a7f61328e91a5e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1142274728/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 13487
+}

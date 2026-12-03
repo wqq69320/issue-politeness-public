@@ -1,0 +1,506 @@
+{
+ "window": {
+  "window_id": "2026Q3-04",
+  "stratum": "2026Q3",
+  "offset_minute": 81014,
+  "start": "2026-08-26T06:14:00Z",
+  "end_exclusive": "2026-08-26T06:15:00Z"
+ },
+ "rows": [
+  {
+   "repo": "t8y2/dbx",
+   "number": 7268,
+   "issue_id": 5253929396,
+   "created_at": "2026-08-26T06:14:00Z"
+  },
+  {
+   "repo": "amberfolio/amberfolio",
+   "number": 189,
+   "issue_id": 5253929418,
+   "created_at": "2026-08-26T06:14:00Z"
+  },
+  {
+   "repo": "KRISHNAKUMARP20/KRISHNAKUMARP20",
+   "number": 1,
+   "issue_id": 5253929423,
+   "created_at": "2026-08-26T06:14:00Z"
+  },
+  {
+   "repo": "qa921/qa-a3a08a8e",
+   "number": 1,
+   "issue_id": 5253929427,
+   "created_at": "2026-08-26T06:14:00Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 409,
+   "issue_id": 5253929553,
+   "created_at": "2026-08-26T06:14:01Z"
+  },
+  {
+   "repo": "MargaretSiple-NOAA/goa-ai-data-reports",
+   "number": 123,
+   "issue_id": 5253929535,
+   "created_at": "2026-08-26T06:14:01Z"
+  },
+  {
+   "repo": "qa921/qa-a3a08a8e",
+   "number": 2,
+   "issue_id": 5253929620,
+   "created_at": "2026-08-26T06:14:02Z"
+  },
+  {
+   "repo": "tadanobutubutu/screeps",
+   "number": 25783,
+   "issue_id": 5253929666,
+   "created_at": "2026-08-26T06:14:02Z"
+  },
+  {
+   "repo": "GiveYouMe/GymAccount",
+   "number": 429,
+   "issue_id": 5253929698,
+   "created_at": "2026-08-26T06:14:03Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 410,
+   "issue_id": 5253929855,
+   "created_at": "2026-08-26T06:14:04Z"
+  },
+  {
+   "repo": "php/doc-fr",
+   "number": 3355,
+   "issue_id": 5253929991,
+   "created_at": "2026-08-26T06:14:06Z"
+  },
+  {
+   "repo": "tomio2480/techbook-template",
+   "number": 181,
+   "issue_id": 5253929994,
+   "created_at": "2026-08-26T06:14:06Z"
+  },
+  {
+   "repo": "greenShirtMystery/forta-bugs",
+   "number": 1259,
+   "issue_id": 5253930068,
+   "created_at": "2026-08-26T06:14:06Z"
+  },
+  {
+   "repo": "php/doc-fr",
+   "number": 3356,
+   "issue_id": 5253930200,
+   "created_at": "2026-08-26T06:14:07Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 411,
+   "issue_id": 5253930173,
+   "created_at": "2026-08-26T06:14:07Z"
+  },
+  {
+   "repo": "Subaru-SciOp/subaru-sciop-status",
+   "number": 2241,
+   "issue_id": 5253930291,
+   "created_at": "2026-08-26T06:14:08Z"
+  },
+  {
+   "repo": "php/doc-fr",
+   "number": 3357,
+   "issue_id": 5253930375,
+   "created_at": "2026-08-26T06:14:09Z"
+  },
+  {
+   "repo": "gray-mueller/milk-ordering-app-firebase",
+   "number": 463,
+   "issue_id": 5253930478,
+   "created_at": "2026-08-26T06:14:10Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 412,
+   "issue_id": 5253930443,
+   "created_at": "2026-08-26T06:14:10Z"
+  },
+  {
+   "repo": "Nishfleet/fleet-ops",
+   "number": 164,
+   "issue_id": 5253930649,
+   "created_at": "2026-08-26T06:14:12Z"
+  },
+  {
+   "repo": "php/doc-fr",
+   "number": 3358,
+   "issue_id": 5253930681,
+   "created_at": "2026-08-26T06:14:12Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 413,
+   "issue_id": 5253930702,
+   "created_at": "2026-08-26T06:14:12Z"
+  },
+  {
+   "repo": "Nishfleet/fleet-ops",
+   "number": 165,
+   "issue_id": 5253930784,
+   "created_at": "2026-08-26T06:14:13Z"
+  },
+  {
+   "repo": "MoonshotAI/kimi-code",
+   "number": 3257,
+   "issue_id": 5253930789,
+   "created_at": "2026-08-26T06:14:13Z"
+  },
+  {
+   "repo": "vincentshuo/Shaka",
+   "number": 23,
+   "issue_id": 5253930868,
+   "created_at": "2026-08-26T06:14:13Z"
+  },
+  {
+   "repo": "php/doc-fr",
+   "number": 3359,
+   "issue_id": 5253930875,
+   "created_at": "2026-08-26T06:14:14Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 414,
+   "issue_id": 5253930994,
+   "created_at": "2026-08-26T06:14:15Z"
+  },
+  {
+   "repo": "saitoomituru/ZeroRoomLab-manifest",
+   "number": 27,
+   "issue_id": 5253931058,
+   "created_at": "2026-08-26T06:14:15Z"
+  },
+  {
+   "repo": "PipFoweraker/pdoom1-website",
+   "number": 388,
+   "issue_id": 5253931109,
+   "created_at": "2026-08-26T06:14:16Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 415,
+   "issue_id": 5253931265,
+   "created_at": "2026-08-26T06:14:17Z"
+  },
+  {
+   "repo": "YamabikoLab/yamabiko-table-reorder",
+   "number": 497,
+   "issue_id": 5253931202,
+   "created_at": "2026-08-26T06:14:17Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 416,
+   "issue_id": 5253931544,
+   "created_at": "2026-08-26T06:14:20Z"
+  },
+  {
+   "repo": "blackfaced/MemoryNexus",
+   "number": 273,
+   "issue_id": 5253931791,
+   "created_at": "2026-08-26T06:14:22Z"
+  },
+  {
+   "repo": "marthaegrimaldi/online-food-delivery-platform-using-react-js",
+   "number": 378,
+   "issue_id": 5253931735,
+   "created_at": "2026-08-26T06:14:22Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 417,
+   "issue_id": 5253931795,
+   "created_at": "2026-08-26T06:14:23Z"
+  },
+  {
+   "repo": "CultureBotAI/HabitatMech",
+   "number": 192,
+   "issue_id": 5253932075,
+   "created_at": "2026-08-26T06:14:25Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 418,
+   "issue_id": 5253932091,
+   "created_at": "2026-08-26T06:14:25Z"
+  },
+  {
+   "repo": "negpowersg/simple-html-layout-for-Neg-power",
+   "number": 1,
+   "issue_id": 5253932056,
+   "created_at": "2026-08-26T06:14:25Z"
+  },
+  {
+   "repo": "xchainjs/xchainjs-lib",
+   "number": 1763,
+   "issue_id": 5253932153,
+   "created_at": "2026-08-26T06:14:26Z"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "number": 89,
+   "issue_id": 5253932140,
+   "created_at": "2026-08-26T06:14:26Z"
+  },
+  {
+   "repo": "gaberoo322/hydra",
+   "number": 4227,
+   "issue_id": 5253932270,
+   "created_at": "2026-08-26T06:14:27Z"
+  },
+  {
+   "repo": "qa921/qa-c8295984",
+   "number": 1,
+   "issue_id": 5253932316,
+   "created_at": "2026-08-26T06:14:27Z"
+  },
+  {
+   "repo": "lynx-family/lynx-website",
+   "number": 1366,
+   "issue_id": 5253932338,
+   "created_at": "2026-08-26T06:14:27Z"
+  },
+  {
+   "repo": "BarganConstantin/ccdeck",
+   "number": 635,
+   "issue_id": 5253932444,
+   "created_at": "2026-08-26T06:14:28Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 419,
+   "issue_id": 5253932355,
+   "created_at": "2026-08-26T06:14:28Z"
+  },
+  {
+   "repo": "ofuhrer/icon-grid-generator",
+   "number": 6,
+   "issue_id": 5253932353,
+   "created_at": "2026-08-26T06:14:28Z"
+  },
+  {
+   "repo": "qa921/qa-c8295984",
+   "number": 2,
+   "issue_id": 5253932529,
+   "created_at": "2026-08-26T06:14:29Z"
+  },
+  {
+   "repo": "PATILYASHH/XPENC",
+   "number": 81,
+   "issue_id": 5253932603,
+   "created_at": "2026-08-26T06:14:30Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 420,
+   "issue_id": 5253932592,
+   "created_at": "2026-08-26T06:14:30Z"
+  },
+  {
+   "repo": "penta2himajin/euhadra",
+   "number": 144,
+   "issue_id": 5253932729,
+   "created_at": "2026-08-26T06:14:31Z"
+  },
+  {
+   "repo": "riccione/glintindex",
+   "number": 67,
+   "issue_id": 5253932694,
+   "created_at": "2026-08-26T06:14:31Z"
+  },
+  {
+   "repo": "mirkobozzetto/flowflow",
+   "number": 135,
+   "issue_id": 5253932730,
+   "created_at": "2026-08-26T06:14:31Z"
+  },
+  {
+   "repo": "Under-Research-Labs/CONTINUUM",
+   "number": 421,
+   "issue_id": 5253932823,
+   "created_at": "2026-08-26T06:14:32Z"
+  },
+  {
+   "repo": "Team-Timo/Timo-client",
+   "number": 285,
+   "issue_id": 5253932977,
+   "created_at": "2026-08-26T06:14:33Z"
+  },
+  {
+   "repo": "iamcxa/kc-claude-plugins",
+   "number": 296,
+   "issue_id": 5253932962,
+   "created_at": "2026-08-26T06:14:33Z"
+  },
+  {
+   "repo": "penta2himajin/euhadra",
+   "number": 145,
+   "issue_id": 5253932873,
+   "created_at": "2026-08-26T06:14:33Z"
+  },
+  {
+   "repo": "penta2himajin/euhadra",
+   "number": 146,
+   "issue_id": 5253933012,
+   "created_at": "2026-08-26T06:14:34Z"
+  },
+  {
+   "repo": "torkiljohnsen/live_fpl_league",
+   "number": 37,
+   "issue_id": 5253933104,
+   "created_at": "2026-08-26T06:14:35Z"
+  },
+  {
+   "repo": "nembutal-sw/meetback",
+   "number": 92,
+   "issue_id": 5253933374,
+   "created_at": "2026-08-26T06:14:36Z"
+  },
+  {
+   "repo": "SKaiNET-developers/SKaiNET",
+   "number": 1136,
+   "issue_id": 5253933567,
+   "created_at": "2026-08-26T06:14:37Z"
+  },
+  {
+   "repo": "handldigital/ai-not",
+   "number": 235,
+   "issue_id": 5253933450,
+   "created_at": "2026-08-26T06:14:37Z"
+  },
+  {
+   "repo": "vincentshuo/Shaka",
+   "number": 24,
+   "issue_id": 5253933612,
+   "created_at": "2026-08-26T06:14:38Z"
+  },
+  {
+   "repo": "garrytan/gstack",
+   "number": 2696,
+   "issue_id": 5253933713,
+   "created_at": "2026-08-26T06:14:39Z"
+  },
+  {
+   "repo": "StegVerse-Labs/Site",
+   "number": 496,
+   "issue_id": 5253934236,
+   "created_at": "2026-08-26T06:14:43Z"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "number": 95293,
+   "issue_id": 5253934314,
+   "created_at": "2026-08-26T06:14:44Z"
+  },
+  {
+   "repo": "lalinsky/dusty",
+   "number": 145,
+   "issue_id": 5253934671,
+   "created_at": "2026-08-26T06:14:47Z"
+  },
+  {
+   "repo": "KenWR/typing-roguelike",
+   "number": 64,
+   "issue_id": 5253934700,
+   "created_at": "2026-08-26T06:14:48Z"
+  },
+  {
+   "repo": "openreachtech/eslint-rules-default",
+   "number": 393,
+   "issue_id": 5253934880,
+   "created_at": "2026-08-26T06:14:49Z"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "number": 95294,
+   "issue_id": 5253934961,
+   "created_at": "2026-08-26T06:14:50Z"
+  },
+  {
+   "repo": "PlagueKind/ComfyUI-PlagueKind-Nodes",
+   "number": 9,
+   "issue_id": 5253934952,
+   "created_at": "2026-08-26T06:14:50Z"
+  },
+  {
+   "repo": "MitchSchwartz/MPE-Sound-Module",
+   "number": 112,
+   "issue_id": 5253935295,
+   "created_at": "2026-08-26T06:14:53Z"
+  },
+  {
+   "repo": "qa921/qa-97c60c9f",
+   "number": 1,
+   "issue_id": 5253935265,
+   "created_at": "2026-08-26T06:14:53Z"
+  },
+  {
+   "repo": "cubbit/dittofs",
+   "number": 2167,
+   "issue_id": 5253935409,
+   "created_at": "2026-08-26T06:14:54Z"
+  },
+  {
+   "repo": "devantler-tech/platform",
+   "number": 3380,
+   "issue_id": 5253935426,
+   "created_at": "2026-08-26T06:14:54Z"
+  },
+  {
+   "repo": "qa921/qa-97c60c9f",
+   "number": 2,
+   "issue_id": 5253935499,
+   "created_at": "2026-08-26T06:14:55Z"
+  },
+  {
+   "repo": "hatanshax/research_assist",
+   "number": 1,
+   "issue_id": 5253935618,
+   "created_at": "2026-08-26T06:14:56Z"
+  },
+  {
+   "repo": "ShurexBRT/AMP99",
+   "number": 72,
+   "issue_id": 5253935688,
+   "created_at": "2026-08-26T06:14:57Z"
+  },
+  {
+   "repo": "asonas/weblog.ason.as",
+   "number": 15,
+   "issue_id": 5253935930,
+   "created_at": "2026-08-26T06:14:59Z"
+  },
+  {
+   "repo": "openv/openv",
+   "number": 712,
+   "issue_id": 5253935925,
+   "created_at": "2026-08-26T06:14:59Z"
+  },
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 3874,
+   "issue_id": 5253935969,
+   "created_at": "2026-08-26T06:14:59Z"
+  },
+  {
+   "repo": "googleapis/mcp-toolbox",
+   "number": 3875,
+   "issue_id": 5253935977,
+   "created_at": "2026-08-26T06:14:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-08-26T06:14:00Z",
+   "end_exclusive": "2026-08-26T06:15:00Z",
+   "total_count": 81,
+   "incomplete_results": false,
+   "enumerated": 81
+  }
+ ]
+}

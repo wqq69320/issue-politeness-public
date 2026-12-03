@@ -1,0 +1,101 @@
+{
+ "repo": "modeldrivendevopsai/mddoai",
+ "repo_id": 1087235284,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 39,
+  "2026Q1": 55,
+  "2026Q2": 79,
+  "2026Q3": 60
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "modeldrivendevopsai/mddoai",
+  "databaseId": 1087235284,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Transform manual pipeline configuration into automated generation. MDDOAI combines Model-Driven Engineering with AI to synthesize deployable CI/CD pipelines directly from your software architecture.",
+  "createdAt": "2025-10-31T15:24:52Z",
+  "licenseInfo": {
+   "spdxId": "EPL-2.0"
+  },
+  "issues": {
+   "totalCount": 340
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "acceleo"
+     }
+    },
+    {
+     "topic": {
+      "name": "artificial-intelligence"
+     }
+    },
+    {
+     "topic": {
+      "name": "ci-cd"
+     }
+    },
+    {
+     "topic": {
+      "name": "cicd"
+     }
+    },
+    {
+     "topic": {
+      "name": "devops"
+     }
+    },
+    {
+     "topic": {
+      "name": "eclipse"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "model-driven-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "opensource"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e189555ceca467b4cce687393039977620e7a58e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1087235284/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 331
+}

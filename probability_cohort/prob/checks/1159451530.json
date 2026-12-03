@@ -1,0 +1,48 @@
+{
+ "repo": "African-DC/klassci-college-frontend",
+ "repo_id": 1159451530,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 5,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "African-DC/klassci-college-frontend",
+  "databaseId": 1159451530,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "KLASSCI Collège — Frontend (Next.js + TypeScript)",
+  "createdAt": "2026-02-16T18:40:57Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 148
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c6153ff28bad1710426f728c8a3e9871aa469a85"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1159451530/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 135
+}

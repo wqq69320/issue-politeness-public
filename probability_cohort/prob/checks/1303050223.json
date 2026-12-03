@@ -1,0 +1,101 @@
+{
+ "repo": "natrontech/wattroom",
+ "repo_id": 1303050223,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "natrontech/wattroom",
+  "databaseId": 1303050223,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Train together, not alone. Collaborative indoor cycling: structured workouts, FTMS trainer control, crews with voice channels, live metrics, camera and a synced jukebox.",
+  "createdAt": "2026-07-16T17:14:48Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 2093
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "bluetooth"
+     }
+    },
+    {
+     "topic": {
+      "name": "cycling"
+     }
+    },
+    {
+     "topic": {
+      "name": "ftms"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "indoor-training"
+     }
+    },
+    {
+     "topic": {
+      "name": "jukebox"
+     }
+    },
+    {
+     "topic": {
+      "name": "livekit"
+     }
+    },
+    {
+     "topic": {
+      "name": "smart-trainer"
+     }
+    },
+    {
+     "topic": {
+      "name": "sveltekit"
+     }
+    },
+    {
+     "topic": {
+      "name": "web-bluetooth"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "787dc954e3182703a6774d5964eabd44e8534456"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1303050223/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2025
+}

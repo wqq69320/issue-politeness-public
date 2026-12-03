@@ -1,0 +1,17 @@
+{
+ "repo": "soeasyjx/mylibrary",
+ "repo_id": 350918286,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "soeasyjx/mylibrary",
+  "exclude": true,
+  "reason": "Recurring dated weekly-report records.",
+  "url": "https://github.com/soeasyjx/mylibrary",
+  "evidence_urls": [
+   "https://github.com/soeasyjx/mylibrary/issues/2006",
+   "https://github.com/soeasyjx/mylibrary/issues/3342",
+   "https://github.com/soeasyjx/mylibrary/issues/3341"
+  ]
+ }
+}

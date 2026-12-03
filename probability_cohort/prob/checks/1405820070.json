@@ -1,0 +1,91 @@
+{
+ "repo": "leocavalcante/pi-tmux",
+ "repo_id": 1405820070,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "leocavalcante/pi-tmux",
+  "databaseId": 1405820070,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Name tmux windows after your current Pi task and mark the ones waiting for your input.",
+  "createdAt": "2026-10-05T13:33:47Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 487
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "pi-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "pi-package"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal"
+     }
+    },
+    {
+     "topic": {
+      "name": "tmux"
+     }
+    },
+    {
+     "topic": {
+      "name": "notifications"
+     }
+    },
+    {
+     "topic": {
+      "name": "pi-coding-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "productivity"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal-multiplexer"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "088e4491ecfab4da0a1b3db3a408c114cb0d02a9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1405820070/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 487
+}

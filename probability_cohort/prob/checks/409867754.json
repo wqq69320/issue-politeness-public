@@ -1,0 +1,48 @@
+{
+ "repo": "zeta-chain/node",
+ "repo_id": 409867754,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 38,
+  "2026Q1": 3,
+  "2026Q2": 2,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 409867754,
+  "nameWithOwner": "zeta-chain/node",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-09-24T07:09:25Z",
+  "description": "ZetaChain’s blockchain node and an observer validator client",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b682fce501c2ee322f7a8ba81ea9b9a9c792025f"
+   }
+  },
+  "recent": {
+   "totalCount": 757
+  }
+ },
+ "frame_path": "screen-cache-v1/409867754/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

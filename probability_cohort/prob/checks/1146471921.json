@@ -1,0 +1,91 @@
+{
+ "repo": "proma-ai/Proma",
+ "repo_id": 1146471921,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 7,
+  "2026Q2": 18,
+  "2026Q3": 36
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "proma-ai/Proma",
+  "databaseId": 1146471921,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Proma brings a seamless general-purpose Agent experience to your workflow. Built for 100× professionals and the proactive Agent era",
+  "createdAt": "2026-01-31T06:26:28Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 514
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-sdk"
+     }
+    },
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "chatbot"
+     }
+    },
+    {
+     "topic": {
+      "name": "chatgpt"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude"
+     }
+    },
+    {
+     "topic": {
+      "name": "gemini"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "86d9dfb511db4c1e3ffded3b6c3e312996f50cbf"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1146471921/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 508
+}

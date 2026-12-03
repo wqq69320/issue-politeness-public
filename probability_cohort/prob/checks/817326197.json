@@ -1,0 +1,113 @@
+{
+ "repo": "screenpipe/screenpipe",
+ "repo_id": 817326197,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 74,
+  "2025Q2": 38,
+  "2025Q3": 18,
+  "2025Q4": 11,
+  "2026Q1": 82,
+  "2026Q2": 204,
+  "2026Q3": 180
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "screenpipe/screenpipe",
+  "databaseId": 817326197,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+  "createdAt": "2024-06-19T13:23:56Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 2366
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "computer-vision"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "machine-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "multimodal"
+     }
+    },
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "agi"
+     }
+    },
+    {
+     "topic": {
+      "name": "audio-recording"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ee1e53b17863da437f12e87ea84c4a18dceb8d8b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/817326197/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1764,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "ee1e53b17863da437f12e87ea84c4a18dceb8d8b",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "97e41ae4fbb23a737a3ff360dc50207212c374a3",
+    "spdx_id": null
+   }
+  }
+ }
+}

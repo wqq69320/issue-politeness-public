@@ -1,0 +1,50 @@
+{
+ "repo": "iamcxa/kc-claude-plugins",
+ "repo_id": 1176993017,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "iamcxa/kc-claude-plugins",
+  "databaseId": 1176993017,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Claude Code plugin marketplace — curated plugins for browser E2E testing and more",
+  "createdAt": "2026-03-09T15:30:22Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 104
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c9b2c240078238b66c98179c4ddc686eac0e3918"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1176993017/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 88
+}

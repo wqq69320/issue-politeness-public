@@ -1,0 +1,58 @@
+{
+ "repo": "elastic/docs-content",
+ "repo_id": 790381337,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 92,
+  "2025Q2": 311,
+  "2025Q3": 325,
+  "2025Q4": 298,
+  "2026Q1": 219,
+  "2026Q2": 216,
+  "2026Q3": 197
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 790381337,
+  "nameWithOwner": "elastic/docs-content",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-04-22T19:21:49Z",
+  "description": "Elastic Documentation Content",
+  "primaryLanguage": null,
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2be896d12ce15c4071a4b8fdec896fc80ed7c69f"
+   }
+  },
+  "recent": {
+   "totalCount": 3652
+  }
+ },
+ "frame_path": "screen-cache-v1/790381337/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3292,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "2be896d12ce15c4071a4b8fdec896fc80ed7c69f",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "3811ab9a1eb86022f72d9c871edb3c05907a158f",
+    "spdx_id": null
+   }
+  }
+ }
+}

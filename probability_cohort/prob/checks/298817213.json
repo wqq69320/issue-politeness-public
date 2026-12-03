@@ -1,0 +1,457 @@
+{
+ "repo": "digitalfabrik/integreat-app",
+ "repo_id": 298817213,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 333,
+ "quarter_counts": {
+  "2025Q1": 31,
+  "2025Q2": 34,
+  "2025Q3": 60,
+  "2025Q4": 40,
+  "2026Q1": 55,
+  "2026Q2": 45,
+  "2026Q3": 39
+ },
+ "pi_issue_given_repo": 0.3003003003003003,
+ "selected": [
+  {
+   "number": 3567,
+   "created_at": "2025-09-30T15:21:23Z"
+  },
+  {
+   "number": 4077,
+   "created_at": "2026-04-27T04:09:15Z"
+  },
+  {
+   "number": 3185,
+   "created_at": "2025-04-08T15:23:51Z"
+  },
+  {
+   "number": 3376,
+   "created_at": "2025-07-15T14:52:10Z"
+  },
+  {
+   "number": 3733,
+   "created_at": "2025-11-20T14:59:03Z"
+  },
+  {
+   "number": 4087,
+   "created_at": "2026-04-30T14:34:51Z"
+  },
+  {
+   "number": 3766,
+   "created_at": "2025-12-11T12:19:59Z"
+  },
+  {
+   "number": 3747,
+   "created_at": "2025-11-28T16:07:31Z"
+  },
+  {
+   "number": 3380,
+   "created_at": "2025-07-15T15:12:45Z"
+  },
+  {
+   "number": 3461,
+   "created_at": "2025-08-08T08:33:28Z"
+  },
+  {
+   "number": 4092,
+   "created_at": "2026-05-04T08:14:27Z"
+  },
+  {
+   "number": 3218,
+   "created_at": "2025-04-23T15:00:27Z"
+  },
+  {
+   "number": 4499,
+   "created_at": "2026-10-21T09:19:33Z"
+  },
+  {
+   "number": 4445,
+   "created_at": "2026-10-01T17:24:40Z"
+  },
+  {
+   "number": 3813,
+   "created_at": "2026-02-02T19:23:40Z"
+  },
+  {
+   "number": 3343,
+   "created_at": "2025-06-23T07:14:11Z"
+  },
+  {
+   "number": 3621,
+   "created_at": "2025-10-16T14:10:07Z"
+  },
+  {
+   "number": 3683,
+   "created_at": "2025-11-03T14:20:29Z"
+  },
+  {
+   "number": 3990,
+   "created_at": "2026-04-02T15:16:05Z"
+  },
+  {
+   "number": 4347,
+   "created_at": "2026-08-31T10:13:30Z"
+  },
+  {
+   "number": 4287,
+   "created_at": "2026-07-28T09:29:50Z"
+  },
+  {
+   "number": 4089,
+   "created_at": "2026-04-30T14:38:00Z"
+  },
+  {
+   "number": 4283,
+   "created_at": "2026-07-27T10:00:20Z"
+  },
+  {
+   "number": 3896,
+   "created_at": "2026-03-02T03:10:34Z"
+  },
+  {
+   "number": 3913,
+   "created_at": "2026-03-05T15:24:02Z"
+  },
+  {
+   "number": 4317,
+   "created_at": "2026-08-10T17:21:09Z"
+  },
+  {
+   "number": 4472,
+   "created_at": "2026-10-08T08:32:17Z"
+  },
+  {
+   "number": 3071,
+   "created_at": "2025-02-05T11:10:09Z"
+  },
+  {
+   "number": 3995,
+   "created_at": "2026-04-03T16:05:42Z"
+  },
+  {
+   "number": 4336,
+   "created_at": "2026-08-26T13:53:40Z"
+  },
+  {
+   "number": 3356,
+   "created_at": "2025-07-01T09:16:35Z"
+  },
+  {
+   "number": 4151,
+   "created_at": "2026-06-01T13:05:26Z"
+  },
+  {
+   "number": 3373,
+   "created_at": "2025-07-15T14:34:35Z"
+  },
+  {
+   "number": 3976,
+   "created_at": "2026-04-01T10:31:43Z"
+  },
+  {
+   "number": 3964,
+   "created_at": "2026-03-27T12:42:12Z"
+  },
+  {
+   "number": 3284,
+   "created_at": "2025-05-21T16:35:41Z"
+  },
+  {
+   "number": 3819,
+   "created_at": "2026-02-04T16:36:53Z"
+  },
+  {
+   "number": 3375,
+   "created_at": "2025-07-15T14:46:14Z"
+  },
+  {
+   "number": 4399,
+   "created_at": "2026-09-23T14:04:26Z"
+  },
+  {
+   "number": 4225,
+   "created_at": "2026-07-01T09:46:38Z"
+  },
+  {
+   "number": 3812,
+   "created_at": "2026-02-02T13:22:20Z"
+  },
+  {
+   "number": 3925,
+   "created_at": "2026-03-10T15:31:55Z"
+  },
+  {
+   "number": 3830,
+   "created_at": "2026-02-08T17:59:34Z"
+  },
+  {
+   "number": 3756,
+   "created_at": "2025-12-03T16:29:46Z"
+  },
+  {
+   "number": 3070,
+   "created_at": "2025-02-05T10:48:01Z"
+  },
+  {
+   "number": 3823,
+   "created_at": "2026-02-05T19:40:28Z"
+  },
+  {
+   "number": 3877,
+   "created_at": "2026-02-20T08:56:08Z"
+  },
+  {
+   "number": 3945,
+   "created_at": "2026-03-18T14:18:25Z"
+  },
+  {
+   "number": 3184,
+   "created_at": "2025-04-08T15:18:52Z"
+  },
+  {
+   "number": 4401,
+   "created_at": "2026-09-24T10:12:34Z"
+  },
+  {
+   "number": 4492,
+   "created_at": "2026-10-20T12:32:06Z"
+  },
+  {
+   "number": 4284,
+   "created_at": "2026-07-27T12:39:36Z"
+  },
+  {
+   "number": 4460,
+   "created_at": "2026-10-05T10:28:37Z"
+  },
+  {
+   "number": 3434,
+   "created_at": "2025-07-31T11:42:05Z"
+  },
+  {
+   "number": 3506,
+   "created_at": "2025-09-08T09:55:07Z"
+  },
+  {
+   "number": 3728,
+   "created_at": "2025-11-18T12:15:32Z"
+  },
+  {
+   "number": 3997,
+   "created_at": "2026-04-06T12:10:15Z"
+  },
+  {
+   "number": 3495,
+   "created_at": "2025-08-26T19:37:19Z"
+  },
+  {
+   "number": 3148,
+   "created_at": "2025-03-10T17:29:16Z"
+  },
+  {
+   "number": 4009,
+   "created_at": "2026-04-09T11:22:49Z"
+  },
+  {
+   "number": 3471,
+   "created_at": "2025-08-14T17:26:30Z"
+  },
+  {
+   "number": 3424,
+   "created_at": "2025-07-29T15:01:32Z"
+  },
+  {
+   "number": 3487,
+   "created_at": "2025-08-25T08:44:28Z"
+  },
+  {
+   "number": 3905,
+   "created_at": "2026-03-03T10:51:18Z"
+  },
+  {
+   "number": 3121,
+   "created_at": "2025-02-22T13:44:17Z"
+  },
+  {
+   "number": 3660,
+   "created_at": "2025-10-29T11:07:35Z"
+  },
+  {
+   "number": 3304,
+   "created_at": "2025-06-04T07:16:42Z"
+  },
+  {
+   "number": 3828,
+   "created_at": "2026-02-07T16:48:24Z"
+  },
+  {
+   "number": 4361,
+   "created_at": "2026-09-04T11:28:14Z"
+  },
+  {
+   "number": 3793,
+   "created_at": "2026-01-19T15:11:17Z"
+  },
+  {
+   "number": 3381,
+   "created_at": "2025-07-15T15:19:18Z"
+  },
+  {
+   "number": 3105,
+   "created_at": "2025-02-18T19:04:13Z"
+  },
+  {
+   "number": 4173,
+   "created_at": "2026-06-13T05:20:09Z"
+  },
+  {
+   "number": 3396,
+   "created_at": "2025-07-21T05:27:01Z"
+  },
+  {
+   "number": 4234,
+   "created_at": "2026-07-02T19:32:42Z"
+  },
+  {
+   "number": 4037,
+   "created_at": "2026-04-15T13:20:59Z"
+  },
+  {
+   "number": 3051,
+   "created_at": "2025-01-27T11:53:30Z"
+  },
+  {
+   "number": 4154,
+   "created_at": "2026-06-02T08:22:38Z"
+  },
+  {
+   "number": 4481,
+   "created_at": "2026-10-13T10:01:29Z"
+  },
+  {
+   "number": 4513,
+   "created_at": "2026-10-23T16:00:23Z"
+  },
+  {
+   "number": 3483,
+   "created_at": "2025-08-21T09:35:34Z"
+  },
+  {
+   "number": 3289,
+   "created_at": "2025-05-23T15:05:20Z"
+  },
+  {
+   "number": 3801,
+   "created_at": "2026-01-22T15:48:38Z"
+  },
+  {
+   "number": 3706,
+   "created_at": "2025-11-10T15:05:15Z"
+  },
+  {
+   "number": 3181,
+   "created_at": "2025-04-07T12:47:02Z"
+  },
+  {
+   "number": 3900,
+   "created_at": "2026-03-02T07:11:57Z"
+  },
+  {
+   "number": 3635,
+   "created_at": "2025-10-21T11:12:18Z"
+  },
+  {
+   "number": 3174,
+   "created_at": "2025-04-01T07:25:46Z"
+  },
+  {
+   "number": 3378,
+   "created_at": "2025-07-15T15:01:26Z"
+  },
+  {
+   "number": 3418,
+   "created_at": "2025-07-28T07:53:54Z"
+  },
+  {
+   "number": 3391,
+   "created_at": "2025-07-17T10:27:39Z"
+  },
+  {
+   "number": 3132,
+   "created_at": "2025-02-27T08:35:18Z"
+  },
+  {
+   "number": 3261,
+   "created_at": "2025-05-08T11:57:17Z"
+  },
+  {
+   "number": 4465,
+   "created_at": "2026-10-06T17:34:35Z"
+  },
+  {
+   "number": 3904,
+   "created_at": "2026-03-03T10:40:20Z"
+  },
+  {
+   "number": 3724,
+   "created_at": "2025-11-17T10:57:25Z"
+  },
+  {
+   "number": 3135,
+   "created_at": "2025-03-04T08:24:21Z"
+  },
+  {
+   "number": 3450,
+   "created_at": "2025-08-05T13:38:12Z"
+  },
+  {
+   "number": 3826,
+   "created_at": "2026-02-07T16:27:33Z"
+  },
+  {
+   "number": 4183,
+   "created_at": "2026-06-16T16:21:18Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 298817213,
+  "nameWithOwner": "digitalfabrik/integreat-app",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-09-26T13:12:32Z",
+  "description": "React JS and React Native App for Integreat ",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5b41cebecfe7fc1051851732da0e7a9ab9d0aeec"
+   }
+  },
+  "recent": {
+   "totalCount": 2078
+  }
+ },
+ "frame_path": "screen-cache-v1/298817213/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 618,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "digitalfabrik/integreat-app",
+  "note": "Software covered by the MIT grant. Logo files are subject to separate terms and excluded from this software-license classification.",
+  "source": "Manually inspected project grant",
+  "git_oid": "95cc959b5e1e9348aa1137ae148b251988d92298",
+  "evidence": "https://github.com/digitalfabrik/integreat-app/blob/5b41cebecfe7fc1051851732da0e7a9ab9d0aeec/LICENSE.txt"
+ }
+}

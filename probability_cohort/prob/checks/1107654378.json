@@ -1,0 +1,50 @@
+{
+ "repo": "andreasronge/ptc_runner",
+ "repo_id": 1107654378,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "andreasronge/ptc_runner",
+  "databaseId": 1107654378,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Meta-agentic harness for programmable agent workflows. LLMs write Clojure like programs (Code Mode) that combine controlled tools, reusable preludes, and observable execution.",
+  "createdAt": "2025-12-01T12:40:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1119
+  },
+  "primaryLanguage": {
+   "name": "Elixir"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4bd4d5f37e43efb0553fb30751c4d2545273be81"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1107654378/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 700
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "pezware/mirubato",
+ "repo_id": 993295792,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 83,
+  "2025Q4": 3,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 993295792,
+  "nameWithOwner": "pezware/mirubato",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-30T14:43:37Z",
+  "description": "keep playing",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "756f1bd2bcfb2d97fdebc0ad76d40545688bd7e8"
+   }
+  },
+  "recent": {
+   "totalCount": 200
+  }
+ },
+ "frame_path": "screen-cache-v1/993295792/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

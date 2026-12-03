@@ -1,0 +1,500 @@
+{
+ "repo": "Automattic/harper",
+ "repo_id": 708266011,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 906,
+ "quarter_counts": {
+  "2025Q1": 95,
+  "2025Q2": 95,
+  "2025Q3": 104,
+  "2025Q4": 79,
+  "2026Q1": 131,
+  "2026Q2": 117,
+  "2026Q3": 240
+ },
+ "pi_issue_given_repo": 0.11037527593818984,
+ "selected": [
+  {
+   "number": 4167,
+   "created_at": "2026-08-20T18:54:07Z"
+  },
+  {
+   "number": 4184,
+   "created_at": "2026-08-21T18:11:35Z"
+  },
+  {
+   "number": 4135,
+   "created_at": "2026-08-19T21:03:57Z"
+  },
+  {
+   "number": 1298,
+   "created_at": "2025-05-19T23:04:17Z"
+  },
+  {
+   "number": 4299,
+   "created_at": "2026-09-03T16:04:33Z"
+  },
+  {
+   "number": 4137,
+   "created_at": "2026-08-19T21:11:14Z"
+  },
+  {
+   "number": 4198,
+   "created_at": "2026-08-22T14:05:25Z"
+  },
+  {
+   "number": 1873,
+   "created_at": "2025-09-05T15:51:00Z"
+  },
+  {
+   "number": 4065,
+   "created_at": "2026-08-14T21:22:57Z"
+  },
+  {
+   "number": 4448,
+   "created_at": "2026-09-23T15:21:43Z"
+  },
+  {
+   "number": 1897,
+   "created_at": "2025-09-10T20:24:23Z"
+  },
+  {
+   "number": 2126,
+   "created_at": "2025-11-03T00:59:25Z"
+  },
+  {
+   "number": 948,
+   "created_at": "2025-03-20T19:22:55Z"
+  },
+  {
+   "number": 1428,
+   "created_at": "2025-06-22T07:34:22Z"
+  },
+  {
+   "number": 2649,
+   "created_at": "2026-02-04T02:51:50Z"
+  },
+  {
+   "number": 642,
+   "created_at": "2025-02-10T23:43:18Z"
+  },
+  {
+   "number": 2416,
+   "created_at": "2026-01-04T18:38:26Z"
+  },
+  {
+   "number": 4600,
+   "created_at": "2026-10-14T13:36:49Z"
+  },
+  {
+   "number": 1872,
+   "created_at": "2025-09-05T15:44:54Z"
+  },
+  {
+   "number": 4173,
+   "created_at": "2026-08-20T20:01:02Z"
+  },
+  {
+   "number": 1135,
+   "created_at": "2025-04-25T16:38:09Z"
+  },
+  {
+   "number": 3937,
+   "created_at": "2026-08-01T22:32:40Z"
+  },
+  {
+   "number": 3164,
+   "created_at": "2026-04-13T03:15:07Z"
+  },
+  {
+   "number": 3234,
+   "created_at": "2026-04-24T11:10:03Z"
+  },
+  {
+   "number": 3128,
+   "created_at": "2026-04-07T15:00:38Z"
+  },
+  {
+   "number": 2992,
+   "created_at": "2026-03-21T13:46:29Z"
+  },
+  {
+   "number": 1100,
+   "created_at": "2025-04-21T20:35:51Z"
+  },
+  {
+   "number": 3532,
+   "created_at": "2026-05-28T11:20:55Z"
+  },
+  {
+   "number": 3860,
+   "created_at": "2026-07-22T13:07:03Z"
+  },
+  {
+   "number": 1086,
+   "created_at": "2025-04-19T15:21:53Z"
+  },
+  {
+   "number": 953,
+   "created_at": "2025-03-21T14:55:58Z"
+  },
+  {
+   "number": 2283,
+   "created_at": "2025-12-01T21:49:22Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2025-02-14T13:15:27Z"
+  },
+  {
+   "number": 4507,
+   "created_at": "2026-09-30T20:24:23Z"
+  },
+  {
+   "number": 2054,
+   "created_at": "2025-10-02T23:59:26Z"
+  },
+  {
+   "number": 680,
+   "created_at": "2025-02-14T13:07:56Z"
+  },
+  {
+   "number": 1331,
+   "created_at": "2025-05-27T08:24:19Z"
+  },
+  {
+   "number": 4069,
+   "created_at": "2026-08-15T01:32:33Z"
+  },
+  {
+   "number": 1511,
+   "created_at": "2025-07-06T12:27:51Z"
+  },
+  {
+   "number": 600,
+   "created_at": "2025-02-05T09:14:21Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2025-08-11T09:47:31Z"
+  },
+  {
+   "number": 1756,
+   "created_at": "2025-08-15T04:00:05Z"
+  },
+  {
+   "number": 4098,
+   "created_at": "2026-08-17T19:46:33Z"
+  },
+  {
+   "number": 4197,
+   "created_at": "2026-08-22T13:54:41Z"
+  },
+  {
+   "number": 2634,
+   "created_at": "2026-01-30T12:01:03Z"
+  },
+  {
+   "number": 1222,
+   "created_at": "2025-05-03T15:12:38Z"
+  },
+  {
+   "number": 4150,
+   "created_at": "2026-08-20T12:07:52Z"
+  },
+  {
+   "number": 2739,
+   "created_at": "2026-02-16T20:58:12Z"
+  },
+  {
+   "number": 457,
+   "created_at": "2025-01-21T23:34:25Z"
+  },
+  {
+   "number": 2110,
+   "created_at": "2025-10-26T18:09:16Z"
+  },
+  {
+   "number": 1404,
+   "created_at": "2025-06-17T11:34:05Z"
+  },
+  {
+   "number": 2763,
+   "created_at": "2026-02-20T08:17:46Z"
+  },
+  {
+   "number": 3861,
+   "created_at": "2026-07-22T15:10:26Z"
+  },
+  {
+   "number": 3167,
+   "created_at": "2026-04-13T19:21:50Z"
+  },
+  {
+   "number": 4492,
+   "created_at": "2026-09-29T14:23:22Z"
+  },
+  {
+   "number": 2786,
+   "created_at": "2026-02-23T20:31:03Z"
+  },
+  {
+   "number": 2058,
+   "created_at": "2025-10-04T23:56:24Z"
+  },
+  {
+   "number": 1665,
+   "created_at": "2025-07-30T11:54:17Z"
+  },
+  {
+   "number": 1364,
+   "created_at": "2025-06-02T21:03:21Z"
+  },
+  {
+   "number": 3871,
+   "created_at": "2026-07-23T09:29:20Z"
+  },
+  {
+   "number": 3972,
+   "created_at": "2026-08-08T04:58:21Z"
+  },
+  {
+   "number": 4674,
+   "created_at": "2026-10-23T10:27:41Z"
+  },
+  {
+   "number": 3602,
+   "created_at": "2026-06-05T20:23:36Z"
+  },
+  {
+   "number": 4714,
+   "created_at": "2026-10-27T16:49:05Z"
+  },
+  {
+   "number": 1249,
+   "created_at": "2025-05-08T19:22:20Z"
+  },
+  {
+   "number": 4681,
+   "created_at": "2026-10-24T08:47:04Z"
+  },
+  {
+   "number": 2966,
+   "created_at": "2026-03-19T02:26:58Z"
+  },
+  {
+   "number": 4067,
+   "created_at": "2026-08-15T00:05:21Z"
+  },
+  {
+   "number": 3785,
+   "created_at": "2026-07-08T01:47:42Z"
+  },
+  {
+   "number": 2771,
+   "created_at": "2026-02-21T16:50:18Z"
+  },
+  {
+   "number": 905,
+   "created_at": "2025-03-14T15:49:29Z"
+  },
+  {
+   "number": 2422,
+   "created_at": "2026-01-05T13:43:41Z"
+  },
+  {
+   "number": 3565,
+   "created_at": "2026-06-02T04:05:47Z"
+  },
+  {
+   "number": 2071,
+   "created_at": "2025-10-09T14:31:54Z"
+  },
+  {
+   "number": 1472,
+   "created_at": "2025-06-28T10:36:44Z"
+  },
+  {
+   "number": 1224,
+   "created_at": "2025-05-03T22:49:01Z"
+  },
+  {
+   "number": 4547,
+   "created_at": "2026-10-05T23:44:39Z"
+  },
+  {
+   "number": 3165,
+   "created_at": "2026-04-13T14:54:56Z"
+  },
+  {
+   "number": 2380,
+   "created_at": "2025-12-25T20:08:41Z"
+  },
+  {
+   "number": 3306,
+   "created_at": "2026-05-05T15:11:31Z"
+  },
+  {
+   "number": 3554,
+   "created_at": "2026-05-31T12:06:20Z"
+  },
+  {
+   "number": 4015,
+   "created_at": "2026-08-10T19:25:07Z"
+  },
+  {
+   "number": 3837,
+   "created_at": "2026-07-16T08:01:03Z"
+  },
+  {
+   "number": 1132,
+   "created_at": "2025-04-25T09:37:54Z"
+  },
+  {
+   "number": 934,
+   "created_at": "2025-03-19T14:18:38Z"
+  },
+  {
+   "number": 2391,
+   "created_at": "2025-12-28T11:08:16Z"
+  },
+  {
+   "number": 825,
+   "created_at": "2025-03-04T17:35:16Z"
+  },
+  {
+   "number": 1376,
+   "created_at": "2025-06-07T15:16:43Z"
+  },
+  {
+   "number": 2550,
+   "created_at": "2026-01-20T22:37:02Z"
+  },
+  {
+   "number": 2098,
+   "created_at": "2025-10-22T16:39:28Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2025-03-15T06:41:06Z"
+  },
+  {
+   "number": 4636,
+   "created_at": "2026-10-16T20:59:49Z"
+  },
+  {
+   "number": 4533,
+   "created_at": "2026-10-04T20:17:50Z"
+  },
+  {
+   "number": 939,
+   "created_at": "2025-03-20T11:04:33Z"
+  },
+  {
+   "number": 3711,
+   "created_at": "2026-06-24T14:24:13Z"
+  },
+  {
+   "number": 3951,
+   "created_at": "2026-08-04T07:12:54Z"
+  },
+  {
+   "number": 785,
+   "created_at": "2025-02-26T18:47:44Z"
+  },
+  {
+   "number": 4062,
+   "created_at": "2026-08-14T21:14:17Z"
+  },
+  {
+   "number": 3086,
+   "created_at": "2026-04-02T21:03:46Z"
+  },
+  {
+   "number": 4435,
+   "created_at": "2026-09-21T07:51:45Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Automattic/harper",
+  "databaseId": 708266011,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+  "createdAt": "2023-10-22T02:58:35Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2019
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "english-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "grammar-checker"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "webassembly"
+     }
+    },
+    {
+     "topic": {
+      "name": "chrome-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodejs"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "svelte"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "033c102fa36e26e681d188db902c2dfc04725bed"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/708266011/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1692,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

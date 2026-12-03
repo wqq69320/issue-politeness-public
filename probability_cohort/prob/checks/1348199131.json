@@ -1,0 +1,99 @@
+{
+ "repo": "Khanhnv26/Mini-Waybill-Platform---VNPT-Cloud",
+ "repo_id": 1348199131,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Khanhnv26/Mini-Waybill-Platform---VNPT-Cloud",
+  "databaseId": 1348199131,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Nền tảng Microservices điều phối & quản trị vận đơn bưu chính toàn trình",
+  "createdAt": "2026-08-27T07:32:10Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 18
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "apache-kafka"
+     }
+    },
+    {
+     "topic": {
+      "name": "argocd"
+     }
+    },
+    {
+     "topic": {
+      "name": "azure-aks"
+     }
+    },
+    {
+     "topic": {
+      "name": "distrubted-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "event-driven-architecture"
+     }
+    },
+    {
+     "topic": {
+      "name": "gitops"
+     }
+    },
+    {
+     "topic": {
+      "name": "java21"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "logistics"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "448f1c9e2aa79bb1a6d18c628f7a2fcb3e93a498"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1348199131/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

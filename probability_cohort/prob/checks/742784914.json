@@ -1,0 +1,37 @@
+{
+ "repo": "victormar1/PubMatcher",
+ "repo_id": 742784914,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 742784914,
+  "nameWithOwner": "victormar1/PubMatcher",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-01-13T11:09:12Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "52dd1f0eeb9e18385c11650fe707f8849da13fde"
+   }
+  },
+  "recent": {
+   "totalCount": 6
+  }
+ }
+}

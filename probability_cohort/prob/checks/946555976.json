@@ -1,0 +1,46 @@
+{
+ "repo": "RomanSartakov/sdo_mm",
+ "repo_id": 946555976,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 946555976,
+  "nameWithOwner": "RomanSartakov/sdo_mm",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-11T10:23:21Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "aefe02a0746bcf062191552bf8b1c9a70794b59d"
+   }
+  },
+  "recent": {
+   "totalCount": 142
+  }
+ },
+ "frame_path": "screen-cache-v1/946555976/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "pingSubhajit/letraz",
+ "repo_id": 857374265,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 857374265,
+  "nameWithOwner": "pingSubhajit/letraz",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-14T13:42:39Z",
+  "description": "This is the frontend service repository of Letraz. Create tailored resumes for every job application effortlessly with Letraz. Our AI-powered tool helps you stand out by automatically optimizing your resume for ATS and recruiters, ensuring your skills and experience match the job's requirements.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b2d2ae8985cfba30b6b34dcaff40f7be3e5b2cb6"
+   }
+  },
+  "recent": {
+   "totalCount": 131
+  }
+ },
+ "frame_path": "screen-cache-v1/857374265/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

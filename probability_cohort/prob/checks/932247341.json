@@ -1,0 +1,50 @@
+{
+ "repo": "UCL-Biosciences/Auto-Prot",
+ "repo_id": 932247341,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "UCL-Biosciences/Auto-Prot",
+  "databaseId": 932247341,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A tool that produces common outputs of proteomic data analysis. Can be run with very little coding experience",
+  "createdAt": "2025-02-13T15:58:02Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 54
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b3ba52d52e6390f9393c4edbd6b1ea4adce08b85"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/932247341/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 54
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "Sbayyyy/Sbayy",
+ "repo_id": 1086602330,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 14,
+  "2026Q1": 25,
+  "2026Q2": 45,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Sbayyyy/Sbayy",
+  "databaseId": 1086602330,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-10-30T16:35:33Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 104
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7062328c760f17cec3511326c26d7635a53f4a5b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1086602330/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 104
+}

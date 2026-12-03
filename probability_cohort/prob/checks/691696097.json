@@ -1,0 +1,86 @@
+{
+ "repo": "OMR-PRAIG-UA-ES/kernpy",
+ "repo_id": 691696097,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "OMR-PRAIG-UA-ES/kernpy",
+  "databaseId": 691696097,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Python package that provides comprehensive tools for working with symbolic modern and mensural notations in Humdrum format. kernpy is a fully open-source project open to contributions. ",
+  "createdAt": "2023-09-14T17:38:26Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 57
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "mir"
+     }
+    },
+    {
+     "topic": {
+      "name": "omr"
+     }
+    },
+    {
+     "topic": {
+      "name": "humdrum"
+     }
+    },
+    {
+     "topic": {
+      "name": "kern"
+     }
+    },
+    {
+     "topic": {
+      "name": "music"
+     }
+    },
+    {
+     "topic": {
+      "name": "muret-ecosystem"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8420d89122deba063fb216b815a8e04327e1e506"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/691696097/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

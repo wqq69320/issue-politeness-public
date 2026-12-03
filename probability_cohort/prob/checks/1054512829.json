@@ -1,0 +1,101 @@
+{
+ "repo": "vllm-project/vllm-omni",
+ "repo_id": 1054512829,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 116,
+  "2026Q1": 337,
+  "2026Q2": 411,
+  "2026Q3": 483
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vllm-project/vllm-omni",
+  "databaseId": 1054512829,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A framework for efficient model inference with omni-modality models",
+  "createdAt": "2025-09-11T00:34:43Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 3173
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "diffusion"
+     }
+    },
+    {
+     "topic": {
+      "name": "inference"
+     }
+    },
+    {
+     "topic": {
+      "name": "model-serving"
+     }
+    },
+    {
+     "topic": {
+      "name": "pytorch"
+     }
+    },
+    {
+     "topic": {
+      "name": "transformer"
+     }
+    },
+    {
+     "topic": {
+      "name": "audio-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "multimodal"
+     }
+    },
+    {
+     "topic": {
+      "name": "video-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "world-model"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "304a7cc01ec066c57ad2b1c39c1e5c6c0dc9559c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1054512829/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2778
+}

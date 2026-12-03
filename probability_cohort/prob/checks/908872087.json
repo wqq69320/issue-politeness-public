@@ -1,0 +1,48 @@
+{
+ "repo": "bcdev/xrlint",
+ "repo_id": 908872087,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 4,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 908872087,
+  "nameWithOwner": "bcdev/xrlint",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-12-27T07:07:35Z",
+  "description": "A linter for xarray datasets",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f11fec0e46fd19411457c0b679ee542469f0bb99"
+   }
+  },
+  "recent": {
+   "totalCount": 22
+  }
+ },
+ "frame_path": "screen-cache-v1/908872087/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

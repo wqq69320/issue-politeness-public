@@ -1,0 +1,21 @@
+{
+  "timezone": "UTC",
+  "target": "Currently public, ascertainably open-source projects with at least 3 eligible English issues opened in at least 6 of 7 full quarters, 2025Q1..2026Q3. Includes independently operated forks and archives. Opened 2025-01-01 to 2026-10-27.",
+  "phase1": "Independent uniform fixed-size minute samples without replacement within quarters. Global GitHub public issue search; probability calculations conditional on complete search over currently public issues. Audit against independent issue inventories.",
+  "phase2_seed": "phase2:project:20261202:bd19f61b",
+  "phase2": "On discovered stable repository IDs, independent seeded hash thinning; lifetime <=500 issues q=0.75, 501..3000 q=0.50, 3001..15000 q=0.30, above 15000 q=0.12. Exact logical exclusions (<18 lifetime issues, private) separately recorded. Unresolved eligibility and licenses logged.",
+  "phase3_seed": "phase3:eligible-project:20261202:fd78254a",
+  "phase3": "Split certified projects, sorted by inverse phase1–2 weights, into 5 equal-sized groups (ties by repository ID). Allocate up to 80 via integer proportional allocation to upstream weight mass, constrained to >=3 per noncensus group and <= group size. SRS within each group using independent frozen hash ranks. See allocation.py.",
+  "phase4": "Uniform hash random sample of up to 100 eligible issues within project, no selection on responses. Missing response identity preserved as missing, never replaced.",
+  "scope": "Exclude pure machine monitoring, submissions of homework or papers, mirrors of the same issue set, and purely third-party commercial trackers after issue-outcome-blind review. No popularity cutoff. Unknown full source population and index coverage are limitations.",
+  "pre_outcome_amendment": {
+    "time": "2026-12-01T23:46:14.721991+00:00",
+    "initial_phase3": "Simple random sample of up to 80 distinct certified eligible projects from the frozen phase2 cohort. All certified eligible projects have equal conditional selection probability. Include baseline and expansion overlap rather than introducing coverage exclusions.",
+    "reason": "Minute sampling favors prolific issue trackers. Improve precision for the primary equal-project estimand by assigning more of the 80 project draws to low-probability projects. No new cohort outcomes have been fetched, examined or used in this choice."
+  },
+  "post_draw_census_amendment": {
+    "recorded_at_utc": "2026-12-02T00:11:39.401976+00:00",
+    "record": "census_amendment.json",
+    "current_primary_phase3": "Census of all 156 certified projects from phases 1–2; conditional phase-three probability equals 1. The 80-project phase-three rule above is the historical draw. Its outcomes had begun retrieval before this recorded amendment."
+  }
+}

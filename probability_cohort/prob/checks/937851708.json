@@ -1,0 +1,46 @@
+{
+ "repo": "RellDoesCode/COSC412-SWE-FastTrack",
+ "repo_id": 937851708,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 937851708,
+  "nameWithOwner": "RellDoesCode/COSC412-SWE-FastTrack",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-24T02:25:21Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c3d46a555df14becaebbbe6f37e03f6c88dcec46"
+   }
+  },
+  "recent": {
+   "totalCount": 27
+  }
+ },
+ "frame_path": "screen-cache-v1/937851708/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "Joacim90/semester-project",
+ "repo_id": 945004155,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 945004155,
+  "nameWithOwner": "Joacim90/semester-project",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-08T12:38:32Z",
+  "description": "This is a repository for my Semester Project",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "617f15afce86883f40a928a4d8284c60f96e80cb"
+   }
+  },
+  "recent": {
+   "totalCount": 18
+  }
+ },
+ "frame_path": "screen-cache-v1/945004155/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

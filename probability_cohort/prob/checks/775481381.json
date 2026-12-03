@@ -1,0 +1,48 @@
+{
+ "repo": "kubewarden/community",
+ "repo_id": 775481381,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 7,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 775481381,
+  "nameWithOwner": "kubewarden/community",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-21T13:23:49Z",
+  "description": "Kubewarden's community repository",
+  "primaryLanguage": {
+   "name": "Makefile"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "661116e8bb639a532077ab35bbed40b92cb19f76"
+   }
+  },
+  "recent": {
+   "totalCount": 61
+  }
+ },
+ "frame_path": "screen-cache-v1/775481381/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 45
+}

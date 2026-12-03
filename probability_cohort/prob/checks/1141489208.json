@@ -1,0 +1,48 @@
+{
+ "repo": "Grupo4-MISO/TravelHub-ProyectoFinal",
+ "repo_id": 1141489208,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Grupo4-MISO/TravelHub-ProyectoFinal",
+  "databaseId": 1141489208,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Este repositorio centraliza el ecosistema de software de TravelHub, una plataforma líder en reservas de hospedaje y tours con operación en 6 países de Latinoamérica.",
+  "createdAt": "2026-01-24T23:22:45Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 83
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7f27696ee3bfde776474b62a6121d5ff6353d32e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1141489208/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 83
+}

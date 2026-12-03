@@ -1,0 +1,167 @@
+{
+ "repo": "dalyIsaac/Whim",
+ "repo_id": 426145102,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 23,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 5,
+  "2025Q3": 4,
+  "2025Q4": 3,
+  "2026Q1": 4,
+  "2026Q2": 3,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1196,
+   "created_at": "2026-01-04T02:21:42Z"
+  },
+  {
+   "number": 1120,
+   "created_at": "2025-05-01T22:54:25Z"
+  },
+  {
+   "number": 1208,
+   "created_at": "2026-03-03T21:54:52Z"
+  },
+  {
+   "number": 1209,
+   "created_at": "2026-03-03T22:40:09Z"
+  },
+  {
+   "number": 1212,
+   "created_at": "2026-05-03T07:47:06Z"
+  },
+  {
+   "number": 1172,
+   "created_at": "2025-10-16T10:59:45Z"
+  },
+  {
+   "number": 1193,
+   "created_at": "2025-12-23T06:53:43Z"
+  },
+  {
+   "number": 1156,
+   "created_at": "2025-07-31T08:51:38Z"
+  },
+  {
+   "number": 1165,
+   "created_at": "2025-09-03T09:50:31Z"
+  },
+  {
+   "number": 1140,
+   "created_at": "2025-07-06T06:37:53Z"
+  },
+  {
+   "number": 1127,
+   "created_at": "2025-05-18T20:07:03Z"
+  },
+  {
+   "number": 1175,
+   "created_at": "2025-10-27T19:55:34Z"
+  },
+  {
+   "number": 1211,
+   "created_at": "2026-04-12T17:49:42Z"
+  },
+  {
+   "number": 1207,
+   "created_at": "2026-02-27T06:40:00Z"
+  },
+  {
+   "number": 1153,
+   "created_at": "2025-07-18T18:32:02Z"
+  },
+  {
+   "number": 1214,
+   "created_at": "2026-09-24T20:50:53Z"
+  },
+  {
+   "number": 1213,
+   "created_at": "2026-05-07T02:10:29Z"
+  },
+  {
+   "number": 1099,
+   "created_at": "2025-02-04T10:35:39Z"
+  },
+  {
+   "number": 1111,
+   "created_at": "2025-04-03T06:20:36Z"
+  },
+  {
+   "number": 1104,
+   "created_at": "2025-02-17T19:15:41Z"
+  },
+  {
+   "number": 1103,
+   "created_at": "2025-02-16T11:50:04Z"
+  },
+  {
+   "number": 1113,
+   "created_at": "2025-04-03T18:31:34Z"
+  },
+  {
+   "number": 1135,
+   "created_at": "2025-06-16T11:20:10Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "dalyIsaac/Whim",
+  "databaseId": 426145102,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Pluggable dynamic window manager for Windows🏗️🪟",
+  "createdAt": "2021-11-09T08:17:41Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 476
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "csharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "window-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1e86b579206373a8e9939a5343b67696419ed284"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/426145102/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

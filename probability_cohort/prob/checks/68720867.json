@@ -1,0 +1,503 @@
+{
+ "repo": "firstcontributions/first-contributions",
+ "repo_id": 68720867,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 269,
+ "quarter_counts": {
+  "2025Q1": 27,
+  "2025Q2": 34,
+  "2025Q3": 36,
+  "2025Q4": 73,
+  "2026Q1": 33,
+  "2026Q2": 29,
+  "2026Q3": 24
+ },
+ "pi_issue_given_repo": 0.37174721189591076,
+ "selected": [
+  {
+   "number": 107018,
+   "created_at": "2025-11-07T06:16:39Z"
+  },
+  {
+   "number": 104874,
+   "created_at": "2025-10-05T14:38:11Z"
+  },
+  {
+   "number": 113833,
+   "created_at": "2026-03-19T14:43:10Z"
+  },
+  {
+   "number": 99734,
+   "created_at": "2025-07-01T06:03:04Z"
+  },
+  {
+   "number": 98848,
+   "created_at": "2025-06-09T13:36:04Z"
+  },
+  {
+   "number": 109786,
+   "created_at": "2026-01-06T10:07:39Z"
+  },
+  {
+   "number": 105435,
+   "created_at": "2025-10-12T04:24:12Z"
+  },
+  {
+   "number": 104407,
+   "created_at": "2025-09-29T21:31:48Z"
+  },
+  {
+   "number": 112624,
+   "created_at": "2026-02-26T06:01:19Z"
+  },
+  {
+   "number": 118786,
+   "created_at": "2026-06-09T22:37:18Z"
+  },
+  {
+   "number": 98200,
+   "created_at": "2025-05-24T09:42:39Z"
+  },
+  {
+   "number": 97109,
+   "created_at": "2025-04-26T21:09:37Z"
+  },
+  {
+   "number": 109039,
+   "created_at": "2025-12-21T11:58:03Z"
+  },
+  {
+   "number": 103516,
+   "created_at": "2025-09-13T06:34:49Z"
+  },
+  {
+   "number": 113086,
+   "created_at": "2026-03-06T15:26:41Z"
+  },
+  {
+   "number": 126346,
+   "created_at": "2026-10-10T18:11:45Z"
+  },
+  {
+   "number": 101526,
+   "created_at": "2025-08-05T15:48:52Z"
+  },
+  {
+   "number": 95185,
+   "created_at": "2025-03-09T12:36:43Z"
+  },
+  {
+   "number": 106839,
+   "created_at": "2025-11-04T02:31:06Z"
+  },
+  {
+   "number": 115724,
+   "created_at": "2026-04-18T16:52:46Z"
+  },
+  {
+   "number": 99513,
+   "created_at": "2025-06-25T15:13:05Z"
+  },
+  {
+   "number": 101823,
+   "created_at": "2025-08-12T07:00:45Z"
+  },
+  {
+   "number": 104678,
+   "created_at": "2025-10-02T16:09:14Z"
+  },
+  {
+   "number": 94372,
+   "created_at": "2025-02-15T10:52:11Z"
+  },
+  {
+   "number": 95170,
+   "created_at": "2025-03-08T17:44:54Z"
+  },
+  {
+   "number": 107034,
+   "created_at": "2025-11-07T11:05:32Z"
+  },
+  {
+   "number": 106915,
+   "created_at": "2025-11-05T12:59:40Z"
+  },
+  {
+   "number": 96699,
+   "created_at": "2025-04-16T16:11:35Z"
+  },
+  {
+   "number": 101882,
+   "created_at": "2025-08-13T15:19:32Z"
+  },
+  {
+   "number": 124599,
+   "created_at": "2026-09-08T13:33:47Z"
+  },
+  {
+   "number": 122291,
+   "created_at": "2026-08-01T16:50:21Z"
+  },
+  {
+   "number": 106999,
+   "created_at": "2025-11-06T18:07:37Z"
+  },
+  {
+   "number": 102809,
+   "created_at": "2025-08-29T13:19:58Z"
+  },
+  {
+   "number": 119565,
+   "created_at": "2026-06-21T03:26:48Z"
+  },
+  {
+   "number": 95068,
+   "created_at": "2025-03-06T07:09:42Z"
+  },
+  {
+   "number": 117867,
+   "created_at": "2026-05-29T01:57:51Z"
+  },
+  {
+   "number": 110475,
+   "created_at": "2026-01-19T16:27:02Z"
+  },
+  {
+   "number": 117163,
+   "created_at": "2026-05-16T04:18:20Z"
+  },
+  {
+   "number": 97828,
+   "created_at": "2025-05-16T09:38:11Z"
+  },
+  {
+   "number": 116365,
+   "created_at": "2026-04-30T10:37:41Z"
+  },
+  {
+   "number": 107928,
+   "created_at": "2025-11-26T10:29:28Z"
+  },
+  {
+   "number": 106969,
+   "created_at": "2025-11-06T09:34:04Z"
+  },
+  {
+   "number": 126920,
+   "created_at": "2026-10-18T23:41:50Z"
+  },
+  {
+   "number": 107952,
+   "created_at": "2025-11-26T12:57:21Z"
+  },
+  {
+   "number": 103231,
+   "created_at": "2025-09-06T21:53:59Z"
+  },
+  {
+   "number": 96929,
+   "created_at": "2025-04-22T13:18:06Z"
+  },
+  {
+   "number": 107061,
+   "created_at": "2025-11-07T15:51:20Z"
+  },
+  {
+   "number": 94878,
+   "created_at": "2025-02-28T13:23:12Z"
+  },
+  {
+   "number": 99960,
+   "created_at": "2025-07-06T07:44:53Z"
+  },
+  {
+   "number": 106640,
+   "created_at": "2025-10-31T17:06:06Z"
+  },
+  {
+   "number": 100519,
+   "created_at": "2025-07-17T17:49:57Z"
+  },
+  {
+   "number": 125436,
+   "created_at": "2026-09-24T09:41:46Z"
+  },
+  {
+   "number": 96447,
+   "created_at": "2025-04-10T12:31:47Z"
+  },
+  {
+   "number": 101498,
+   "created_at": "2025-08-04T23:36:07Z"
+  },
+  {
+   "number": 118110,
+   "created_at": "2026-06-01T20:21:01Z"
+  },
+  {
+   "number": 107748,
+   "created_at": "2025-11-24T02:24:28Z"
+  },
+  {
+   "number": 94838,
+   "created_at": "2025-02-27T08:34:09Z"
+  },
+  {
+   "number": 106958,
+   "created_at": "2025-11-06T07:11:12Z"
+  },
+  {
+   "number": 101155,
+   "created_at": "2025-07-29T10:46:22Z"
+  },
+  {
+   "number": 111578,
+   "created_at": "2026-02-10T16:48:51Z"
+  },
+  {
+   "number": 114104,
+   "created_at": "2026-03-23T02:19:07Z"
+  },
+  {
+   "number": 98303,
+   "created_at": "2025-05-27T01:49:23Z"
+  },
+  {
+   "number": 104432,
+   "created_at": "2025-09-30T08:04:08Z"
+  },
+  {
+   "number": 123206,
+   "created_at": "2026-08-14T04:47:27Z"
+  },
+  {
+   "number": 98359,
+   "created_at": "2025-05-28T14:04:53Z"
+  },
+  {
+   "number": 124197,
+   "created_at": "2026-08-31T10:52:38Z"
+  },
+  {
+   "number": 96697,
+   "created_at": "2025-04-16T15:44:14Z"
+  },
+  {
+   "number": 107922,
+   "created_at": "2025-11-26T08:41:06Z"
+  },
+  {
+   "number": 124936,
+   "created_at": "2026-09-15T02:34:24Z"
+  },
+  {
+   "number": 98323,
+   "created_at": "2025-05-27T14:15:55Z"
+  },
+  {
+   "number": 111410,
+   "created_at": "2026-02-07T12:58:38Z"
+  },
+  {
+   "number": 106820,
+   "created_at": "2025-11-03T17:16:47Z"
+  },
+  {
+   "number": 93276,
+   "created_at": "2025-01-18T16:38:03Z"
+  },
+  {
+   "number": 105675,
+   "created_at": "2025-10-17T03:59:11Z"
+  },
+  {
+   "number": 99631,
+   "created_at": "2025-06-28T17:43:08Z"
+  },
+  {
+   "number": 118085,
+   "created_at": "2026-06-01T13:59:12Z"
+  },
+  {
+   "number": 109221,
+   "created_at": "2025-12-25T14:31:08Z"
+  },
+  {
+   "number": 110682,
+   "created_at": "2026-01-23T14:28:05Z"
+  },
+  {
+   "number": 92750,
+   "created_at": "2025-01-04T09:35:50Z"
+  },
+  {
+   "number": 96354,
+   "created_at": "2025-04-08T15:11:28Z"
+  },
+  {
+   "number": 98997,
+   "created_at": "2025-06-13T00:38:28Z"
+  },
+  {
+   "number": 97582,
+   "created_at": "2025-05-09T14:09:24Z"
+  },
+  {
+   "number": 115002,
+   "created_at": "2026-04-05T04:07:50Z"
+  },
+  {
+   "number": 103049,
+   "created_at": "2025-09-04T03:54:29Z"
+  },
+  {
+   "number": 121457,
+   "created_at": "2026-07-19T17:31:21Z"
+  },
+  {
+   "number": 107933,
+   "created_at": "2025-11-26T10:41:46Z"
+  },
+  {
+   "number": 93644,
+   "created_at": "2025-01-28T08:18:15Z"
+  },
+  {
+   "number": 117970,
+   "created_at": "2026-05-30T21:38:41Z"
+  },
+  {
+   "number": 98611,
+   "created_at": "2025-06-04T03:33:11Z"
+  },
+  {
+   "number": 96567,
+   "created_at": "2025-04-13T09:41:34Z"
+  },
+  {
+   "number": 93377,
+   "created_at": "2025-01-21T18:06:53Z"
+  },
+  {
+   "number": 97156,
+   "created_at": "2025-04-28T10:02:08Z"
+  },
+  {
+   "number": 121467,
+   "created_at": "2026-07-19T23:24:44Z"
+  },
+  {
+   "number": 114300,
+   "created_at": "2026-03-25T16:08:42Z"
+  },
+  {
+   "number": 123527,
+   "created_at": "2026-08-19T16:33:30Z"
+  },
+  {
+   "number": 97162,
+   "created_at": "2025-04-28T12:09:29Z"
+  },
+  {
+   "number": 102777,
+   "created_at": "2025-08-28T19:30:45Z"
+  },
+  {
+   "number": 127202,
+   "created_at": "2026-10-24T07:56:34Z"
+  },
+  {
+   "number": 111270,
+   "created_at": "2026-02-04T06:16:08Z"
+  },
+  {
+   "number": 109502,
+   "created_at": "2026-01-01T02:14:16Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "firstcontributions/first-contributions",
+  "databaseId": 68720867,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🚀✨ Help beginners to contribute to open source projects",
+  "createdAt": "2016-09-20T14:35:09Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1563
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "tutorial"
+     }
+    },
+    {
+     "topic": {
+      "name": "contribution"
+     }
+    },
+    {
+     "topic": {
+      "name": "beginner"
+     }
+    },
+    {
+     "topic": {
+      "name": "beginner-friendly"
+     }
+    },
+    {
+     "topic": {
+      "name": "contributions-welcome"
+     }
+    },
+    {
+     "topic": {
+      "name": "good-first-issue"
+     }
+    },
+    {
+     "topic": {
+      "name": "contribute"
+     }
+    },
+    {
+     "topic": {
+      "name": "good-first-contribution"
+     }
+    },
+    {
+     "topic": {
+      "name": "good-first-pr"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c467caced94f2a88b18c616806335fee9cc6f44"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/68720867/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 723,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

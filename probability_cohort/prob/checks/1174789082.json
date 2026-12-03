@@ -1,0 +1,50 @@
+{
+ "repo": "block/buzz",
+ "repo_id": 1174789082,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 1703
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "block/buzz",
+  "databaseId": 1174789082,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A hive mind communication platform",
+  "createdAt": "2026-03-06T21:00:56Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2105
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8c2530f1f7ade7b0c957622c01e800c82687e74d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1174789082/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1970
+}

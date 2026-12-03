@@ -1,0 +1,17 @@
+{
+ "repo": "apgyorfi/szkkk-monitor",
+ "repo_id": 1014791474,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "apgyorfi/szkkk-monitor",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/apgyorfi/szkkk-monitor",
+  "evidence_urls": [
+   "https://github.com/apgyorfi/szkkk-monitor/issues/1484",
+   "https://github.com/apgyorfi/szkkk-monitor/issues/2171",
+   "https://github.com/apgyorfi/szkkk-monitor/issues/2170"
+  ]
+ }
+}

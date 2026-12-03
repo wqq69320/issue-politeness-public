@@ -1,0 +1,1363 @@
+{
+  "phase3_design": "census_certified",
+  "drawn_projects": 156,
+  "certified_phase3_frame": 156,
+  "phase3_strata": {
+    "census": {
+      "drawn": 156,
+      "frame": 156,
+      "q3": 1.0
+    }
+  },
+  "sample_issues": 13733,
+  "unknown_outcomes": 5,
+  "responded_7d": 6948,
+  "weighting_assumptions": "Complete global issue search for public projects at snapshot; fixed lifetime covariate and independent design seeds; all eligible projects certified; estimates conditional on unresolved coverage and licenses.",
+  "uncertainty": "Taylor-linearized design SE. Variance terms in order: minute draw plus Bernoulli screen, conditional within-stratum SRS of eligible projects, within-project SRS of issues. Wald approximations may be poor at low effective project count. Bounds concern missing outcomes and are separate from sampling uncertainty.",
+  "results": {
+    "equal_project": {
+      "known": {
+        "estimate": 0.5013555638151169,
+        "linearized_variance": 0.0006010798743545362,
+        "se": 0.02451693036157945,
+        "variance_terms": [
+          0.0006010675399381321,
+          0.0,
+          1.2334416404002423e-08
+        ],
+        "approx_95_wald_unbounded": [
+          0.4533023803064212,
+          0.5494087473238126
+        ]
+      },
+      "lower": {
+        "estimate": 0.5012889864397071,
+        "linearized_variance": 0.0006008042701881145,
+        "se": 0.0245113090264089,
+        "variance_terms": [
+          0.0006007919338376837,
+          0.0,
+          1.2336350430902622e-08
+        ],
+        "approx_95_wald_unbounded": [
+          0.45324682074794564,
+          0.5493311521314685
+        ]
+      },
+      "upper": {
+        "estimate": 0.5014217811670723,
+        "linearized_variance": 0.0006010383943317537,
+        "se": 0.024516084400486013,
+        "variance_terms": [
+          0.0006010260574636505,
+          0.0,
+          1.2336868103175668e-08
+        ],
+        "approx_95_wald_unbounded": [
+          0.45337025574211964,
+          0.5494733065920249
+        ]
+      },
+      "kish_project_effective_n": 83.58435103852517,
+      "kish_issue_effective_n": 3683.867563588328,
+      "largest_project_weight_share": 0.031288387477449095
+    },
+    "equal_issue": {
+      "known": {
+        "estimate": 0.5076351421522307,
+        "linearized_variance": 0.0006309610058552438,
+        "se": 0.025118937195973155,
+        "variance_terms": [
+          0.0006279378235210794,
+          0.0,
+          3.023182334164413e-06
+        ],
+        "approx_95_wald_unbounded": [
+          0.45840202524812335,
+          0.5568682590563381
+        ]
+      },
+      "lower": {
+        "estimate": 0.5075264666775341,
+        "linearized_variance": 0.000630538487186933,
+        "se": 0.0251105254263413,
+        "variance_terms": [
+          0.0006275165598270355,
+          0.0,
+          3.0219273598974946e-06
+        ],
+        "approx_95_wald_unbounded": [
+          0.4583098368419051,
+          0.556743096513163
+        ]
+      },
+      "upper": {
+        "estimate": 0.5077405485360826,
+        "linearized_variance": 0.0006308447157240184,
+        "se": 0.025116622299266644,
+        "variance_terms": [
+          0.0006278227811733645,
+          0.0,
+          3.021934550653977e-06
+        ],
+        "approx_95_wald_unbounded": [
+          0.45851196882952,
+          0.5569691282426452
+        ]
+      },
+      "kish_project_effective_n": 58.10205832087138,
+      "kish_issue_effective_n": 5563.899236540373,
+      "largest_project_weight_share": 0.0938406983865421
+    }
+  },
+  "per_project_counts": [
+    {
+      "repo": "Pryaxis/TShock",
+      "eligible": 52,
+      "drawn": 52,
+      "known": 52,
+      "unknown": 0,
+      "responded_7d": 32
+    },
+    {
+      "repo": "nicolargo/glances",
+      "eligible": 199,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 64
+    },
+    {
+      "repo": "OSGeo/gdal",
+      "eligible": 819,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 64
+    },
+    {
+      "repo": "hathach/tinyusb",
+      "eligible": 196,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 55
+    },
+    {
+      "repo": "ankitects/anki",
+      "eligible": 432,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 32
+    },
+    {
+      "repo": "vitessio/vitess",
+      "eligible": 489,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 31
+    },
+    {
+      "repo": "Mudlet/Mudlet",
+      "eligible": 401,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 50
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "eligible": 208,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 92
+    },
+    {
+      "repo": "spf13/viper",
+      "eligible": 55,
+      "drawn": 55,
+      "known": 55,
+      "unknown": 0,
+      "responded_7d": 21
+    },
+    {
+      "repo": "google/flatbuffers",
+      "eligible": 227,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 19
+    },
+    {
+      "repo": "eProsima/Fast-DDS",
+      "eligible": 149,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 31
+    },
+    {
+      "repo": "pi-hole/pi-hole",
+      "eligible": 289,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 91
+    },
+    {
+      "repo": "WordPress/two-factor",
+      "eligible": 56,
+      "drawn": 56,
+      "known": 56,
+      "unknown": 0,
+      "responded_7d": 34
+    },
+    {
+      "repo": "dotnet/extensions",
+      "eligible": 452,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 36
+    },
+    {
+      "repo": "fwupd/fwupd",
+      "eligible": 388,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 73
+    },
+    {
+      "repo": "DaxStudio/DaxStudio",
+      "eligible": 144,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 53
+    },
+    {
+      "repo": "ElementsProject/lightning",
+      "eligible": 249,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 43
+    },
+    {
+      "repo": "microsoft/vscode",
+      "eligible": 50027,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 36
+    },
+    {
+      "repo": "Jackett/Jackett",
+      "eligible": 497,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 87
+    },
+    {
+      "repo": "reactor/reactor-core",
+      "eligible": 61,
+      "drawn": 61,
+      "known": 61,
+      "unknown": 0,
+      "responded_7d": 19
+    },
+    {
+      "repo": "davmac314/dinit",
+      "eligible": 44,
+      "drawn": 44,
+      "known": 44,
+      "unknown": 0,
+      "responded_7d": 36
+    },
+    {
+      "repo": "apache/arrow",
+      "eligible": 1254,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 52
+    },
+    {
+      "repo": "dotnet/macios",
+      "eligible": 345,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 79
+    },
+    {
+      "repo": "hyperion-project/hyperion.ng",
+      "eligible": 114,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 61
+    },
+    {
+      "repo": "hneemann/Digital",
+      "eligible": 90,
+      "drawn": 90,
+      "known": 90,
+      "unknown": 0,
+      "responded_7d": 36
+    },
+    {
+      "repo": "ClickHouse/clickhouse-java",
+      "eligible": 475,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 42
+    },
+    {
+      "repo": "firstcontributions/first-contributions",
+      "eligible": 269,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 56
+    },
+    {
+      "repo": "FAIRDataTeam/FAIRDataPoint",
+      "eligible": 146,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 12
+    },
+    {
+      "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+      "eligible": 196,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 40
+    },
+    {
+      "repo": "Azure/azure-functions-core-tools",
+      "eligible": 267,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 27
+    },
+    {
+      "repo": "emoacht/Monitorian",
+      "eligible": 62,
+      "drawn": 62,
+      "known": 62,
+      "unknown": 0,
+      "responded_7d": 47
+    },
+    {
+      "repo": "dependabot/dependabot-core",
+      "eligible": 1386,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 31
+    },
+    {
+      "repo": "berkeley-dsep-infra/datahub",
+      "eligible": 487,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 32
+    },
+    {
+      "repo": "markusfisch/BinaryEye",
+      "eligible": 114,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 59
+    },
+    {
+      "repo": "OpenIdentityPlatform/OpenDJ",
+      "eligible": 65,
+      "drawn": 65,
+      "known": 65,
+      "unknown": 0,
+      "responded_7d": 37
+    },
+    {
+      "repo": "huandu/go-sqlbuilder",
+      "eligible": 33,
+      "drawn": 33,
+      "known": 33,
+      "unknown": 0,
+      "responded_7d": 20
+    },
+    {
+      "repo": "zooniverse/front-end-monorepo",
+      "eligible": 298,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 27
+    },
+    {
+      "repo": "KhronosGroup/Vulkan-ValidationLayers",
+      "eligible": 839,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 54
+    },
+    {
+      "repo": "denoland/deno",
+      "eligible": 2996,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 44
+    },
+    {
+      "repo": "tilt-dev/tilt",
+      "eligible": 115,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 63
+    },
+    {
+      "repo": "nhsuk/nhsuk-frontend",
+      "eligible": 84,
+      "drawn": 84,
+      "known": 84,
+      "unknown": 0,
+      "responded_7d": 31
+    },
+    {
+      "repo": "PixiEditor/PixiEditor",
+      "eligible": 270,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 44
+    },
+    {
+      "repo": "ytmdesktop/ytmdesktop",
+      "eligible": 219,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 59
+    },
+    {
+      "repo": "traggo/server",
+      "eligible": 28,
+      "drawn": 28,
+      "known": 28,
+      "unknown": 0,
+      "responded_7d": 18
+    },
+    {
+      "repo": "apache/incubator-seata",
+      "eligible": 167,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 62
+    },
+    {
+      "repo": "typescript-eslint/typescript-eslint",
+      "eligible": 646,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 77
+    },
+    {
+      "repo": "ryansolid/dom-expressions",
+      "eligible": 40,
+      "drawn": 40,
+      "known": 40,
+      "unknown": 0,
+      "responded_7d": 17
+    },
+    {
+      "repo": "tradingview/lightweight-charts",
+      "eligible": 155,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 79
+    },
+    {
+      "repo": "marian-m12l/studio",
+      "eligible": 63,
+      "drawn": 63,
+      "known": 63,
+      "unknown": 0,
+      "responded_7d": 6
+    },
+    {
+      "repo": "HumanSignal/label-studio",
+      "eligible": 512,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 60
+    },
+    {
+      "repo": "SpikeInterface/spikeinterface",
+      "eligible": 348,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 83
+    },
+    {
+      "repo": "microsoft/winget-cli",
+      "eligible": 656,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 67
+    },
+    {
+      "repo": "Supergiovane/node-red-contrib-knx-ultimate",
+      "eligible": 62,
+      "drawn": 62,
+      "known": 62,
+      "unknown": 0,
+      "responded_7d": 60
+    },
+    {
+      "repo": "kestra-io/kestra",
+      "eligible": 1846,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 70
+    },
+    {
+      "repo": "pygments/pygments",
+      "eligible": 118,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 16
+    },
+    {
+      "repo": "Rello/analytics",
+      "eligible": 51,
+      "drawn": 51,
+      "known": 51,
+      "unknown": 0,
+      "responded_7d": 25
+    },
+    {
+      "repo": "DependencyTrack/frontend",
+      "eligible": 116,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 15
+    },
+    {
+      "repo": "llvm/circt",
+      "eligible": 335,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 34
+    },
+    {
+      "repo": "spring-attic/spring-authorization-server",
+      "eligible": 154,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 35
+    },
+    {
+      "repo": "marcoslucianops/DeepStream-Yolo",
+      "eligible": 76,
+      "drawn": 76,
+      "known": 76,
+      "unknown": 0,
+      "responded_7d": 25
+    },
+    {
+      "repo": "google/xls",
+      "eligible": 220,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 25
+    },
+    {
+      "repo": "coreruleset/coreruleset",
+      "eligible": 120,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 90
+    },
+    {
+      "repo": "archcraft-os/archcraft",
+      "eligible": 34,
+      "drawn": 34,
+      "known": 34,
+      "unknown": 0,
+      "responded_7d": 3
+    },
+    {
+      "repo": "Expensify/App",
+      "eligible": 19181,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 79
+    },
+    {
+      "repo": "swyddfa/esbonio",
+      "eligible": 51,
+      "drawn": 51,
+      "known": 51,
+      "unknown": 0,
+      "responded_7d": 44
+    },
+    {
+      "repo": "digitalfabrik/integreat-app",
+      "eligible": 333,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 30
+    },
+    {
+      "repo": "saadeghi/daisyui",
+      "eligible": 554,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 73
+    },
+    {
+      "repo": "thomaspoignant/go-feature-flag",
+      "eligible": 90,
+      "drawn": 90,
+      "known": 90,
+      "unknown": 0,
+      "responded_7d": 64
+    },
+    {
+      "repo": "SeedSigner/seedsigner",
+      "eligible": 100,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 33
+    },
+    {
+      "repo": "python-jsonschema/check-jsonschema",
+      "eligible": 45,
+      "drawn": 45,
+      "known": 45,
+      "unknown": 0,
+      "responded_7d": 33
+    },
+    {
+      "repo": "juicedata/juicefs",
+      "eligible": 515,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 49
+    },
+    {
+      "repo": "grblHAL/core",
+      "eligible": 167,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 79
+    },
+    {
+      "repo": "k2-fsa/icefall",
+      "eligible": 126,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 65
+    },
+    {
+      "repo": "insightsengineering/teal.modules.clinical",
+      "eligible": 73,
+      "drawn": 73,
+      "known": 73,
+      "unknown": 0,
+      "responded_7d": 27
+    },
+    {
+      "repo": "the-via/app",
+      "eligible": 76,
+      "drawn": 76,
+      "known": 76,
+      "unknown": 0,
+      "responded_7d": 10
+    },
+    {
+      "repo": "raycast/extensions",
+      "eligible": 4622,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 94
+    },
+    {
+      "repo": "klikli-dev/modonomicon",
+      "eligible": 51,
+      "drawn": 51,
+      "known": 51,
+      "unknown": 0,
+      "responded_7d": 24
+    },
+    {
+      "repo": "masesgroup/KNet",
+      "eligible": 65,
+      "drawn": 65,
+      "known": 65,
+      "unknown": 0,
+      "responded_7d": 0
+    },
+    {
+      "repo": "AndrewGuenther/fck-nat",
+      "eligible": 27,
+      "drawn": 27,
+      "known": 27,
+      "unknown": 0,
+      "responded_7d": 15
+    },
+    {
+      "repo": "dalyIsaac/Whim",
+      "eligible": 23,
+      "drawn": 23,
+      "known": 23,
+      "unknown": 0,
+      "responded_7d": 6
+    },
+    {
+      "repo": "equinor/flotilla",
+      "eligible": 309,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 19
+    },
+    {
+      "repo": "nextcloud/all-in-one",
+      "eligible": 361,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 73
+    },
+    {
+      "repo": "duckdb/duckdb-postgres",
+      "eligible": 112,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 32
+    },
+    {
+      "repo": "Deltares/Ribasim",
+      "eligible": 123,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 52
+    },
+    {
+      "repo": "googlemaps/android-maps-compose",
+      "eligible": 57,
+      "drawn": 57,
+      "known": 57,
+      "unknown": 0,
+      "responded_7d": 27
+    },
+    {
+      "repo": "apache/hertzbeat",
+      "eligible": 210,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 64
+    },
+    {
+      "repo": "ydb-platform/ydb",
+      "eligible": 2176,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 8
+    },
+    {
+      "repo": "eclipse-jdt/eclipse.jdt.core",
+      "eligible": 846,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 56
+    },
+    {
+      "repo": "emmett-framework/granian",
+      "eligible": 181,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 56
+    },
+    {
+      "repo": "vantage6/vantage6",
+      "eligible": 179,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 26
+    },
+    {
+      "repo": "foundryvtt/dnd5e",
+      "eligible": 1288,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 39
+    },
+    {
+      "repo": "IgniteUI/igniteui-theming",
+      "eligible": 38,
+      "drawn": 38,
+      "known": 38,
+      "unknown": 0,
+      "responded_7d": 6
+    },
+    {
+      "repo": "117HD/RLHD",
+      "eligible": 101,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 57
+    },
+    {
+      "repo": "Cannoneers-of-Create/CreateBigCannons",
+      "eligible": 203,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 61
+    },
+    {
+      "repo": "freeipa/freeipa-webui",
+      "eligible": 189,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 51
+    },
+    {
+      "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+      "eligible": 850,
+      "drawn": 100,
+      "known": 98,
+      "unknown": 2,
+      "responded_7d": 45
+    },
+    {
+      "repo": "GnuCash-Pocket/gnucash-android",
+      "eligible": 65,
+      "drawn": 65,
+      "known": 65,
+      "unknown": 0,
+      "responded_7d": 11
+    },
+    {
+      "repo": "Tasshack/dreame-vacuum",
+      "eligible": 815,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 92
+    },
+    {
+      "repo": "EtheaDev/StyledComponents",
+      "eligible": 43,
+      "drawn": 43,
+      "known": 43,
+      "unknown": 0,
+      "responded_7d": 34
+    },
+    {
+      "repo": "loof2736/scyfin",
+      "eligible": 48,
+      "drawn": 48,
+      "known": 48,
+      "unknown": 0,
+      "responded_7d": 21
+    },
+    {
+      "repo": "Sienna-Platform/PowerNetworkMatrices.jl",
+      "eligible": 42,
+      "drawn": 42,
+      "known": 42,
+      "unknown": 0,
+      "responded_7d": 4
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "eligible": 194,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 63
+    },
+    {
+      "repo": "RimSort/RimSort",
+      "eligible": 434,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 52
+    },
+    {
+      "repo": "pygame-community/pygame-ce",
+      "eligible": 95,
+      "drawn": 95,
+      "known": 95,
+      "unknown": 0,
+      "responded_7d": 80
+    },
+    {
+      "repo": "ublue-os/bazzite",
+      "eligible": 2467,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 46
+    },
+    {
+      "repo": "kyma-project/kyma-environment-broker",
+      "eligible": 166,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 17
+    },
+    {
+      "repo": "ARM-software/SDS-Framework",
+      "eligible": 123,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 35
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "eligible": 5861,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 58
+    },
+    {
+      "repo": "decentraland/unity-explorer",
+      "eligible": 2322,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 18
+    },
+    {
+      "repo": "an-anime-team/the-honkers-railway-launcher",
+      "eligible": 123,
+      "drawn": 100,
+      "known": 99,
+      "unknown": 1,
+      "responded_7d": 57
+    },
+    {
+      "repo": "prefix-dev/pixi",
+      "eligible": 1304,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 62
+    },
+    {
+      "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+      "eligible": 263,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 1
+    },
+    {
+      "repo": "george8188625/Create-Diesel-Generators",
+      "eligible": 206,
+      "drawn": 100,
+      "known": 99,
+      "unknown": 1,
+      "responded_7d": 37
+    },
+    {
+      "repo": "Adyen/adyen-flutter",
+      "eligible": 44,
+      "drawn": 44,
+      "known": 44,
+      "unknown": 0,
+      "responded_7d": 43
+    },
+    {
+      "repo": "brainlid/langchain",
+      "eligible": 60,
+      "drawn": 60,
+      "known": 60,
+      "unknown": 0,
+      "responded_7d": 18
+    },
+    {
+      "repo": "ihmily/DouyinLiveRecorder",
+      "eligible": 119,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 76
+    },
+    {
+      "repo": "Koromix/koffi",
+      "eligible": 62,
+      "drawn": 62,
+      "known": 62,
+      "unknown": 0,
+      "responded_7d": 42
+    },
+    {
+      "repo": "tallstackui/tallstackui",
+      "eligible": 151,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 80
+    },
+    {
+      "repo": "equinor/fmu-sumo-sim2sumo",
+      "eligible": 29,
+      "drawn": 29,
+      "known": 29,
+      "unknown": 0,
+      "responded_7d": 4
+    },
+    {
+      "repo": "g-plane/markup_fmt",
+      "eligible": 124,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 56
+    },
+    {
+      "repo": "Automattic/harper",
+      "eligible": 906,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 56
+    },
+    {
+      "repo": "apecloud/kubeblocks-addons",
+      "eligible": 279,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 20
+    },
+    {
+      "repo": "chrisvel/tududi",
+      "eligible": 537,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 17
+    },
+    {
+      "repo": "CrossPaste/crosspaste-desktop",
+      "eligible": 103,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 93
+    },
+    {
+      "repo": "dotenvx/dotenvx",
+      "eligible": 205,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 54
+    },
+    {
+      "repo": "exequtic/apdatifier",
+      "eligible": 114,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 84
+    },
+    {
+      "repo": "Mahmud0808/ColorBlendr",
+      "eligible": 54,
+      "drawn": 54,
+      "known": 54,
+      "unknown": 0,
+      "responded_7d": 47
+    },
+    {
+      "repo": "malmeloo/FindMy.py",
+      "eligible": 67,
+      "drawn": 67,
+      "known": 67,
+      "unknown": 0,
+      "responded_7d": 60
+    },
+    {
+      "repo": "huggingface/lighteval",
+      "eligible": 266,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 41
+    },
+    {
+      "repo": "backstage/community-plugins",
+      "eligible": 410,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 44
+    },
+    {
+      "repo": "alireza0/s-ui",
+      "eligible": 387,
+      "drawn": 100,
+      "known": 99,
+      "unknown": 1,
+      "responded_7d": 60
+    },
+    {
+      "repo": "microsoft/openvmm",
+      "eligible": 241,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 17
+    },
+    {
+      "repo": "frequency-chain/gateway",
+      "eligible": 166,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 19
+    },
+    {
+      "repo": "stacks-sbtc/sbtc",
+      "eligible": 374,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 13
+    },
+    {
+      "repo": "nextflow-io/language-server",
+      "eligible": 42,
+      "drawn": 42,
+      "known": 42,
+      "unknown": 0,
+      "responded_7d": 25
+    },
+    {
+      "repo": "openci-org/openci",
+      "eligible": 455,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 0
+    },
+    {
+      "repo": "Faugus/faugus-launcher",
+      "eligible": 740,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 95
+    },
+    {
+      "repo": "mdn/rari",
+      "eligible": 120,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 26
+    },
+    {
+      "repo": "WhatYouThing/NoFrills",
+      "eligible": 106,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 78
+    },
+    {
+      "repo": "lejianwen/rustdesk-api",
+      "eligible": 107,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 69
+    },
+    {
+      "repo": "stark81/VutronMusic",
+      "eligible": 84,
+      "drawn": 84,
+      "known": 84,
+      "unknown": 0,
+      "responded_7d": 72
+    },
+    {
+      "repo": "microsoft/typescript-go",
+      "eligible": 969,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 55
+    },
+    {
+      "repo": "karpenter-gcp/karpenter-provider-gcp",
+      "eligible": 82,
+      "drawn": 82,
+      "known": 82,
+      "unknown": 0,
+      "responded_7d": 44
+    },
+    {
+      "repo": "microsoft/site-admin",
+      "eligible": 211,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 1
+    },
+    {
+      "repo": "magiksoft/aider-desk",
+      "eligible": 640,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 71
+    },
+    {
+      "repo": "rclone/rclone-ui",
+      "eligible": 207,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 79
+    },
+    {
+      "repo": "FilOzone/filecoin-pay",
+      "eligible": 100,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 38
+    },
+    {
+      "repo": "MobileGL-Dev/MobileGlues-release",
+      "eligible": 289,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 52
+    },
+    {
+      "repo": "Wh1isper/mcp-email-server",
+      "eligible": 64,
+      "drawn": 64,
+      "known": 64,
+      "unknown": 0,
+      "responded_7d": 21
+    },
+    {
+      "repo": "openchoreo/openchoreo",
+      "eligible": 1541,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 7
+    },
+    {
+      "repo": "usetrmnl/larapaper",
+      "eligible": 213,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 89
+    },
+    {
+      "repo": "doen1el/calibre-web-companion",
+      "eligible": 132,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 75
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "eligible": 10597,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 38
+    },
+    {
+      "repo": "microsoft/azure-devops-mcp",
+      "eligible": 671,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 63
+    },
+    {
+      "repo": "alibaba/ROLL",
+      "eligible": 155,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 66
+    },
+    {
+      "repo": "TheGammaSqueeze/GammaOSNext",
+      "eligible": 355,
+      "drawn": 100,
+      "known": 100,
+      "unknown": 0,
+      "responded_7d": 36
+    }
+  ]
+}

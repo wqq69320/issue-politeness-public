@@ -1,0 +1,101 @@
+{
+ "repo": "tiffanie-Healy/open-source-delivery-management-software",
+ "repo_id": 1083309293,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 92,
+  "2026Q1": 120,
+  "2026Q2": 145,
+  "2026Q3": 148
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tiffanie-Healy/open-source-delivery-management-software",
+  "databaseId": 1083309293,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open Source Delivery Management software is a fully realized and customizable delivery management application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "createdAt": "2025-10-25T18:54:57Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 506
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "enatega"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "foodpanda-clone"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace-solution"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-vendor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f58c8ef0a211e9ac13deb67b69c4b0c7c5dc1d94"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1083309293/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 506
+}

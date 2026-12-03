@@ -1,0 +1,50 @@
+{
+ "repo": "nordicsemi/Android-nRF-Toolbox",
+ "repo_id": 30915329,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 2,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nordicsemi/Android-nRF-Toolbox",
+  "databaseId": 30915329,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The nRF Toolbox is a container app that stores your Nordic Semiconductor apps for Bluetooth Low Energy in one location.",
+  "createdAt": "2015-02-17T12:06:19Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 106
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0e73c9b0121ac87bf52fc7ba65cb010d5ce885ef"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/30915329/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 6
+}

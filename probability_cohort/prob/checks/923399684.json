@@ -1,0 +1,457 @@
+{
+ "repo": "FilOzone/filecoin-pay",
+ "repo_id": 923399684,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 100,
+ "quarter_counts": {
+  "2025Q1": 20,
+  "2025Q2": 33,
+  "2025Q3": 17,
+  "2025Q4": 9,
+  "2026Q1": 16,
+  "2026Q2": 2,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 253,
+   "created_at": "2025-12-04T06:20:14Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-09-10T23:38:59Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2025-06-17T05:46:07Z"
+  },
+  {
+   "number": 38,
+   "created_at": "2025-03-19T21:27:13Z"
+  },
+  {
+   "number": 168,
+   "created_at": "2025-07-07T14:26:29Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2025-06-10T01:54:45Z"
+  },
+  {
+   "number": 16,
+   "created_at": "2025-03-13T02:15:22Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2025-09-16T17:38:02Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2026-01-29T13:06:46Z"
+  },
+  {
+   "number": 284,
+   "created_at": "2026-02-10T21:40:26Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-06-17T15:37:58Z"
+  },
+  {
+   "number": 75,
+   "created_at": "2025-05-06T13:13:34Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2026-01-29T13:04:13Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2025-06-18T13:59:37Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-12-04T16:19:18Z"
+  },
+  {
+   "number": 288,
+   "created_at": "2026-03-19T06:39:10Z"
+  },
+  {
+   "number": 6,
+   "created_at": "2025-03-11T22:42:01Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2026-01-28T04:35:23Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2025-06-10T02:08:36Z"
+  },
+  {
+   "number": 235,
+   "created_at": "2025-09-19T08:49:39Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2025-06-23T13:59:23Z"
+  },
+  {
+   "number": 88,
+   "created_at": "2025-05-14T18:51:31Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2025-06-23T12:01:30Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2025-09-18T11:45:50Z"
+  },
+  {
+   "number": 57,
+   "created_at": "2025-04-01T22:06:20Z"
+  },
+  {
+   "number": 282,
+   "created_at": "2026-02-10T21:31:54Z"
+  },
+  {
+   "number": 4,
+   "created_at": "2025-03-04T15:50:15Z"
+  },
+  {
+   "number": 36,
+   "created_at": "2025-03-19T19:32:35Z"
+  },
+  {
+   "number": 27,
+   "created_at": "2025-03-18T20:30:09Z"
+  },
+  {
+   "number": 209,
+   "created_at": "2025-08-15T11:33:18Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2026-01-29T03:08:54Z"
+  },
+  {
+   "number": 32,
+   "created_at": "2025-03-19T15:30:42Z"
+  },
+  {
+   "number": 171,
+   "created_at": "2025-07-08T14:33:08Z"
+  },
+  {
+   "number": 266,
+   "created_at": "2026-01-27T20:11:58Z"
+  },
+  {
+   "number": 275,
+   "created_at": "2026-01-29T12:59:43Z"
+  },
+  {
+   "number": 72,
+   "created_at": "2025-05-01T12:38:54Z"
+  },
+  {
+   "number": 184,
+   "created_at": "2025-07-18T08:40:15Z"
+  },
+  {
+   "number": 246,
+   "created_at": "2025-10-15T08:55:10Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2025-06-06T06:05:56Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-05-08T22:34:08Z"
+  },
+  {
+   "number": 102,
+   "created_at": "2025-05-28T14:28:21Z"
+  },
+  {
+   "number": 283,
+   "created_at": "2026-02-10T21:37:42Z"
+  },
+  {
+   "number": 14,
+   "created_at": "2025-03-13T02:00:00Z"
+  },
+  {
+   "number": 295,
+   "created_at": "2026-07-11T03:43:58Z"
+  },
+  {
+   "number": 297,
+   "created_at": "2026-08-18T10:20:49Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2025-10-21T14:45:38Z"
+  },
+  {
+   "number": 180,
+   "created_at": "2025-07-17T06:20:35Z"
+  },
+  {
+   "number": 82,
+   "created_at": "2025-05-08T20:16:13Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2026-04-24T02:01:26Z"
+  },
+  {
+   "number": 169,
+   "created_at": "2025-07-07T14:30:29Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2025-09-19T21:39:34Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2026-01-28T04:48:50Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2025-12-16T01:21:18Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-08-22T10:26:12Z"
+  },
+  {
+   "number": 8,
+   "created_at": "2025-03-12T02:24:55Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2025-09-22T17:56:55Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2025-07-31T16:34:35Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2026-02-16T13:09:24Z"
+  },
+  {
+   "number": 37,
+   "created_at": "2025-03-19T21:15:46Z"
+  },
+  {
+   "number": 134,
+   "created_at": "2025-06-19T11:17:26Z"
+  },
+  {
+   "number": 28,
+   "created_at": "2025-03-18T21:08:19Z"
+  },
+  {
+   "number": 26,
+   "created_at": "2025-03-18T17:29:54Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2025-07-16T13:04:30Z"
+  },
+  {
+   "number": 23,
+   "created_at": "2025-03-13T15:45:55Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-06-03T12:05:56Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2025-10-03T07:38:59Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2025-06-19T05:56:33Z"
+  },
+  {
+   "number": 285,
+   "created_at": "2026-02-10T21:45:01Z"
+  },
+  {
+   "number": 128,
+   "created_at": "2025-06-17T17:09:23Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-05-07T16:41:53Z"
+  },
+  {
+   "number": 15,
+   "created_at": "2025-03-13T02:10:19Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-05-07T20:42:47Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2026-01-29T13:01:59Z"
+  },
+  {
+   "number": 77,
+   "created_at": "2025-05-07T15:34:44Z"
+  },
+  {
+   "number": 79,
+   "created_at": "2025-05-07T16:57:09Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2025-08-08T08:32:24Z"
+  },
+  {
+   "number": 54,
+   "created_at": "2025-03-28T04:54:34Z"
+  },
+  {
+   "number": 135,
+   "created_at": "2025-06-19T11:20:27Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2025-06-25T06:46:46Z"
+  },
+  {
+   "number": 55,
+   "created_at": "2025-03-28T04:55:37Z"
+  },
+  {
+   "number": 291,
+   "created_at": "2026-04-24T02:15:14Z"
+  },
+  {
+   "number": 34,
+   "created_at": "2025-03-19T19:20:36Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2025-10-20T08:45:00Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-06-19T12:28:12Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-12-04T15:51:38Z"
+  },
+  {
+   "number": 105,
+   "created_at": "2025-06-03T02:15:36Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2026-01-19T15:01:50Z"
+  },
+  {
+   "number": 68,
+   "created_at": "2025-04-22T15:51:41Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-05-08T20:21:42Z"
+  },
+  {
+   "number": 76,
+   "created_at": "2025-05-07T15:03:23Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2025-06-19T11:24:36Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2025-06-17T11:36:08Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-05-12T19:47:13Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2025-09-16T17:35:48Z"
+  },
+  {
+   "number": 260,
+   "created_at": "2026-01-12T17:27:15Z"
+  },
+  {
+   "number": 7,
+   "created_at": "2025-03-11T22:45:09Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2025-12-11T22:27:33Z"
+  },
+  {
+   "number": 13,
+   "created_at": "2025-03-12T19:14:47Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2026-08-25T12:55:44Z"
+  },
+  {
+   "number": 22,
+   "created_at": "2025-03-13T15:39:15Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 923399684,
+  "nameWithOwner": "FilOzone/filecoin-pay",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-28T07:00:42Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Solidity"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "04ded6af6c15c4b5d98545f393dc656004d4aede"
+   }
+  },
+  "recent": {
+   "totalCount": 118
+  }
+ },
+ "frame_path": "screen-cache-v1/923399684/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 117,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "FilOzone/filecoin-pay",
+  "note": "Whole repository licensed under the recipient’s choice of MIT or Apache-2.0; MIT selected as one available alternative.",
+  "source": "Manually inspected project grant",
+  "git_oid": "9cc568d6ff92d4dd6396101befa7829c5d48e70b",
+  "evidence": "https://github.com/FilOzone/filecoin-pay/blob/04ded6af6c15c4b5d98545f393dc656004d4aede/LICENSE.md"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "mistralai/mistral-vibe",
+ "repo_id": 1112533539,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 140,
+  "2026Q1": 108,
+  "2026Q2": 111,
+  "2026Q3": 111
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mistralai/mistral-vibe",
+  "databaseId": 1112533539,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Minimal CLI coding agent by Mistral",
+  "createdAt": "2025-12-08T18:56:59Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 970
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4f1f29beb9586757b1015728913f842bfb1f9def"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1112533539/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 627
+}

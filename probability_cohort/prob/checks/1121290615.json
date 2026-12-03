@@ -1,0 +1,50 @@
+{
+ "repo": "Frank-Montgomery-Jr/The-Passion-Project",
+ "repo_id": 1121290615,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Frank-Montgomery-Jr/The-Passion-Project",
+  "databaseId": 1121290615,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The ceiling fan Repair Game",
+  "createdAt": "2025-12-22T18:38:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 98
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7611ff6c489e869b88c7e8deb2b581e033a45562"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1121290615/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98
+}

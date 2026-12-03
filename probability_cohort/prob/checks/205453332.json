@@ -1,0 +1,98 @@
+{
+ "repo": "plankanban/planka",
+ "repo_id": 205453332,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 50,
+  "2025Q2": 63,
+  "2025Q3": 84,
+  "2025Q4": 57,
+  "2026Q1": 70,
+  "2026Q2": 26,
+  "2026Q3": 18
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "plankanban/planka",
+  "databaseId": 205453332,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with PLANKA Pro for organisations.",
+  "createdAt": "2019-08-30T20:35:36Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1021
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "kanban"
+     }
+    },
+    {
+     "topic": {
+      "name": "collaboration"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "project-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "self-hosted"
+     }
+    },
+    {
+     "topic": {
+      "name": "task-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "trello-alternative"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2cf423824a09f84df7dc3acf0ded9a700292d882"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/205453332/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 381,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "2cf423824a09f84df7dc3acf0ded9a700292d882",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "eb25b3ed3bb14e2659dc4afdeefb5a7d311010e1",
+    "spdx_id": null
+   }
+  }
+ }
+}

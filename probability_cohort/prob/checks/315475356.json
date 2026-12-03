@@ -1,0 +1,101 @@
+{
+ "repo": "ml-research/liground",
+ "repo_id": 315475356,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 3,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 3,
+  "2026Q2": 3,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ml-research/liground",
+  "databaseId": 315475356,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A free, open-source and modern Chess Variant Analysis GUI for the 21st century",
+  "createdAt": "2020-11-24T00:29:59Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 175
+  },
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "chess"
+     }
+    },
+    {
+     "topic": {
+      "name": "gui"
+     }
+    },
+    {
+     "topic": {
+      "name": "crazyhouse"
+     }
+    },
+    {
+     "topic": {
+      "name": "chess-variants"
+     }
+    },
+    {
+     "topic": {
+      "name": "lichess"
+     }
+    },
+    {
+     "topic": {
+      "name": "chessground"
+     }
+    },
+    {
+     "topic": {
+      "name": "uci"
+     }
+    },
+    {
+     "topic": {
+      "name": "chess-engine"
+     }
+    },
+    {
+     "topic": {
+      "name": "vue"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron-app"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7a261f3218aa54ddfa950d8ce235c2f57e69dcc6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/315475356/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 12
+}

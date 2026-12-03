@@ -1,0 +1,48 @@
+{
+ "repo": "astahmer/typed-openapi",
+ "repo_id": 674419252,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 3,
+  "2025Q3": 3,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 674419252,
+  "nameWithOwner": "astahmer/typed-openapi",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-08-03T22:57:13Z",
+  "description": "Generate a headless Typescript API client from an OpenAPI spec - optionally with a @tanstack/react-query client using queryOptions",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "929ad80bb6c2ed1a50f793b3c9860b5915d143ea"
+   }
+  },
+  "recent": {
+   "totalCount": 42
+  }
+ },
+ "frame_path": "screen-cache-v1/674419252/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

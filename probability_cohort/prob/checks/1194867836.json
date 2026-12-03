@@ -1,0 +1,48 @@
+{
+ "repo": "strawgate/fastforward",
+ "repo_id": 1194867836,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "strawgate/fastforward",
+  "databaseId": 1194867836,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-28T23:10:11Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1684
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "896e8cd267b4bf9168047408747fc558d624373d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1194867836/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 1396
+}

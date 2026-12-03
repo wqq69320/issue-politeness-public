@@ -1,0 +1,81 @@
+{
+ "repo": "vcav-io/selkey",
+ "repo_id": 1165158473,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 99,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vcav-io/selkey",
+  "databaseId": 1165158473,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Selkey: lets two AI agents reason over each other's private context, releasing only an agreed answer with a signed receipt. MCP + A2A.",
+  "createdAt": "2026-02-23T22:11:13Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 198
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "a2a"
+     }
+    },
+    {
+     "topic": {
+      "name": "privacy"
+     }
+    },
+    {
+     "topic": {
+      "name": "receipts"
+     }
+    },
+    {
+     "topic": {
+      "name": "selkey"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c93a402cbeb0b4b2e72eda9348e6a7dcc3e9095f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1165158473/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

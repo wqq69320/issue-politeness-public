@@ -1,0 +1,454 @@
+{
+ "repo": "Expensify/App",
+ "repo_id": 285902689,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 19181,
+ "quarter_counts": {
+  "2025Q1": 2366,
+  "2025Q2": 3087,
+  "2025Q3": 3169,
+  "2025Q4": 3451,
+  "2026Q1": 3127,
+  "2026Q2": 2270,
+  "2026Q3": 1343
+ },
+ "pi_issue_given_repo": 0.005213492518638236,
+ "selected": [
+  {
+   "number": 88491,
+   "created_at": "2026-04-21T23:22:08Z"
+  },
+  {
+   "number": 78545,
+   "created_at": "2025-12-29T18:06:46Z"
+  },
+  {
+   "number": 97715,
+   "created_at": "2026-08-03T17:40:38Z"
+  },
+  {
+   "number": 55726,
+   "created_at": "2025-01-24T14:20:39Z"
+  },
+  {
+   "number": 66531,
+   "created_at": "2025-07-16T21:07:05Z"
+  },
+  {
+   "number": 94874,
+   "created_at": "2026-06-29T15:46:00Z"
+  },
+  {
+   "number": 61024,
+   "created_at": "2025-04-29T04:58:47Z"
+  },
+  {
+   "number": 57285,
+   "created_at": "2025-02-22T17:28:50Z"
+  },
+  {
+   "number": 78367,
+   "created_at": "2025-12-23T13:28:48Z"
+  },
+  {
+   "number": 76445,
+   "created_at": "2025-12-01T18:23:26Z"
+  },
+  {
+   "number": 59631,
+   "created_at": "2025-04-03T20:47:50Z"
+  },
+  {
+   "number": 87011,
+   "created_at": "2026-04-02T21:03:14Z"
+  },
+  {
+   "number": 64264,
+   "created_at": "2025-06-16T17:18:34Z"
+  },
+  {
+   "number": 61615,
+   "created_at": "2025-05-07T20:35:29Z"
+  },
+  {
+   "number": 99496,
+   "created_at": "2026-08-26T00:43:13Z"
+  },
+  {
+   "number": 58250,
+   "created_at": "2025-03-11T19:49:46Z"
+  },
+  {
+   "number": 68924,
+   "created_at": "2025-08-21T14:39:08Z"
+  },
+  {
+   "number": 104416,
+   "created_at": "2026-10-19T21:58:39Z"
+  },
+  {
+   "number": 90997,
+   "created_at": "2026-05-18T16:47:09Z"
+  },
+  {
+   "number": 77272,
+   "created_at": "2025-12-10T17:24:58Z"
+  },
+  {
+   "number": 90692,
+   "created_at": "2026-05-14T15:40:08Z"
+  },
+  {
+   "number": 65251,
+   "created_at": "2025-07-01T12:41:56Z"
+  },
+  {
+   "number": 66490,
+   "created_at": "2025-07-16T21:01:31Z"
+  },
+  {
+   "number": 72075,
+   "created_at": "2025-10-08T09:14:26Z"
+  },
+  {
+   "number": 60413,
+   "created_at": "2025-04-17T07:29:51Z"
+  },
+  {
+   "number": 58349,
+   "created_at": "2025-03-13T08:41:40Z"
+  },
+  {
+   "number": 62162,
+   "created_at": "2025-05-16T04:29:12Z"
+  },
+  {
+   "number": 95634,
+   "created_at": "2026-07-08T16:46:37Z"
+  },
+  {
+   "number": 59813,
+   "created_at": "2025-04-08T12:36:52Z"
+  },
+  {
+   "number": 94315,
+   "created_at": "2026-06-23T13:44:40Z"
+  },
+  {
+   "number": 86211,
+   "created_at": "2026-03-24T11:57:41Z"
+  },
+  {
+   "number": 67880,
+   "created_at": "2025-08-05T09:49:11Z"
+  },
+  {
+   "number": 75997,
+   "created_at": "2025-11-25T09:59:48Z"
+  },
+  {
+   "number": 54749,
+   "created_at": "2025-01-02T10:30:03Z"
+  },
+  {
+   "number": 73224,
+   "created_at": "2025-10-22T13:48:57Z"
+  },
+  {
+   "number": 71407,
+   "created_at": "2025-09-26T23:51:30Z"
+  },
+  {
+   "number": 77223,
+   "created_at": "2025-12-10T10:28:47Z"
+  },
+  {
+   "number": 93824,
+   "created_at": "2026-06-17T14:22:45Z"
+  },
+  {
+   "number": 76113,
+   "created_at": "2025-11-26T11:51:35Z"
+  },
+  {
+   "number": 96405,
+   "created_at": "2026-07-17T14:51:02Z"
+  },
+  {
+   "number": 88770,
+   "created_at": "2026-04-25T04:38:57Z"
+  },
+  {
+   "number": 66591,
+   "created_at": "2025-07-17T01:32:05Z"
+  },
+  {
+   "number": 95956,
+   "created_at": "2026-07-13T14:23:23Z"
+  },
+  {
+   "number": 60230,
+   "created_at": "2025-04-15T04:12:08Z"
+  },
+  {
+   "number": 101733,
+   "created_at": "2026-09-21T12:26:26Z"
+  },
+  {
+   "number": 58731,
+   "created_at": "2025-03-19T15:27:05Z"
+  },
+  {
+   "number": 97122,
+   "created_at": "2026-07-27T16:22:39Z"
+  },
+  {
+   "number": 67011,
+   "created_at": "2025-07-23T20:58:02Z"
+  },
+  {
+   "number": 101740,
+   "created_at": "2026-09-21T13:34:55Z"
+  },
+  {
+   "number": 78475,
+   "created_at": "2025-12-26T15:27:45Z"
+  },
+  {
+   "number": 68874,
+   "created_at": "2025-08-20T17:01:25Z"
+  },
+  {
+   "number": 79817,
+   "created_at": "2026-01-17T13:10:25Z"
+  },
+  {
+   "number": 79052,
+   "created_at": "2026-01-07T23:35:44Z"
+  },
+  {
+   "number": 104718,
+   "created_at": "2026-10-22T11:19:03Z"
+  },
+  {
+   "number": 60726,
+   "created_at": "2025-04-23T16:36:52Z"
+  },
+  {
+   "number": 72839,
+   "created_at": "2025-10-17T07:03:47Z"
+  },
+  {
+   "number": 99627,
+   "created_at": "2026-08-27T04:07:43Z"
+  },
+  {
+   "number": 60100,
+   "created_at": "2025-04-11T07:52:04Z"
+  },
+  {
+   "number": 85726,
+   "created_at": "2026-03-19T02:28:29Z"
+  },
+  {
+   "number": 83162,
+   "created_at": "2026-02-22T17:24:17Z"
+  },
+  {
+   "number": 61006,
+   "created_at": "2025-04-29T02:06:33Z"
+  },
+  {
+   "number": 75183,
+   "created_at": "2025-11-14T17:03:01Z"
+  },
+  {
+   "number": 60477,
+   "created_at": "2025-04-18T06:40:49Z"
+  },
+  {
+   "number": 63703,
+   "created_at": "2025-06-06T18:46:32Z"
+  },
+  {
+   "number": 64045,
+   "created_at": "2025-06-12T07:43:39Z"
+  },
+  {
+   "number": 77504,
+   "created_at": "2025-12-12T10:55:26Z"
+  },
+  {
+   "number": 70800,
+   "created_at": "2025-09-18T12:38:26Z"
+  },
+  {
+   "number": 63206,
+   "created_at": "2025-05-30T22:03:28Z"
+  },
+  {
+   "number": 97628,
+   "created_at": "2026-08-01T05:28:20Z"
+  },
+  {
+   "number": 62281,
+   "created_at": "2025-05-19T11:11:34Z"
+  },
+  {
+   "number": 67219,
+   "created_at": "2025-07-27T22:52:25Z"
+  },
+  {
+   "number": 67388,
+   "created_at": "2025-07-30T08:48:56Z"
+  },
+  {
+   "number": 85469,
+   "created_at": "2026-03-16T21:41:21Z"
+  },
+  {
+   "number": 66535,
+   "created_at": "2025-07-16T21:07:39Z"
+  },
+  {
+   "number": 62511,
+   "created_at": "2025-05-21T20:27:10Z"
+  },
+  {
+   "number": 60587,
+   "created_at": "2025-04-21T19:33:52Z"
+  },
+  {
+   "number": 72803,
+   "created_at": "2025-10-16T16:59:45Z"
+  },
+  {
+   "number": 86233,
+   "created_at": "2026-03-24T14:57:07Z"
+  },
+  {
+   "number": 70481,
+   "created_at": "2025-09-12T15:27:49Z"
+  },
+  {
+   "number": 63904,
+   "created_at": "2025-06-11T01:35:31Z"
+  },
+  {
+   "number": 104909,
+   "created_at": "2026-10-23T20:23:35Z"
+  },
+  {
+   "number": 75462,
+   "created_at": "2025-11-18T20:52:50Z"
+  },
+  {
+   "number": 85702,
+   "created_at": "2026-03-18T19:48:24Z"
+  },
+  {
+   "number": 78239,
+   "created_at": "2025-12-21T11:01:33Z"
+  },
+  {
+   "number": 58891,
+   "created_at": "2025-03-21T08:02:02Z"
+  },
+  {
+   "number": 76385,
+   "created_at": "2025-12-01T12:02:52Z"
+  },
+  {
+   "number": 59035,
+   "created_at": "2025-03-25T04:17:15Z"
+  },
+  {
+   "number": 66765,
+   "created_at": "2025-07-19T19:42:55Z"
+  },
+  {
+   "number": 82421,
+   "created_at": "2026-02-13T15:10:04Z"
+  },
+  {
+   "number": 63518,
+   "created_at": "2025-06-05T03:42:51Z"
+  },
+  {
+   "number": 70509,
+   "created_at": "2025-09-12T23:17:34Z"
+  },
+  {
+   "number": 60617,
+   "created_at": "2025-04-22T06:29:16Z"
+  },
+  {
+   "number": 68394,
+   "created_at": "2025-08-12T17:22:34Z"
+  },
+  {
+   "number": 69102,
+   "created_at": "2025-08-23T14:32:21Z"
+  },
+  {
+   "number": 97838,
+   "created_at": "2026-08-04T22:47:21Z"
+  },
+  {
+   "number": 55231,
+   "created_at": "2025-01-14T18:51:36Z"
+  },
+  {
+   "number": 72389,
+   "created_at": "2025-10-12T08:20:42Z"
+  },
+  {
+   "number": 87637,
+   "created_at": "2026-04-10T14:31:42Z"
+  },
+  {
+   "number": 78052,
+   "created_at": "2025-12-18T21:13:40Z"
+  },
+  {
+   "number": 81472,
+   "created_at": "2026-02-05T04:51:10Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Expensify/App",
+  "databaseId": 285902689,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+  "createdAt": "2020-08-07T19:08:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 57166
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b41c17bfad2ad9cbd3c025c095534cb7205cf3fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/285902689/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26011,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

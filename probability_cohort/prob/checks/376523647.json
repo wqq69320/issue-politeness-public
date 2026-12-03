@@ -1,0 +1,17 @@
+{
+ "repo": "EC-Nordbund/uptime",
+ "repo_id": 376523647,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "EC-Nordbund/uptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/EC-Nordbund/uptime",
+  "evidence_urls": [
+   "https://github.com/EC-Nordbund/uptime/issues/231",
+   "https://github.com/EC-Nordbund/uptime/issues/236",
+   "https://github.com/EC-Nordbund/uptime/issues/235"
+  ]
+ }
+}

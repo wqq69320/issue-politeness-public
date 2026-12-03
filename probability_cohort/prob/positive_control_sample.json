@@ -1,0 +1,774 @@
+{
+ "seed": "pos-control-quarter-band-v1:20261202",
+ "source_sha256": "e8f78f2e72efb88973060d3eacb34562bdea17639cb6a2f13924f6038767e09a",
+ "issues": [
+  {
+   "repo": "spiceai/spiceai",
+   "created_at": "2025-03-30T22:37:14Z",
+   "issue_id": "I_kwDOF31SUc6wYO5I",
+   "activity_band": "large",
+   "number": 5174,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "vercel/next.js",
+   "created_at": "2025-02-20T07:13:27Z",
+   "issue_id": "I_kwDOBC3Cis6qyL97",
+   "activity_band": "large",
+   "number": 76263,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "shopware/shopware",
+   "created_at": "2025-03-27T07:43:16Z",
+   "issue_id": "I_kwDOB94YDc6v8z8F",
+   "activity_band": "large",
+   "number": 7981,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "spyder-ide/spyder",
+   "created_at": "2025-02-04T00:19:57Z",
+   "issue_id": "I_kwDOAddhvc6onKSh",
+   "activity_band": "large",
+   "number": 23637,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "created_at": "2025-02-17T09:05:45Z",
+   "issue_id": "I_kwDOABGHUc6qTano",
+   "activity_band": "medium",
+   "number": 34433,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "created_at": "2025-03-26T00:05:54Z",
+   "issue_id": "I_kwDONJZiJ86vt1Xd",
+   "activity_band": "medium",
+   "number": 729,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "RMC-14/RMC-14",
+   "created_at": "2025-03-16T06:06:26Z",
+   "issue_id": "I_kwDOKExOOc6uNnJg",
+   "activity_band": "medium",
+   "number": 5917,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "huggingface/trl",
+   "created_at": "2025-01-06T17:00:15Z",
+   "issue_id": "I_kwDODu56-86lKxpO",
+   "activity_band": "medium",
+   "number": 2545,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "mthom/scryer-prolog",
+   "created_at": "2025-01-09T14:57:24Z",
+   "issue_id": "I_kwDOBE6RW86lldNK",
+   "activity_band": "small",
+   "number": 2763,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "CommunityToolkit/Maui",
+   "created_at": "2025-03-22T22:20:12Z",
+   "issue_id": "I_kwDOFj-5C86vSIBN",
+   "activity_band": "small",
+   "number": 2595,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "created_at": "2025-03-19T19:04:11Z",
+   "issue_id": "I_kwDONektLs6uz848",
+   "activity_band": "small",
+   "number": 47,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "axcore/tartube",
+   "created_at": "2025-03-25T15:16:16Z",
+   "issue_id": "I_kwDOC0HPYs6vph6v",
+   "activity_band": "small",
+   "number": 693,
+   "quarter": "2025Q1"
+  },
+  {
+   "repo": "expo/expo",
+   "created_at": "2025-05-03T12:53:57Z",
+   "issue_id": "I_kwDOA-tE4c61CvNX",
+   "activity_band": "large",
+   "number": 36598,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "spyder-ide/spyder",
+   "created_at": "2025-04-24T16:26:23Z",
+   "issue_id": "I_kwDOAddhvc6z4B0F",
+   "activity_band": "large",
+   "number": 24295,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "vercel/next.js",
+   "created_at": "2025-04-17T05:07:12Z",
+   "issue_id": "I_kwDOBC3Cis6y5hrP",
+   "activity_band": "large",
+   "number": 78269,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "microsoft/WSL",
+   "created_at": "2025-05-10T11:12:11Z",
+   "issue_id": "I_kwDOA1DMt862CNpP",
+   "activity_band": "large",
+   "number": 12887,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "created_at": "2025-06-11T04:19:10Z",
+   "issue_id": "I_kwDOKSe0Rs664sLn",
+   "activity_band": "medium",
+   "number": 2557,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "spring-projects/spring-ai",
+   "created_at": "2025-05-29T09:31:08Z",
+   "issue_id": "I_kwDOJ02wfs64wlUt",
+   "activity_band": "medium",
+   "number": 3370,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "Bubberstation/Bubberstation",
+   "created_at": "2025-06-30T06:36:42Z",
+   "issue_id": "I_kwDOI0e4b869-sWw",
+   "activity_band": "medium",
+   "number": 4149,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "remix-run/react-router",
+   "created_at": "2025-04-06T05:40:40Z",
+   "issue_id": "I_kwDOAS86yM6xTmwx",
+   "activity_band": "medium",
+   "number": 13374,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "CommunityToolkit/Maui",
+   "created_at": "2025-06-30T12:43:11Z",
+   "issue_id": "I_kwDOFj-5C86-ClUj",
+   "activity_band": "small",
+   "number": 2779,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "duplicati/ngclient",
+   "created_at": "2025-05-29T12:11:22Z",
+   "issue_id": "I_kwDOM6RzFs64yJul",
+   "activity_band": "small",
+   "number": 240,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "created_at": "2025-06-13T14:02:39Z",
+   "issue_id": "I_kwDONektLs67YQFg",
+   "activity_band": "small",
+   "number": 87,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "MattFiler/OpenCAGE",
+   "created_at": "2025-05-01T16:13:52Z",
+   "issue_id": "I_kwDOBn4Gxc602hMl",
+   "activity_band": "small",
+   "number": 449,
+   "quarter": "2025Q2"
+  },
+  {
+   "repo": "astral-sh/ty",
+   "created_at": "2025-07-03T19:27:34Z",
+   "issue_id": "I_kwDOOje-Bs6-wrHm",
+   "activity_band": "large",
+   "number": 760,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "created_at": "2025-09-23T02:50:26Z",
+   "issue_id": "I_kwDOObWEYM7NPpAC",
+   "activity_band": "large",
+   "number": 9178,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "created_at": "2025-09-08T08:39:03Z",
+   "issue_id": "I_kwDOAn8RLM7KQB-O",
+   "activity_band": "large",
+   "number": 265629,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "microsoft/TypeScript",
+   "created_at": "2025-07-11T17:56:03Z",
+   "issue_id": "I_kwDOAT9aAc7AJqjN",
+   "activity_band": "large",
+   "number": 62049,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "dependency-check/DependencyCheck",
+   "created_at": "2025-09-23T13:23:52Z",
+   "issue_id": "I_kwDOAFZscc7NWwbQ",
+   "activity_band": "medium",
+   "number": 7960,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "Bubberstation/Bubberstation",
+   "created_at": "2025-07-01T13:16:51Z",
+   "issue_id": "I_kwDOI0e4b86-SRB9",
+   "activity_band": "medium",
+   "number": 4155,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "spring-projects/spring-ai",
+   "created_at": "2025-07-07T14:00:57Z",
+   "issue_id": "I_kwDOJ02wfs6_R_Ol",
+   "activity_band": "medium",
+   "number": 3754,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "ChrisTitusTech/winutil",
+   "created_at": "2025-09-14T18:05:59Z",
+   "issue_id": "I_kwDOHP4oZM7Lkjsw",
+   "activity_band": "medium",
+   "number": 3597,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "jgromes/RadioLib",
+   "created_at": "2025-09-11T13:43:57Z",
+   "issue_id": "I_kwDOB2M8q87LDSGO",
+   "activity_band": "small",
+   "number": 1594,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "DeterminateSystems/nix-installer",
+   "created_at": "2025-07-02T20:51:13Z",
+   "issue_id": "I_kwDOH7Zuzc6-kJ3e",
+   "activity_band": "small",
+   "number": 1597,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "axcore/tartube",
+   "created_at": "2025-08-02T22:38:04Z",
+   "issue_id": "I_kwDOC0HPYs7D4vwM",
+   "activity_band": "small",
+   "number": 726,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "created_at": "2025-09-01T08:19:17Z",
+   "issue_id": "I_kwDONektLs7I-FRA",
+   "activity_band": "small",
+   "number": 129,
+   "quarter": "2025Q3"
+  },
+  {
+   "repo": "microsoft/WSL",
+   "created_at": "2025-10-05T09:38:48Z",
+   "issue_id": "I_kwDOA1DMt87Pswnj",
+   "activity_band": "large",
+   "number": 13563,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "shopware/shopware",
+   "created_at": "2025-11-09T16:01:03Z",
+   "issue_id": "I_kwDOB94YDc7W4jYF",
+   "activity_band": "large",
+   "number": 13424,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "microsoft/TypeScript",
+   "created_at": "2025-10-05T15:45:26Z",
+   "issue_id": "I_kwDOAT9aAc7Pt5aY",
+   "activity_band": "large",
+   "number": 62546,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "Koenkk/zigbee2mqtt",
+   "created_at": "2025-10-02T21:48:35Z",
+   "issue_id": "I_kwDOB6rWws7PXioV",
+   "activity_band": "large",
+   "number": 28838,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "created_at": "2025-12-17T15:22:42Z",
+   "issue_id": "I_kwDOABGHUc7e4dQL",
+   "activity_band": "medium",
+   "number": 36043,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "created_at": "2025-12-08T12:24:28Z",
+   "issue_id": "I_kwDOON0GPs7c54vM",
+   "activity_band": "medium",
+   "number": 434,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "created_at": "2025-11-10T05:03:50Z",
+   "issue_id": "I_kwDOKSe0Rs7W8QCd",
+   "activity_band": "medium",
+   "number": 3331,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "created_at": "2025-10-06T17:03:35Z",
+   "issue_id": "I_kwDOLDLDvs7P6jXP",
+   "activity_band": "medium",
+   "number": 2733,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "carapace-sh/carapace-bin",
+   "created_at": "2025-11-24T18:27:16Z",
+   "issue_id": "I_kwDOD1eegM7aJ_MD",
+   "activity_band": "small",
+   "number": 3079,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "ThirteenAG/GTAIV.EFLC.FusionFix",
+   "created_at": "2025-10-30T12:04:03Z",
+   "issue_id": "I_kwDODCNt3M7U0Qva",
+   "activity_band": "small",
+   "number": 1114,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "Admidio/admidio",
+   "created_at": "2025-11-14T21:57:17Z",
+   "issue_id": "I_kwDOAbeX1c7YNGt0",
+   "activity_band": "small",
+   "number": 1895,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "nf-core/differentialabundance",
+   "created_at": "2025-12-04T13:27:12Z",
+   "issue_id": "I_kwDOIMpNcs7cOFdQ",
+   "activity_band": "small",
+   "number": 573,
+   "quarter": "2025Q4"
+  },
+  {
+   "repo": "microsoft/TypeScript",
+   "created_at": "2026-03-24T21:34:26Z",
+   "issue_id": "I_kwDOAT9aAc72Nxhd",
+   "activity_band": "large",
+   "number": 63293,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "created_at": "2026-02-11T13:12:46Z",
+   "issue_id": "I_kwDOAn8RLM7qCaLF",
+   "activity_band": "large",
+   "number": 294569,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "openai/codex",
+   "created_at": "2026-02-12T12:44:53Z",
+   "issue_id": "I_kwDOOYsS4c7qWLXD",
+   "activity_band": "large",
+   "number": 11580,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "dart-lang/sdk",
+   "created_at": "2026-03-13T01:08:25Z",
+   "issue_id": "I_kwDOAiEj5s7yezoF",
+   "activity_band": "large",
+   "number": 62883,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "jgraph/drawio",
+   "created_at": "2026-01-18T15:38:48Z",
+   "issue_id": "I_kwDOBAYYzM7kGj9J",
+   "activity_band": "medium",
+   "number": 5432,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "created_at": "2026-01-04T04:14:11Z",
+   "issue_id": "I_kwDOON0GPs7hO0bz",
+   "activity_band": "medium",
+   "number": 561,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "created_at": "2026-03-24T04:02:48Z",
+   "issue_id": "I_kwDOABGHUc7138w2",
+   "activity_band": "medium",
+   "number": 36521,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "go-vikunja/vikunja",
+   "created_at": "2026-01-21T22:53:00Z",
+   "issue_id": "I_kwDOCYKkus7k5rg2",
+   "activity_band": "medium",
+   "number": 2128,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "ironcore-dev/metal-operator",
+   "created_at": "2026-01-15T08:57:58Z",
+   "issue_id": "I_kwDOLtTuh87jfOYi",
+   "activity_band": "small",
+   "number": 594,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "axcore/tartube",
+   "created_at": "2026-02-03T20:07:50Z",
+   "issue_id": "I_kwDOC0HPYs7oClFP",
+   "activity_band": "small",
+   "number": 764,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "googleapis/google-cloud-node",
+   "created_at": "2026-02-05T18:44:22Z",
+   "issue_id": "I_kwDOASlKic7oox3W",
+   "activity_band": "small",
+   "number": 7181,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "carapace-sh/carapace-bin",
+   "created_at": "2026-03-06T05:19:42Z",
+   "issue_id": "I_kwDOD1eegM7wV8f1",
+   "activity_band": "small",
+   "number": 3301,
+   "quarter": "2026Q1"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "created_at": "2026-05-08T06:44:57Z",
+   "issue_id": "I_kwDOAn8RLM8AAAABBoXctg",
+   "activity_band": "large",
+   "number": 315192,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "shopware/shopware",
+   "created_at": "2026-06-02T12:27:40Z",
+   "issue_id": "I_kwDOB94YDc8AAAABEHogdw",
+   "activity_band": "large",
+   "number": 17198,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "openai/codex",
+   "created_at": "2026-05-18T14:28:36Z",
+   "issue_id": "I_kwDOOYsS4c8AAAABCm4jdw",
+   "activity_band": "large",
+   "number": 23310,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "microsoft/WSL",
+   "created_at": "2026-06-12T22:20:56Z",
+   "issue_id": "I_kwDOA1DMt88AAAABFVbocQ",
+   "activity_band": "large",
+   "number": 40796,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "LiveContainer/LiveContainer",
+   "created_at": "2026-06-05T08:32:29Z",
+   "issue_id": "I_kwDOJ7tF0s8AAAABEensEA",
+   "activity_band": "medium",
+   "number": 1391,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "go-vikunja/vikunja",
+   "created_at": "2026-05-20T06:25:46Z",
+   "issue_id": "I_kwDOCYKkus8AAAABC0C7Uw",
+   "activity_band": "medium",
+   "number": 2781,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "created_at": "2026-06-20T15:51:40Z",
+   "issue_id": "I_kwDOON0GPs8AAAABGJS5uA",
+   "activity_band": "medium",
+   "number": 1449,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "created_at": "2026-04-26T16:00:09Z",
+   "issue_id": "I_kwDOLDLDvs8AAAABAip9qw",
+   "activity_band": "medium",
+   "number": 3826,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "MODSetter/SurfSense",
+   "created_at": "2026-05-11T09:19:31Z",
+   "issue_id": "I_kwDOMdP6aM8AAAABB22B6w",
+   "activity_band": "small",
+   "number": 1383,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "nim-lang/nimony",
+   "created_at": "2026-04-11T13:41:55Z",
+   "issue_id": "I_kwDOMSqZSs79ASwi",
+   "activity_band": "small",
+   "number": 1775,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "cognizant-ai-lab/neuro-san-studio",
+   "created_at": "2026-05-20T11:48:35Z",
+   "issue_id": "I_kwDONylePs8AAAABC2R48w",
+   "activity_band": "small",
+   "number": 1042,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "created_at": "2026-04-19T19:12:49Z",
+   "issue_id": "I_kwDONektLs7_zwUX",
+   "activity_band": "small",
+   "number": 236,
+   "quarter": "2026Q2"
+  },
+  {
+   "repo": "siyuan-note/siyuan",
+   "created_at": "2026-07-17T13:53:59Z",
+   "issue_id": "I_kwDOEV7_us8AAAABJMaG-g",
+   "activity_band": "large",
+   "number": 18279,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "openai/codex",
+   "created_at": "2026-07-07T12:23:43Z",
+   "issue_id": "I_kwDOOYsS4c8AAAABH8xwwg",
+   "activity_band": "large",
+   "number": 31405,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "expo/expo",
+   "created_at": "2026-09-12T16:40:25Z",
+   "issue_id": "I_kwDOA-tE4c8AAAABQ-4Xhw",
+   "activity_band": "large",
+   "number": 50087,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "astral-sh/ty",
+   "created_at": "2026-07-27T20:28:28Z",
+   "issue_id": "I_kwDOOje-Bs8AAAABKYyXrg",
+   "activity_band": "large",
+   "number": 4098,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "created_at": "2026-09-17T16:03:39Z",
+   "issue_id": "I_kwDOON0GPs8AAAABRzfx0Q",
+   "activity_band": "medium",
+   "number": 1894,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "ChrisTitusTech/winutil",
+   "created_at": "2026-07-27T23:01:17Z",
+   "issue_id": "I_kwDOHP4oZM8AAAABKZxqLg",
+   "activity_band": "medium",
+   "number": 4879,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "created_at": "2026-09-30T19:56:13Z",
+   "issue_id": "I_kwDONJZiJ88AAAABUOYmjg",
+   "activity_band": "medium",
+   "number": 1329,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "created_at": "2026-07-17T14:21:39Z",
+   "issue_id": "I_kwDOKSe0Rs8AAAABJMnS5g",
+   "activity_band": "medium",
+   "number": 4176,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "MattFiler/OpenCAGE",
+   "created_at": "2026-09-06T10:29:10Z",
+   "issue_id": "I_kwDOBn4Gxc8AAAABP75aEQ",
+   "activity_band": "small",
+   "number": 656,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "mthom/scryer-prolog",
+   "created_at": "2026-07-11T22:39:04Z",
+   "issue_id": "I_kwDOBE6RW88AAAABIfF5XA",
+   "activity_band": "small",
+   "number": 3402,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "created_at": "2026-09-19T18:07:47Z",
+   "issue_id": "I_kwDONektLs8AAAABSJItnA",
+   "activity_band": "small",
+   "number": 276,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "nim-lang/nimony",
+   "created_at": "2026-09-15T19:08:19Z",
+   "issue_id": "I_kwDOMSqZSs8AAAABRdEfew",
+   "activity_band": "small",
+   "number": 2518,
+   "quarter": "2026Q3"
+  },
+  {
+   "repo": "shopware/shopware",
+   "created_at": "2026-10-22T09:03:04Z",
+   "issue_id": "I_kwDOB94YDc8AAAABZDeCTQ",
+   "activity_band": "large",
+   "number": 21896,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "spiceai/spiceai",
+   "created_at": "2026-10-04T04:37:12Z",
+   "issue_id": "I_kwDOF31SUc8AAAABU4Y-6A",
+   "activity_band": "large",
+   "number": 14755,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "spyder-ide/spyder",
+   "created_at": "2026-10-10T01:03:47Z",
+   "issue_id": "I_kwDOAddhvc8AAAABWOmNsQ",
+   "activity_band": "large",
+   "number": 26415,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "vercel/next.js",
+   "created_at": "2026-10-07T19:06:55Z",
+   "issue_id": "I_kwDOBC3Cis8AAAABVr-XTg",
+   "activity_band": "large",
+   "number": 99830,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "ChrisTitusTech/winutil",
+   "created_at": "2026-10-19T13:24:23Z",
+   "issue_id": "I_kwDOHP4oZM8AAAABYSPezg",
+   "activity_band": "medium",
+   "number": 5185,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "go-vikunja/vikunja",
+   "created_at": "2026-10-05T12:47:59Z",
+   "issue_id": "I_kwDOCYKkus8AAAABVHoqfQ",
+   "activity_band": "medium",
+   "number": 4103,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "fuma-nama/fumadocs",
+   "created_at": "2026-10-23T05:38:01Z",
+   "issue_id": "I_kwDOJ2_koM8AAAABZS75sw",
+   "activity_band": "medium",
+   "number": 3742,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "jgraph/drawio",
+   "created_at": "2026-10-13T10:51:02Z",
+   "issue_id": "I_kwDOBAYYzM8AAAABW29KPQ",
+   "activity_band": "medium",
+   "number": 5797,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "nim-lang/nimony",
+   "created_at": "2026-10-25T17:13:36Z",
+   "issue_id": "I_kwDOMSqZSs8AAAABZz4CEA",
+   "activity_band": "small",
+   "number": 2782,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "Admidio/admidio",
+   "created_at": "2026-10-26T20:28:18Z",
+   "issue_id": "I_kwDOAbeX1c8AAAABaHcPow",
+   "activity_band": "small",
+   "number": 2286,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "MODSetter/SurfSense",
+   "created_at": "2026-10-22T13:09:04Z",
+   "issue_id": "I_kwDOMdP6aM8AAAABZG8MCg",
+   "activity_band": "small",
+   "number": 2327,
+   "quarter": "2026Q4"
+  },
+  {
+   "repo": "jgromes/RadioLib",
+   "created_at": "2026-10-09T09:17:56Z",
+   "issue_id": "I_kwDOB2M8q88AAAABWEOniA",
+   "activity_band": "small",
+   "number": 1892,
+   "quarter": "2026Q4"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "repo": "ehhermans/cursus4",
+ "repo_id": 965694373,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 965694373,
+  "nameWithOwner": "ehhermans/cursus4",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-13T18:02:01Z",
+  "description": null,
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "940e98939a1d10763d7091a9cc9ec14a080c0f78"
+   }
+  },
+  "recent": {
+   "totalCount": 44
+  }
+ },
+ "frame_path": "screen-cache-v1/965694373/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

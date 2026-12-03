@@ -1,0 +1,48 @@
+{
+ "repo": "aoagents/ReverbCode",
+ "repo_id": 1249032051,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 34,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "aoagents/ReverbCode",
+  "databaseId": 1249032051,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-05-25T09:28:54Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 187
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9ae05735d6f06ac989857534bae2766392772c71"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1249032051/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 185
+}

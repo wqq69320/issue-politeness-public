@@ -1,0 +1,368 @@
+{
+ "window": {
+  "window_id": "2026Q2-08",
+  "stratum": "2026Q2",
+  "offset_minute": 92117,
+  "start": "2026-06-03T23:17:00Z",
+  "end_exclusive": "2026-06-03T23:18:00Z"
+ },
+ "rows": [
+  {
+   "repo": "JOSSEyela/Gestor-tareas-Frontend",
+   "number": 2,
+   "issue_id": 4584364668,
+   "created_at": "2026-06-03T23:17:01Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-03",
+   "number": 40,
+   "issue_id": 4584364702,
+   "created_at": "2026-06-03T23:17:01Z"
+  },
+  {
+   "repo": "squne121/loop-protocol",
+   "number": 646,
+   "issue_id": 4584364782,
+   "created_at": "2026-06-03T23:17:03Z"
+  },
+  {
+   "repo": "Azure/azure-functions-core-tools",
+   "number": 5309,
+   "issue_id": 4584364816,
+   "created_at": "2026-06-03T23:17:04Z"
+  },
+  {
+   "repo": "ElectBitcoin/ElectBitcoin",
+   "number": 5874,
+   "issue_id": 4584364885,
+   "created_at": "2026-06-03T23:17:05Z"
+  },
+  {
+   "repo": "aenu1/aps3e",
+   "number": 117,
+   "issue_id": 4584364951,
+   "created_at": "2026-06-03T23:17:06Z"
+  },
+  {
+   "repo": "git-stunts/git-warp",
+   "number": 619,
+   "issue_id": 4584365084,
+   "created_at": "2026-06-03T23:17:08Z"
+  },
+  {
+   "repo": "moghtech/komodo",
+   "number": 1461,
+   "issue_id": 4584365149,
+   "created_at": "2026-06-03T23:17:09Z"
+  },
+  {
+   "repo": "squne121/loop-protocol",
+   "number": 647,
+   "issue_id": 4584365285,
+   "created_at": "2026-06-03T23:17:11Z"
+  },
+  {
+   "repo": "kellylford/QuickMail",
+   "number": 37,
+   "issue_id": 4584365387,
+   "created_at": "2026-06-03T23:17:12Z"
+  },
+  {
+   "repo": "Xexplotion/Contractual",
+   "number": 1,
+   "issue_id": 4584365570,
+   "created_at": "2026-06-03T23:17:13Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-03",
+   "number": 41,
+   "issue_id": 4584365640,
+   "created_at": "2026-06-03T23:17:14Z"
+  },
+  {
+   "repo": "tobeeyi/devops-capstone-project",
+   "number": 6,
+   "issue_id": 4584365793,
+   "created_at": "2026-06-03T23:17:17Z"
+  },
+  {
+   "repo": "s-hirano-ist/s-private",
+   "number": 2356,
+   "issue_id": 4584365803,
+   "created_at": "2026-06-03T23:17:17Z"
+  },
+  {
+   "repo": "BIDS/interns",
+   "number": 171,
+   "issue_id": 4584365899,
+   "created_at": "2026-06-03T23:17:18Z"
+  },
+  {
+   "repo": "cajasmota/grafel",
+   "number": 4232,
+   "issue_id": 4584366134,
+   "created_at": "2026-06-03T23:17:22Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-03",
+   "number": 42,
+   "issue_id": 4584366218,
+   "created_at": "2026-06-03T23:17:23Z"
+  },
+  {
+   "repo": "proyecto-configuracion/proyecto-web-integral",
+   "number": 58,
+   "issue_id": 4584366210,
+   "created_at": "2026-06-03T23:17:23Z"
+  },
+  {
+   "repo": "ElectBitcoin/ElectBitcoin",
+   "number": 5875,
+   "issue_id": 4584366269,
+   "created_at": "2026-06-03T23:17:24Z"
+  },
+  {
+   "repo": "serpapi/serpapi-mcp",
+   "number": 37,
+   "issue_id": 4584366277,
+   "created_at": "2026-06-03T23:17:24Z"
+  },
+  {
+   "repo": "tobeeyi/devops-capstone-project",
+   "number": 7,
+   "issue_id": 4584366349,
+   "created_at": "2026-06-03T23:17:25Z"
+  },
+  {
+   "repo": "hkdb/aerion",
+   "number": 240,
+   "issue_id": 4584366313,
+   "created_at": "2026-06-03T23:17:25Z"
+  },
+  {
+   "repo": "hkdb/aerion",
+   "number": 241,
+   "issue_id": 4584366406,
+   "created_at": "2026-06-03T23:17:26Z"
+  },
+  {
+   "repo": "gogogo-hash/packlight",
+   "number": 40,
+   "issue_id": 4584366499,
+   "created_at": "2026-06-03T23:17:28Z"
+  },
+  {
+   "repo": "hkdb/aerion",
+   "number": 242,
+   "issue_id": 4584366496,
+   "created_at": "2026-06-03T23:17:28Z"
+  },
+  {
+   "repo": "squne121/loop-protocol",
+   "number": 648,
+   "issue_id": 4584366540,
+   "created_at": "2026-06-03T23:17:29Z"
+  },
+  {
+   "repo": "Margaret-Petersen/laundry-application-web-app",
+   "number": 227,
+   "issue_id": 4584366569,
+   "created_at": "2026-06-03T23:17:29Z"
+  },
+  {
+   "repo": "hkdb/aerion",
+   "number": 243,
+   "issue_id": 4584366577,
+   "created_at": "2026-06-03T23:17:29Z"
+  },
+  {
+   "repo": "ElectBitcoin/ElectBitcoin",
+   "number": 5876,
+   "issue_id": 4584366682,
+   "created_at": "2026-06-03T23:17:31Z"
+  },
+  {
+   "repo": "frederick-douglas-pearce/claude-code-sessions",
+   "number": 57,
+   "issue_id": 4584366661,
+   "created_at": "2026-06-03T23:17:31Z"
+  },
+  {
+   "repo": "frederick-douglas-pearce/claude-code-sessions",
+   "number": 58,
+   "issue_id": 4584366665,
+   "created_at": "2026-06-03T23:17:31Z"
+  },
+  {
+   "repo": "lingdojo/kana-dojo",
+   "number": 19449,
+   "issue_id": 4584366754,
+   "created_at": "2026-06-03T23:17:32Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-03",
+   "number": 43,
+   "issue_id": 4584366788,
+   "created_at": "2026-06-03T23:17:33Z"
+  },
+  {
+   "repo": "liquidjestr-bot/skills-merge-of-legends-build",
+   "number": 60,
+   "issue_id": 4584366828,
+   "created_at": "2026-06-03T23:17:34Z"
+  },
+  {
+   "repo": "Sentinel-Sites-for-Nature/cassn-field-data-manager",
+   "number": 5,
+   "issue_id": 4584366940,
+   "created_at": "2026-06-03T23:17:36Z"
+  },
+  {
+   "repo": "jaylfc/taOS",
+   "number": 562,
+   "issue_id": 4584367226,
+   "created_at": "2026-06-03T23:17:39Z"
+  },
+  {
+   "repo": "ElectBitcoin/ElectBitcoin",
+   "number": 5877,
+   "issue_id": 4584367339,
+   "created_at": "2026-06-03T23:17:40Z"
+  },
+  {
+   "repo": "yusuf3435V2/travel-simulator",
+   "number": 130,
+   "issue_id": 4584367325,
+   "created_at": "2026-06-03T23:17:40Z"
+  },
+  {
+   "repo": "redpanda-data/community",
+   "number": 30,
+   "issue_id": 6353119066,
+   "created_at": "2026-06-03T23:17:41Z"
+  },
+  {
+   "repo": "tw93/Mole",
+   "number": 1049,
+   "issue_id": 4584367364,
+   "created_at": "2026-06-03T23:17:41Z"
+  },
+  {
+   "repo": "ynput/ayon-core",
+   "number": 1874,
+   "issue_id": 4584367387,
+   "created_at": "2026-06-03T23:17:41Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-03",
+   "number": 44,
+   "issue_id": 4584367467,
+   "created_at": "2026-06-03T23:17:42Z"
+  },
+  {
+   "repo": "HeddleCo/heddle",
+   "number": 484,
+   "issue_id": 4584367463,
+   "created_at": "2026-06-03T23:17:42Z"
+  },
+  {
+   "repo": "ydb-platform/ydb",
+   "number": 42412,
+   "issue_id": 4584367496,
+   "created_at": "2026-06-03T23:17:43Z"
+  },
+  {
+   "repo": "2026-Proyectos-PIPW-2B/p-comision-17",
+   "number": 10,
+   "issue_id": 4584367574,
+   "created_at": "2026-06-03T23:17:44Z"
+  },
+  {
+   "repo": "adybag14-cyber/Zigux",
+   "number": 16133,
+   "issue_id": 4584367696,
+   "created_at": "2026-06-03T23:17:46Z"
+  },
+  {
+   "repo": "jeong-sik/masc",
+   "number": 20001,
+   "issue_id": 4584367673,
+   "created_at": "2026-06-03T23:17:46Z"
+  },
+  {
+   "repo": "ollama/ollama",
+   "number": 16483,
+   "issue_id": 4584367979,
+   "created_at": "2026-06-03T23:17:51Z"
+  },
+  {
+   "repo": "JOSSEyela/Gestor-tareas-Frontend",
+   "number": 3,
+   "issue_id": 4584368011,
+   "created_at": "2026-06-03T23:17:52Z"
+  },
+  {
+   "repo": "real-life-org/wot-spec",
+   "number": 87,
+   "issue_id": 4584368046,
+   "created_at": "2026-06-03T23:17:52Z"
+  },
+  {
+   "repo": "jennings/badjuju",
+   "number": 34,
+   "issue_id": 4584368063,
+   "created_at": "2026-06-03T23:17:53Z"
+  },
+  {
+   "repo": "wyx2685/v2board",
+   "number": 369,
+   "issue_id": 4584368159,
+   "created_at": "2026-06-03T23:17:54Z"
+  },
+  {
+   "repo": "flyingrobots/jedit",
+   "number": 70,
+   "issue_id": 4584368269,
+   "created_at": "2026-06-03T23:17:56Z"
+  },
+  {
+   "repo": "TRIQS/modest",
+   "number": 8,
+   "issue_id": 4584368262,
+   "created_at": "2026-06-03T23:17:56Z"
+  },
+  {
+   "repo": "flyingrobots/jedit",
+   "number": 71,
+   "issue_id": 4584368303,
+   "created_at": "2026-06-03T23:17:57Z"
+  },
+  {
+   "repo": "theosenpai59/dual-design",
+   "number": 16,
+   "issue_id": 4584368308,
+   "created_at": "2026-06-03T23:17:57Z"
+  },
+  {
+   "repo": "DavidWise01/nom",
+   "number": 4,
+   "issue_id": 4584368309,
+   "created_at": "2026-06-03T23:17:57Z"
+  },
+  {
+   "repo": "fcyen/Unkept",
+   "number": 50,
+   "issue_id": 4584368592,
+   "created_at": "2026-06-03T23:17:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-06-03T23:17:00Z",
+   "end_exclusive": "2026-06-03T23:18:00Z",
+   "total_count": 58,
+   "incomplete_results": false,
+   "enumerated": 58
+  }
+ ]
+}

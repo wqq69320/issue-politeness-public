@@ -1,0 +1,50 @@
+{
+ "repo": "a-holm/paceq",
+ "repo_id": 1341339929,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "a-holm/paceq",
+  "databaseId": 1341339929,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Lightweight orchestrator in Go: schedules, sensors and DAG execution with SQLite state",
+  "createdAt": "2026-08-21T02:56:32Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 193
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f1846c5b322c78495ac976635880f9ef47d3d7f9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1341339929/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 193
+}

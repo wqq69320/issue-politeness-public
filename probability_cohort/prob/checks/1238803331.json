@@ -1,0 +1,101 @@
+{
+ "repo": "NikolayDA/picture_helper",
+ "repo_id": 1238803331,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NikolayDA/picture_helper",
+  "databaseId": 1238803331,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "macOS or linux/PyQt6 desktop app for preparing, cleaning and optimizing images for UV printing and background removal.",
+  "createdAt": "2026-05-14T13:20:32Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 471
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "background-removal"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-editing"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-processing"
+     }
+    },
+    {
+     "topic": {
+      "name": "laser-cutting"
+     }
+    },
+    {
+     "topic": {
+      "name": "laser-engraving"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "plotting"
+     }
+    },
+    {
+     "topic": {
+      "name": "print-preparation"
+     }
+    },
+    {
+     "topic": {
+      "name": "pyqt6"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e288661c3a8fd8b57199523c1952e01f573a33a9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1238803331/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 451
+}

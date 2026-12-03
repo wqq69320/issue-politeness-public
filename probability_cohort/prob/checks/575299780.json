@@ -1,0 +1,18 @@
+{
+ "repo": "pluim003/upptime",
+ "repo_id": 575299780,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "pluim003/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/pluim003/upptime",
+  "evidence_urls": [
+   "https://github.com/pluim003/upptime/issues/7770",
+   "https://github.com/pluim003/upptime/issues/15035",
+   "https://github.com/pluim003/upptime/issues/15034"
+  ]
+ },
+ "frame_path": "screen-cache-v1/575299780/inventory.json"
+}

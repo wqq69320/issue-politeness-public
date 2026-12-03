@@ -1,0 +1,48 @@
+{
+ "repo": "sheva0410/Kelompok1PM",
+ "repo_id": 1425498745,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sheva0410/Kelompok1PM",
+  "databaseId": 1425498745,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Smart TPS, LFG",
+  "createdAt": "2026-10-19T11:14:49Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 49
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "488b6fb811cd0b6e6b189b054d2fa10870c8a4cb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1425498745/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 48
+}

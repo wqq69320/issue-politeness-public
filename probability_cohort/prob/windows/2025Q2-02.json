@@ -1,0 +1,194 @@
+{
+ "window": {
+  "window_id": "2025Q2-02",
+  "stratum": "2025Q2",
+  "offset_minute": 53391,
+  "start": "2025-05-08T01:51:00Z",
+  "end_exclusive": "2025-05-08T01:52:00Z"
+ },
+ "rows": [
+  {
+   "repo": "pi-hole/pi-hole",
+   "number": 6222,
+   "issue_id": 3047573962,
+   "created_at": "2025-05-08T01:51:03Z"
+  },
+  {
+   "repo": "webcompat/web-bugs",
+   "number": 155648,
+   "issue_id": 3047573982,
+   "created_at": "2025-05-08T01:51:05Z"
+  },
+  {
+   "repo": "WebAV-Tech/WebAV",
+   "number": 405,
+   "issue_id": 3047573984,
+   "created_at": "2025-05-08T01:51:05Z"
+  },
+  {
+   "repo": "luojiaaoo/python-can-zlg",
+   "number": 2,
+   "issue_id": 3047574058,
+   "created_at": "2025-05-08T01:51:09Z"
+  },
+  {
+   "repo": "profetaRecursivo/calcbox",
+   "number": 4,
+   "issue_id": 3047574076,
+   "created_at": "2025-05-08T01:51:10Z"
+  },
+  {
+   "repo": "openthinklabs/BelajarBarengNolSampah",
+   "number": 1,
+   "issue_id": 3047574078,
+   "created_at": "2025-05-08T01:51:10Z"
+  },
+  {
+   "repo": "BugSplat-Git/Test",
+   "number": 9100,
+   "issue_id": 3047574080,
+   "created_at": "2025-05-08T01:51:10Z"
+  },
+  {
+   "repo": "langgenius/dify",
+   "number": 19357,
+   "issue_id": 3047574164,
+   "created_at": "2025-05-08T01:51:16Z"
+  },
+  {
+   "repo": "SpaceTheme/Steam-Custom-Artworks",
+   "number": 171,
+   "issue_id": 3047574198,
+   "created_at": "2025-05-08T01:51:17Z"
+  },
+  {
+   "repo": "VITA-MLLM/LUCY",
+   "number": 14,
+   "issue_id": 3047574202,
+   "created_at": "2025-05-08T01:51:18Z"
+  },
+  {
+   "repo": "ACCESS-NRI/access-esm1.6-configs",
+   "number": 114,
+   "issue_id": 3047574219,
+   "created_at": "2025-05-08T01:51:18Z"
+  },
+  {
+   "repo": "joaofanchini/blog",
+   "number": 5,
+   "issue_id": 3047574240,
+   "created_at": "2025-05-08T01:51:19Z"
+  },
+  {
+   "repo": "OrcaSlicer/OrcaSlicer",
+   "number": 9570,
+   "issue_id": 3047574359,
+   "created_at": "2025-05-08T01:51:26Z"
+  },
+  {
+   "repo": "kisodev/status",
+   "number": 9,
+   "issue_id": 3047574385,
+   "created_at": "2025-05-08T01:51:27Z"
+  },
+  {
+   "repo": "langgenius/dify",
+   "number": 19358,
+   "issue_id": 3047574604,
+   "created_at": "2025-05-08T01:51:32Z"
+  },
+  {
+   "repo": "An0nXm0us/RegularShow",
+   "number": 3,
+   "issue_id": 3047574658,
+   "created_at": "2025-05-08T01:51:36Z"
+  },
+  {
+   "repo": "Gakuto1112/Stormworks-JapaneseTranslation",
+   "number": 35,
+   "issue_id": 3047574693,
+   "created_at": "2025-05-08T01:51:38Z"
+  },
+  {
+   "repo": "sambit-giri/tools21cm",
+   "number": 68,
+   "issue_id": 3047574750,
+   "created_at": "2025-05-08T01:51:41Z"
+  },
+  {
+   "repo": "fessionalpro/professional-razor",
+   "number": 235,
+   "issue_id": 3047574824,
+   "created_at": "2025-05-08T01:51:43Z"
+  },
+  {
+   "repo": "OpenLiberty/open-liberty",
+   "number": 31487,
+   "issue_id": 3047574887,
+   "created_at": "2025-05-08T01:51:47Z"
+  },
+  {
+   "repo": "SpaceTheme/Steam-Custom-Artworks",
+   "number": 172,
+   "issue_id": 3047574899,
+   "created_at": "2025-05-08T01:51:48Z"
+  },
+  {
+   "repo": "canonical/checkbox",
+   "number": 1913,
+   "issue_id": 3047574926,
+   "created_at": "2025-05-08T01:51:50Z"
+  },
+  {
+   "repo": "piwawa/lobe-chat",
+   "number": 776,
+   "issue_id": 3047574939,
+   "created_at": "2025-05-08T01:51:51Z"
+  },
+  {
+   "repo": "MetaMask/metamask-design-system",
+   "number": 653,
+   "issue_id": 3047575017,
+   "created_at": "2025-05-08T01:51:55Z"
+  },
+  {
+   "repo": "GreatScottyMac/RooFlow",
+   "number": 61,
+   "issue_id": 3047575018,
+   "created_at": "2025-05-08T01:51:55Z"
+  },
+  {
+   "repo": "b8809040/Codesee-Sticker",
+   "number": 32,
+   "issue_id": 3047575016,
+   "created_at": "2025-05-08T01:51:55Z"
+  },
+  {
+   "repo": "ethandillon/LetterboxdDataVisualization",
+   "number": 1,
+   "issue_id": 3047575033,
+   "created_at": "2025-05-08T01:51:56Z"
+  },
+  {
+   "repo": "ArRstgi/UShare",
+   "number": 66,
+   "issue_id": 3047575041,
+   "created_at": "2025-05-08T01:51:57Z"
+  },
+  {
+   "repo": "iptv-org/iptv",
+   "number": 21575,
+   "issue_id": 3047575068,
+   "created_at": "2025-05-08T01:51:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-05-08T01:51:00Z",
+   "end_exclusive": "2025-05-08T01:52:00Z",
+   "total_count": 29,
+   "incomplete_results": false,
+   "enumerated": 29
+  }
+ ]
+}

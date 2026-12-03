@@ -1,0 +1,19 @@
+{
+  "source": "Kyoohan/issue-politeness commit 036540c:prep.py",
+  "definitions": {
+    "POLITE": {
+      "gratitude": "\\b(?:thanks?|thank you|thx|ty|appreciate[ds]?|appreciation|grateful|cheers)\\b",
+      "please": "\\b(?:please|pls|plz|kindly)\\b",
+      "greeting": "^\\W*(?:hi|hello|hey|dear|greetings|good (?:morning|afternoon|evening))\\b",
+      "apology": "\\b(?:sorry|apologi[sz]e|apologies|my bad|excuse me|forgive me)\\b",
+      "hedge": "\\b(?:could you|would you|would it be possible|is it possible|if possible|i was wondering|i wonder|would be (?:great|nice|awesome|helpful|appreciated)|it would help|i'?d (?:love|like) to|may i|might be|perhaps|maybe)\\b",
+      "praise": "\\b(?:great|awesome|amazing|fantastic|excellent|wonderful|nice|good|impressive|cool) (?:work|job|project|tool|app|software|library|product|feature|stuff)\\b|\\b(?:love|loving|enjoy(?:ing)?|like) (?:ollama|deno|go|open ?webui|this (?:project|tool|app|library|product|software|feature)|the (?:project|tool|app|library|product|software)|your (?:work|project|tool))\\b|\\bkeep up the (?:good|great) work\\b|\\bthanks? for (?:the|this|your|all)\\b"
+    },
+    "RUDE": {
+      "urgency": "\\b(?:asap|urgent(?:ly)?|immediately|right now|hurry)\\b",
+      "complaint": "\\b(?:useless|terrible|ridiculous|annoying|wtf|garbage|stupid|pathetic|horrible|unacceptable|joke|lazy|incompetent|shame|disappointed|frustrat(?:ed|ing))\\b",
+      "shouting": "(?:!{2,}|\\?{2,}|\\?!|!\\?)",
+      "demand": "\\b(?:fix (?:this|it) now|you (?:need|have|must) to fix|still not fixed|how hard (?:is|can) it)\\b"
+    }
+  }
+}

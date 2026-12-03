@@ -1,0 +1,81 @@
+{
+ "repo": "the-omega-institute/trureturing",
+ "repo_id": 1296799024,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 858
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "the-omega-institute/trureturing",
+  "databaseId": 1296799024,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
+  "createdAt": "2026-07-10T18:31:21Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 11031
+  },
+  "primaryLanguage": {
+   "name": "Lean"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "automated-reasoning"
+     }
+    },
+    {
+     "topic": {
+      "name": "formal-verification"
+     }
+    },
+    {
+     "topic": {
+      "name": "lean4"
+     }
+    },
+    {
+     "topic": {
+      "name": "mathematics"
+     }
+    },
+    {
+     "topic": {
+      "name": "scientific-discovery"
+     }
+    },
+    {
+     "topic": {
+      "name": "theorem-proving"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "17c27d123655a346390601a91810ff651850cd48"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1296799024/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 5148
+}

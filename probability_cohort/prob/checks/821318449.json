@@ -1,0 +1,46 @@
+{
+ "repo": "TroonCataroon/Troon-Stats",
+ "repo_id": 821318449,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TroonCataroon/Troon-Stats",
+  "databaseId": 821318449,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2024-06-28T09:19:10Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 33
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f8b497040288b34cfadb6e806b3143d72cdce929"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/821318449/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "tikoci/quickchr",
+ "repo_id": 1216363690,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 11,
+  "2026Q3": 84
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tikoci/quickchr",
+  "databaseId": 1216363690,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "`quickchr` - Fastest path to MikroTik RouterOS CHR instance for testing and scripts -– agent ready, human friendly",
+  "createdAt": "2026-04-20T20:39:49Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 190
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "bun"
+     }
+    },
+    {
+     "topic": {
+      "name": "chr"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "copilot-enabled"
+     }
+    },
+    {
+     "topic": {
+      "name": "mikrotik"
+     }
+    },
+    {
+     "topic": {
+      "name": "routeros"
+     }
+    },
+    {
+     "topic": {
+      "name": "testing-library"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "00a7f3183a4393a87eedc2e13cb9e01fd7f1e383"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1216363690/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109
+}

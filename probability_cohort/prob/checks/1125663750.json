@@ -1,0 +1,101 @@
+{
+ "repo": "yonatangross/orchestkit",
+ "repo_id": 1125663750,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 2,
+  "2026Q3": 10
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yonatangross/orchestkit",
+  "databaseId": 1125663750,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install `ork` for stable (v10.x).",
+  "createdAt": "2025-12-31T05:58:52Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2283
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-development"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "langgraph"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastapi"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3dec2e0b502c7b75c6a530fee388c5199742e516"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1125663750/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2215
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "micseydel/tinker-casting",
+ "repo_id": 873915994,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 873915994,
+  "nameWithOwner": "micseydel/tinker-casting",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-10-17T00:12:00Z",
+  "description": "Passion project combining personal knowledge management with the actor model",
+  "primaryLanguage": {
+   "name": "Scala"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39780db504625c3a6192b86e1c4be0679f066305"
+   }
+  },
+  "recent": {
+   "totalCount": 18
+  }
+ },
+ "frame_path": "screen-cache-v1/873915994/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 13
+}

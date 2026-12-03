@@ -1,0 +1,61 @@
+{
+ "repo": "altaurog/pgcopy",
+ "repo_id": 40563281,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "altaurog/pgcopy",
+  "databaseId": 40563281,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "fast data loading with binary copy",
+  "createdAt": "2015-08-11T20:20:45Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 30
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "postgresql"
+     }
+    },
+    {
+     "topic": {
+      "name": "bulk-loader"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9665ec4b6b063279700f99808f5c2e4f16bf1282"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/40563281/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2
+}

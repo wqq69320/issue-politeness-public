@@ -1,0 +1,91 @@
+{
+ "repo": "bwendell/gemini-desktop",
+ "repo_id": 1117224620,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 23,
+  "2026Q2": 25,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "bwendell/gemini-desktop",
+  "databaseId": 1117224620,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "⚠️ On hiatus / not actively maintained — Native desktop client for Google Gemini on Windows, macOS, and Linux. Global hotkeys, Spotlight-style Quick Chat, zero data collection.",
+  "createdAt": "2025-12-16T02:30:37Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 63
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "chatbot"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "gemini"
+     }
+    },
+    {
+     "topic": {
+      "name": "gemini-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "google-gemini"
+     }
+    },
+    {
+     "topic": {
+      "name": "privacy-focused"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6dae4a7e88fba61a4e17aa3a58902c7a2c4f779e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1117224620/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

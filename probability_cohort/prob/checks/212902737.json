@@ -1,0 +1,48 @@
+{
+ "repo": "eclipsesource/theia",
+ "repo_id": 212902737,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 12,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 212902737,
+  "nameWithOwner": "eclipsesource/theia",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-10-04T21:08:41Z",
+  "description": "Eclipse Theia is a cloud & desktop IDE framework implemented in TypeScript.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "EPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c1feaf3f9adaa19555ccbc4eff7214b5a6601f53"
+   }
+  },
+  "recent": {
+   "totalCount": 129
+  }
+ },
+ "frame_path": "screen-cache-v1/212902737/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

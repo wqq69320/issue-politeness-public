@@ -1,0 +1,46 @@
+{
+ "repo": "PBYetml/PROG_PRJ1_S2_SolusEtudiants",
+ "repo_id": 947873376,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 947873376,
+  "nameWithOwner": "PBYetml/PROG_PRJ1_S2_SolusEtudiants",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-13T11:35:24Z",
+  "description": "Dépot lié aux résultats des étudiants ",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0e359b6f02b50833b17dff843fe40c0ca09ad6a9"
+   }
+  },
+  "recent": {
+   "totalCount": 31
+  }
+ },
+ "frame_path": "screen-cache-v1/947873376/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 31
+}

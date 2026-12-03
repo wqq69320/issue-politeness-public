@@ -1,0 +1,46 @@
+{
+ "repo": "ZCW-Spring2025-Delta/ZipTube",
+ "repo_id": 976808171,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 12,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 976808171,
+  "nameWithOwner": "ZCW-Spring2025-Delta/ZipTube",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-02T19:38:50Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7463aa84d70c8f5ced0a0cd37d11f232ec17a58d"
+   }
+  },
+  "recent": {
+   "totalCount": 54
+  }
+ },
+ "frame_path": "screen-cache-v1/976808171/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 54
+}

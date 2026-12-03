@@ -1,0 +1,48 @@
+{
+ "repo": "ClearskyApp06/ClearskyUI",
+ "repo_id": 724798842,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 724798842,
+  "nameWithOwner": "ClearskyApp06/ClearskyUI",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-11-28T20:19:22Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0b9808039ed90278c2d1d56b083c7ded25fd3c8d"
+   }
+  },
+  "recent": {
+   "totalCount": 108
+  }
+ },
+ "frame_path": "screen-cache-v1/724798842/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69
+}

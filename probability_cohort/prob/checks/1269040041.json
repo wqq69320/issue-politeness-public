@@ -1,0 +1,48 @@
+{
+ "repo": "y-krn/wiz-mobile-rpg",
+ "repo_id": 1269040041,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "y-krn/wiz-mobile-rpg",
+  "databaseId": 1269040041,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Wizardry-inspired solo depth-attack roguelite for mobile browsers.",
+  "createdAt": "2026-06-14T08:29:24Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1117
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ad7282a3ae81943ace490fb6b67db3dc406b2ed8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1269040041/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1117
+}

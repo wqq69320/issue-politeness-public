@@ -1,0 +1,48 @@
+{
+ "repo": "IntensiveCoLearning/Web3_Internship_Program",
+ "repo_id": 1026568173,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "IntensiveCoLearning/Web3_Internship_Program",
+  "databaseId": 1026568173,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Web3 实习计划",
+  "createdAt": "2025-07-26T06:33:00Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 699
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "048eb631c9dd027e2d0a2d3bfa11f3e7790f14fb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1026568173/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

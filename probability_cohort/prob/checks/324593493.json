@@ -1,0 +1,101 @@
+{
+ "repo": "vaadin/web-components",
+ "repo_id": 324593493,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 61,
+  "2025Q2": 36,
+  "2025Q3": 45,
+  "2025Q4": 33,
+  "2026Q1": 49,
+  "2026Q2": 42,
+  "2026Q3": 38
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vaadin/web-components",
+  "databaseId": 324593493,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A set of high-quality standards based web components for enterprise web applications. Part of Vaadin 20+",
+  "createdAt": "2020-12-26T16:28:50Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 3215
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "vaadin"
+     }
+    },
+    {
+     "topic": {
+      "name": "webcomponents"
+     }
+    },
+    {
+     "topic": {
+      "name": "custom-elements"
+     }
+    },
+    {
+     "topic": {
+      "name": "ui-components"
+     }
+    },
+    {
+     "topic": {
+      "name": "ui-kit"
+     }
+    },
+    {
+     "topic": {
+      "name": "design-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "design-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "web-components"
+     }
+    },
+    {
+     "topic": {
+      "name": "ui-library"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6f13fef23a0d46f85b014ec24dce51a4c58ee72c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/324593493/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 646,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "6f13fef23a0d46f85b014ec24dce51a4c58ee72c",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

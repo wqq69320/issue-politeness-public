@@ -1,0 +1,96 @@
+{
+ "repo": "jiripolasek/EditorBar",
+ "repo_id": 727147209,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 3,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jiripolasek/EditorBar",
+  "databaseId": 727147209,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Editor Bar is a Visual Studio extension designed to enhance your coding experience. It displays the path of the current file along with the name of the current project, making it easier to manage files with the same name in different projects within a solution.",
+  "createdAt": "2023-12-04T09:29:08Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 86
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "breadcrumbs"
+     }
+    },
+    {
+     "topic": {
+      "name": "roslyn"
+     }
+    },
+    {
+     "topic": {
+      "name": "visual-studio"
+     }
+    },
+    {
+     "topic": {
+      "name": "visual-studio-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "csharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "visualstudio2022"
+     }
+    },
+    {
+     "topic": {
+      "name": "vs2022"
+     }
+    },
+    {
+     "topic": {
+      "name": "vs2026"
+     }
+    },
+    {
+     "topic": {
+      "name": "visualstudio2026"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e3bd3f0695cf3a7aaa9d411e2ca7c4b03454f42d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/727147209/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

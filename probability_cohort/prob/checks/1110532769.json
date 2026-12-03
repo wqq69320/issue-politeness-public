@@ -1,0 +1,48 @@
+{
+ "repo": "IT-Academy-BCN/ita-challenges",
+ "repo_id": 1110532769,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 20,
+  "2026Q2": 18,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "IT-Academy-BCN/ita-challenges",
+  "databaseId": 1110532769,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Monorepo for the ItaChallenges platform. This repository centralizes the backend and frontend codebases, shared modules, and project documentation to support the development of the IT Academy's challenge-based learning system.",
+  "createdAt": "2025-12-05T10:35:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 718
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "09b542e7732f4b25a04c289359fa391481cc4e11"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1110532769/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 718
+}

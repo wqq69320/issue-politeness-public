@@ -1,0 +1,17 @@
+{
+ "repo": "wwsqaured/up",
+ "repo_id": 388941927,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "wwsqaured/up",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/wwsqaured/up",
+  "evidence_urls": [
+   "https://github.com/wwsqaured/up/issues/943",
+   "https://github.com/wwsqaured/up/issues/1004",
+   "https://github.com/wwsqaured/up/issues/1003"
+  ]
+ }
+}

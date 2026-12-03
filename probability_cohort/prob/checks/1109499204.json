@@ -1,0 +1,48 @@
+{
+ "repo": "Eliina111/minimal-disclosure-identity-wallet",
+ "repo_id": 1109499204,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Eliina111/minimal-disclosure-identity-wallet",
+  "databaseId": 1109499204,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-12-03T22:19:22Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 40
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8ab5e2857870e1788fb54f7d801493ce93872461"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1109499204/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40
+}

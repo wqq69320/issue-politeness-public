@@ -1,0 +1,101 @@
+{
+ "repo": "uplbtools/room-tba",
+ "repo_id": 1141885547,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "uplbtools/room-tba",
+  "databaseId": 1141885547,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open-source campus map + class finder. Search a room or course, see schedules, route to it, works offline. Flagship: UPLB (~12k students, 50k+ monthly page views). Independent forks at UP Visayas, UP Baguio, and BulSU.",
+  "createdAt": "2026-01-25T15:49:34Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 416
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "campus-map"
+     }
+    },
+    {
+     "topic": {
+      "name": "offline-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "openstreetmap"
+     }
+    },
+    {
+     "topic": {
+      "name": "pwa"
+     }
+    },
+    {
+     "topic": {
+      "name": "students"
+     }
+    },
+    {
+     "topic": {
+      "name": "svelte"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "uplb"
+     }
+    },
+    {
+     "topic": {
+      "name": "astro"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-data"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5b3d2d16ae40994705268ddcd8f20bd7502f3229"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1141885547/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 416
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "clarin-eric/ParlaMint",
+ "repo_id": 320000055,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 320000055,
+  "nameWithOwner": "clarin-eric/ParlaMint",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-12-09T15:33:05Z",
+  "description": "ParlaMint: Comparable Parliamentary Corpora",
+  "primaryLanguage": {
+   "name": "XSLT"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d5e880fbbd173570ced8b5683bacc0043b326a90"
+   }
+  },
+  "recent": {
+   "totalCount": 49
+  }
+ },
+ "frame_path": "screen-cache-v1/320000055/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "jj-for-everyone/jj-for-everyone.github.io",
+ "repo_id": 1026389717,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 9,
+  "2025Q4": 3,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1026389717,
+  "nameWithOwner": "jj-for-everyone/jj-for-everyone.github.io",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-07-25T19:58:20Z",
+  "description": "A Jujutsu tutorial that requires no previous experience with Git or other version control systems.",
+  "primaryLanguage": {
+   "name": "CSS"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ee29abecb8fdf7ed4f78e371914e15c734d65230"
+   }
+  },
+  "recent": {
+   "totalCount": 18
+  }
+ },
+ "frame_path": "screen-cache-v1/1026389717/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

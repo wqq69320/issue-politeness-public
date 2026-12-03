@@ -1,0 +1,17 @@
+{
+ "repo": "step-security-experiments/canary-tls",
+ "repo_id": 743656317,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "step-security-experiments/canary-tls",
+  "exclude": true,
+  "reason": "Canary workflow test repository generating repeated push notifications.",
+  "url": "https://github.com/step-security-experiments/canary-tls",
+  "evidence_urls": [
+   "https://github.com/step-security-experiments/canary-tls/issues/6913",
+   "https://github.com/step-security-experiments/canary-tls/issues/13398",
+   "https://github.com/step-security-experiments/canary-tls/issues/13397"
+  ]
+ }
+}

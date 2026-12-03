@@ -1,0 +1,50 @@
+{
+ "repo": "minyic7/fuzhou-mahjong",
+ "repo_id": 1194554444,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "minyic7/fuzhou-mahjong",
+  "databaseId": 1194554444,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-28T14:13:09Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 333
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "363852e1f29c22d846fcbc715499a1ed2d59e208"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1194554444/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

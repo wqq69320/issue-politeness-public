@@ -1,0 +1,17 @@
+{
+ "repo": "Py-Contributors/support",
+ "repo_id": 551104356,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "Py-Contributors/support",
+  "exclude": true,
+  "reason": "Community organization membership invitation queue.",
+  "url": "https://github.com/Py-Contributors/support",
+  "evidence_urls": [
+   "https://github.com/Py-Contributors/support/issues/687",
+   "https://github.com/Py-Contributors/support/issues/1020",
+   "https://github.com/Py-Contributors/support/issues/1019"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+cohort,method,n,spearman_vs_polite_n
+unique_union,tfidf_cls,23035,0.2522257469507811
+unique_union,tfidf_reg,23035,0.25431364042966215
+unique_union,strat_cls,23035,0.36797792675010216
+unique_union,strat_tfidf,23035,0.3233803201860724
+expansion,tfidf_cls,9783,0.2453070134073042
+expansion,tfidf_reg,9783,0.24631359756988436
+expansion,strat_cls,9783,0.34675207330232016
+expansion,strat_tfidf,9783,0.3088512011898182
+probability_unweighted,tfidf_cls,13253,0.25590183682985623
+probability_unweighted,tfidf_reg,13253,0.2587090233443732
+probability_unweighted,strat_cls,13253,0.3827034305978491
+probability_unweighted,strat_tfidf,13253,0.33286666985043406

@@ -1,0 +1,50 @@
+{
+ "repo": "ObliviousHarmony/fotd-server",
+ "repo_id": 1044803430,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ObliviousHarmony/fotd-server",
+  "databaseId": 1044803430,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A server emulator for the MMORPG \"Face of Mankind: Fall of the Dominion\"",
+  "createdAt": "2025-08-26T08:29:15Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 73
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c99dd398bb8a5114f427de3c0f376614a507adc8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1044803430/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 73
+}

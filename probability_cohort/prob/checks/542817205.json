@@ -1,0 +1,345 @@
+{
+ "repo": "GnuCash-Pocket/gnucash-android",
+ "repo_id": 542817205,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 65,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 15,
+  "2025Q3": 4,
+  "2025Q4": 14,
+  "2026Q1": 2,
+  "2026Q2": 6,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 325,
+   "created_at": "2025-06-01T22:36:45Z"
+  },
+  {
+   "number": 481,
+   "created_at": "2026-05-19T09:22:42Z"
+  },
+  {
+   "number": 526,
+   "created_at": "2026-10-18T15:56:07Z"
+  },
+  {
+   "number": 428,
+   "created_at": "2025-11-19T03:02:28Z"
+  },
+  {
+   "number": 475,
+   "created_at": "2026-05-10T21:47:16Z"
+  },
+  {
+   "number": 492,
+   "created_at": "2026-07-26T03:14:12Z"
+  },
+  {
+   "number": 393,
+   "created_at": "2025-09-11T15:37:31Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-02-03T18:52:09Z"
+  },
+  {
+   "number": 323,
+   "created_at": "2025-05-31T19:24:54Z"
+  },
+  {
+   "number": 317,
+   "created_at": "2025-05-25T08:32:04Z"
+  },
+  {
+   "number": 316,
+   "created_at": "2025-05-24T10:09:15Z"
+  },
+  {
+   "number": 461,
+   "created_at": "2026-02-24T11:22:59Z"
+  },
+  {
+   "number": 448,
+   "created_at": "2025-12-21T00:37:54Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2026-07-25T09:56:40Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2025-03-03T19:09:00Z"
+  },
+  {
+   "number": 284,
+   "created_at": "2025-03-13T07:54:23Z"
+  },
+  {
+   "number": 497,
+   "created_at": "2026-08-31T09:37:25Z"
+  },
+  {
+   "number": 229,
+   "created_at": "2025-01-03T14:43:49Z"
+  },
+  {
+   "number": 447,
+   "created_at": "2025-12-16T11:18:15Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2025-05-24T09:01:05Z"
+  },
+  {
+   "number": 334,
+   "created_at": "2025-06-08T10:51:30Z"
+  },
+  {
+   "number": 416,
+   "created_at": "2025-11-02T15:44:06Z"
+  },
+  {
+   "number": 322,
+   "created_at": "2025-05-29T15:18:03Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2025-07-08T19:00:37Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2025-01-25T16:02:48Z"
+  },
+  {
+   "number": 523,
+   "created_at": "2026-10-15T08:52:59Z"
+  },
+  {
+   "number": 482,
+   "created_at": "2026-05-19T18:39:49Z"
+  },
+  {
+   "number": 490,
+   "created_at": "2026-07-16T16:22:38Z"
+  },
+  {
+   "number": 259,
+   "created_at": "2025-02-09T04:35:08Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2025-08-01T09:12:52Z"
+  },
+  {
+   "number": 503,
+   "created_at": "2026-09-29T03:05:48Z"
+  },
+  {
+   "number": 454,
+   "created_at": "2026-01-30T10:24:20Z"
+  },
+  {
+   "number": 302,
+   "created_at": "2025-05-13T17:16:22Z"
+  },
+  {
+   "number": 433,
+   "created_at": "2025-11-23T01:30:01Z"
+  },
+  {
+   "number": 330,
+   "created_at": "2025-06-06T00:40:59Z"
+  },
+  {
+   "number": 485,
+   "created_at": "2026-05-29T14:11:55Z"
+  },
+  {
+   "number": 466,
+   "created_at": "2026-04-14T16:07:08Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2025-03-03T19:05:38Z"
+  },
+  {
+   "number": 424,
+   "created_at": "2025-11-17T16:34:46Z"
+  },
+  {
+   "number": 479,
+   "created_at": "2026-05-12T19:10:37Z"
+  },
+  {
+   "number": 411,
+   "created_at": "2025-10-21T20:49:41Z"
+  },
+  {
+   "number": 510,
+   "created_at": "2026-10-02T05:53:25Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2025-12-04T20:53:08Z"
+  },
+  {
+   "number": 367,
+   "created_at": "2025-06-30T05:48:59Z"
+  },
+  {
+   "number": 443,
+   "created_at": "2025-12-04T21:04:08Z"
+  },
+  {
+   "number": 381,
+   "created_at": "2025-07-18T01:54:35Z"
+  },
+  {
+   "number": 502,
+   "created_at": "2026-09-27T20:38:35Z"
+  },
+  {
+   "number": 419,
+   "created_at": "2025-11-14T09:06:39Z"
+  },
+  {
+   "number": 524,
+   "created_at": "2026-10-16T07:23:33Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2025-03-20T15:04:54Z"
+  },
+  {
+   "number": 527,
+   "created_at": "2026-10-21T06:29:50Z"
+  },
+  {
+   "number": 445,
+   "created_at": "2025-12-07T09:08:55Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2025-06-30T06:05:09Z"
+  },
+  {
+   "number": 417,
+   "created_at": "2025-11-02T22:30:02Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2025-02-15T14:58:10Z"
+  },
+  {
+   "number": 413,
+   "created_at": "2025-10-25T16:38:31Z"
+  },
+  {
+   "number": 313,
+   "created_at": "2025-05-24T00:09:12Z"
+  },
+  {
+   "number": 350,
+   "created_at": "2025-06-16T13:23:53Z"
+  },
+  {
+   "number": 287,
+   "created_at": "2025-03-19T11:51:10Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2025-03-08T12:22:47Z"
+  },
+  {
+   "number": 525,
+   "created_at": "2026-10-18T11:20:08Z"
+  },
+  {
+   "number": 368,
+   "created_at": "2025-06-30T05:59:31Z"
+  },
+  {
+   "number": 444,
+   "created_at": "2025-12-06T21:07:40Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2025-02-15T19:04:25Z"
+  },
+  {
+   "number": 329,
+   "created_at": "2025-06-04T19:48:24Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "GnuCash-Pocket/gnucash-android",
+  "databaseId": 542817205,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GnuCash Pocket – a mobile companion app for Gnucash desktop application (https://github.com/Gnucash/gnucash). Developed independently of GnuCash.",
+  "createdAt": "2022-09-28T22:28:24Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 169
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "budget"
+     }
+    },
+    {
+     "topic": {
+      "name": "budget-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "budget-tracker"
+     }
+    },
+    {
+     "topic": {
+      "name": "finance"
+     }
+    },
+    {
+     "topic": {
+      "name": "finance-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "finance-management"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3e8a9a976a0aa8d20c8d0edb1fe7c0dbaf950501"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/542817205/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 85,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "repo": "microsoft/openvmm",
+ "repo_id": 765938063,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 241,
+ "quarter_counts": {
+  "2025Q1": 49,
+  "2025Q2": 31,
+  "2025Q3": 29,
+  "2025Q4": 25,
+  "2026Q1": 40,
+  "2026Q2": 15,
+  "2026Q3": 44
+ },
+ "pi_issue_given_repo": 0.4149377593360996,
+ "selected": [
+  {
+   "number": 1594,
+   "created_at": "2025-06-25T17:21:31Z"
+  },
+  {
+   "number": 1011,
+   "created_at": "2025-03-11T18:49:43Z"
+  },
+  {
+   "number": 4520,
+   "created_at": "2026-09-28T23:04:53Z"
+  },
+  {
+   "number": 4750,
+   "created_at": "2026-10-25T18:04:56Z"
+  },
+  {
+   "number": 1827,
+   "created_at": "2025-08-08T17:18:47Z"
+  },
+  {
+   "number": 4426,
+   "created_at": "2026-09-14T16:34:44Z"
+  },
+  {
+   "number": 4324,
+   "created_at": "2026-08-26T20:25:27Z"
+  },
+  {
+   "number": 3048,
+   "created_at": "2026-03-18T20:59:17Z"
+  },
+  {
+   "number": 650,
+   "created_at": "2025-01-10T20:31:01Z"
+  },
+  {
+   "number": 3897,
+   "created_at": "2026-07-08T20:33:38Z"
+  },
+  {
+   "number": 4441,
+   "created_at": "2026-09-14T16:36:41Z"
+  },
+  {
+   "number": 2412,
+   "created_at": "2025-11-14T07:22:15Z"
+  },
+  {
+   "number": 1689,
+   "created_at": "2025-07-14T12:56:49Z"
+  },
+  {
+   "number": 4411,
+   "created_at": "2026-09-10T18:48:53Z"
+  },
+  {
+   "number": 1932,
+   "created_at": "2025-08-28T17:43:04Z"
+  },
+  {
+   "number": 3540,
+   "created_at": "2026-05-20T20:56:41Z"
+  },
+  {
+   "number": 952,
+   "created_at": "2025-03-04T20:05:07Z"
+  },
+  {
+   "number": 2937,
+   "created_at": "2026-03-11T04:04:31Z"
+  },
+  {
+   "number": 766,
+   "created_at": "2025-02-03T18:53:33Z"
+  },
+  {
+   "number": 610,
+   "created_at": "2025-01-03T22:24:14Z"
+  },
+  {
+   "number": 816,
+   "created_at": "2025-02-07T19:55:34Z"
+  },
+  {
+   "number": 1191,
+   "created_at": "2025-04-16T16:29:35Z"
+  },
+  {
+   "number": 1685,
+   "created_at": "2025-07-11T21:33:27Z"
+  },
+  {
+   "number": 3066,
+   "created_at": "2026-03-19T18:36:07Z"
+  },
+  {
+   "number": 3304,
+   "created_at": "2026-04-16T19:57:30Z"
+  },
+  {
+   "number": 4518,
+   "created_at": "2026-09-28T22:42:59Z"
+  },
+  {
+   "number": 3302,
+   "created_at": "2026-04-16T19:56:12Z"
+  },
+  {
+   "number": 1534,
+   "created_at": "2025-06-18T00:17:05Z"
+  },
+  {
+   "number": 2202,
+   "created_at": "2025-10-17T16:08:32Z"
+  },
+  {
+   "number": 698,
+   "created_at": "2025-01-21T21:12:47Z"
+  },
+  {
+   "number": 1862,
+   "created_at": "2025-08-14T18:27:02Z"
+  },
+  {
+   "number": 2931,
+   "created_at": "2026-03-10T23:03:31Z"
+  },
+  {
+   "number": 2761,
+   "created_at": "2026-02-05T17:17:03Z"
+  },
+  {
+   "number": 1058,
+   "created_at": "2025-03-18T17:14:28Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2025-02-28T18:32:18Z"
+  },
+  {
+   "number": 2134,
+   "created_at": "2025-10-09T21:05:03Z"
+  },
+  {
+   "number": 3079,
+   "created_at": "2026-03-20T17:57:03Z"
+  },
+  {
+   "number": 3303,
+   "created_at": "2026-04-16T19:56:26Z"
+  },
+  {
+   "number": 4432,
+   "created_at": "2026-09-14T16:35:27Z"
+  },
+  {
+   "number": 2133,
+   "created_at": "2025-10-09T18:04:22Z"
+  },
+  {
+   "number": 4425,
+   "created_at": "2026-09-14T16:34:41Z"
+  },
+  {
+   "number": 2322,
+   "created_at": "2025-10-30T21:58:32Z"
+  },
+  {
+   "number": 1684,
+   "created_at": "2025-07-11T19:32:13Z"
+  },
+  {
+   "number": 4316,
+   "created_at": "2026-08-26T14:08:32Z"
+  },
+  {
+   "number": 4274,
+   "created_at": "2026-08-18T00:16:33Z"
+  },
+  {
+   "number": 689,
+   "created_at": "2025-01-17T07:34:55Z"
+  },
+  {
+   "number": 1664,
+   "created_at": "2025-07-08T19:39:48Z"
+  },
+  {
+   "number": 1066,
+   "created_at": "2025-03-19T02:15:21Z"
+  },
+  {
+   "number": 3253,
+   "created_at": "2026-04-11T09:54:34Z"
+  },
+  {
+   "number": 3123,
+   "created_at": "2026-03-24T23:03:32Z"
+  },
+  {
+   "number": 3096,
+   "created_at": "2026-03-22T16:18:15Z"
+  },
+  {
+   "number": 688,
+   "created_at": "2025-01-17T07:27:04Z"
+  },
+  {
+   "number": 4422,
+   "created_at": "2026-09-14T16:34:34Z"
+  },
+  {
+   "number": 4715,
+   "created_at": "2026-10-21T07:24:03Z"
+  },
+  {
+   "number": 3301,
+   "created_at": "2026-04-16T19:56:01Z"
+  },
+  {
+   "number": 3095,
+   "created_at": "2026-03-22T16:18:03Z"
+  },
+  {
+   "number": 2803,
+   "created_at": "2026-02-11T23:44:23Z"
+  },
+  {
+   "number": 3107,
+   "created_at": "2026-03-23T19:14:59Z"
+  },
+  {
+   "number": 2940,
+   "created_at": "2026-03-11T05:52:59Z"
+  },
+  {
+   "number": 849,
+   "created_at": "2025-02-13T15:25:51Z"
+  },
+  {
+   "number": 755,
+   "created_at": "2025-01-31T19:27:36Z"
+  },
+  {
+   "number": 2938,
+   "created_at": "2026-03-11T04:04:45Z"
+  },
+  {
+   "number": 2926,
+   "created_at": "2026-03-10T21:12:32Z"
+  },
+  {
+   "number": 3363,
+   "created_at": "2026-04-23T18:02:37Z"
+  },
+  {
+   "number": 2954,
+   "created_at": "2026-03-12T19:15:19Z"
+  },
+  {
+   "number": 1796,
+   "created_at": "2025-07-31T19:19:41Z"
+  },
+  {
+   "number": 3797,
+   "created_at": "2026-06-23T17:55:04Z"
+  },
+  {
+   "number": 1523,
+   "created_at": "2025-06-16T18:43:48Z"
+  },
+  {
+   "number": 4442,
+   "created_at": "2026-09-14T16:36:43Z"
+  },
+  {
+   "number": 3025,
+   "created_at": "2026-03-17T17:28:41Z"
+  },
+  {
+   "number": 1595,
+   "created_at": "2025-06-25T18:56:39Z"
+  },
+  {
+   "number": 1367,
+   "created_at": "2025-05-16T00:08:47Z"
+  },
+  {
+   "number": 3061,
+   "created_at": "2026-03-19T04:19:36Z"
+  },
+  {
+   "number": 2028,
+   "created_at": "2025-09-19T22:39:51Z"
+  },
+  {
+   "number": 2010,
+   "created_at": "2025-09-15T22:22:16Z"
+  },
+  {
+   "number": 1596,
+   "created_at": "2025-06-25T18:58:09Z"
+  },
+  {
+   "number": 695,
+   "created_at": "2025-01-20T19:13:52Z"
+  },
+  {
+   "number": 1524,
+   "created_at": "2025-06-16T18:46:14Z"
+  },
+  {
+   "number": 2757,
+   "created_at": "2026-02-05T00:20:49Z"
+  },
+  {
+   "number": 1719,
+   "created_at": "2025-07-18T04:35:34Z"
+  },
+  {
+   "number": 3705,
+   "created_at": "2026-06-10T11:11:49Z"
+  },
+  {
+   "number": 2185,
+   "created_at": "2025-10-16T12:57:04Z"
+  },
+  {
+   "number": 2307,
+   "created_at": "2025-10-29T18:03:38Z"
+  },
+  {
+   "number": 2718,
+   "created_at": "2026-01-30T20:19:27Z"
+  },
+  {
+   "number": 2100,
+   "created_at": "2025-10-07T04:06:36Z"
+  },
+  {
+   "number": 693,
+   "created_at": "2025-01-20T19:08:21Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2025-07-18T21:44:51Z"
+  },
+  {
+   "number": 658,
+   "created_at": "2025-01-13T17:24:10Z"
+  },
+  {
+   "number": 4435,
+   "created_at": "2026-09-14T16:36:02Z"
+  },
+  {
+   "number": 1680,
+   "created_at": "2025-07-10T21:11:39Z"
+  },
+  {
+   "number": 2617,
+   "created_at": "2026-01-07T18:26:31Z"
+  },
+  {
+   "number": 2175,
+   "created_at": "2025-10-15T18:49:02Z"
+  },
+  {
+   "number": 3093,
+   "created_at": "2026-03-22T16:17:48Z"
+  },
+  {
+   "number": 759,
+   "created_at": "2025-01-31T22:25:36Z"
+  },
+  {
+   "number": 686,
+   "created_at": "2025-01-17T07:11:02Z"
+  },
+  {
+   "number": 852,
+   "created_at": "2025-02-13T20:36:57Z"
+  },
+  {
+   "number": 4445,
+   "created_at": "2026-09-14T16:37:13Z"
+  },
+  {
+   "number": 1683,
+   "created_at": "2025-07-10T23:30:22Z"
+  },
+  {
+   "number": 1743,
+   "created_at": "2025-07-22T18:37:41Z"
+  },
+  {
+   "number": 756,
+   "created_at": "2025-01-31T19:30:10Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 765938063,
+  "nameWithOwner": "microsoft/openvmm",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-01T23:12:38Z",
+  "description": "Home of OpenVMM and OpenHCL",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f851f488350dfc30515c00f4c56921bccdb2902c"
+   }
+  },
+  "recent": {
+   "totalCount": 498
+  }
+ },
+ "frame_path": "screen-cache-v1/765938063/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 376,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

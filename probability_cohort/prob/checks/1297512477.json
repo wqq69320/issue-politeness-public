@@ -1,0 +1,48 @@
+{
+ "repo": "su-chiachang/ios-stts",
+ "repo_id": 1297512477,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "su-chiachang/ios-stts",
+  "databaseId": 1297512477,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-07-11T14:30:13Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "Swift"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39a7b8d3c44b393a5a7063a1def8e7deb06f7304"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1297512477/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 75
+}

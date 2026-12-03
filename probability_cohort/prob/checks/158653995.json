@@ -1,0 +1,50 @@
+{
+ "repo": "mtrojnar/osslsigncode",
+ "repo_id": 158653995,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 8,
+  "2025Q3": 5,
+  "2025Q4": 10,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mtrojnar/osslsigncode",
+  "databaseId": 158653995,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OpenSSL-based Authenticode signing for PE, CAB, CAT, MSI, APPX, and script file",
+  "createdAt": "2018-11-22T06:43:20Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 207
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8cdb811d04caa64db9cae2403f12458569a9daa0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/158653995/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

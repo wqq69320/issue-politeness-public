@@ -1,0 +1,297 @@
+{
+  "source": "large.sqlite final_sample, interim snapshot with 1794 large rows across nine projects. First 36 smallest SHA256(pc-ling-v1:20261201:{repo}#{number}), 4 additional SiYuan rows by same rank. Blinded to all response columns and labels.",
+  "general_random": {
+    "n": 36,
+    "authored_english": 35,
+    "raw_log_only": 1
+  },
+  "targeted_extra_siyuan": {
+    "n": 4,
+    "authored_english": 1,
+    "literal_error_only": 1,
+    "chinese_dominant": 2
+  },
+  "further_context": "Several Bryntum threads quote forum reports. Those contain English prose, but original author and tracker author may differ. One very short tracking instruction accepted as authored English. General sample is from an interim selection, not the complete final release.",
+  "review": [
+    {
+      "repo": "microsoft/WSL",
+      "number": 40734,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 13690,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 44409,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "oxc-project/oxc",
+      "number": 25290,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "dart-lang/sdk",
+      "number": 60869,
+      "arm": "seeded_large_random",
+      "assessment": "terminal_output_only",
+      "screen": "dart_flutter_terminal_output_only"
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 11599,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 41310,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 12296,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 14170,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 19003,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "shopware/shopware",
+      "number": 19865,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 14175,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "astral-sh/ty",
+      "number": 4529,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "shopware/shopware",
+      "number": 10604,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "shopware/shopware",
+      "number": 21306,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 39559,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 11789,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 19934,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 11706,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "Kilo-Org/kilocode",
+      "number": 10273,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 54442,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 17930,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 13296,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 55364,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 13068,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 38010,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "Kilo-Org/kilocode",
+      "number": 11346,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "Kilo-Org/kilocode",
+      "number": 9837,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 11046,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "oxc-project/oxc",
+      "number": 25934,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "dart-lang/sdk",
+      "number": 62072,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "openai/codex",
+      "number": 28080,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "astral-sh/ty",
+      "number": 3691,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "bryntum/bryntum",
+      "number": 12524,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "astral-sh/ty",
+      "number": 3703,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "microsoft/WSL",
+      "number": 12777,
+      "arm": "seeded_large_random",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 14658,
+      "arm": "targeted_siyuan",
+      "assessment": "literal_error_only",
+      "screen": "siyuan_verbatim_windows_error_only"
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 21002,
+      "arm": "targeted_siyuan",
+      "assessment": "chinese_prose_english_diagnostics",
+      "screen": "siyuan_no_english_after_diagnostic_sections"
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 14747,
+      "arm": "targeted_siyuan",
+      "assessment": "authored_english",
+      "screen": ""
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "number": 18401,
+      "arm": "targeted_siyuan",
+      "assessment": "chinese_prose_english_summary",
+      "screen": "siyuan_chinese_narrative_with_short_english_fragments"
+    }
+  ]
+}

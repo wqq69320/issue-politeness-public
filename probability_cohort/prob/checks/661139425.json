@@ -1,0 +1,50 @@
+{
+ "repo": "okube-ai/laktory",
+ "repo_id": 661139425,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 6,
+  "2026Q2": 1,
+  "2026Q3": 38
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "okube-ai/laktory",
+  "databaseId": 661139425,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A DataOps framework for building a lakehouse.",
+  "createdAt": "2023-07-01T23:04:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 89
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "07a9d0bcb890e1343ec8bf2d0965e4c96f73760a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/661139425/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78
+}

@@ -1,0 +1,66 @@
+{
+ "repo": "dovedalerailway/dovedale-map",
+ "repo_id": 945669566,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 0,
+  "2026Q1": 3,
+  "2026Q2": 3,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dovedalerailway/dovedale-map",
+  "databaseId": 945669566,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Dovedale Live Map",
+  "createdAt": "2025-03-09T23:45:11Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 26
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "bun"
+     }
+    },
+    {
+     "topic": {
+      "name": "live-map"
+     }
+    },
+    {
+     "topic": {
+      "name": "dovedale-railway"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "10d9c9e8d85605798b25fdd33997486edbea7b27"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/945669566/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26
+}

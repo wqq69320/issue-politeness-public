@@ -1,0 +1,48 @@
+{
+ "repo": "anita-agasaveeran/issues-api-testbed",
+ "repo_id": 1359622707,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "anita-agasaveeran/issues-api-testbed",
+  "databaseId": 1359622707,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-07T01:05:45Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 28
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e0f5c87f659e4623b365362189571b30e34b42b4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1359622707/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 28
+}

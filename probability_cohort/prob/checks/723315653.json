@@ -1,0 +1,91 @@
+{
+ "repo": "wnlen/clash-for-linux",
+ "repo_id": 723315653,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 10,
+  "2026Q2": 12,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "wnlen/clash-for-linux",
+  "databaseId": 723315653,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🐧 一个更完整、更优雅的 Linux Clash / Mihomo 代理运行平台",
+  "createdAt": "2023-11-25T09:22:41Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 209
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "clash-meta"
+     }
+    },
+    {
+     "topic": {
+      "name": "shell-script"
+     }
+    },
+    {
+     "topic": {
+      "name": "devops-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "openclaw"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "vpn"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "mihomo"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42c26d8ad44373980ef3e6c4113de3beedb3d876"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/723315653/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 155
+}

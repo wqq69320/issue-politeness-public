@@ -1,0 +1,48 @@
+{
+ "repo": "PNNL-CompBio/coderdata",
+ "repo_id": 586046589,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 586046589,
+  "nameWithOwner": "PNNL-CompBio/coderdata",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-01-06T19:51:07Z",
+  "description": "Dataset package for facile training and testing of machine learning/AI algorithms that predict drug response in cancer model systems. ",
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-2-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ba7392a4e73abc7cf45f7d6122c4bd1f4695e151"
+   }
+  },
+  "recent": {
+   "totalCount": 191
+  }
+ },
+ "frame_path": "screen-cache-v1/586046589/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 87
+}

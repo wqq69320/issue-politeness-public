@@ -1,0 +1,134 @@
+{
+ "window": {
+  "window_id": "2025Q3-08",
+  "stratum": "2025Q3",
+  "offset_minute": 124181,
+  "start": "2025-09-25T05:41:00Z",
+  "end_exclusive": "2025-09-25T05:42:00Z"
+ },
+ "rows": [
+  {
+   "repo": "ObliviousHarmony/fotd-server",
+   "number": 27,
+   "issue_id": 3451986203,
+   "created_at": "2025-09-25T05:41:05Z"
+  },
+  {
+   "repo": "MoonlightByte/NeverEndingQuest",
+   "number": 105,
+   "issue_id": 3451986262,
+   "created_at": "2025-09-25T05:41:07Z"
+  },
+  {
+   "repo": "WCRP-CMIP/Variable-Registry",
+   "number": 110,
+   "issue_id": 3451986883,
+   "created_at": "2025-09-25T05:41:22Z"
+  },
+  {
+   "repo": "webcompat/web-bugs",
+   "number": 179234,
+   "issue_id": 3451986935,
+   "created_at": "2025-09-25T05:41:24Z"
+  },
+  {
+   "repo": "staticFldlx/roleplay-ai",
+   "number": 26,
+   "issue_id": 3451986961,
+   "created_at": "2025-09-25T05:41:24Z"
+  },
+  {
+   "repo": "SpookyServices/Spookhost-Hosting-Servers-Status",
+   "number": 15773,
+   "issue_id": 3451987034,
+   "created_at": "2025-09-25T05:41:27Z"
+  },
+  {
+   "repo": "CS3219-AY2526Sem1/cs3219-ay2526s1-project-g10",
+   "number": 26,
+   "issue_id": 3451987115,
+   "created_at": "2025-09-25T05:41:29Z"
+  },
+  {
+   "repo": "dhodgson615/Ticket-Master",
+   "number": 25,
+   "issue_id": 3451987173,
+   "created_at": "2025-09-25T05:41:32Z"
+  },
+  {
+   "repo": "an-anime-team/the-honkers-railway-launcher",
+   "number": 268,
+   "issue_id": 3451987245,
+   "created_at": "2025-09-25T05:41:34Z"
+  },
+  {
+   "repo": "ollama/ollama",
+   "number": 12408,
+   "issue_id": 3451988368,
+   "created_at": "2025-09-25T05:41:49Z"
+  },
+  {
+   "repo": "AryaKusumaxx/dapurkode",
+   "number": 23,
+   "issue_id": 3451988374,
+   "created_at": "2025-09-25T05:41:50Z"
+  },
+  {
+   "repo": "netlify-templates/next-platform-starter",
+   "number": 204,
+   "issue_id": 3451988369,
+   "created_at": "2025-09-25T05:41:50Z"
+  },
+  {
+   "repo": "commandersalt-com/commandersalt-issues-tracking",
+   "number": 166,
+   "issue_id": 3451988434,
+   "created_at": "2025-09-25T05:41:52Z"
+  },
+  {
+   "repo": "arcus-azure/arcus.security",
+   "number": 475,
+   "issue_id": 3451988494,
+   "created_at": "2025-09-25T05:41:54Z"
+  },
+  {
+   "repo": "Kevskiiis/CC",
+   "number": 20,
+   "issue_id": 3451988527,
+   "created_at": "2025-09-25T05:41:55Z"
+  },
+  {
+   "repo": "kwegrz/ephemeral-broker",
+   "number": 17,
+   "issue_id": 3451988611,
+   "created_at": "2025-09-25T05:41:57Z"
+  },
+  {
+   "repo": "apache/incubator-seata",
+   "number": 7661,
+   "issue_id": 3451988641,
+   "created_at": "2025-09-25T05:41:58Z"
+  },
+  {
+   "repo": "SpookyServices/Spookhost-Hosting-Servers-Status",
+   "number": 15774,
+   "issue_id": 3451988651,
+   "created_at": "2025-09-25T05:41:59Z"
+  },
+  {
+   "repo": "kwegrz/ephemeral-broker",
+   "number": 18,
+   "issue_id": 3451988675,
+   "created_at": "2025-09-25T05:41:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-09-25T05:41:00Z",
+   "end_exclusive": "2025-09-25T05:42:00Z",
+   "total_count": 19,
+   "incomplete_results": false,
+   "enumerated": 19
+  }
+ ]
+}

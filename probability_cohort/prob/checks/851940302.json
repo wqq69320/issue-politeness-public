@@ -1,0 +1,17 @@
+{
+ "repo": "Interact-Media-Group/uptime",
+ "repo_id": 851940302,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "Interact-Media-Group/uptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/Interact-Media-Group/uptime",
+  "evidence_urls": [
+   "https://github.com/Interact-Media-Group/uptime/issues/252",
+   "https://github.com/Interact-Media-Group/uptime/issues/315",
+   "https://github.com/Interact-Media-Group/uptime/issues/314"
+  ]
+ }
+}

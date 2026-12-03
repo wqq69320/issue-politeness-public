@@ -1,0 +1,71 @@
+{
+ "repo": "echoCTF/echoCTF.RED",
+ "repo_id": 218938061,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "echoCTF/echoCTF.RED",
+  "databaseId": 218938061,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code",
+  "createdAt": "2019-11-01T07:46:46Z",
+  "licenseInfo": {
+   "spdxId": "BSD-2-Clause"
+  },
+  "issues": {
+   "totalCount": 850
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ctf"
+     }
+    },
+    {
+     "topic": {
+      "name": "echoctf"
+     }
+    },
+    {
+     "topic": {
+      "name": "cybersecurity"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacking"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8708ecd53a67f921ccd9bae639769912be84c46"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/218938061/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 67
+}

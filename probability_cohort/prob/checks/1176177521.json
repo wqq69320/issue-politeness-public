@@ -1,0 +1,91 @@
+{
+ "repo": "chimpanze/noda",
+ "repo_id": 1176177521,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "chimpanze/noda",
+  "databaseId": 1176177521,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Configuration-driven API runtime for Go. JSON in, APIs out — with a visual editor and Wasm plugins.",
+  "createdAt": "2026-03-08T18:11:29Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 344
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "api"
+     }
+    },
+    {
+     "topic": {
+      "name": "fiber"
+     }
+    },
+    {
+     "topic": {
+      "name": "go"
+     }
+    },
+    {
+     "topic": {
+      "name": "json-config"
+     }
+    },
+    {
+     "topic": {
+      "name": "low-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "wasm"
+     }
+    },
+    {
+     "topic": {
+      "name": "workflow-engine"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b530a1f502703bdb2737d461bd2edd1224241c8a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1176177521/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 200
+}

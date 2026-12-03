@@ -1,0 +1,48 @@
+{
+ "repo": "viralemergence/wddsWizard",
+ "repo_id": 920865136,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 920865136,
+  "nameWithOwner": "viralemergence/wddsWizard",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-22T22:44:22Z",
+  "description": "An R package for standardizing wildlife disease data",
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "46e597a2ea9355d291afc73e35ceff1d492995b5"
+   }
+  },
+  "recent": {
+   "totalCount": 45
+  }
+ },
+ "frame_path": "screen-cache-v1/920865136/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 45
+}

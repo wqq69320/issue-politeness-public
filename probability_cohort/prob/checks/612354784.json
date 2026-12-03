@@ -1,0 +1,460 @@
+{
+ "repo": "ggml-org/llama.cpp",
+ "repo_id": 612354784,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 5861,
+ "quarter_counts": {
+  "2025Q1": 522,
+  "2025Q2": 504,
+  "2025Q3": 509,
+  "2025Q4": 553,
+  "2026Q1": 796,
+  "2026Q2": 1240,
+  "2026Q3": 1379
+ },
+ "pi_issue_given_repo": 0.017061934823408974,
+ "selected": [
+  {
+   "number": 11893,
+   "created_at": "2025-02-15T18:36:08Z"
+  },
+  {
+   "number": 11044,
+   "created_at": "2025-01-02T14:34:17Z"
+  },
+  {
+   "number": 18885,
+   "created_at": "2026-01-16T21:35:47Z"
+  },
+  {
+   "number": 21456,
+   "created_at": "2026-04-05T03:55:05Z"
+  },
+  {
+   "number": 17341,
+   "created_at": "2025-11-18T00:18:59Z"
+  },
+  {
+   "number": 13704,
+   "created_at": "2025-05-22T11:39:21Z"
+  },
+  {
+   "number": 21725,
+   "created_at": "2026-04-10T13:25:58Z"
+  },
+  {
+   "number": 21780,
+   "created_at": "2026-04-11T23:02:40Z"
+  },
+  {
+   "number": 24132,
+   "created_at": "2026-06-04T15:49:20Z"
+  },
+  {
+   "number": 23111,
+   "created_at": "2026-05-15T16:58:15Z"
+  },
+  {
+   "number": 29703,
+   "created_at": "2026-09-30T06:40:55Z"
+  },
+  {
+   "number": 25992,
+   "created_at": "2026-07-22T10:15:42Z"
+  },
+  {
+   "number": 19080,
+   "created_at": "2026-01-25T04:49:10Z"
+  },
+  {
+   "number": 28844,
+   "created_at": "2026-09-13T10:23:01Z"
+  },
+  {
+   "number": 16972,
+   "created_at": "2025-11-03T15:35:59Z"
+  },
+  {
+   "number": 15549,
+   "created_at": "2025-08-24T21:09:00Z"
+  },
+  {
+   "number": 29183,
+   "created_at": "2026-09-20T18:05:03Z"
+  },
+  {
+   "number": 21888,
+   "created_at": "2026-04-14T10:45:03Z"
+  },
+  {
+   "number": 20631,
+   "created_at": "2026-03-16T09:53:56Z"
+  },
+  {
+   "number": 20839,
+   "created_at": "2026-03-21T11:50:31Z"
+  },
+  {
+   "number": 12577,
+   "created_at": "2025-03-26T01:05:08Z"
+  },
+  {
+   "number": 11498,
+   "created_at": "2025-01-29T20:17:12Z"
+  },
+  {
+   "number": 24120,
+   "created_at": "2026-06-04T12:09:59Z"
+  },
+  {
+   "number": 26600,
+   "created_at": "2026-08-04T19:15:47Z"
+  },
+  {
+   "number": 30317,
+   "created_at": "2026-10-11T02:38:28Z"
+  },
+  {
+   "number": 18067,
+   "created_at": "2025-12-15T20:01:52Z"
+  },
+  {
+   "number": 16622,
+   "created_at": "2025-10-16T19:43:31Z"
+  },
+  {
+   "number": 30939,
+   "created_at": "2026-10-21T18:22:53Z"
+  },
+  {
+   "number": 18185,
+   "created_at": "2025-12-18T20:54:54Z"
+  },
+  {
+   "number": 20314,
+   "created_at": "2026-03-09T19:25:03Z"
+  },
+  {
+   "number": 15292,
+   "created_at": "2025-08-13T13:26:49Z"
+  },
+  {
+   "number": 23953,
+   "created_at": "2026-06-01T02:43:53Z"
+  },
+  {
+   "number": 29378,
+   "created_at": "2026-09-24T14:46:54Z"
+  },
+  {
+   "number": 19250,
+   "created_at": "2026-02-01T16:32:42Z"
+  },
+  {
+   "number": 12925,
+   "created_at": "2025-04-13T06:58:26Z"
+  },
+  {
+   "number": 11504,
+   "created_at": "2025-01-30T01:57:53Z"
+  },
+  {
+   "number": 20603,
+   "created_at": "2026-03-15T20:07:20Z"
+  },
+  {
+   "number": 30078,
+   "created_at": "2026-10-07T02:20:14Z"
+  },
+  {
+   "number": 27397,
+   "created_at": "2026-08-19T15:34:46Z"
+  },
+  {
+   "number": 24072,
+   "created_at": "2026-06-03T11:42:03Z"
+  },
+  {
+   "number": 13715,
+   "created_at": "2025-05-22T21:46:31Z"
+  },
+  {
+   "number": 17086,
+   "created_at": "2025-11-07T17:16:38Z"
+  },
+  {
+   "number": 11051,
+   "created_at": "2025-01-03T07:18:58Z"
+  },
+  {
+   "number": 12762,
+   "created_at": "2025-04-04T22:37:01Z"
+  },
+  {
+   "number": 27862,
+   "created_at": "2026-08-28T08:35:07Z"
+  },
+  {
+   "number": 27871,
+   "created_at": "2026-08-28T10:37:02Z"
+  },
+  {
+   "number": 19002,
+   "created_at": "2026-01-22T03:00:47Z"
+  },
+  {
+   "number": 15624,
+   "created_at": "2025-08-27T21:51:21Z"
+  },
+  {
+   "number": 20948,
+   "created_at": "2026-03-24T10:33:16Z"
+  },
+  {
+   "number": 15210,
+   "created_at": "2025-08-10T12:11:17Z"
+  },
+  {
+   "number": 24398,
+   "created_at": "2026-06-10T06:51:51Z"
+  },
+  {
+   "number": 20517,
+   "created_at": "2026-03-13T15:34:09Z"
+  },
+  {
+   "number": 23486,
+   "created_at": "2026-05-21T17:48:03Z"
+  },
+  {
+   "number": 25704,
+   "created_at": "2026-07-15T07:05:37Z"
+  },
+  {
+   "number": 27931,
+   "created_at": "2026-08-29T06:45:03Z"
+  },
+  {
+   "number": 17322,
+   "created_at": "2025-11-17T13:26:00Z"
+  },
+  {
+   "number": 26207,
+   "created_at": "2026-07-28T00:24:25Z"
+  },
+  {
+   "number": 30273,
+   "created_at": "2026-10-10T08:17:48Z"
+  },
+  {
+   "number": 19760,
+   "created_at": "2026-02-20T13:27:28Z"
+  },
+  {
+   "number": 13955,
+   "created_at": "2025-06-01T14:15:35Z"
+  },
+  {
+   "number": 20732,
+   "created_at": "2026-03-18T20:37:01Z"
+  },
+  {
+   "number": 26541,
+   "created_at": "2026-08-03T22:11:08Z"
+  },
+  {
+   "number": 28252,
+   "created_at": "2026-09-02T15:17:12Z"
+  },
+  {
+   "number": 30086,
+   "created_at": "2026-10-07T04:32:30Z"
+  },
+  {
+   "number": 24962,
+   "created_at": "2026-06-24T01:28:47Z"
+  },
+  {
+   "number": 24284,
+   "created_at": "2026-06-07T23:46:42Z"
+  },
+  {
+   "number": 15547,
+   "created_at": "2025-08-24T20:32:44Z"
+  },
+  {
+   "number": 28495,
+   "created_at": "2026-09-06T14:26:50Z"
+  },
+  {
+   "number": 20942,
+   "created_at": "2026-03-24T09:11:14Z"
+  },
+  {
+   "number": 24576,
+   "created_at": "2026-06-13T14:12:54Z"
+  },
+  {
+   "number": 24734,
+   "created_at": "2026-06-17T20:27:15Z"
+  },
+  {
+   "number": 26997,
+   "created_at": "2026-08-13T08:32:18Z"
+  },
+  {
+   "number": 12926,
+   "created_at": "2025-04-13T07:29:24Z"
+  },
+  {
+   "number": 27780,
+   "created_at": "2026-08-27T01:30:23Z"
+  },
+  {
+   "number": 12461,
+   "created_at": "2025-03-19T08:48:44Z"
+  },
+  {
+   "number": 25437,
+   "created_at": "2026-07-08T09:06:28Z"
+  },
+  {
+   "number": 22554,
+   "created_at": "2026-04-30T14:32:08Z"
+  },
+  {
+   "number": 21423,
+   "created_at": "2026-04-04T10:11:17Z"
+  },
+  {
+   "number": 13121,
+   "created_at": "2025-04-26T00:58:29Z"
+  },
+  {
+   "number": 12818,
+   "created_at": "2025-04-08T08:48:56Z"
+  },
+  {
+   "number": 30563,
+   "created_at": "2026-10-15T04:38:28Z"
+  },
+  {
+   "number": 19318,
+   "created_at": "2026-02-04T04:58:56Z"
+  },
+  {
+   "number": 18606,
+   "created_at": "2026-01-05T03:18:27Z"
+  },
+  {
+   "number": 16360,
+   "created_at": "2025-09-30T21:10:02Z"
+  },
+  {
+   "number": 27089,
+   "created_at": "2026-08-14T21:42:00Z"
+  },
+  {
+   "number": 23719,
+   "created_at": "2026-05-26T13:30:14Z"
+  },
+  {
+   "number": 17165,
+   "created_at": "2025-11-11T10:30:21Z"
+  },
+  {
+   "number": 29905,
+   "created_at": "2026-10-03T13:01:39Z"
+  },
+  {
+   "number": 18337,
+   "created_at": "2025-12-24T03:58:39Z"
+  },
+  {
+   "number": 23586,
+   "created_at": "2026-05-24T01:33:10Z"
+  },
+  {
+   "number": 22124,
+   "created_at": "2026-04-19T16:01:51Z"
+  },
+  {
+   "number": 21574,
+   "created_at": "2026-04-07T17:40:08Z"
+  },
+  {
+   "number": 11898,
+   "created_at": "2025-02-16T00:23:19Z"
+  },
+  {
+   "number": 26321,
+   "created_at": "2026-07-30T13:59:19Z"
+  },
+  {
+   "number": 25870,
+   "created_at": "2026-07-18T18:54:32Z"
+  },
+  {
+   "number": 26957,
+   "created_at": "2026-08-12T11:12:11Z"
+  },
+  {
+   "number": 30163,
+   "created_at": "2026-10-08T14:53:41Z"
+  },
+  {
+   "number": 19678,
+   "created_at": "2026-02-17T01:21:00Z"
+  },
+  {
+   "number": 31108,
+   "created_at": "2026-10-24T16:51:25Z"
+  },
+  {
+   "number": 16968,
+   "created_at": "2025-11-03T13:02:13Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "ggml-org/llama.cpp",
+  "databaseId": 612354784,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "LLM inference in C/C++",
+  "createdAt": "2023-03-10T18:58:00Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 11142
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ggml"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "94be107ac2f2069d8751950487fa7c117242111f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/612354784/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 6407,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "repo": "SudokuMaker/issues",
+ "repo_id": 961613912,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 12,
+  "2026Q2": 6,
+  "2026Q3": 24
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SudokuMaker/issues",
+  "databaseId": 961613912,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Report issues and discuss improvements / feature requests around SudokuMaker",
+  "createdAt": "2025-04-06T21:38:55Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 48
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "issue-tracker"
+     }
+    },
+    {
+     "topic": {
+      "name": "sudoku"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fd4266be26b193fa7177d6fb0c61372163d5e6f7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/961613912/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46
+}

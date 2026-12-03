@@ -1,0 +1,101 @@
+{
+ "repo": "elanthus/news-briefing",
+ "repo_id": 1328271331,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "elanthus/news-briefing",
+  "databaseId": 1328271331,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A daily news briefing with source links and a public integrity report. A language model selects and summarizes stories from a fixed collection of public feeds.",
+  "createdAt": "2026-08-08T23:59:26Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 60
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-pipeline"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacker-news"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm-evaluation"
+     }
+    },
+    {
+     "topic": {
+      "name": "news-aggregator"
+     }
+    },
+    {
+     "topic": {
+      "name": "prompt-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "97820113501742b2df435ed0cebe5727ebbacf29"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1328271331/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 60
+}

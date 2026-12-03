@@ -1,0 +1,48 @@
+{
+ "repo": "BabyB1u3/RT_Rendering_Lab",
+ "repo_id": 592614291,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BabyB1u3/RT_Rendering_Lab",
+  "databaseId": 592614291,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A modern C++ graphics playground for experimenting with real-time rendering techniques and graphics algorithms.",
+  "createdAt": "2023-01-24T05:49:56Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 90
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "001a21ca273bc8e0bf9f27cf89b2a6c5083b0eaa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/592614291/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 90
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "rafapcdev/Projeto-Placa-Solar",
+ "repo_id": 1236943965,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "rafapcdev/Projeto-Placa-Solar",
+  "databaseId": 1236943965,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Projeto de placa solar que acompanha o sentido do sol. Com ESP32, 2 servo motores.",
+  "createdAt": "2026-05-12T18:13:59Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "854af07571c362decf4418b6b7972c20641755f4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1236943965/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 75
+}

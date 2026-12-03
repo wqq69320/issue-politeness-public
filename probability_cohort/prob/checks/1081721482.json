@@ -1,0 +1,48 @@
+{
+ "repo": "beyond-sw-camp/be18-fin-FIVEGUYS-RIA-BE",
+ "repo_id": 1081721482,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "beyond-sw-camp/be18-fin-FIVEGUYS-RIA-BE",
+  "databaseId": 1081721482,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🌟 김재상  🐳최정우  🌿김민수  🌊이원진  ☕조용주 ",
+  "createdAt": "2025-10-23T07:35:56Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 84
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "603524744debada130b208417a6a173b2ce97a08"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1081721482/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 84
+}

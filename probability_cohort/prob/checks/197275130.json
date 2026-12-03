@@ -1,0 +1,475 @@
+{
+ "repo": "microsoft/winget-cli",
+ "repo_id": 197275130,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 656,
+ "quarter_counts": {
+  "2025Q1": 106,
+  "2025Q2": 101,
+  "2025Q3": 95,
+  "2025Q4": 81,
+  "2026Q1": 80,
+  "2026Q2": 77,
+  "2026Q3": 91
+ },
+ "pi_issue_given_repo": 0.1524390243902439,
+ "selected": [
+  {
+   "number": 6197,
+   "created_at": "2026-05-02T08:10:06Z"
+  },
+  {
+   "number": 5973,
+   "created_at": "2026-01-13T17:17:53Z"
+  },
+  {
+   "number": 6550,
+   "created_at": "2026-09-22T07:24:52Z"
+  },
+  {
+   "number": 5368,
+   "created_at": "2025-04-09T18:13:18Z"
+  },
+  {
+   "number": 6106,
+   "created_at": "2026-03-25T14:25:35Z"
+  },
+  {
+   "number": 6164,
+   "created_at": "2026-04-21T19:58:39Z"
+  },
+  {
+   "number": 5119,
+   "created_at": "2025-01-08T15:53:08Z"
+  },
+  {
+   "number": 5629,
+   "created_at": "2025-07-30T19:01:20Z"
+  },
+  {
+   "number": 5105,
+   "created_at": "2025-01-02T14:06:23Z"
+  },
+  {
+   "number": 5225,
+   "created_at": "2025-02-19T19:41:38Z"
+  },
+  {
+   "number": 5852,
+   "created_at": "2025-11-01T15:43:16Z"
+  },
+  {
+   "number": 5115,
+   "created_at": "2025-01-08T03:01:18Z"
+  },
+  {
+   "number": 6432,
+   "created_at": "2026-08-04T00:22:12Z"
+  },
+  {
+   "number": 5351,
+   "created_at": "2025-04-03T01:55:56Z"
+  },
+  {
+   "number": 5416,
+   "created_at": "2025-04-29T16:48:38Z"
+  },
+  {
+   "number": 5715,
+   "created_at": "2025-09-10T15:11:52Z"
+  },
+  {
+   "number": 5388,
+   "created_at": "2025-04-14T22:07:51Z"
+  },
+  {
+   "number": 6570,
+   "created_at": "2026-09-26T09:46:49Z"
+  },
+  {
+   "number": 5177,
+   "created_at": "2025-02-04T02:10:14Z"
+  },
+  {
+   "number": 5697,
+   "created_at": "2025-08-28T22:39:19Z"
+  },
+  {
+   "number": 6090,
+   "created_at": "2026-03-13T07:36:48Z"
+  },
+  {
+   "number": 6050,
+   "created_at": "2026-02-14T00:27:20Z"
+  },
+  {
+   "number": 5394,
+   "created_at": "2025-04-16T21:09:41Z"
+  },
+  {
+   "number": 5384,
+   "created_at": "2025-04-12T23:54:13Z"
+  },
+  {
+   "number": 5129,
+   "created_at": "2025-01-12T17:19:45Z"
+  },
+  {
+   "number": 5412,
+   "created_at": "2025-04-28T23:03:02Z"
+  },
+  {
+   "number": 6405,
+   "created_at": "2026-07-29T17:40:44Z"
+  },
+  {
+   "number": 6603,
+   "created_at": "2026-10-20T06:52:49Z"
+  },
+  {
+   "number": 5562,
+   "created_at": "2025-06-27T16:26:20Z"
+  },
+  {
+   "number": 6306,
+   "created_at": "2026-06-20T17:25:13Z"
+  },
+  {
+   "number": 5162,
+   "created_at": "2025-01-28T17:40:23Z"
+  },
+  {
+   "number": 6362,
+   "created_at": "2026-07-10T09:25:58Z"
+  },
+  {
+   "number": 6470,
+   "created_at": "2026-08-18T06:17:28Z"
+  },
+  {
+   "number": 5402,
+   "created_at": "2025-04-22T15:45:24Z"
+  },
+  {
+   "number": 5657,
+   "created_at": "2025-08-12T20:55:45Z"
+  },
+  {
+   "number": 5752,
+   "created_at": "2025-09-26T22:13:04Z"
+  },
+  {
+   "number": 5645,
+   "created_at": "2025-08-07T23:40:30Z"
+  },
+  {
+   "number": 5643,
+   "created_at": "2025-08-07T16:25:50Z"
+  },
+  {
+   "number": 5762,
+   "created_at": "2025-10-01T07:06:27Z"
+  },
+  {
+   "number": 6184,
+   "created_at": "2026-04-28T04:39:12Z"
+  },
+  {
+   "number": 5823,
+   "created_at": "2025-10-22T07:41:49Z"
+  },
+  {
+   "number": 5963,
+   "created_at": "2026-01-08T18:27:45Z"
+  },
+  {
+   "number": 6480,
+   "created_at": "2026-08-21T09:45:39Z"
+  },
+  {
+   "number": 5198,
+   "created_at": "2025-02-12T16:39:33Z"
+  },
+  {
+   "number": 5371,
+   "created_at": "2025-04-10T01:28:32Z"
+  },
+  {
+   "number": 5169,
+   "created_at": "2025-01-30T15:52:33Z"
+  },
+  {
+   "number": 6499,
+   "created_at": "2026-09-01T21:57:42Z"
+  },
+  {
+   "number": 6057,
+   "created_at": "2026-02-18T06:30:30Z"
+  },
+  {
+   "number": 5856,
+   "created_at": "2025-11-03T11:15:16Z"
+  },
+  {
+   "number": 5175,
+   "created_at": "2025-02-02T01:46:14Z"
+  },
+  {
+   "number": 5468,
+   "created_at": "2025-05-20T12:03:41Z"
+  },
+  {
+   "number": 6368,
+   "created_at": "2026-07-15T21:38:01Z"
+  },
+  {
+   "number": 6388,
+   "created_at": "2026-07-25T11:57:55Z"
+  },
+  {
+   "number": 5624,
+   "created_at": "2025-07-27T13:21:47Z"
+  },
+  {
+   "number": 6508,
+   "created_at": "2026-09-08T14:17:17Z"
+  },
+  {
+   "number": 6087,
+   "created_at": "2026-03-11T10:55:12Z"
+  },
+  {
+   "number": 6469,
+   "created_at": "2026-08-18T05:28:34Z"
+  },
+  {
+   "number": 5729,
+   "created_at": "2025-09-18T09:42:05Z"
+  },
+  {
+   "number": 6429,
+   "created_at": "2026-08-03T13:16:39Z"
+  },
+  {
+   "number": 6592,
+   "created_at": "2026-10-14T16:43:37Z"
+  },
+  {
+   "number": 5432,
+   "created_at": "2025-05-03T21:51:42Z"
+  },
+  {
+   "number": 6325,
+   "created_at": "2026-06-24T12:20:20Z"
+  },
+  {
+   "number": 6215,
+   "created_at": "2026-05-07T18:15:29Z"
+  },
+  {
+   "number": 5769,
+   "created_at": "2025-10-04T14:11:10Z"
+  },
+  {
+   "number": 6545,
+   "created_at": "2026-09-22T03:32:07Z"
+  },
+  {
+   "number": 6364,
+   "created_at": "2026-07-13T14:18:12Z"
+  },
+  {
+   "number": 6066,
+   "created_at": "2026-02-24T11:07:33Z"
+  },
+  {
+   "number": 5382,
+   "created_at": "2025-04-11T18:52:09Z"
+  },
+  {
+   "number": 6456,
+   "created_at": "2026-08-12T06:47:32Z"
+  },
+  {
+   "number": 5906,
+   "created_at": "2025-12-02T22:32:37Z"
+  },
+  {
+   "number": 5949,
+   "created_at": "2025-12-27T18:31:39Z"
+  },
+  {
+   "number": 6482,
+   "created_at": "2026-08-21T20:27:59Z"
+  },
+  {
+   "number": 5578,
+   "created_at": "2025-07-07T13:24:02Z"
+  },
+  {
+   "number": 5983,
+   "created_at": "2026-01-15T15:20:27Z"
+  },
+  {
+   "number": 5768,
+   "created_at": "2025-10-04T09:26:32Z"
+  },
+  {
+   "number": 6040,
+   "created_at": "2026-02-10T10:22:56Z"
+  },
+  {
+   "number": 6370,
+   "created_at": "2026-07-15T21:40:42Z"
+  },
+  {
+   "number": 5671,
+   "created_at": "2025-08-17T14:35:07Z"
+  },
+  {
+   "number": 5108,
+   "created_at": "2025-01-05T14:16:13Z"
+  },
+  {
+   "number": 6555,
+   "created_at": "2026-09-22T02:51:44Z"
+  },
+  {
+   "number": 6326,
+   "created_at": "2026-06-24T15:43:56Z"
+  },
+  {
+   "number": 5837,
+   "created_at": "2025-10-29T10:38:08Z"
+  },
+  {
+   "number": 5628,
+   "created_at": "2025-07-30T11:11:45Z"
+  },
+  {
+   "number": 6566,
+   "created_at": "2026-09-25T18:18:20Z"
+  },
+  {
+   "number": 6009,
+   "created_at": "2026-01-27T22:47:01Z"
+  },
+  {
+   "number": 6419,
+   "created_at": "2026-07-31T19:59:36Z"
+  },
+  {
+   "number": 5306,
+   "created_at": "2025-03-18T18:46:00Z"
+  },
+  {
+   "number": 6146,
+   "created_at": "2026-04-15T20:04:17Z"
+  },
+  {
+   "number": 5986,
+   "created_at": "2026-01-16T18:33:02Z"
+  },
+  {
+   "number": 6506,
+   "created_at": "2026-09-04T14:42:39Z"
+  },
+  {
+   "number": 6476,
+   "created_at": "2026-08-20T14:46:35Z"
+  },
+  {
+   "number": 6283,
+   "created_at": "2026-06-12T18:22:37Z"
+  },
+  {
+   "number": 6160,
+   "created_at": "2026-04-20T12:44:19Z"
+  },
+  {
+   "number": 5582,
+   "created_at": "2025-07-08T09:38:22Z"
+  },
+  {
+   "number": 6468,
+   "created_at": "2026-08-18T02:34:32Z"
+  },
+  {
+   "number": 6115,
+   "created_at": "2026-03-28T20:34:43Z"
+  },
+  {
+   "number": 5971,
+   "created_at": "2026-01-13T00:39:08Z"
+  },
+  {
+   "number": 6605,
+   "created_at": "2026-10-20T22:19:20Z"
+  },
+  {
+   "number": 5299,
+   "created_at": "2025-03-14T20:49:27Z"
+  },
+  {
+   "number": 5159,
+   "created_at": "2025-01-28T11:20:33Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "microsoft/winget-cli",
+  "databaseId": 197275130,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
+  "createdAt": "2019-07-16T22:16:49Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 3520
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "package-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "winget"
+     }
+    },
+    {
+     "topic": {
+      "name": "command-line"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f311fc21e6dd90a7d5eea6c8ad73a9823d834f1c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/197275130/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 772,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "astro-trove/trove",
+ "repo_id": 1019691029,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 5,
+  "2025Q4": 22,
+  "2026Q1": 14,
+  "2026Q2": 29,
+  "2026Q3": 59
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "astro-trove/trove",
+  "databaseId": 1019691029,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Tool for Rapid Object Vetting and Examination of Multimessenger Events",
+  "createdAt": "2025-07-14T18:06:43Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 238
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "72e1ee9ee31df9f0ed046eb1e2465a33ccf0db43"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1019691029/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 219
+}

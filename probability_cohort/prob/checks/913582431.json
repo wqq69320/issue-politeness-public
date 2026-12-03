@@ -1,0 +1,48 @@
+{
+ "repo": "frc2881/2025-Robot",
+ "repo_id": 913582431,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 24,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 913582431,
+  "nameWithOwner": "frc2881/2025-Robot",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-08T01:00:27Z",
+  "description": "Source code for the 2025 season (Reefscape) competition robot",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1ca50e8a1d5b833fc214446baff17bdbacf375c0"
+   }
+  },
+  "recent": {
+   "totalCount": 32
+  }
+ },
+ "frame_path": "screen-cache-v1/913582431/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

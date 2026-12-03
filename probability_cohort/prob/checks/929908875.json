@@ -1,0 +1,453 @@
+{
+ "repo": "MobileGL-Dev/MobileGlues-release",
+ "repo_id": 929908875,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "LGPL-2.1",
+ "N_eligible": 289,
+ "quarter_counts": {
+  "2025Q1": 97,
+  "2025Q2": 70,
+  "2025Q3": 32,
+  "2025Q4": 21,
+  "2026Q1": 23,
+  "2026Q2": 10,
+  "2026Q3": 30
+ },
+ "pi_issue_given_repo": 0.3460207612456747,
+ "selected": [
+  {
+   "number": 350,
+   "created_at": "2025-08-14T17:57:38Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2025-11-16T17:33:58Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2025-09-20T04:53:48Z"
+  },
+  {
+   "number": 411,
+   "created_at": "2026-02-14T06:36:08Z"
+  },
+  {
+   "number": 50,
+   "created_at": "2025-02-27T07:50:30Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-03-30T15:16:44Z"
+  },
+  {
+   "number": 329,
+   "created_at": "2025-07-18T04:29:32Z"
+  },
+  {
+   "number": 284,
+   "created_at": "2025-05-20T18:19:19Z"
+  },
+  {
+   "number": 41,
+   "created_at": "2025-02-19T19:33:22Z"
+  },
+  {
+   "number": 160,
+   "created_at": "2025-03-17T10:09:50Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2025-04-08T16:55:43Z"
+  },
+  {
+   "number": 270,
+   "created_at": "2025-05-02T11:43:03Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2025-04-25T06:10:09Z"
+  },
+  {
+   "number": 12,
+   "created_at": "2025-02-11T10:28:38Z"
+  },
+  {
+   "number": 248,
+   "created_at": "2025-04-16T11:08:20Z"
+  },
+  {
+   "number": 15,
+   "created_at": "2025-02-11T14:23:01Z"
+  },
+  {
+   "number": 358,
+   "created_at": "2025-08-29T12:25:12Z"
+  },
+  {
+   "number": 443,
+   "created_at": "2026-07-22T11:02:51Z"
+  },
+  {
+   "number": 154,
+   "created_at": "2025-03-15T11:55:24Z"
+  },
+  {
+   "number": 261,
+   "created_at": "2025-04-28T02:51:13Z"
+  },
+  {
+   "number": 346,
+   "created_at": "2025-08-08T12:59:12Z"
+  },
+  {
+   "number": 469,
+   "created_at": "2026-09-20T10:54:00Z"
+  },
+  {
+   "number": 479,
+   "created_at": "2026-10-25T07:09:32Z"
+  },
+  {
+   "number": 317,
+   "created_at": "2025-07-06T05:20:17Z"
+  },
+  {
+   "number": 25,
+   "created_at": "2025-02-12T15:08:31Z"
+  },
+  {
+   "number": 480,
+   "created_at": "2026-10-25T19:54:08Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2026-08-23T12:06:39Z"
+  },
+  {
+   "number": 333,
+   "created_at": "2025-07-26T02:26:58Z"
+  },
+  {
+   "number": 303,
+   "created_at": "2025-06-13T08:23:50Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2025-03-23T16:19:10Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2025-04-02T10:25:19Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2025-04-08T10:03:53Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-03-07T12:32:06Z"
+  },
+  {
+   "number": 51,
+   "created_at": "2025-02-28T07:19:15Z"
+  },
+  {
+   "number": 198,
+   "created_at": "2025-03-26T04:11:23Z"
+  },
+  {
+   "number": 319,
+   "created_at": "2025-07-07T07:54:10Z"
+  },
+  {
+   "number": 325,
+   "created_at": "2025-07-15T05:55:26Z"
+  },
+  {
+   "number": 10,
+   "created_at": "2025-02-11T08:50:56Z"
+  },
+  {
+   "number": 368,
+   "created_at": "2025-10-02T12:34:31Z"
+  },
+  {
+   "number": 192,
+   "created_at": "2025-03-25T00:01:10Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2025-05-01T17:03:15Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2025-05-03T10:28:20Z"
+  },
+  {
+   "number": 425,
+   "created_at": "2026-05-17T05:45:01Z"
+  },
+  {
+   "number": 402,
+   "created_at": "2026-01-26T11:28:37Z"
+  },
+  {
+   "number": 378,
+   "created_at": "2025-10-27T04:30:30Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2025-05-14T14:14:24Z"
+  },
+  {
+   "number": 311,
+   "created_at": "2025-07-01T17:28:50Z"
+  },
+  {
+   "number": 356,
+   "created_at": "2025-08-29T12:04:21Z"
+  },
+  {
+   "number": 418,
+   "created_at": "2026-03-19T20:47:22Z"
+  },
+  {
+   "number": 384,
+   "created_at": "2025-11-17T16:23:11Z"
+  },
+  {
+   "number": 18,
+   "created_at": "2025-02-11T16:29:07Z"
+  },
+  {
+   "number": 406,
+   "created_at": "2026-02-11T10:36:19Z"
+  },
+  {
+   "number": 366,
+   "created_at": "2025-09-26T13:23:11Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-03-30T12:07:01Z"
+  },
+  {
+   "number": 476,
+   "created_at": "2026-10-04T17:23:18Z"
+  },
+  {
+   "number": 471,
+   "created_at": "2026-09-26T21:01:08Z"
+  },
+  {
+   "number": 1,
+   "created_at": "2025-02-10T08:54:44Z"
+  },
+  {
+   "number": 395,
+   "created_at": "2026-01-13T15:51:51Z"
+  },
+  {
+   "number": 473,
+   "created_at": "2026-10-01T17:24:48Z"
+  },
+  {
+   "number": 287,
+   "created_at": "2025-05-26T02:20:07Z"
+  },
+  {
+   "number": 246,
+   "created_at": "2025-04-13T16:56:13Z"
+  },
+  {
+   "number": 58,
+   "created_at": "2025-03-02T01:01:00Z"
+  },
+  {
+   "number": 457,
+   "created_at": "2026-08-19T18:14:15Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-03-27T00:01:06Z"
+  },
+  {
+   "number": 427,
+   "created_at": "2026-06-08T09:59:43Z"
+  },
+  {
+   "number": 408,
+   "created_at": "2026-02-14T05:18:55Z"
+  },
+  {
+   "number": 326,
+   "created_at": "2025-07-15T17:03:36Z"
+  },
+  {
+   "number": 390,
+   "created_at": "2025-12-19T13:11:22Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-04-21T01:29:08Z"
+  },
+  {
+   "number": 275,
+   "created_at": "2025-05-04T03:59:50Z"
+  },
+  {
+   "number": 300,
+   "created_at": "2025-06-10T11:19:35Z"
+  },
+  {
+   "number": 61,
+   "created_at": "2025-03-03T03:27:45Z"
+  },
+  {
+   "number": 451,
+   "created_at": "2026-08-10T14:01:55Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2025-04-11T08:15:59Z"
+  },
+  {
+   "number": 203,
+   "created_at": "2025-03-27T05:06:05Z"
+  },
+  {
+   "number": 377,
+   "created_at": "2025-10-26T14:25:01Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2025-03-28T10:00:11Z"
+  },
+  {
+   "number": 30,
+   "created_at": "2025-02-13T14:24:23Z"
+  },
+  {
+   "number": 204,
+   "created_at": "2025-03-27T11:20:54Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2025-06-29T08:24:26Z"
+  },
+  {
+   "number": 44,
+   "created_at": "2025-02-20T08:03:45Z"
+  },
+  {
+   "number": 461,
+   "created_at": "2026-09-02T11:51:13Z"
+  },
+  {
+   "number": 385,
+   "created_at": "2025-11-30T02:34:21Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-03-09T02:41:27Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2025-05-05T04:12:57Z"
+  },
+  {
+   "number": 355,
+   "created_at": "2025-08-24T03:54:35Z"
+  },
+  {
+   "number": 207,
+   "created_at": "2025-03-28T03:07:30Z"
+  },
+  {
+   "number": 244,
+   "created_at": "2025-04-11T05:30:26Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-03-10T09:31:08Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2026-08-03T04:39:27Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-03-30T10:04:57Z"
+  },
+  {
+   "number": 57,
+   "created_at": "2025-03-01T20:43:50Z"
+  },
+  {
+   "number": 347,
+   "created_at": "2025-08-10T13:59:16Z"
+  },
+  {
+   "number": 7,
+   "created_at": "2025-02-10T23:30:01Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2025-06-03T14:12:14Z"
+  },
+  {
+   "number": 179,
+   "created_at": "2025-03-19T15:57:41Z"
+  },
+  {
+   "number": 415,
+   "created_at": "2026-02-21T08:45:40Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2026-07-18T10:06:07Z"
+  },
+  {
+   "number": 212,
+   "created_at": "2025-03-30T01:25:42Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-03-25T18:07:34Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 929908875,
+  "nameWithOwner": "MobileGL-Dev/MobileGlues-release",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-09T17:20:33Z",
+  "description": "MobileGlues, which stands for \"(on) Mobile, GL uses ES\", is a GL implementation running on top of host OpenGL ES 3.2, with running Minecraft Java Edition in mind.",
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0a0b9f16cf7956ad2f094a29e979b37c7f50b527"
+   }
+  },
+  "recent": {
+   "totalCount": 385
+  }
+ },
+ "frame_path": "screen-cache-v1/929908875/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 380,
+ "license_evidence": {
+  "spdx_id": "LGPL-2.1",
+  "repo": "MobileGL-Dev/MobileGlues-release",
+  "note": "Group specifically identifies LGPL 2.1 for MobileGlues and its plugin; the README lists separate dependency licenses.",
+  "source": "Manually inspected project grant",
+  "git_oid": "64b716ad80063f84c4eb3d3681a0d31611eb3115",
+  "evidence": "https://github.com/MobileGL-Dev/MobileGlues-release/blob/0a0b9f16cf7956ad2f094a29e979b37c7f50b527/README.md"
+ }
+}

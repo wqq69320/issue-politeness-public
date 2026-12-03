@@ -1,0 +1,61 @@
+{
+ "repo": "worldbank/metadata-editor",
+ "repo_id": 982874190,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 20,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "worldbank/metadata-editor",
+  "databaseId": 982874190,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Web tool to edit, validate, and manage metadata for Microdata (DDI Codebook), documents, tables, media, and geospatial data.",
+  "createdAt": "2025-05-13T14:31:03Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 41
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ddi-codebook"
+     }
+    },
+    {
+     "topic": {
+      "name": "metadata-editor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "01deec68b9f3db6eb7b1a9f72eaea7784e2b7154"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/982874190/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 41
+}

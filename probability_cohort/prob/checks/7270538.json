@@ -1,0 +1,459 @@
+{
+ "repo": "ankitects/anki",
+ "repo_id": 7270538,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "AGPL-3.0-or-later",
+ "N_eligible": 432,
+ "quarter_counts": {
+  "2025Q1": 31,
+  "2025Q2": 52,
+  "2025Q3": 39,
+  "2025Q4": 18,
+  "2026Q1": 22,
+  "2026Q2": 94,
+  "2026Q3": 145
+ },
+ "pi_issue_given_repo": 0.23148148148148148,
+ "selected": [
+  {
+   "number": 5632,
+   "created_at": "2026-09-17T05:04:27Z"
+  },
+  {
+   "number": 5676,
+   "created_at": "2026-09-23T20:27:18Z"
+  },
+  {
+   "number": 5440,
+   "created_at": "2025-07-08T09:07:21Z"
+  },
+  {
+   "number": 4839,
+   "created_at": "2026-05-14T13:33:54Z"
+  },
+  {
+   "number": 5722,
+   "created_at": "2026-09-28T14:36:10Z"
+  },
+  {
+   "number": 4927,
+   "created_at": "2026-06-01T15:24:52Z"
+  },
+  {
+   "number": 5691,
+   "created_at": "2026-09-25T04:37:14Z"
+  },
+  {
+   "number": 5449,
+   "created_at": "2025-05-19T17:55:38Z"
+  },
+  {
+   "number": 5022,
+   "created_at": "2026-06-16T18:43:57Z"
+  },
+  {
+   "number": 4418,
+   "created_at": "2025-11-04T00:20:49Z"
+  },
+  {
+   "number": 5562,
+   "created_at": "2026-09-10T16:58:14Z"
+  },
+  {
+   "number": 5616,
+   "created_at": "2026-09-16T10:23:43Z"
+  },
+  {
+   "number": 4699,
+   "created_at": "2026-04-13T20:10:03Z"
+  },
+  {
+   "number": 3749,
+   "created_at": "2025-01-19T16:25:48Z"
+  },
+  {
+   "number": 5696,
+   "created_at": "2026-09-25T17:21:49Z"
+  },
+  {
+   "number": 5050,
+   "created_at": "2026-06-22T09:31:56Z"
+  },
+  {
+   "number": 4682,
+   "created_at": "2026-04-12T16:58:49Z"
+  },
+  {
+   "number": 4975,
+   "created_at": "2026-06-09T23:34:30Z"
+  },
+  {
+   "number": 5611,
+   "created_at": "2026-09-15T19:46:01Z"
+  },
+  {
+   "number": 4536,
+   "created_at": "2026-02-03T16:17:12Z"
+  },
+  {
+   "number": 5679,
+   "created_at": "2026-09-23T21:53:40Z"
+  },
+  {
+   "number": 4649,
+   "created_at": "2026-03-29T10:52:31Z"
+  },
+  {
+   "number": 3708,
+   "created_at": "2025-01-08T18:28:10Z"
+  },
+  {
+   "number": 4417,
+   "created_at": "2025-11-03T20:22:20Z"
+  },
+  {
+   "number": 3809,
+   "created_at": "2025-02-12T10:17:08Z"
+  },
+  {
+   "number": 5599,
+   "created_at": "2026-09-14T22:06:34Z"
+  },
+  {
+   "number": 5438,
+   "created_at": "2025-08-01T04:47:37Z"
+  },
+  {
+   "number": 4874,
+   "created_at": "2026-05-20T19:42:38Z"
+  },
+  {
+   "number": 5729,
+   "created_at": "2026-09-29T20:28:40Z"
+  },
+  {
+   "number": 3930,
+   "created_at": "2025-04-18T21:11:18Z"
+  },
+  {
+   "number": 4954,
+   "created_at": "2026-06-03T19:32:29Z"
+  },
+  {
+   "number": 5387,
+   "created_at": "2026-08-21T20:28:22Z"
+  },
+  {
+   "number": 5638,
+   "created_at": "2026-09-17T15:44:18Z"
+  },
+  {
+   "number": 5602,
+   "created_at": "2026-09-14T22:13:18Z"
+  },
+  {
+   "number": 5808,
+   "created_at": "2026-10-12T18:42:01Z"
+  },
+  {
+   "number": 4854,
+   "created_at": "2026-05-17T22:37:53Z"
+  },
+  {
+   "number": 5351,
+   "created_at": "2026-08-17T18:44:34Z"
+  },
+  {
+   "number": 5452,
+   "created_at": "2025-05-06T16:07:48Z"
+  },
+  {
+   "number": 4126,
+   "created_at": "2025-06-25T17:47:41Z"
+  },
+  {
+   "number": 4917,
+   "created_at": "2026-06-01T02:05:28Z"
+  },
+  {
+   "number": 4925,
+   "created_at": "2026-06-01T15:10:09Z"
+  },
+  {
+   "number": 5095,
+   "created_at": "2026-07-03T09:46:31Z"
+  },
+  {
+   "number": 3895,
+   "created_at": "2025-04-02T09:01:46Z"
+  },
+  {
+   "number": 4695,
+   "created_at": "2026-04-13T20:07:00Z"
+  },
+  {
+   "number": 4863,
+   "created_at": "2026-05-19T20:16:24Z"
+  },
+  {
+   "number": 5837,
+   "created_at": "2026-10-17T22:56:21Z"
+  },
+  {
+   "number": 5742,
+   "created_at": "2026-10-01T17:34:23Z"
+  },
+  {
+   "number": 5185,
+   "created_at": "2026-07-23T03:50:07Z"
+  },
+  {
+   "number": 4992,
+   "created_at": "2026-06-11T12:23:21Z"
+  },
+  {
+   "number": 4168,
+   "created_at": "2025-07-05T21:33:28Z"
+  },
+  {
+   "number": 4657,
+   "created_at": "2026-04-01T15:23:39Z"
+  },
+  {
+   "number": 5447,
+   "created_at": "2025-05-22T15:22:22Z"
+  },
+  {
+   "number": 4165,
+   "created_at": "2025-07-04T20:32:06Z"
+  },
+  {
+   "number": 4470,
+   "created_at": "2025-12-16T06:02:05Z"
+  },
+  {
+   "number": 4928,
+   "created_at": "2026-06-01T15:30:32Z"
+  },
+  {
+   "number": 4422,
+   "created_at": "2025-11-07T12:51:52Z"
+  },
+  {
+   "number": 3807,
+   "created_at": "2025-02-11T11:47:14Z"
+  },
+  {
+   "number": 5450,
+   "created_at": "2025-05-19T17:33:52Z"
+  },
+  {
+   "number": 5735,
+   "created_at": "2026-09-30T20:37:10Z"
+  },
+  {
+   "number": 3853,
+   "created_at": "2025-03-10T20:30:41Z"
+  },
+  {
+   "number": 4399,
+   "created_at": "2025-10-18T20:25:38Z"
+  },
+  {
+   "number": 4694,
+   "created_at": "2026-04-13T20:06:47Z"
+  },
+  {
+   "number": 5270,
+   "created_at": "2026-08-04T16:43:41Z"
+  },
+  {
+   "number": 4294,
+   "created_at": "2025-08-29T00:52:27Z"
+  },
+  {
+   "number": 5446,
+   "created_at": "2025-05-25T07:32:29Z"
+  },
+  {
+   "number": 5164,
+   "created_at": "2026-07-15T21:31:40Z"
+  },
+  {
+   "number": 3803,
+   "created_at": "2025-02-08T15:38:53Z"
+  },
+  {
+   "number": 5392,
+   "created_at": "2026-08-22T23:22:35Z"
+  },
+  {
+   "number": 5826,
+   "created_at": "2026-10-15T15:32:00Z"
+  },
+  {
+   "number": 4532,
+   "created_at": "2026-02-01T15:16:02Z"
+  },
+  {
+   "number": 5759,
+   "created_at": "2026-10-04T21:42:01Z"
+  },
+  {
+   "number": 5830,
+   "created_at": "2026-10-15T19:51:09Z"
+  },
+  {
+   "number": 5871,
+   "created_at": "2026-10-26T01:58:21Z"
+  },
+  {
+   "number": 4945,
+   "created_at": "2026-06-02T14:05:51Z"
+  },
+  {
+   "number": 5748,
+   "created_at": "2026-10-02T15:11:40Z"
+  },
+  {
+   "number": 4073,
+   "created_at": "2025-06-12T02:36:47Z"
+  },
+  {
+   "number": 4241,
+   "created_at": "2025-08-04T05:25:26Z"
+  },
+  {
+   "number": 3988,
+   "created_at": "2025-05-07T17:13:45Z"
+  },
+  {
+   "number": 4022,
+   "created_at": "2025-05-20T10:26:58Z"
+  },
+  {
+   "number": 4931,
+   "created_at": "2026-06-01T16:34:47Z"
+  },
+  {
+   "number": 5870,
+   "created_at": "2026-10-24T20:56:33Z"
+  },
+  {
+   "number": 5821,
+   "created_at": "2026-10-14T22:01:48Z"
+  },
+  {
+   "number": 5589,
+   "created_at": "2026-09-12T12:08:12Z"
+  },
+  {
+   "number": 5526,
+   "created_at": "2026-09-05T15:06:28Z"
+  },
+  {
+   "number": 3934,
+   "created_at": "2025-04-19T19:43:28Z"
+  },
+  {
+   "number": 4507,
+   "created_at": "2026-01-18T15:35:21Z"
+  },
+  {
+   "number": 4263,
+   "created_at": "2025-08-11T16:22:43Z"
+  },
+  {
+   "number": 4838,
+   "created_at": "2026-05-14T13:30:30Z"
+  },
+  {
+   "number": 4881,
+   "created_at": "2026-05-21T18:22:47Z"
+  },
+  {
+   "number": 5114,
+   "created_at": "2026-07-06T23:05:34Z"
+  },
+  {
+   "number": 5535,
+   "created_at": "2026-09-07T16:42:40Z"
+  },
+  {
+   "number": 5340,
+   "created_at": "2026-08-14T16:43:12Z"
+  },
+  {
+   "number": 5716,
+   "created_at": "2026-09-27T14:21:31Z"
+  },
+  {
+   "number": 4693,
+   "created_at": "2026-04-13T20:06:33Z"
+  },
+  {
+   "number": 3893,
+   "created_at": "2025-03-30T16:29:19Z"
+  },
+  {
+   "number": 3955,
+   "created_at": "2025-04-27T05:44:38Z"
+  },
+  {
+   "number": 5256,
+   "created_at": "2026-08-02T18:34:15Z"
+  },
+  {
+   "number": 5401,
+   "created_at": "2026-08-24T13:17:24Z"
+  },
+  {
+   "number": 4747,
+   "created_at": "2026-04-24T22:27:54Z"
+  },
+  {
+   "number": 5426,
+   "created_at": "2026-02-20T15:27:42Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "ankitects/anki",
+  "databaseId": 7270538,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Anki is a smart spaced repetition flashcard program",
+  "createdAt": "2012-12-21T08:03:31Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1880
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7ae6c3d6871b598f25e00054f02267aa7138c05a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/7270538/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 788,
+ "license_evidence": {
+  "spdx_id": "AGPL-3.0-or-later",
+  "repo": "ankitects/anki",
+  "note": "Anki explicitly designates AGPL version 3 or later with separately listed files and contributors under other terms.",
+  "source": "Manually inspected project grant",
+  "git_oid": "1296baf6f4a0381207f9ebf33481fa88ef3240d6",
+  "evidence": "https://github.com/ankitects/anki/blob/7ae6c3d6871b598f25e00054f02267aa7138c05a/LICENSE"
+ }
+}

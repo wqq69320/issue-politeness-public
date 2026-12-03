@@ -1,0 +1,101 @@
+{
+ "repo": "gray-mueller/milk-ordering-app-firebase",
+ "repo_id": 1057562069,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 40,
+  "2025Q4": 93,
+  "2026Q1": 54,
+  "2026Q2": 159,
+  "2026Q3": 133
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gray-mueller/milk-ordering-app-firebase",
+  "databaseId": 1057562069,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Milk Ordering App Firebase is a fully realized and customizable milk delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "createdAt": "2025-09-15T22:45:33Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 479
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "enatega"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "foodpanda-clone"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace-solution"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-vendor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9525c366f3bf91fc46aadf64b3697ca328974376"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1057562069/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 479
+}

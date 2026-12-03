@@ -1,0 +1,48 @@
+{
+ "repo": "AvdLee/Swift-Concurrency-Course",
+ "repo_id": 935381213,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 12,
+  "2025Q3": 11,
+  "2025Q4": 8,
+  "2026Q1": 7,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 935381213,
+  "nameWithOwner": "AvdLee/Swift-Concurrency-Course",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-19T10:59:06Z",
+  "description": "Sample code and materials for the Swift Concurrency Course by Antoine van der Lee — SwiftLee Courses",
+  "primaryLanguage": {
+   "name": "Swift"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e7720dd4db4977aaf055b924af9f0e6a30972ea3"
+   }
+  },
+  "recent": {
+   "totalCount": 87
+  }
+ },
+ "frame_path": "screen-cache-v1/935381213/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 87
+}

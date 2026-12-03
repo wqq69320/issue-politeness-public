@@ -1,0 +1,91 @@
+{
+ "repo": "torlando-tech/columba",
+ "repo_id": 1081521695,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 31,
+  "2026Q1": 140,
+  "2026Q2": 63,
+  "2026Q3": 35
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "torlando-tech/columba",
+  "databaseId": 1081521695,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Native Android messaging app using Bluetooth LE, TCP, or RNode (LoRa) over LXMF and Reticulum",
+  "createdAt": "2025-10-22T22:49:38Z",
+  "licenseInfo": {
+   "spdxId": "MPL-2.0"
+  },
+  "issues": {
+   "totalCount": 388
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ble"
+     }
+    },
+    {
+     "topic": {
+      "name": "mesh-networks"
+     }
+    },
+    {
+     "topic": {
+      "name": "off-grid"
+     }
+    },
+    {
+     "topic": {
+      "name": "privacy"
+     }
+    },
+    {
+     "topic": {
+      "name": "reticulum"
+     }
+    },
+    {
+     "topic": {
+      "name": "rns"
+     }
+    },
+    {
+     "topic": {
+      "name": "lora"
+     }
+    },
+    {
+     "topic": {
+      "name": "lxmf"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6fe47b2b0b8838aa8fb838c83fb8a9948e8e8c0a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1081521695/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 372
+}

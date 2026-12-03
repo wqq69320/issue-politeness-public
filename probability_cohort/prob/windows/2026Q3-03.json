@@ -1,0 +1,908 @@
+{
+ "window": {
+  "window_id": "2026Q3-03",
+  "stratum": "2026Q3",
+  "offset_minute": 71081,
+  "start": "2026-08-19T08:41:00Z",
+  "end_exclusive": "2026-08-19T08:42:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5133,
+   "issue_id": 5190719729,
+   "created_at": "2026-08-19T08:41:00Z"
+  },
+  {
+   "repo": "YeLauncher/YeLauncher",
+   "number": 71,
+   "issue_id": 5190719887,
+   "created_at": "2026-08-19T08:41:00Z"
+  },
+  {
+   "repo": "kisshere69/devops-project-e-commerce",
+   "number": 30,
+   "issue_id": 5190719740,
+   "created_at": "2026-08-19T08:41:00Z"
+  },
+  {
+   "repo": "andreivorobiev/virtual-casino-simulator",
+   "number": 987,
+   "issue_id": 5190719878,
+   "created_at": "2026-08-19T08:41:00Z"
+  },
+  {
+   "repo": "halfsend-08/test-repo",
+   "number": 1123,
+   "issue_id": 5190720108,
+   "created_at": "2026-08-19T08:41:01Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 554,
+   "issue_id": 5190719960,
+   "created_at": "2026-08-19T08:41:01Z"
+  },
+  {
+   "repo": "open-metadata/docs-om",
+   "number": 384,
+   "issue_id": 5190720118,
+   "created_at": "2026-08-19T08:41:01Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5134,
+   "issue_id": 5190720172,
+   "created_at": "2026-08-19T08:41:02Z"
+  },
+  {
+   "repo": "yonatangross/orchestkit",
+   "number": 3564,
+   "issue_id": 5190720226,
+   "created_at": "2026-08-19T08:41:02Z"
+  },
+  {
+   "repo": "jorgemaganescobar94-lgtm/vsigma",
+   "number": 782,
+   "issue_id": 5190720214,
+   "created_at": "2026-08-19T08:41:02Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5135,
+   "issue_id": 5190720459,
+   "created_at": "2026-08-19T08:41:03Z"
+  },
+  {
+   "repo": "ValOvinnikov/sf-mono",
+   "number": 1701,
+   "issue_id": 5190720299,
+   "created_at": "2026-08-19T08:41:03Z"
+  },
+  {
+   "repo": "yonatangross/orchestkit",
+   "number": 3565,
+   "issue_id": 5190720598,
+   "created_at": "2026-08-19T08:41:04Z"
+  },
+  {
+   "repo": "pd-fa/dotfiles",
+   "number": 9,
+   "issue_id": 5190720531,
+   "created_at": "2026-08-19T08:41:04Z"
+  },
+  {
+   "repo": "mahlernim/google-timeline-visualizer",
+   "number": 41,
+   "issue_id": 5190720732,
+   "created_at": "2026-08-19T08:41:05Z"
+  },
+  {
+   "repo": "vllm-project/vllm-omni",
+   "number": 6358,
+   "issue_id": 5190720940,
+   "created_at": "2026-08-19T08:41:06Z"
+  },
+  {
+   "repo": "meshery/meshery",
+   "number": 21499,
+   "issue_id": 5190720873,
+   "created_at": "2026-08-19T08:41:06Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5137,
+   "issue_id": 5190720966,
+   "created_at": "2026-08-19T08:41:07Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 555,
+   "issue_id": 5190721096,
+   "created_at": "2026-08-19T08:41:08Z"
+  },
+  {
+   "repo": "muntherhasan1/scprs-analysis",
+   "number": 126,
+   "issue_id": 5190721134,
+   "created_at": "2026-08-19T08:41:08Z"
+  },
+  {
+   "repo": "Chuyu-Team/Dism-Multi-language",
+   "number": 1200,
+   "issue_id": 5190721082,
+   "created_at": "2026-08-19T08:41:08Z"
+  },
+  {
+   "repo": "dasomel/kubemetal",
+   "number": 29,
+   "issue_id": 5190721285,
+   "created_at": "2026-08-19T08:41:09Z"
+  },
+  {
+   "repo": "Intellindust-AI-Lab/EdgeCrafter",
+   "number": 33,
+   "issue_id": 5190721239,
+   "created_at": "2026-08-19T08:41:09Z"
+  },
+  {
+   "repo": "enonethreezed/ThruntOps",
+   "number": 15,
+   "issue_id": 5190721248,
+   "created_at": "2026-08-19T08:41:09Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5139,
+   "issue_id": 5190721381,
+   "created_at": "2026-08-19T08:41:10Z"
+  },
+  {
+   "repo": "gautamkrishnar/qbtorrent-adguardvpn",
+   "number": 1,
+   "issue_id": 5190721352,
+   "created_at": "2026-08-19T08:41:10Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5140,
+   "issue_id": 5190721542,
+   "created_at": "2026-08-19T08:41:11Z"
+  },
+  {
+   "repo": "microsoft/vscode",
+   "number": 331615,
+   "issue_id": 5190721597,
+   "created_at": "2026-08-19T08:41:12Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5141,
+   "issue_id": 5190721916,
+   "created_at": "2026-08-19T08:41:13Z"
+  },
+  {
+   "repo": "currentbits/solenta",
+   "number": 556,
+   "issue_id": 5190721875,
+   "created_at": "2026-08-19T08:41:13Z"
+  },
+  {
+   "repo": "ValOvinnikov/sf-mono",
+   "number": 1702,
+   "issue_id": 5190721927,
+   "created_at": "2026-08-19T08:41:13Z"
+  },
+  {
+   "repo": "Leion-wp/intent_router",
+   "number": 142,
+   "issue_id": 5190721809,
+   "created_at": "2026-08-19T08:41:13Z"
+  },
+  {
+   "repo": "anplis/Equation-mvt-AE",
+   "number": 6,
+   "issue_id": 5190721971,
+   "created_at": "2026-08-19T08:41:14Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 556,
+   "issue_id": 5190722032,
+   "created_at": "2026-08-19T08:41:14Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5142,
+   "issue_id": 5190722210,
+   "created_at": "2026-08-19T08:41:15Z"
+  },
+  {
+   "repo": "thekangaroofactory/communication-between-shiny-modules",
+   "number": 30,
+   "issue_id": 5190722217,
+   "created_at": "2026-08-19T08:41:15Z"
+  },
+  {
+   "repo": "kalviumcommunity/SW2627-Data-Product-Open-Source-Pulse",
+   "number": 7,
+   "issue_id": 5190722281,
+   "created_at": "2026-08-19T08:41:16Z"
+  },
+  {
+   "repo": "atril-audio/brand",
+   "number": 1,
+   "issue_id": 5190722325,
+   "created_at": "2026-08-19T08:41:16Z"
+  },
+  {
+   "repo": "ElJijuna/code-languages",
+   "number": 289,
+   "issue_id": 5190722252,
+   "created_at": "2026-08-19T08:41:16Z"
+  },
+  {
+   "repo": "MishraRoushankumar/hermes",
+   "number": 14,
+   "issue_id": 5190722449,
+   "created_at": "2026-08-19T08:41:17Z"
+  },
+  {
+   "repo": "IDEMSInternational/R-Instat",
+   "number": 10478,
+   "issue_id": 5190722418,
+   "created_at": "2026-08-19T08:41:17Z"
+  },
+  {
+   "repo": "dophitruong/randomphitruongstore",
+   "number": 138,
+   "issue_id": 5190722453,
+   "created_at": "2026-08-19T08:41:17Z"
+  },
+  {
+   "repo": "atril-audio/brand",
+   "number": 2,
+   "issue_id": 5190722588,
+   "created_at": "2026-08-19T08:41:18Z"
+  },
+  {
+   "repo": "Impetus/ankush",
+   "number": 4,
+   "issue_id": 5190722641,
+   "created_at": "2026-08-19T08:41:19Z"
+  },
+  {
+   "repo": "SecureBananaLabs/bug-bounty",
+   "number": 11826,
+   "issue_id": 5190722808,
+   "created_at": "2026-08-19T08:41:20Z"
+  },
+  {
+   "repo": "atril-audio/brand",
+   "number": 3,
+   "issue_id": 5190722789,
+   "created_at": "2026-08-19T08:41:20Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5145,
+   "issue_id": 5190722737,
+   "created_at": "2026-08-19T08:41:20Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 557,
+   "issue_id": 5190722799,
+   "created_at": "2026-08-19T08:41:20Z"
+  },
+  {
+   "repo": "micronaut-projects/micronaut-openapi",
+   "number": 2797,
+   "issue_id": 5190723026,
+   "created_at": "2026-08-19T08:41:21Z"
+  },
+  {
+   "repo": "borpendy/Dspi3",
+   "number": 1,
+   "issue_id": 5190722958,
+   "created_at": "2026-08-19T08:41:21Z"
+  },
+  {
+   "repo": "kilianmc/portfolio-shell",
+   "number": 48,
+   "issue_id": 5190722999,
+   "created_at": "2026-08-19T08:41:21Z"
+  },
+  {
+   "repo": "Wei-Shaw/sub2api",
+   "number": 5829,
+   "issue_id": 5190722994,
+   "created_at": "2026-08-19T08:41:21Z"
+  },
+  {
+   "repo": "zwmqcf/chatgpt-local-sync",
+   "number": 3,
+   "issue_id": 5190722927,
+   "created_at": "2026-08-19T08:41:21Z"
+  },
+  {
+   "repo": "atril-audio/brand",
+   "number": 4,
+   "issue_id": 5190723153,
+   "created_at": "2026-08-19T08:41:22Z"
+  },
+  {
+   "repo": "shotleybuilder/sertantai-legal",
+   "number": 147,
+   "issue_id": 5190723159,
+   "created_at": "2026-08-19T08:41:22Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5147,
+   "issue_id": 5190723318,
+   "created_at": "2026-08-19T08:41:23Z"
+  },
+  {
+   "repo": "egoist/kero",
+   "number": 142,
+   "issue_id": 5190723413,
+   "created_at": "2026-08-19T08:41:24Z"
+  },
+  {
+   "repo": "SebaTapiaG/Sistemas-distribuidos-y-paralelos-LAB-1",
+   "number": 114,
+   "issue_id": 5190723495,
+   "created_at": "2026-08-19T08:41:25Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5148,
+   "issue_id": 5190723526,
+   "created_at": "2026-08-19T08:41:25Z"
+  },
+  {
+   "repo": "sina96/ytunes",
+   "number": 8,
+   "issue_id": 5190723606,
+   "created_at": "2026-08-19T08:41:25Z"
+  },
+  {
+   "repo": "cockroachdb/cockroach",
+   "number": 173559,
+   "issue_id": 5190723479,
+   "created_at": "2026-08-19T08:41:25Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 175,
+   "issue_id": 5190723666,
+   "created_at": "2026-08-19T08:41:26Z"
+  },
+  {
+   "repo": "kisshere69/devops-project-e-commerce",
+   "number": 31,
+   "issue_id": 5190723702,
+   "created_at": "2026-08-19T08:41:26Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 558,
+   "issue_id": 5190723652,
+   "created_at": "2026-08-19T08:41:26Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5149,
+   "issue_id": 5190723740,
+   "created_at": "2026-08-19T08:41:27Z"
+  },
+  {
+   "repo": "Aero123421/OwnMesh",
+   "number": 125,
+   "issue_id": 5190723770,
+   "created_at": "2026-08-19T08:41:27Z"
+  },
+  {
+   "repo": "kinako-omiso/TURN-OFF",
+   "number": 10,
+   "issue_id": 5190723960,
+   "created_at": "2026-08-19T08:41:28Z"
+  },
+  {
+   "repo": "ElJijuna/code-languages",
+   "number": 290,
+   "issue_id": 5190723869,
+   "created_at": "2026-08-19T08:41:28Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 176,
+   "issue_id": 5190723863,
+   "created_at": "2026-08-19T08:41:28Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5151,
+   "issue_id": 5190724234,
+   "created_at": "2026-08-19T08:41:29Z"
+  },
+  {
+   "repo": "ValOvinnikov/sf-mono",
+   "number": 1703,
+   "issue_id": 5190724063,
+   "created_at": "2026-08-19T08:41:29Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 177,
+   "issue_id": 5190724214,
+   "created_at": "2026-08-19T08:41:29Z"
+  },
+  {
+   "repo": "tiangroupinv/agricapital-be-v1.0",
+   "number": 2,
+   "issue_id": 5190724353,
+   "created_at": "2026-08-19T08:41:30Z"
+  },
+  {
+   "repo": "jorgemaganescobar94-lgtm/vsigma",
+   "number": 783,
+   "issue_id": 5190724272,
+   "created_at": "2026-08-19T08:41:30Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5152,
+   "issue_id": 5190724416,
+   "created_at": "2026-08-19T08:41:31Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 178,
+   "issue_id": 5190724439,
+   "created_at": "2026-08-19T08:41:31Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 559,
+   "issue_id": 5190724551,
+   "created_at": "2026-08-19T08:41:32Z"
+  },
+  {
+   "repo": "OpenGamingCollective/asusctl",
+   "number": 322,
+   "issue_id": 5190724741,
+   "created_at": "2026-08-19T08:41:33Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5154,
+   "issue_id": 5190724731,
+   "created_at": "2026-08-19T08:41:33Z"
+  },
+  {
+   "repo": "shuttheirprayer/FastChunkGen",
+   "number": 9,
+   "issue_id": 5190724691,
+   "created_at": "2026-08-19T08:41:33Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 179,
+   "issue_id": 5190724651,
+   "created_at": "2026-08-19T08:41:33Z"
+  },
+  {
+   "repo": "liga-auguste/planning-hub",
+   "number": 103,
+   "issue_id": 5190724755,
+   "created_at": "2026-08-19T08:41:33Z"
+  },
+  {
+   "repo": "ARM-software/SDS-Framework",
+   "number": 299,
+   "issue_id": 5190724797,
+   "created_at": "2026-08-19T08:41:34Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 180,
+   "issue_id": 5190724886,
+   "created_at": "2026-08-19T08:41:34Z"
+  },
+  {
+   "repo": "jt-mchorse/mcp-server-cookbook",
+   "number": 139,
+   "issue_id": 5190724841,
+   "created_at": "2026-08-19T08:41:34Z"
+  },
+  {
+   "repo": "MinBZK/MijnOverheidZakelijk",
+   "number": 977,
+   "issue_id": 5190724770,
+   "created_at": "2026-08-19T08:41:34Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5156,
+   "issue_id": 5190725126,
+   "created_at": "2026-08-19T08:41:36Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 181,
+   "issue_id": 5190725085,
+   "created_at": "2026-08-19T08:41:36Z"
+  },
+  {
+   "repo": "dahai80/fusion-mlx",
+   "number": 511,
+   "issue_id": 5190725094,
+   "created_at": "2026-08-19T08:41:36Z"
+  },
+  {
+   "repo": "chaitin/MonkeyCode",
+   "number": 1120,
+   "issue_id": 5190725189,
+   "created_at": "2026-08-19T08:41:37Z"
+  },
+  {
+   "repo": "seyhachim/dse-program-management-system",
+   "number": 432,
+   "issue_id": 5190725173,
+   "created_at": "2026-08-19T08:41:37Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5157,
+   "issue_id": 5190725346,
+   "created_at": "2026-08-19T08:41:38Z"
+  },
+  {
+   "repo": "matz/spinel",
+   "number": 4023,
+   "issue_id": 5190725375,
+   "created_at": "2026-08-19T08:41:38Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 182,
+   "issue_id": 5190725290,
+   "created_at": "2026-08-19T08:41:38Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 183,
+   "issue_id": 5190725494,
+   "created_at": "2026-08-19T08:41:39Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 560,
+   "issue_id": 5190725431,
+   "created_at": "2026-08-19T08:41:39Z"
+  },
+  {
+   "repo": "decdn/decdn",
+   "number": 1752,
+   "issue_id": 5190725564,
+   "created_at": "2026-08-19T08:41:40Z"
+  },
+  {
+   "repo": "datagov-cz/ismd-org",
+   "number": 134,
+   "issue_id": 5190725642,
+   "created_at": "2026-08-19T08:41:40Z"
+  },
+  {
+   "repo": "callstack/agent-device",
+   "number": 1871,
+   "issue_id": 5190725593,
+   "created_at": "2026-08-19T08:41:40Z"
+  },
+  {
+   "repo": "hunsibi/InitialTrading",
+   "number": 62,
+   "issue_id": 5190725755,
+   "created_at": "2026-08-19T08:41:41Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 184,
+   "issue_id": 5190725716,
+   "created_at": "2026-08-19T08:41:41Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5159,
+   "issue_id": 5190725816,
+   "created_at": "2026-08-19T08:41:42Z"
+  },
+  {
+   "repo": "lukaskourilcz/quorum",
+   "number": 405,
+   "issue_id": 5190725788,
+   "created_at": "2026-08-19T08:41:42Z"
+  },
+  {
+   "repo": "ValOvinnikov/sf-mono",
+   "number": 1704,
+   "issue_id": 5190725950,
+   "created_at": "2026-08-19T08:41:43Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 185,
+   "issue_id": 5190725907,
+   "created_at": "2026-08-19T08:41:43Z"
+  },
+  {
+   "repo": "LiuDilongNJ/eco-signal",
+   "number": 35,
+   "issue_id": 5190725986,
+   "created_at": "2026-08-19T08:41:43Z"
+  },
+  {
+   "repo": "liangan1/torchao-xpu-ci",
+   "number": 116,
+   "issue_id": 5190726025,
+   "created_at": "2026-08-19T08:41:44Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 186,
+   "issue_id": 5190726124,
+   "created_at": "2026-08-19T08:41:44Z"
+  },
+  {
+   "repo": "yschimke/compose-ai-tools",
+   "number": 4244,
+   "issue_id": 5190726078,
+   "created_at": "2026-08-19T08:41:44Z"
+  },
+  {
+   "repo": "ndelangen/dunezone",
+   "number": 507,
+   "issue_id": 5190726123,
+   "created_at": "2026-08-19T08:41:44Z"
+  },
+  {
+   "repo": "Acode-Foundation/Acode",
+   "number": 2770,
+   "issue_id": 5190726079,
+   "created_at": "2026-08-19T08:41:44Z"
+  },
+  {
+   "repo": "red537548-prog/Creem-expo-sdk",
+   "number": 2,
+   "issue_id": 5190726223,
+   "created_at": "2026-08-19T08:41:45Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 561,
+   "issue_id": 5190726217,
+   "created_at": "2026-08-19T08:41:45Z"
+  },
+  {
+   "repo": "SiliconLabsSoftware/z-wave-protocol-controller",
+   "number": 15,
+   "issue_id": 5190726258,
+   "created_at": "2026-08-19T08:41:45Z"
+  },
+  {
+   "repo": "Mudlet/Mudlet",
+   "number": 10037,
+   "issue_id": 5190726398,
+   "created_at": "2026-08-19T08:41:46Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 187,
+   "issue_id": 5190726329,
+   "created_at": "2026-08-19T08:41:46Z"
+  },
+  {
+   "repo": "lihaoyun6/QuickRecorder",
+   "number": 290,
+   "issue_id": 5190726304,
+   "created_at": "2026-08-19T08:41:46Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5162,
+   "issue_id": 5190726406,
+   "created_at": "2026-08-19T08:41:47Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5163,
+   "issue_id": 5190726557,
+   "created_at": "2026-08-19T08:41:48Z"
+  },
+  {
+   "repo": "S-poony/Animage",
+   "number": 55,
+   "issue_id": 5190726539,
+   "created_at": "2026-08-19T08:41:48Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 188,
+   "issue_id": 5190726530,
+   "created_at": "2026-08-19T08:41:48Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5164,
+   "issue_id": 5190726752,
+   "created_at": "2026-08-19T08:41:49Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 189,
+   "issue_id": 5190726741,
+   "created_at": "2026-08-19T08:41:49Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5165,
+   "issue_id": 5190726906,
+   "created_at": "2026-08-19T08:41:51Z"
+  },
+  {
+   "repo": "ValOvinnikov/sf-mono",
+   "number": 1705,
+   "issue_id": 5190726993,
+   "created_at": "2026-08-19T08:41:51Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 190,
+   "issue_id": 5190726947,
+   "created_at": "2026-08-19T08:41:51Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5166,
+   "issue_id": 5190727090,
+   "created_at": "2026-08-19T08:41:52Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 562,
+   "issue_id": 5190727007,
+   "created_at": "2026-08-19T08:41:52Z"
+  },
+  {
+   "repo": "byte4geek/weatherstation",
+   "number": 5,
+   "issue_id": 5190727005,
+   "created_at": "2026-08-19T08:41:52Z"
+  },
+  {
+   "repo": "vnotex/vnote",
+   "number": 2732,
+   "issue_id": 5190727028,
+   "created_at": "2026-08-19T08:41:52Z"
+  },
+  {
+   "repo": "abdullahatrash/vibe-mistro",
+   "number": 427,
+   "issue_id": 5190727225,
+   "created_at": "2026-08-19T08:41:53Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 191,
+   "issue_id": 5190727177,
+   "created_at": "2026-08-19T08:41:53Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5167,
+   "issue_id": 5190727259,
+   "created_at": "2026-08-19T08:41:54Z"
+  },
+  {
+   "repo": "Satcomx00-x00/SoloW",
+   "number": 1,
+   "issue_id": 5190727268,
+   "created_at": "2026-08-19T08:41:54Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5168,
+   "issue_id": 5190727458,
+   "created_at": "2026-08-19T08:41:55Z"
+  },
+  {
+   "repo": "KarelBerka/Alphafoldology",
+   "number": 192,
+   "issue_id": 5190727399,
+   "created_at": "2026-08-19T08:41:55Z"
+  },
+  {
+   "repo": "vtmocanu/uzi",
+   "number": 390,
+   "issue_id": 5268830586,
+   "created_at": "2026-08-19T08:41:55Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5169,
+   "issue_id": 5190727625,
+   "created_at": "2026-08-19T08:41:56Z"
+  },
+  {
+   "repo": "canonical/charm-integration-testing",
+   "number": 851,
+   "issue_id": 5190727734,
+   "created_at": "2026-08-19T08:41:57Z"
+  },
+  {
+   "repo": "SaladDay/cc-switch-cli",
+   "number": 416,
+   "issue_id": 5190727752,
+   "created_at": "2026-08-19T08:41:57Z"
+  },
+  {
+   "repo": "po-helper-org/poh-cortex",
+   "number": 5,
+   "issue_id": 5190727738,
+   "created_at": "2026-08-19T08:41:57Z"
+  },
+  {
+   "repo": "zbynekdrlik/forestshop-app",
+   "number": 445,
+   "issue_id": 5190727660,
+   "created_at": "2026-08-19T08:41:57Z"
+  },
+  {
+   "repo": "lucasriondel/mamen",
+   "number": 157,
+   "issue_id": 5190727705,
+   "created_at": "2026-08-19T08:41:57Z"
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "number": 5170,
+   "issue_id": 5190727802,
+   "created_at": "2026-08-19T08:41:58Z"
+  },
+  {
+   "repo": "swiftSaneGames/DuelBox-Web",
+   "number": 563,
+   "issue_id": 5190727908,
+   "created_at": "2026-08-19T08:41:58Z"
+  },
+  {
+   "repo": "AlonsoK28/xadani-upptime",
+   "number": 19063,
+   "issue_id": 5190727902,
+   "created_at": "2026-08-19T08:41:58Z"
+  },
+  {
+   "repo": "Loli-Eternally/Loli-Eternally.github.io",
+   "number": 92,
+   "issue_id": 5190727981,
+   "created_at": "2026-08-19T08:41:59Z"
+  },
+  {
+   "repo": "abhimehro/personal-config",
+   "number": 2028,
+   "issue_id": 5190727931,
+   "created_at": "2026-08-19T08:41:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-08-19T08:41:00Z",
+   "end_exclusive": "2026-08-19T08:42:00Z",
+   "total_count": 148,
+   "incomplete_results": false,
+   "enumerated": 148
+  }
+ ]
+}

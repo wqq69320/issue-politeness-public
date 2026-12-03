@@ -1,0 +1,48 @@
+{
+ "repo": "oosaka0123-sudo/osaka-nextbus",
+ "repo_id": 1350220110,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "oosaka0123-sudo/osaka-nextbus",
+  "databaseId": 1350220110,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "大阪シティバスの次の3便をすばやく確認できるGPS対応Webアプリ",
+  "createdAt": "2026-08-29T02:51:58Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 144
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a2730c875ae49d1cf427819d380b75bc200b42a9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1350220110/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 142
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "GoGradually/SuperBoard",
+ "repo_id": 972071138,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "GoGradually/SuperBoard",
+  "databaseId": 972071138,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "사용자 간의 토론을 비즈니스 킬러 기능으로 갖는 게시판 프로젝트",
+  "createdAt": "2025-04-24T13:45:50Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 49
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c815d7b112d72aa661f029dc3896968a3346d899"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/972071138/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 49
+}

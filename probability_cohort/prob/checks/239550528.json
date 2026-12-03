@@ -1,0 +1,48 @@
+{
+ "repo": "sdn-sense/siterm",
+ "repo_id": 239550528,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 239550528,
+  "nameWithOwner": "sdn-sense/siterm",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-02-10T15:54:02Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c0023f09b851fb1e3d5e69d3b13b5288b1d44c7a"
+   }
+  },
+  "recent": {
+   "totalCount": 174
+  }
+ },
+ "frame_path": "screen-cache-v1/239550528/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

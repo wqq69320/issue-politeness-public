@@ -1,0 +1,91 @@
+{
+ "repo": "kube-green/kube-green",
+ "repo_id": 340965344,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 6,
+  "2025Q3": 1,
+  "2025Q4": 4,
+  "2026Q1": 4,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "kube-green/kube-green",
+  "databaseId": 340965344,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A K8s operator to reduce CO2 footprint of your clusters",
+  "createdAt": "2021-02-21T17:50:33Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 107
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "k8s"
+     }
+    },
+    {
+     "topic": {
+      "name": "green-software"
+     }
+    },
+    {
+     "topic": {
+      "name": "resources"
+     }
+    },
+    {
+     "topic": {
+      "name": "cloud-native"
+     }
+    },
+    {
+     "topic": {
+      "name": "downscale"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest"
+     }
+    },
+    {
+     "topic": {
+      "name": "climate-change"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1045c7062173af5b204863ccd533567aa0492584"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/340965344/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

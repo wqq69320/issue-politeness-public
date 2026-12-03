@@ -1,0 +1,247 @@
+{
+ "repo": "EtheaDev/StyledComponents",
+ "repo_id": 560557156,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 43,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 4,
+  "2025Q3": 7,
+  "2025Q4": 6,
+  "2026Q1": 6,
+  "2026Q2": 2,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 107,
+   "created_at": "2026-08-27T12:51:53Z"
+  },
+  {
+   "number": 114,
+   "created_at": "2026-10-17T22:50:13Z"
+  },
+  {
+   "number": 95,
+   "created_at": "2026-01-01T21:50:05Z"
+  },
+  {
+   "number": 71,
+   "created_at": "2025-01-22T10:51:55Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-08-24T14:14:51Z"
+  },
+  {
+   "number": 91,
+   "created_at": "2025-11-16T09:47:19Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-08-24T15:03:48Z"
+  },
+  {
+   "number": 72,
+   "created_at": "2025-02-05T22:30:27Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2025-11-26T20:31:55Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2026-08-30T21:52:53Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2026-10-19T23:37:54Z"
+  },
+  {
+   "number": 103,
+   "created_at": "2026-05-11T18:49:25Z"
+  },
+  {
+   "number": 75,
+   "created_at": "2025-03-17T21:58:34Z"
+  },
+  {
+   "number": 76,
+   "created_at": "2025-03-22T21:25:38Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2026-08-29T23:20:57Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2026-09-11T23:54:20Z"
+  },
+  {
+   "number": 69,
+   "created_at": "2025-01-09T11:25:05Z"
+  },
+  {
+   "number": 90,
+   "created_at": "2025-11-14T15:56:02Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2026-10-07T20:52:37Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2026-02-14T17:30:20Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-05-13T21:32:32Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2026-03-10T20:32:38Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2026-01-20T00:46:19Z"
+  },
+  {
+   "number": 82,
+   "created_at": "2025-08-24T10:37:33Z"
+  },
+  {
+   "number": 105,
+   "created_at": "2026-08-12T21:10:40Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-09-12T22:14:28Z"
+  },
+  {
+   "number": 99,
+   "created_at": "2026-03-10T07:12:35Z"
+  },
+  {
+   "number": 79,
+   "created_at": "2025-05-21T14:46:36Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-08-22T16:17:05Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2026-03-11T08:31:27Z"
+  },
+  {
+   "number": 86,
+   "created_at": "2025-08-28T01:05:41Z"
+  },
+  {
+   "number": 85,
+   "created_at": "2025-08-24T16:12:23Z"
+  },
+  {
+   "number": 92,
+   "created_at": "2025-11-26T20:27:40Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-02-26T14:38:22Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2026-08-20T15:33:03Z"
+  },
+  {
+   "number": 77,
+   "created_at": "2025-05-01T09:52:57Z"
+  },
+  {
+   "number": 74,
+   "created_at": "2025-03-03T18:36:41Z"
+  },
+  {
+   "number": 102,
+   "created_at": "2026-04-21T21:23:48Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2026-10-09T09:40:58Z"
+  },
+  {
+   "number": 94,
+   "created_at": "2025-12-20T13:08:32Z"
+  },
+  {
+   "number": 89,
+   "created_at": "2025-10-06T15:43:00Z"
+  },
+  {
+   "number": 70,
+   "created_at": "2025-01-14T10:34:43Z"
+  },
+  {
+   "number": 80,
+   "created_at": "2025-06-25T21:38:44Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "EtheaDev/StyledComponents",
+  "databaseId": 560557156,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Components similar to Delphi VCL Buttons, Panels, Toolbar, DbNavigator, BindNavigator, ButtonGroup and CategoryButtons with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!",
+  "createdAt": "2022-11-01T18:58:39Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 117
+  },
+  "primaryLanguage": {
+   "name": "Pascal"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "button"
+     }
+    },
+    {
+     "topic": {
+      "name": "delphi"
+     }
+    },
+    {
+     "topic": {
+      "name": "dialogs"
+     }
+    },
+    {
+     "topic": {
+      "name": "bootstrap"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f95b5a05654ce917be24c915c1cf3910a8c570c2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/560557156/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

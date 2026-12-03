@@ -1,0 +1,48 @@
+{
+ "repo": "lucas42/lucos_agent_coding_sandbox",
+ "repo_id": 1168579342,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lucas42/lucos_agent_coding_sandbox",
+  "databaseId": 1168579342,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A sandbox for running AI coding agents inside",
+  "createdAt": "2026-02-27T14:57:27Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 69
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "206b8696cdfc68db1636d7064c15f57467ef8393"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1168579342/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65
+}

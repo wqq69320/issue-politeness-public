@@ -1,0 +1,48 @@
+{
+ "repo": "chase/awrit",
+ "repo_id": 637131414,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 2,
+  "2025Q3": 5,
+  "2025Q4": 4,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 637131414,
+  "nameWithOwner": "chase/awrit",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-05-06T15:51:19Z",
+  "description": "A full graphical web browser for Kitty terminal with mouse and keyboard support",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dae228e69451132958585f48a570d4463609f989"
+   }
+  },
+  "recent": {
+   "totalCount": 55
+  }
+ },
+ "frame_path": "screen-cache-v1/637131414/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

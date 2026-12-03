@@ -1,0 +1,54 @@
+{
+ "repo": "Ladydaid/image-enhancement",
+ "repo_id": 1108487882,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 9,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Ladydaid/image-enhancement",
+  "databaseId": 1108487882,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "一个图像增强web系统，满足超分辨率*2和*4的处理，可以实现色彩增强和图像降噪",
+  "createdAt": "2025-12-02T14:13:20Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 32
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "java-python-fastapi-image-processing"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "495bd11804359bd25e06da9c30d58a2701e0a8ea"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1108487882/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

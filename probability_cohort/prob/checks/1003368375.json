@@ -1,0 +1,50 @@
+{
+ "repo": "scttfrdmn/prism",
+ "repo_id": 1003368375,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "scttfrdmn/prism",
+  "databaseId": 1003368375,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-06-17T03:39:34Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 601
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4354e27b9e20fc38b3799a27b7a667542bbdbf47"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1003368375/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 290
+}

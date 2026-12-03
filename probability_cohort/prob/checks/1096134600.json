@@ -1,0 +1,48 @@
+{
+ "repo": "qhu-ai-climate/DailyArXiv",
+ "repo_id": 1096134600,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "qhu-ai-climate/DailyArXiv",
+  "databaseId": 1096134600,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Multivariate Time Series Imputation and Forecasting",
+  "createdAt": "2025-11-14T01:41:10Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 239
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d19df17e00c127cd6442de433c3687bcc060af7a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1096134600/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 192
+}

@@ -1,0 +1,91 @@
+{
+ "repo": "Karazaa/Argus",
+ "repo_id": 743852311,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Karazaa/Argus",
+  "databaseId": 743852311,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An RTS made in Unreal Engine",
+  "createdAt": "2024-01-16T06:00:03Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 304
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ecs"
+     }
+    },
+    {
+     "topic": {
+      "name": "entity-component-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "fog-of-war"
+     }
+    },
+    {
+     "topic": {
+      "name": "realtimestrategy"
+     }
+    },
+    {
+     "topic": {
+      "name": "rts-game"
+     }
+    },
+    {
+     "topic": {
+      "name": "ue5-game"
+     }
+    },
+    {
+     "topic": {
+      "name": "unrealengine5"
+     }
+    },
+    {
+     "topic": {
+      "name": "singleplayer"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "85321839bb19cfad12bcf40f285503ff8b39eb2c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/743852311/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 97
+}

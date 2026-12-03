@@ -1,0 +1,3797 @@
+{
+ "jgromes/RadioLib": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/jgromes/RadioLib",
+   "description": "Universal wireless communication library for embedded devices",
+   "period_examples": [
+    {
+     "url": "https://github.com/jgromes/RadioLib/issues/1513",
+     "title": "Feature Request: Add support for LoRa Basics Modem-E V2"
+    },
+    {
+     "url": "https://github.com/jgromes/RadioLib/issues/1567",
+     "title": "Try all uplink channels during OTAA for US915 and AU915"
+    },
+    {
+     "url": "https://github.com/jgromes/RadioLib/issues/1449",
+     "title": "Would you like me to add some examples of the xiaoe-esp32s3+wio-sx1262"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "duplicati/ngclient": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/duplicati/ngclient",
+   "description": "Angular Client for Duplicati",
+   "period_examples": [
+    {
+     "url": "https://github.com/duplicati/ngclient/issues/320",
+     "title": "import percent-encodes spaces in Path on server"
+    },
+    {
+     "url": "https://github.com/duplicati/ngclient/issues/228",
+     "title": "Destination log text is mostly not copyable, copies caret-down."
+    },
+    {
+     "url": "https://github.com/duplicati/ngclient/issues/197",
+     "title": "Widespread lack of three-dot menu to see what the GUI is actually preparing."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "MattFiler/OpenCAGE": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/MattFiler/OpenCAGE",
+   "description": "A modding toolkit for Alien: Isolation that gives access to scripting, assets, configurations, and behaviour trees.",
+   "period_examples": [
+    {
+     "url": "https://github.com/MattFiler/OpenCAGE/issues/422",
+     "title": "(Staging) Error when enabling any ENUM parameter on composites"
+    },
+    {
+     "url": "https://github.com/MattFiler/OpenCAGE/issues/557",
+     "title": "Being able to show a specific pin on a node"
+    },
+    {
+     "url": "https://github.com/MattFiler/OpenCAGE/issues/414",
+     "title": "Commands.PAK file size grows in size on staging 13.1.38"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "cigaleapp/cigale": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/cigaleapp/cigale",
+   "description": "Classification Intelligente et Gestion des Arthropodes et de L'Entomofaune",
+   "period_examples": [
+    {
+     "url": "https://github.com/cigaleapp/cigale/issues/4",
+     "title": "bouton principal"
+    },
+    {
+     "url": "https://github.com/cigaleapp/cigale/issues/38",
+     "title": "Classifeurcation"
+    },
+    {
+     "url": "https://github.com/cigaleapp/cigale/issues/463",
+     "title": "cropbox padding only gets added to topleft of image"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "mjordan/islandora_workbench": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/mjordan/islandora_workbench",
+   "description": "A command-line tool for managing content in an Islandora 2 repository",
+   "period_examples": [
+    {
+     "url": "https://github.com/mjordan/islandora_workbench/issues/960",
+     "title": "Feature Request: Can we get field label and cardinality info, optionally, when using `get_data_from_view`?"
+    },
+    {
+     "url": "https://github.com/mjordan/islandora_workbench/issues/921",
+     "title": "Reformat Workbench fields to use more inheritance"
+    },
+    {
+     "url": "https://github.com/mjordan/islandora_workbench/issues/995",
+     "title": "Add ability to store user credentials in an external file"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Admidio/admidio": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Admidio/admidio",
+   "description": "Admidio is a free open source user management system for websites of organizations and groups. The system has a flexible role model so that it’s possible to reflect the structure and permissions of your organization.",
+   "period_examples": [
+    {
+     "url": "https://github.com/Admidio/admidio/issues/1794",
+     "title": "Add bluesky to the social networks"
+    },
+    {
+     "url": "https://github.com/Admidio/admidio/issues/1987",
+     "title": "Wrong css text color variable for tables"
+    },
+    {
+     "url": "https://github.com/Admidio/admidio/issues/1757",
+     "title": "Implement logging for new forum module"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ThirteenAG/GTAIV.EFLC.FusionFix": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+   "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+   "period_examples": [
+    {
+     "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/issues/1020",
+     "title": "[1.0.8.0] GTA IV Crashes after going in a show with any character"
+    },
+    {
+     "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/issues/946",
+     "title": "Only skybox and HUD are visible when volumetric fog is enable"
+    },
+    {
+     "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/issues/786",
+     "title": "Snow during LIGHTNING"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "CommunityToolkit/Maui": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/CommunityToolkit/Maui",
+   "description": "The .NET MAUI Community Toolkit is a community-created library that contains .NET MAUI Extensions, Advanced UI/UX Controls, and Behaviors to help make your life as a .NET MAUI developer easier",
+   "period_examples": [
+    {
+     "url": "https://github.com/CommunityToolkit/Maui/issues/2434",
+     "title": "[Proposal] Popup V2"
+    },
+    {
+     "url": "https://github.com/CommunityToolkit/Maui/issues/3156",
+     "title": "[BUG] CameraView StopCameraPreviewCommand is not working"
+    },
+    {
+     "url": "https://github.com/CommunityToolkit/Maui/issues/2455",
+     "title": "Creating dialog to rate your app on the marketplace"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "MODSetter/SurfSense": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/MODSetter/SurfSense",
+   "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+   "period_examples": [
+    {
+     "url": "https://github.com/MODSetter/SurfSense/issues/172",
+     "title": "fix(backend): Fix rerank_documents node in sub_section_writer & qna_agent"
+    },
+    {
+     "url": "https://github.com/MODSetter/SurfSense/issues/376",
+     "title": "Fix Slow Frontend - Add Caching and Reduce API Calls"
+    },
+    {
+     "url": "https://github.com/MODSetter/SurfSense/issues/1404",
+     "title": "Unable to set custom provider"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "marketcalls/openalgo": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/marketcalls/openalgo",
+   "description": "The Open Source Trading Ecosystem for Everyone.",
+   "period_examples": [
+    {
+     "url": "https://github.com/marketcalls/openalgo/issues/2010",
+     "title": "URGENT: Kotak Neo: 15th Sep 2026 Deadline: What is changing in the Kotak Neo Trade API market feed?"
+    },
+    {
+     "url": "https://github.com/marketcalls/openalgo/issues/409",
+     "title": "update the stock details if already added in the config symbol section of strategy"
+    },
+    {
+     "url": "https://github.com/marketcalls/openalgo/issues/573",
+     "title": "OpenAlgo API Returns Incomplete Historical Data, this is happening for multiple symbols"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hector-jewell/full-stack-app-to-delivery-food-using-mern-stack": {
+  "exclude": false,
+  "reason": "Representative of a repeated Enatega product tracker cluster with 184 distinct cross-repository titles (>24 characters), 70 shared across all three.",
+  "evidence": {
+   "repository_url": "https://github.com/hector-jewell/full-stack-app-to-delivery-food-using-mern-stack",
+   "description": "A full stack app to delivery food using mern stack is a fully customizable food delivery application and is an all-in-one solution for managing orders and deliveries. Check out our product page for more information.",
+   "period_examples": [
+    {
+     "url": "https://github.com/hector-jewell/full-stack-app-to-delivery-food-using-mern-stack/issues/392",
+     "title": "Enatega Admin Dashboard : On home-screen , the Sales Card text is coming out of the card border"
+    },
+    {
+     "url": "https://github.com/hector-jewell/full-stack-app-to-delivery-food-using-mern-stack/issues/242",
+     "title": "Enatega Customer Application: Store Categories horizontal scroll bar starts from the middle instead of the beginning.(On all of the See All pages)"
+    },
+    {
+     "url": "https://github.com/hector-jewell/full-stack-app-to-delivery-food-using-mern-stack/issues/937",
+     "title": "Enatega Customer Application : Add Order Numbers and Quick Access Links on the Landing Page"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "dreamhunter2333/cloudflare_temp_email": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+   "description": "CloudFlare free temp domain email 免费收发 临时域名邮箱 支持附件 IMAP SMTP TelegramBot",
+   "period_examples": [
+    {
+     "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/issues/614",
+     "title": "能将其他账号的域名给此项目当后缀吗？"
+    },
+    {
+     "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/issues/576",
+     "title": "[BUG]深色模式邮件内容不反色"
+    },
+    {
+     "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/issues/578",
+     "title": "註冊Resend只要域名添加完成就封號 API不能用"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nf-core/differentialabundance": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/nf-core/differentialabundance",
+   "description": "Differential abundance analysis for feature/ observation matrices from platforms such as RNA-seq ",
+   "period_examples": [
+    {
+     "url": "https://github.com/nf-core/differentialabundance/issues/422",
+     "title": "Add multi-tool logic to workflow"
+    },
+    {
+     "url": "https://github.com/nf-core/differentialabundance/issues/455",
+     "title": "Allow specification of ANOVA-like contrasts"
+    },
+    {
+     "url": "https://github.com/nf-core/differentialabundance/issues/506",
+     "title": "Replace dendrogram by ComplexHeatmap"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "DeterminateSystems/nix-installer": {
+  "exclude": false,
+  "reason": "Mixed software tracker including explicit user-submitted automatic issue reports; flag those rows.",
+  "evidence": {
+   "repository_url": "https://github.com/DeterminateSystems/nix-installer",
+   "description": "Install Nix and flakes with the fast and reliable Determinate Nix Installer, with over 7 million installs.",
+   "period_examples": [
+    {
+     "url": "https://github.com/DeterminateSystems/nix-installer/issues/1425",
+     "title": "<autogenerated-issue>"
+    },
+    {
+     "url": "https://github.com/DeterminateSystems/nix-installer/issues/1464",
+     "title": "Add env to zprofile"
+    },
+    {
+     "url": "https://github.com/DeterminateSystems/nix-installer/issues/1572",
+     "title": "<autogenerated-issue> Failed to install Determinate Nix on Steam Deck"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nim-lang/nimony": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/nim-lang/nimony",
+   "description": "Nimony is a new Nim implementation that is in heavy development.",
+   "period_examples": [
+    {
+     "url": "https://github.com/nim-lang/nimony/issues/426",
+     "title": "No `ashr` in NIFC"
+    },
+    {
+     "url": "https://github.com/nim-lang/nimony/issues/431",
+     "title": "Backend C compiler fails to find the include file"
+    },
+    {
+     "url": "https://github.com/nim-lang/nimony/issues/1201",
+     "title": "Initializing a variable with no return type proc doesn't cause compile error"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "coder/registry": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/coder/registry",
+   "description": "Publish Coder modules and templates for other developers to use.",
+   "period_examples": [
+    {
+     "url": "https://github.com/coder/registry/issues/32",
+     "title": "explore automating docs generation using `terraform-docs`"
+    },
+    {
+     "url": "https://github.com/coder/registry/issues/311",
+     "title": "Post-merge PR comment: templates auto-deploy notice; modules require manual release tagging"
+    },
+    {
+     "url": "https://github.com/coder/registry/issues/162",
+     "title": "bug: coder_app 'open_in = \"tab\"' opens link in same tab"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "carapace-sh/carapace-bin": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/carapace-sh/carapace-bin",
+   "description": "A multi-shell completion binary.",
+   "period_examples": [
+    {
+     "url": "https://github.com/carapace-sh/carapace-bin/issues/2824",
+     "title": "jj restore: missing completions without into and from flags"
+    },
+    {
+     "url": "https://github.com/carapace-sh/carapace-bin/issues/2904",
+     "title": "The completion for ssh-add is not coming from zsh bridge"
+    },
+    {
+     "url": "https://github.com/carapace-sh/carapace-bin/issues/2963",
+     "title": "paru: ERR for unknown flag `--sudoflags` before subcommand definition"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "googleapis/google-cloud-node": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/googleapis/google-cloud-node",
+   "description": "Google Cloud Client Library for Node.js",
+   "period_examples": [
+    {
+     "url": "https://github.com/googleapis/google-cloud-node/issues/7123",
+     "title": "prevent type conversion to Big and BigQueryTimestamp"
+    },
+    {
+     "url": "https://github.com/googleapis/google-cloud-node/issues/6282",
+     "title": "DataProc List Cluster returns ERROR 3"
+    },
+    {
+     "url": "https://github.com/googleapis/google-cloud-node/issues/6036",
+     "title": "Configuration error for release-please"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ratgdo/esphome-ratgdo": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ratgdo/esphome-ratgdo",
+   "description": "ratgdo for ESPHome",
+   "period_examples": [
+    {
+     "url": "https://github.com/ratgdo/esphome-ratgdo/issues/411",
+     "title": "Espressif ESP32-C6 or ESP32-H2 for Zigbee Support"
+    },
+    {
+     "url": "https://github.com/ratgdo/esphome-ratgdo/issues/388",
+     "title": "Not a valid value error when attempting to compile on windows."
+    },
+    {
+     "url": "https://github.com/ratgdo/esphome-ratgdo/issues/370",
+     "title": "Change WiFi Network"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "cognizant-ai-lab/neuro-san-studio": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/cognizant-ai-lab/neuro-san-studio",
+   "description": "A playground for neuro-san",
+   "period_examples": [
+    {
+     "url": "https://github.com/cognizant-ai-lab/neuro-san-studio/issues/705",
+     "title": "UTF8 error"
+    },
+    {
+     "url": "https://github.com/cognizant-ai-lab/neuro-san-studio/issues/550",
+     "title": "Agent Network Editor should use default llm_config.hocon"
+    },
+    {
+     "url": "https://github.com/cognizant-ai-lab/neuro-san-studio/issues/125",
+     "title": "Document Anthropic setup in user guide"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "axcore/tartube": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/axcore/tartube",
+   "description": "A GUI front-end for youtube-dl, partly based on youtube-dl-gui and written in Python 3 / Gtk 3",
+   "period_examples": [
+    {
+     "url": "https://github.com/axcore/tartube/issues/693",
+     "title": "get_local_time is treid to be loaded from the wrong utils.py"
+    },
+    {
+     "url": "https://github.com/axcore/tartube/issues/748",
+     "title": "Watch History download"
+    },
+    {
+     "url": "https://github.com/axcore/tartube/issues/730",
+     "title": "Anti-aliasing/font issues in v2.5.164"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "KieronQuinn/uTag": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/KieronQuinn/uTag",
+   "description": "Use Samsung Galaxy SmartTags on any Android device",
+   "period_examples": [
+    {
+     "url": "https://github.com/KieronQuinn/uTag/issues/33",
+     "title": "Its not connecting to all non  passive tags"
+    },
+    {
+     "url": "https://github.com/KieronQuinn/uTag/issues/40",
+     "title": "Cannot view map"
+    },
+    {
+     "url": "https://github.com/KieronQuinn/uTag/issues/119",
+     "title": "Error on map"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "mthom/scryer-prolog": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/mthom/scryer-prolog",
+   "description": "A modern Prolog implementation written mostly in Rust.",
+   "period_examples": [
+    {
+     "url": "https://github.com/mthom/scryer-prolog/issues/3153",
+     "title": "Residual naming issue"
+    },
+    {
+     "url": "https://github.com/mthom/scryer-prolog/issues/2779",
+     "title": "format(\"~0f\",[1.4]) incorrect"
+    },
+    {
+     "url": "https://github.com/mthom/scryer-prolog/issues/2778",
+     "title": "Refusal to construct filename for actual module"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ironcore-dev/metal-operator": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ironcore-dev/metal-operator",
+   "description": "Kubernetes operator for automating bare metal server discovery and provisioning",
+   "period_examples": [
+    {
+     "url": "https://github.com/ironcore-dev/metal-operator/issues/1155",
+     "title": "Externalizing BMC Access and Server Discovery"
+    },
+    {
+     "url": "https://github.com/ironcore-dev/metal-operator/issues/338",
+     "title": "Improve Unit testing"
+    },
+    {
+     "url": "https://github.com/ironcore-dev/metal-operator/issues/310",
+     "title": "Add webHook to control number of BIOSSettings per Server"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "module-federation/core": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/module-federation/core",
+   "description": "Module Federation is a concept that allows developers to share code and resources across multiple JavaScript applications",
+   "period_examples": [
+    {
+     "url": "https://github.com/module-federation/core/issues/4210",
+     "title": "Problem with source map generation"
+    },
+    {
+     "url": "https://github.com/module-federation/core/issues/4008",
+     "title": "Upgrade to version 0.18.3 issue"
+    },
+    {
+     "url": "https://github.com/module-federation/core/issues/3469",
+     "title": "[runtime] styled-components loads twice without `shared.lib` specified, but Vite SPA breaks with it"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ampmmn/Soyokaze": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ampmmn/Soyokaze",
+   "description": "Windows上で動作するコマンドラインランチャー",
+   "period_examples": [
+    {
+     "url": "https://github.com/ampmmn/Soyokaze/issues/153",
+     "title": "実行環境にMFCランタイムがなかったらインストールを促す機能を追加する"
+    },
+    {
+     "url": "https://github.com/ampmmn/Soyokaze/issues/190",
+     "title": "【ブックマーク】【Web履歴】複数のプロファイルに対応する"
+    },
+    {
+     "url": "https://github.com/ampmmn/Soyokaze/issues/34",
+     "title": "エイリアスコマンドを追加する"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "blopker/codebook": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/blopker/codebook",
+   "description": "An unholy spell checker for code",
+   "period_examples": [
+    {
+     "url": "https://github.com/blopker/codebook/issues/96",
+     "title": "[FEATURE]: Typst support"
+    },
+    {
+     "url": "https://github.com/blopker/codebook/issues/22",
+     "title": "Add words to global user dictionary"
+    },
+    {
+     "url": "https://github.com/blopker/codebook/issues/172",
+     "title": "[BUG]: Some non-ASCII characters are incorrectly flagged as spelling errors"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "fer0n/Unwatched": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/fer0n/Unwatched",
+   "description": "RSS feed based YouTube video player for iOS, macOS, tvOS",
+   "period_examples": [
+    {
+     "url": "https://github.com/fer0n/Unwatched/issues/147",
+     "title": "Feature Request: \"Archive\" videos from a channel"
+    },
+    {
+     "url": "https://github.com/fer0n/Unwatched/issues/40",
+     "title": "No M1 chip, what give?!"
+    },
+    {
+     "url": "https://github.com/fer0n/Unwatched/issues/165",
+     "title": "[Feature request] Search the transcript"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "aicers/review-web": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/aicers/review-web",
+   "description": "A web interface to REview",
+   "period_examples": [
+    {
+     "url": "https://github.com/aicers/review-web/issues/589",
+     "title": "Add Documentation Comments for GraphQL APIs - `LdapBruteForce`"
+    },
+    {
+     "url": "https://github.com/aicers/review-web/issues/406",
+     "title": "Bump review-database version to 0.35.0"
+    },
+    {
+     "url": "https://github.com/aicers/review-web/issues/626",
+     "title": "Restrict account creation and deletion permissions to System Administrators only"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "navidrome/navidrome": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/navidrome/navidrome",
+   "description": "🎧 Your Personal Streaming Service ",
+   "period_examples": [
+    {
+     "url": "https://github.com/navidrome/navidrome/issues/4781",
+     "title": "Error creating scan context\" error=\"getting last updates: Expression tree is too large (maximum depth 1000)\""
+    },
+    {
+     "url": "https://github.com/navidrome/navidrome/issues/3754",
+     "title": "[Bug]: no such table: user / no such table: library"
+    },
+    {
+     "url": "https://github.com/navidrome/navidrome/issues/4575",
+     "title": "[Bug]: COver art is not properly fetched for OGG files"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "kubeflow/trainer": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/kubeflow/trainer",
+   "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+   "period_examples": [
+    {
+     "url": "https://github.com/kubeflow/trainer/issues/2833",
+     "title": "Data cache: Use Arrow 55.2"
+    },
+    {
+     "url": "https://github.com/kubeflow/trainer/issues/2900",
+     "title": "if support vgpu mig 0.5gpu ?"
+    },
+    {
+     "url": "https://github.com/kubeflow/trainer/issues/3669",
+     "title": "JAX plugin Validate() is a no-op - missing reserved env validation"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "logisim-evolution/logisim-evolution": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/logisim-evolution/logisim-evolution",
+   "description": "Digital logic design tool and simulator",
+   "period_examples": [
+    {
+     "url": "https://github.com/logisim-evolution/logisim-evolution/issues/2176",
+     "title": "哪些亚洲国家有合法的网络赌博？"
+    },
+    {
+     "url": "https://github.com/logisim-evolution/logisim-evolution/issues/2371",
+     "title": "The attributes for a circuit are not always shown when the circuit is selected."
+    },
+    {
+     "url": "https://github.com/logisim-evolution/logisim-evolution/issues/2284",
+     "title": "Increase buffer size for Telnet component."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nicklockwood/SwiftFormat": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/nicklockwood/SwiftFormat",
+   "description": "A command-line tool and Xcode Extension for formatting Swift code",
+   "period_examples": [
+    {
+     "url": "https://github.com/nicklockwood/SwiftFormat/issues/2141",
+     "title": "Spurious warning about --commas"
+    },
+    {
+     "url": "https://github.com/nicklockwood/SwiftFormat/issues/2240",
+     "title": "Unexpected formatting of nested sugared InlineArrays"
+    },
+    {
+     "url": "https://github.com/nicklockwood/SwiftFormat/issues/2511",
+     "title": "Exclude build directories by default"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "BetterDiscord/BetterDiscord": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/BetterDiscord/BetterDiscord",
+   "description": "Better Discord enhances Discord desktop app with new features.",
+   "period_examples": [
+    {
+     "url": "https://github.com/BetterDiscord/BetterDiscord/issues/1865",
+     "title": "[Bug] Unable to locate (even manually) Discord on Bazzite"
+    },
+    {
+     "url": "https://github.com/BetterDiscord/BetterDiscord/issues/1913",
+     "title": "[Bug] BetterDiscord will not install or reinstall"
+    },
+    {
+     "url": "https://github.com/BetterDiscord/BetterDiscord/issues/2011",
+     "title": "[Bug] не получается выбрать версию"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "NCAR/cesm_dev": {
+  "exclude": false,
+  "reason": "Includes climate simulation case/run records among ordinary development issues; flag these rows.",
+  "evidence": {
+   "repository_url": "https://github.com/NCAR/cesm_dev",
+   "description": "The cesm_dev repository is dedicated to CESM development.",
+   "period_examples": [
+    {
+     "url": "https://github.com/NCAR/cesm_dev/issues/72",
+     "title": "b.e30_alpha06b.B1850C_LTso.ne30_t232_wgx3.149"
+    },
+    {
+     "url": "https://github.com/NCAR/cesm_dev/issues/343",
+     "title": "Surface Energy Balance"
+    },
+    {
+     "url": "https://github.com/NCAR/cesm_dev/issues/151",
+     "title": "b.e30_alpha07b.B1850C_LTso.ne30_t232_wgx3.201"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "google/go-github": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/google/go-github",
+   "description": "Go library for accessing the GitHub v3 API",
+   "period_examples": [
+    {
+     "url": "https://github.com/google/go-github/issues/3976",
+     "title": "Iterator generation issues caused by incorrect or unsupported pagination options"
+    },
+    {
+     "url": "https://github.com/google/go-github/issues/3565",
+     "title": "Cursor based pagination not possible for Issues"
+    },
+    {
+     "url": "https://github.com/google/go-github/issues/3660",
+     "title": "Add support for new actions APIs"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Avaiga/taipy": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Avaiga/taipy",
+   "description": "Turns Data and AI algorithms into production-ready web applications in no time.",
+   "period_examples": [
+    {
+     "url": "https://github.com/Avaiga/taipy/issues/2381",
+     "title": "Remove login visual element"
+    },
+    {
+     "url": "https://github.com/Avaiga/taipy/issues/2679",
+     "title": "Expose MockState in a gui.test package"
+    },
+    {
+     "url": "https://github.com/Avaiga/taipy/issues/2382",
+     "title": "Multiple tables (using different data source) on the same page"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hashgraph/guardian": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/hashgraph/guardian",
+   "description": "The Guardian is an innovative open-source platform that streamlines the creation, management, and verification of digital environmental assets. It leverages a customizable Policy Workflow Engine and Web3 technology to ensure transparent and fraud-proof operations, making it a key tool for transforming sustainability practices and carbon markets.",
+   "period_examples": [
+    {
+     "url": "https://github.com/hashgraph/guardian/issues/5048",
+     "title": "Guardian workflow support for stateless custom UI"
+    },
+    {
+     "url": "https://github.com/hashgraph/guardian/issues/4804",
+     "title": "VM0049 Carbon Capture and Storage, v1.0"
+    },
+    {
+     "url": "https://github.com/hashgraph/guardian/issues/5573",
+     "title": "Add Feature to Export Verifiable Credentials to Branded PDF Reports"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Wynntils/Wynntils": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Wynntils/Wynntils",
+   "description": "Wynntils (Artemis) is a rewrite of Wynntils in 1.21.11 using Architectury, to support Fabric and Forge.",
+   "period_examples": [
+    {
+     "url": "https://github.com/Wynntils/Wynntils/issues/3142",
+     "title": "Translation feature needs to be updated to support 2.1 chat banners (and other unicode characters)"
+    },
+    {
+     "url": "https://github.com/Wynntils/Wynntils/issues/3527",
+     "title": "Bomb Bell Tracker in housing breaks for Wynntils V3.2.13"
+    },
+    {
+     "url": "https://github.com/Wynntils/Wynntils/issues/3419",
+     "title": "Custom Item Highlights appearing while being diabled"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nci/scores": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/nci/scores",
+   "description": "scores: Metrics for the verification, evaluation and optimisation of forecasts, predictions or models.",
+   "period_examples": [
+    {
+     "url": "https://github.com/nci/scores/issues/1137",
+     "title": "WMO S1 score"
+    },
+    {
+     "url": "https://github.com/nci/scores/issues/837",
+     "title": "put hydro scores in `hydro_impl` or similar"
+    },
+    {
+     "url": "https://github.com/nci/scores/issues/811",
+     "title": "CORP decomposition wrapper"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "openai/codex": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/openai/codex",
+   "description": "Lightweight coding agent that runs in your terminal",
+   "period_examples": [
+    {
+     "url": "https://github.com/openai/codex/issues/43158",
+     "title": "[macOS] Workspace diff SIGKILL leaves temporary Git objects behind, causing repeated disk exhaustion"
+    },
+    {
+     "url": "https://github.com/openai/codex/issues/576",
+     "title": "text from project root codex.md gets appended into .codex/instructions.md on every session"
+    },
+    {
+     "url": "https://github.com/openai/codex/issues/19903",
+     "title": "Codex macOS app runs git add on entire home directory, 100% CPU"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "shopware/shopware": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/shopware/shopware",
+   "description": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
+   "period_examples": [
+    {
+     "url": "https://github.com/shopware/shopware/issues/8654",
+     "title": "Visual tests Storefront"
+    },
+    {
+     "url": "https://github.com/shopware/shopware/issues/6343",
+     "title": "Newly created custom fields do not show up as available variables within mail template editor"
+    },
+    {
+     "url": "https://github.com/shopware/shopware/issues/10045",
+     "title": "JS Error on Admin page load with digitalsalesrooms"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Kilo-Org/kilocode": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Kilo-Org/kilocode",
+   "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+   "period_examples": [
+    {
+     "url": "https://github.com/Kilo-Org/kilocode/issues/3530",
+     "title": "Kilo Code is initializing..."
+    },
+    {
+     "url": "https://github.com/Kilo-Org/kilocode/issues/7207",
+     "title": "[CLI] kilo serve returns 404 on accessible host (v7.0.49)"
+    },
+    {
+     "url": "https://github.com/Kilo-Org/kilocode/issues/7863",
+     "title": "[FEATURE]:"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Hans5958/Scratch-Wiki-Upptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/Hans5958/Scratch-Wiki-Upptime",
+   "description": ":traffic_light: Scratch Wiki's (unofficial) Upptime status page and repository",
+   "period_examples": [
+    {
+     "url": "https://github.com/Hans5958/Scratch-Wiki-Upptime/issues/5084",
+     "title": "🛑 Japanese is down"
+    },
+    {
+     "url": "https://github.com/Hans5958/Scratch-Wiki-Upptime/issues/6264",
+     "title": "🛑 Test is down"
+    },
+    {
+     "url": "https://github.com/Hans5958/Scratch-Wiki-Upptime/issues/9636",
+     "title": "🛑 Hungarian is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "type-challenges/type-challenges": {
+  "exclude": true,
+  "reason": "Issue threads are a submission route for numbered TypeScript exercises.",
+  "evidence": {
+   "repository_url": "https://github.com/type-challenges/type-challenges",
+   "description": "Collection of TypeScript type challenges with online judge",
+   "period_examples": [
+    {
+     "url": "https://github.com/type-challenges/type-challenges/issues/36903",
+     "title": "16 - Pop"
+    },
+    {
+     "url": "https://github.com/type-challenges/type-challenges/issues/36525",
+     "title": "3 - Omit"
+    },
+    {
+     "url": "https://github.com/type-challenges/type-challenges/issues/35782",
+     "title": "4 - 实现 Pick"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "astral-sh/ty": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/astral-sh/ty",
+   "description": "An extremely fast Python type checker and language server, written in Rust.",
+   "period_examples": [
+    {
+     "url": "https://github.com/astral-sh/ty/issues/85",
+     "title": "[red-knot] Multi-workspace sessions"
+    },
+    {
+     "url": "https://github.com/astral-sh/ty/issues/2559",
+     "title": "Does it make sense to have mypy-like `--output-format concise` as the default?"
+    },
+    {
+     "url": "https://github.com/astral-sh/ty/issues/224",
+     "title": "[red-knot] simplify across intersections in a union"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "github-nakasho/quantph": {
+  "exclude": true,
+  "reason": "Issue threads catalogue research publications.",
+  "evidence": {
+   "repository_url": "https://github.com/github-nakasho/quantph",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/github-nakasho/quantph/issues/12834",
+     "title": "Nanoscale Mirrorless Superradiant Lasing"
+    },
+    {
+     "url": "https://github.com/github-nakasho/quantph/issues/11352",
+     "title": "Quantim-Inspired Solver for Simulating Material Deformations"
+    },
+    {
+     "url": "https://github.com/github-nakasho/quantph/issues/12350",
+     "title": "Quantum singular value transformation without block encodings: Near-optimal complexity with minimal ancilla"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "oxc-project/oxc": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/oxc-project/oxc",
+   "description": "⚓ A collection of high-performance JavaScript tools.",
+   "period_examples": [
+    {
+     "url": "https://github.com/oxc-project/oxc/issues/14332",
+     "title": "raw transfer: Shorten deserializer code"
+    },
+    {
+     "url": "https://github.com/oxc-project/oxc/issues/16867",
+     "title": "linter: using PandaCSS's ESLint rule via `jsPlugins` returns different results for glob vs specific path"
+    },
+    {
+     "url": "https://github.com/oxc-project/oxc/issues/11713",
+     "title": "Forbid invalid modifiers"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "microsoft/WSL": {
+  "exclude": false,
+  "reason": "Mixed with unrelated spam in public openings; inspect surviving English tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/microsoft/WSL",
+   "description": "Windows Subsystem for Linux",
+   "period_examples": [
+    {
+     "url": "https://github.com/microsoft/WSL/issues/24501",
+     "title": "2026官方发布丨 恒行５总代"
+    },
+    {
+     "url": "https://github.com/microsoft/WSL/issues/12644",
+     "title": "Cannot install WSL for W11. Connectin with cannot be established"
+    },
+    {
+     "url": "https://github.com/microsoft/WSL/issues/19833",
+     "title": "2026官方科普:无极娱乐注册平台开户"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "siyuan-note/siyuan": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/siyuan-note/siyuan",
+   "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+   "period_examples": [
+    {
+     "url": "https://github.com/siyuan-note/siyuan/issues/14761",
+     "title": "设置 - 闪卡 添加“文档标题制卡”选项"
+    },
+    {
+     "url": "https://github.com/siyuan-note/siyuan/issues/13799",
+     "title": "数据库字段中的 HTML 字符实体文本会被转换为对应的字符"
+    },
+    {
+     "url": "https://github.com/siyuan-note/siyuan/issues/15657",
+     "title": "分组：不显示分组时新建条目控制台报错"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "tdulcet/send-instances-status": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/tdulcet/send-instances-status",
+   "description": "📈 Monitor the status and uptime of the pubic Send service instances",
+   "period_examples": [
+    {
+     "url": "https://github.com/tdulcet/send-instances-status/issues/2998",
+     "title": "🛑 send.turingpoint.de is down"
+    },
+    {
+     "url": "https://github.com/tdulcet/send-instances-status/issues/912",
+     "title": "🛑 send.aurorabilisim.com is down"
+    },
+    {
+     "url": "https://github.com/tdulcet/send-instances-status/issues/5032",
+     "title": "🛑 s.opnxng.com is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "dart-lang/sdk": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/dart-lang/sdk",
+   "description": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
+   "period_examples": [
+    {
+     "url": "https://github.com/dart-lang/sdk/issues/60920",
+     "title": "[analyzer] `Future.value` gets incorrectly inferred as non-nullable which leads to a runtime exception"
+    },
+    {
+     "url": "https://github.com/dart-lang/sdk/issues/61676",
+     "title": "Completion does not include local variable"
+    },
+    {
+     "url": "https://github.com/dart-lang/sdk/issues/62089",
+     "title": "Uri.replace() gives unexpected result"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hjstrauss/MonitorMySites": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/hjstrauss/MonitorMySites",
+   "description": "This repository, based on Upptime, monitors all my websites...",
+   "period_examples": [
+    {
+     "url": "https://github.com/hjstrauss/MonitorMySites/issues/12488",
+     "title": "🛑 Opa Hansi is down"
+    },
+    {
+     "url": "https://github.com/hjstrauss/MonitorMySites/issues/10480",
+     "title": "🛑 Weilemer Schützen is down"
+    },
+    {
+     "url": "https://github.com/hjstrauss/MonitorMySites/issues/11169",
+     "title": "🛑 LM Bogen WSV is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "bryntum/bryntum": {
+  "exclude": false,
+  "reason": "MIT community edition source, mixed with support tickets for all Bryntum products.",
+  "evidence": {
+   "repository_url": "https://github.com/bryntum/bryntum",
+   "description": "Bryntum's high-performance JavaScript UI components: Grid, Scheduler, Gantt, Calendar and Kanban Task Board. MIT-licensed community edition source and the issue tracker for all Bryntum products.",
+   "period_examples": [
+    {
+     "url": "https://github.com/bryntum/support/issues/11792",
+     "title": "Nested tasks in TaskBoard"
+    },
+    {
+     "url": "https://github.com/bryntum/support/issues/10957",
+     "title": "`GroupSummary`'s renderer called 3 times on initial load"
+    },
+    {
+     "url": "https://github.com/bryntum/support/issues/11731",
+     "title": "Parameters getting undefined when dragging column into drag toolbar"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "microsoft/vscode": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/microsoft/vscode",
+   "description": "Visual Studio Code",
+   "period_examples": [
+    {
+     "url": "https://github.com/microsoft/vscode/issues/257837",
+     "title": "'get_errors' tool does not see all errors"
+    },
+    {
+     "url": "https://github.com/microsoft/vscode/issues/270157",
+     "title": "Extract elements line-height values to CSS variables"
+    },
+    {
+     "url": "https://github.com/microsoft/vscode/issues/261990",
+     "title": "Model Selector is gone"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "expo/expo": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/expo/expo",
+   "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
+   "period_examples": [
+    {
+     "url": "https://github.com/expo/expo/issues/42115",
+     "title": "Android build failed: Gradle build failed with unknown error. See logs for the \"Run gradlew\" phase for more information."
+    },
+    {
+     "url": "https://github.com/expo/expo/issues/35834",
+     "title": "Cannot read property 'config' of undefined"
+    },
+    {
+     "url": "https://github.com/expo/expo/issues/39648",
+     "title": "[SDK54] App is stuck at splash screen for dev build after SDK 53 -> SDK 54 migration"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "spyder-ide/spyder": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/spyder-ide/spyder",
+   "description": "Official repository for Spyder - The Scientific Python Development Environment",
+   "period_examples": [
+    {
+     "url": "https://github.com/spyder-ide/spyder/issues/24361",
+     "title": "Incompatible packages"
+    },
+    {
+     "url": "https://github.com/spyder-ide/spyder/issues/25276",
+     "title": "error with editor  deleted field that was used in later line click on X"
+    },
+    {
+     "url": "https://github.com/spyder-ide/spyder/issues/24143",
+     "title": "Kernel Issue (opened new kernel)?"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "btemperli/status.temperli.io": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/btemperli/status.temperli.io",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/btemperli/status.temperli.io/issues/230",
+     "title": "🛑 Dreisatz-Tool is down"
+    },
+    {
+     "url": "https://github.com/btemperli/status.temperli.io/issues/2893",
+     "title": "🛑 Präsentationen is down"
+    },
+    {
+     "url": "https://github.com/btemperli/status.temperli.io/issues/646",
+     "title": "🛑 Präsentationen is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "mint-lgbt/status": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/mint-lgbt/status",
+   "description": "📈 Uptime monitor and status page for mint.lgbt, powered by @upptime",
+   "period_examples": [
+    {
+     "url": "https://github.com/mint-lgbt/status/issues/5707",
+     "title": "🛑 BreezeWiki is down"
+    },
+    {
+     "url": "https://github.com/mint-lgbt/status/issues/6768",
+     "title": "🛑 Matrix is down"
+    },
+    {
+     "url": "https://github.com/mint-lgbt/status/issues/8237",
+     "title": "🛑 Matrix is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "HelioNetworks/status": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/HelioNetworks/status",
+   "description": "External Uptime Monitor",
+   "period_examples": [
+    {
+     "url": "https://github.com/HelioNetworks/status/issues/2593",
+     "title": "🛑 Johnny is down"
+    },
+    {
+     "url": "https://github.com/HelioNetworks/status/issues/2357",
+     "title": "🛑 Johnny is down"
+    },
+    {
+     "url": "https://github.com/HelioNetworks/status/issues/1114",
+     "title": "🛑 Tommy is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hupratt/upptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/hupratt/upptime",
+   "description": "📈 Uptime monitor and status page for Hugo Pratt, powered by @upptime",
+   "period_examples": [
+    {
+     "url": "https://github.com/hupratt/upptime/issues/5446",
+     "title": "🛑 youtubeclone is down"
+    },
+    {
+     "url": "https://github.com/hupratt/upptime/issues/4088",
+     "title": "🛑 Coach is down"
+    },
+    {
+     "url": "https://github.com/hupratt/upptime/issues/4845",
+     "title": "🛑 youtubeclone is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Sulstice/Uptime-Medical-Informatics": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/Sulstice/Uptime-Medical-Informatics",
+   "description": "📈 Uptime monitor and status page for Sul , powered by @upptime",
+   "period_examples": [
+    {
+     "url": "https://github.com/Sulstice/Uptime-Medical-Informatics/issues/3171",
+     "title": "🛑 ITK Analysis of Large Histology Datasets is down"
+    },
+    {
+     "url": "https://github.com/Sulstice/Uptime-Medical-Informatics/issues/5368",
+     "title": "🛑 The UCSB Bio-Segmentation Benchmark dataset is down"
+    },
+    {
+     "url": "https://github.com/Sulstice/Uptime-Medical-Informatics/issues/3219",
+     "title": "🛑 ITK Analysis of Large Histology Datasets is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "libsdl-org/SDL": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/libsdl-org/SDL",
+   "description": "Simple DirectMedia Layer",
+   "period_examples": [
+    {
+     "url": "https://github.com/libsdl-org/SDL/issues/15771",
+     "title": "New Android ANR:  SDL_RequestAndroidPermission"
+    },
+    {
+     "url": "https://github.com/libsdl-org/SDL/issues/13300",
+     "title": "SDL_EVENT_WINDOW_LEAVE_FULLSCREEN not emitted in Emscripten"
+    },
+    {
+     "url": "https://github.com/libsdl-org/SDL/issues/12335",
+     "title": "SDL3: Single channel integer texture formats are not fully supported"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Koenkk/zigbee2mqtt": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Koenkk/zigbee2mqtt",
+   "description": "Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨",
+   "period_examples": [
+    {
+     "url": "https://github.com/Koenkk/zigbee2mqtt/issues/31744",
+     "title": "Zigbee2MQTT fails to start on fresh RPI 4B Trixie installation"
+    },
+    {
+     "url": "https://github.com/Koenkk/zigbee2mqtt/issues/29813",
+     "title": "Z2M migration issues to ZBT-2 - Aqara FP300s can't join network"
+    },
+    {
+     "url": "https://github.com/Koenkk/zigbee2mqtt/issues/26130",
+     "title": "[Feature request]: Respond with custom coordinator modelId"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nodejs/jenkins-alerts": {
+  "exclude": true,
+  "reason": "Dedicated CI host monitoring alerts.",
+  "evidence": {
+   "repository_url": "https://github.com/nodejs/jenkins-alerts",
+   "description": "Node.js Jenkins alerts for CI Testing environment",
+   "period_examples": [
+    {
+     "url": "https://github.com/nodejs/jenkins-alerts/issues/4220",
+     "title": "test-azure-ubuntu2204_container-arm64-5 is DOWN"
+    },
+    {
+     "url": "https://github.com/nodejs/jenkins-alerts/issues/4869",
+     "title": "test-azure-ubuntu2204_container-arm64-6 has low disk space"
+    },
+    {
+     "url": "https://github.com/nodejs/jenkins-alerts/issues/3804",
+     "title": "test-softlayer-debian12-x64-1 has low disk space"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "microsoft/TypeScript": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/microsoft/TypeScript",
+   "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+   "period_examples": [
+    {
+     "url": "https://github.com/microsoft/TypeScript/issues/62147",
+     "title": "respect pragma for imports on sort"
+    },
+    {
+     "url": "https://github.com/microsoft/TypeScript/issues/61386",
+     "title": "[ServerErrors][TypeScript] 5.9.0-dev.20250309 vs 5.8.2"
+    },
+    {
+     "url": "https://github.com/microsoft/TypeScript/issues/61228",
+     "title": "Tuple inference widening when function literals are included in tuple literals"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "vercel/next.js": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/vercel/next.js",
+   "description": "The React Framework",
+   "period_examples": [
+    {
+     "url": "https://github.com/vercel/next.js/issues/77564",
+     "title": "ELF load command past end of file @next/swc-linux-arm64-gnu@13.5.10"
+    },
+    {
+     "url": "https://github.com/vercel/next.js/issues/82934",
+     "title": "Intercepting Routes trigger when navigating to the same route"
+    },
+    {
+     "url": "https://github.com/vercel/next.js/issues/74961",
+     "title": "Functions inside server action cause parent function variable out of scope to acceces"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "functionaltests/createpullrequest": {
+  "exclude": true,
+  "reason": "Repository explicitly tests an Action using generated random tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/functionaltests/createpullrequest",
+   "description": "Created to test the Create Pull Request action",
+   "period_examples": [
+    {
+     "url": "https://github.com/functionaltests/createpullrequest/issues/11115",
+     "title": "QHyMPiE2ZxOWtZBH"
+    },
+    {
+     "url": "https://github.com/functionaltests/createpullrequest/issues/6189",
+     "title": "GAXYj2FJQprensXX"
+    },
+    {
+     "url": "https://github.com/functionaltests/createpullrequest/issues/6643",
+     "title": "7fqA9ZiwGrIlK9XK"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "alliancewebteam/uptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/alliancewebteam/uptime",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/alliancewebteam/uptime/issues/2836",
+     "title": "🛑 John Jewett is down"
+    },
+    {
+     "url": "https://github.com/alliancewebteam/uptime/issues/1279",
+     "title": "🛑 Aztec Rental Services is down"
+    },
+    {
+     "url": "https://github.com/alliancewebteam/uptime/issues/1065",
+     "title": "🛑 Jaz Design Co is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "spiceai/spiceai": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/spiceai/spiceai",
+   "description": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+   "period_examples": [
+    {
+     "url": "https://github.com/spiceai/spiceai/issues/12887",
+     "title": "Accelerated dataset refresh doesn't invalidate localpod children's cached results"
+    },
+    {
+     "url": "https://github.com/spiceai/spiceai/issues/4379",
+     "title": "Enhancement: Delta Lake Connector Stable"
+    },
+    {
+     "url": "https://github.com/spiceai/spiceai/issues/4547",
+     "title": "AI/LLM benchmark: perform analysis of available benchmarks"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ggamesbrasil/pixelproject": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/ggamesbrasil/pixelproject",
+   "description": "Verifica os sites da Pixel Project",
+   "period_examples": [
+    {
+     "url": "https://github.com/ggamesbrasil/pixelproject/issues/5480",
+     "title": "🛑 Acronsoft is down"
+    },
+    {
+     "url": "https://github.com/ggamesbrasil/pixelproject/issues/3262",
+     "title": "🛑 Vila Rica is down"
+    },
+    {
+     "url": "https://github.com/ggamesbrasil/pixelproject/issues/1802",
+     "title": "🛑 Vários Link is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Puliczek/github-achievements-academy": {
+  "exclude": true,
+  "reason": "Practice/achievement activity repeatedly opens the same exercise.",
+  "evidence": {
+   "repository_url": "https://github.com/Puliczek/github-achievements-academy",
+   "description": "Get All Github achievements",
+   "period_examples": [
+    {
+     "url": "https://github.com/Puliczek/github-achievements-academy/issues/7003",
+     "title": "[Quickdraw] I am here to learn how to open and close issues on Github! 🤠"
+    },
+    {
+     "url": "https://github.com/Puliczek/github-achievements-academy/issues/4963",
+     "title": "[Quickdraw] I am here to learn how to open and close issues on Github! 🤠"
+    },
+    {
+     "url": "https://github.com/Puliczek/github-achievements-academy/issues/3666",
+     "title": "[Quickdraw] I am here to learn how to open and close issues on Github! 🤠"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "google-gemini/gemini-cli": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/google-gemini/gemini-cli",
+   "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+   "period_examples": [
+    {
+     "url": "https://github.com/google-gemini/gemini-cli/issues/13716",
+     "title": "prompt injection?"
+    },
+    {
+     "url": "https://github.com/google-gemini/gemini-cli/issues/7011",
+     "title": "Save history chat or event logs automatically whenever there is an error."
+    },
+    {
+     "url": "https://github.com/google-gemini/gemini-cli/issues/3411",
+     "title": "HI LOOPS"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "EclipseFdn/open-vsx.org": {
+  "exclude": false,
+  "reason": "Registry service accepts namespace claims as well as software requests; label claim rows separately.",
+  "evidence": {
+   "repository_url": "https://github.com/EclipseFdn/open-vsx.org",
+   "description": "Source of open-vsx.org",
+   "period_examples": [
+    {
+     "url": "https://github.com/EclipseFdn/open-vsx.org/issues/6119",
+     "title": "Claiming namespace `eamodio`"
+    },
+    {
+     "url": "https://github.com/EclipseFdn/open-vsx.org/issues/6482",
+     "title": "Claiming namespace curlybracket"
+    },
+    {
+     "url": "https://github.com/EclipseFdn/open-vsx.org/issues/4976",
+     "title": "Claiming namespace tockn"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "milvus-io/milvus": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/milvus-io/milvus",
+   "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+   "period_examples": [
+    {
+     "url": "https://github.com/milvus-io/milvus/issues/47617",
+     "title": "[Enhancement] Optimize grpc stream bottleneck between proxy and streaming node for insert performance"
+    },
+    {
+     "url": "https://github.com/milvus-io/milvus/issues/40876",
+     "title": "[Bug]: [dn&in] It looks like some small segments are not mix-compacted"
+    },
+    {
+     "url": "https://github.com/milvus-io/milvus/issues/44580",
+     "title": "[Enhancement]: Refactor Milvus Query Execution path"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "clash-verge-rev/clash-verge-rev": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/clash-verge-rev/clash-verge-rev",
+   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "period_examples": [
+    {
+     "url": "https://github.com/clash-verge-rev/clash-verge-rev/issues/3036",
+     "title": "[BUG] 2.2.0一堆bug"
+    },
+    {
+     "url": "https://github.com/clash-verge-rev/clash-verge-rev/issues/5402",
+     "title": "[BUG] 长时间断网时可能存在log记录爆炸，磁盘空间占用异常"
+    },
+    {
+     "url": "https://github.com/clash-verge-rev/clash-verge-rev/issues/6775",
+     "title": "[BUG] v2.4.7版本中设置开机自启，报错"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "brotherlogic/recordalerting": {
+  "exclude": true,
+  "reason": "Automated record-collection inventory alerts.",
+  "evidence": {
+   "repository_url": "https://github.com/brotherlogic/recordalerting",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/brotherlogic/recordalerting/issues/29610",
+     "title": "Pussycat Trash And Razorblade Smile [2041709728] needs weight"
+    },
+    {
+     "url": "https://github.com/brotherlogic/recordalerting/issues/29615",
+     "title": "Melodies With A Beat [235024298] needs keeper judgement"
+    },
+    {
+     "url": "https://github.com/brotherlogic/recordalerting/issues/30999",
+     "title": "Medium Is The Massage etc [2130353729] needs filling"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "safe-global/safe-services-status": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/safe-global/safe-services-status",
+   "description": "📈 Uptime monitor and status page for Safe, powered by @upptime",
+   "period_examples": [
+    {
+     "url": "https://github.com/safe-global/safe-services-status/issues/1214",
+     "title": "🛑 Safe Tx Service (Unichain) is down"
+    },
+    {
+     "url": "https://github.com/safe-global/safe-services-status/issues/5281",
+     "title": "🛑 Safe Tx Service (Celo) is down"
+    },
+    {
+     "url": "https://github.com/safe-global/safe-services-status/issues/1886",
+     "title": "🛑 Safe Tx Service (Mantle) is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "pmjustin/pmuptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/pmjustin/pmuptime",
+   "description": "Personable Media Client Site Uptime Monitor",
+   "period_examples": [
+    {
+     "url": "https://github.com/pmjustin/pmuptime/issues/1616",
+     "title": "🛑 Pharma Startup Lawyer is down"
+    },
+    {
+     "url": "https://github.com/pmjustin/pmuptime/issues/942",
+     "title": "🛑 ODay Legacy Law is down"
+    },
+    {
+     "url": "https://github.com/pmjustin/pmuptime/issues/2237",
+     "title": "🛑 Ranjha Law Group is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "longhorn/longhorn": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/longhorn/longhorn",
+   "description": "Cloud-Native distributed storage built on and for Kubernetes",
+   "period_examples": [
+    {
+     "url": "https://github.com/longhorn/longhorn/issues/12685",
+     "title": "[BUG] (chart) image.openshift.oauthProxy.registry is silently ignored - global.imageRegistry: \"docker.io\" default always wins"
+    },
+    {
+     "url": "https://github.com/longhorn/longhorn/issues/10816",
+     "title": "[IMPROVEMENT] Postpone old setting deletion to settings setup stage to make settings replaceable"
+    },
+    {
+     "url": "https://github.com/longhorn/longhorn/issues/11403",
+     "title": "[IMPROVEMENT] Rename `RebuildingMbytesPerSecond` to `ReplicaRebuildBandwidthLimit`"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "AstrBotDevs/AstrBot": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/AstrBotDevs/AstrBot",
+   "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+   "period_examples": [
+    {
+     "url": "https://github.com/AstrBotDevs/AstrBot/issues/1728",
+     "title": "[Plugin] astrbot_plugin_cook"
+    },
+    {
+     "url": "https://github.com/AstrBotDevs/AstrBot/issues/2868",
+     "title": "[Plugin] 搬屎贰号"
+    },
+    {
+     "url": "https://github.com/AstrBotDevs/AstrBot/issues/4336",
+     "title": "希望ChatUI能像Next-GPT项目那样作为网站分享给他人使用"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ponponforever/status": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/ponponforever/status",
+   "description": "status of all my sites",
+   "period_examples": [
+    {
+     "url": "https://github.com/ponponforever/status/issues/2849",
+     "title": "🛑 舊金山討論區 is down"
+    },
+    {
+     "url": "https://github.com/ponponforever/status/issues/8122",
+     "title": "🛑 qmo is down"
+    },
+    {
+     "url": "https://github.com/ponponforever/status/issues/11396",
+     "title": "🛑 貓咪首頁 is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "uBlockOrigin/uAssets": {
+  "exclude": false,
+  "reason": "Content-oriented companion repository: real filter breakage/support requests, usually domain-specific.",
+  "evidence": {
+   "repository_url": "https://github.com/uBlockOrigin/uAssets",
+   "description": "Filter lists for uBlock Origin & uBlock Origin Lite",
+   "period_examples": [
+    {
+     "url": "https://github.com/uBlockOrigin/uAssets/issues/32024",
+     "title": "watchit.com: ads"
+    },
+    {
+     "url": "https://github.com/uBlockOrigin/uAssets/issues/28322",
+     "title": "finanzen.net: breakage text of the site are blocked"
+    },
+    {
+     "url": "https://github.com/uBlockOrigin/uAssets/issues/26725",
+     "title": "box.gr: nuisance"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "astral-sh/uv": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/astral-sh/uv",
+   "description": "An extremely fast Python package and project manager, written in Rust.",
+   "period_examples": [
+    {
+     "url": "https://github.com/astral-sh/uv/issues/13442",
+     "title": "This confuses me"
+    },
+    {
+     "url": "https://github.com/astral-sh/uv/issues/14711",
+     "title": "uv seems to ignore python-requires upper-binding"
+    },
+    {
+     "url": "https://github.com/astral-sh/uv/issues/15205",
+     "title": "How to manage multiple virtual environments in a single uv project?"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "UiPath-Platform/testrepos": {
+  "exclude": true,
+  "reason": "Test repository with uniformly random issue titles.",
+  "evidence": {
+   "repository_url": "https://github.com/UiPath-Platform/testrepos",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/UiPath-Platform/testrepos/issues/6628",
+     "title": "qLaOctxjDV"
+    },
+    {
+     "url": "https://github.com/UiPath-Platform/testrepos/issues/10692",
+     "title": "tmcffkfbxw"
+    },
+    {
+     "url": "https://github.com/UiPath-Platform/testrepos/issues/13121",
+     "title": "oymldqcmak"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "LiveContainer/LiveContainer": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/LiveContainer/LiveContainer",
+   "description": "Run iOS apps without actually installing them!",
+   "period_examples": [
+    {
+     "url": "https://github.com/LiveContainer/LiveContainer/issues/814",
+     "title": "Some apps use the iPhone resolution on iPad"
+    },
+    {
+     "url": "https://github.com/LiveContainer/LiveContainer/issues/1056",
+     "title": "[Feature] Traditional app switching for multitasking"
+    },
+    {
+     "url": "https://github.com/LiveContainer/LiveContainer/issues/1134",
+     "title": "The folder “Payload” doesn’t exist."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "jgraph/drawio": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/jgraph/drawio",
+   "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
+   "period_examples": [
+    {
+     "url": "https://github.com/jgraph/drawio/issues/5263",
+     "title": "Middle-click dragging into the shapes panel triggers \"Nothing is selected\" error dialog"
+    },
+    {
+     "url": "https://github.com/jgraph/drawio/issues/5020",
+     "title": "Las flechas no siempre se mueven como uno necesita."
+    },
+    {
+     "url": "https://github.com/jgraph/drawio/issues/5452",
+     "title": "Layer selection"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "newton-physics/newton": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/newton-physics/newton",
+   "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+   "period_examples": [
+    {
+     "url": "https://github.com/newton-physics/newton/issues/607",
+     "title": "Use URLs for example gallery in `README.md`"
+    },
+    {
+     "url": "https://github.com/newton-physics/newton/issues/763",
+     "title": "OpenGL.error.Error handling"
+    },
+    {
+     "url": "https://github.com/newton-physics/newton/issues/1528",
+     "title": "Handling of the MJCF equality constraints"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "dependency-check/DependencyCheck": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/dependency-check/DependencyCheck",
+   "description": "OWASP dependency-check is a software composition analysis utility that detects publicly disclosed vulnerabilities in application dependencies.",
+   "period_examples": [
+    {
+     "url": "https://github.com/dependency-check/DependencyCheck/issues/7458",
+     "title": "[FP]: False positive CVE-2020-26289 -> kotlinx-datetime-metadata"
+    },
+    {
+     "url": "https://github.com/dependency-check/DependencyCheck/issues/7652",
+     "title": "CVE ID in the report"
+    },
+    {
+     "url": "https://github.com/dependency-check/DependencyCheck/issues/8108",
+     "title": "java.lang.ClassNotFoundException: org.apache.logging.log4j.message.MessageFactory"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "spring-projects/spring-ai": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/spring-projects/spring-ai",
+   "description": "An Application Framework for AI Engineering",
+   "period_examples": [
+    {
+     "url": "https://github.com/spring-projects/spring-ai/issues/2687",
+     "title": "Customizable text/content property in Neo4jVectorStore"
+    },
+    {
+     "url": "https://github.com/spring-projects/spring-ai/issues/5775",
+     "title": "WebClientStreamableHttpTransport silently drops body-level errors"
+    },
+    {
+     "url": "https://github.com/spring-projects/spring-ai/issues/3118",
+     "title": "NullPointerException in OpenAiChatModel during streaming chat completion (.stream()) with version 1.0.0-M8"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "huggingface/trl": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/huggingface/trl",
+   "description": "Train transformer language models with reinforcement learning.",
+   "period_examples": [
+    {
+     "url": "https://github.com/huggingface/trl/issues/2943",
+     "title": "sample G output maybe use wrong policy model?"
+    },
+    {
+     "url": "https://github.com/huggingface/trl/issues/3707",
+     "title": "ZeroDivisionError: division by zero"
+    },
+    {
+     "url": "https://github.com/huggingface/trl/issues/3461",
+     "title": "Turn off Accelerate acceleration"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ZalithLauncher/ZalithLauncher2": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ZalithLauncher/ZalithLauncher2",
+   "description": "A Minecraft: Java Edition Launcher for Android",
+   "period_examples": [
+    {
+     "url": "https://github.com/ZalithLauncher/ZalithLauncher2/issues/863",
+     "title": "游戏内录屏功能"
+    },
+    {
+     "url": "https://github.com/ZalithLauncher/ZalithLauncher2/issues/148",
+     "title": "CPU sleep??"
+    },
+    {
+     "url": "https://github.com/ZalithLauncher/ZalithLauncher2/issues/17",
+     "title": "Add Outline On Buttons"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "RMC-14/RMC-14": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/RMC-14/RMC-14",
+   "description": "RMC-14 is an asymmetric PvP game that runs on Robust Toolbox.",
+   "period_examples": [
+    {
+     "url": "https://github.com/RMC-14/RMC-14/issues/5681",
+     "title": "Canister pouch visuals"
+    },
+    {
+     "url": "https://github.com/RMC-14/RMC-14/issues/8733",
+     "title": "Admin overwatch consoles sometimes dont work"
+    },
+    {
+     "url": "https://github.com/RMC-14/RMC-14/issues/6413",
+     "title": "CIC overwatch console sometimes stops working under certain conditions"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "go-vikunja/vikunja": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/go-vikunja/vikunja",
+   "description": "The task manager you actually own.",
+   "period_examples": [
+    {
+     "url": "https://github.com/go-vikunja/vikunja/issues/2214",
+     "title": "Android APP - Error 400 - Message: Invalid model provided: Bad Request"
+    },
+    {
+     "url": "https://github.com/go-vikunja/vikunja/issues/2044",
+     "title": "[Frontend] Localization > \"Timezone\" Field goes out of container"
+    },
+    {
+     "url": "https://github.com/go-vikunja/vikunja/issues/1499",
+     "title": "Multiple Public URLs broken after new Validation"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "remix-run/react-router": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/remix-run/react-router",
+   "description": "Declarative routing for React",
+   "period_examples": [
+    {
+     "url": "https://github.com/remix-run/react-router/issues/13074",
+     "title": "SPA mode: Page gets rendered even if we redirect in clientLoader"
+    },
+    {
+     "url": "https://github.com/remix-run/react-router/issues/13368",
+     "title": "Allow ssr: true with prerender: true build output completely static if no loader is used"
+    },
+    {
+     "url": "https://github.com/remix-run/react-router/issues/13171",
+     "title": "RouterProvider does not exist on react-router-dom version 6.3.0"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "spring-projects/spring-framework": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/spring-projects/spring-framework",
+   "description": "Spring Framework",
+   "period_examples": [
+    {
+     "url": "https://github.com/spring-projects/spring-framework/issues/34832",
+     "title": "Spring not initializing mockitobeans properly in Spring 3.3.4 kotlin test class"
+    },
+    {
+     "url": "https://github.com/spring-projects/spring-framework/issues/35960",
+     "title": "Jackson used instead of kotlinx.serialization for more complex types"
+    },
+    {
+     "url": "https://github.com/spring-projects/spring-framework/issues/34615",
+     "title": "`MvcUriComponentsBuilder` javadocs inaccurately reflects usage of forwarded headers"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "fuma-nama/fumadocs": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/fuma-nama/fumadocs",
+   "description": "The beautiful & flexible React.js docs framework.",
+   "period_examples": [
+    {
+     "url": "https://github.com/fuma-nama/fumadocs/issues/1810",
+     "title": "No supported media type for body content: /accounts/self/avatar, received: application/octet-stream"
+    },
+    {
+     "url": "https://github.com/fuma-nama/fumadocs/issues/1450",
+     "title": "oxc-transform and the llms.txt from the docs"
+    },
+    {
+     "url": "https://github.com/fuma-nama/fumadocs/issues/2586",
+     "title": "The request for integer arrays on the body are sent as strings and not as integers"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Lawlietr/upptime.doh.avpclub.uk": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/Lawlietr/upptime.doh.avpclub.uk",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/Lawlietr/upptime.doh.avpclub.uk/issues/869",
+     "title": "🛑 VW-01 is down"
+    },
+    {
+     "url": "https://github.com/Lawlietr/upptime.doh.avpclub.uk/issues/117",
+     "title": "🛑 VW-01 is down"
+    },
+    {
+     "url": "https://github.com/Lawlietr/upptime.doh.avpclub.uk/issues/512",
+     "title": "🛑 VW-01 is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Bubberstation/Bubberstation": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Bubberstation/Bubberstation",
+   "description": "Bubberstation SS13",
+   "period_examples": [
+    {
+     "url": "https://github.com/Bubberstation/Bubberstation/issues/3999",
+     "title": "Cat Ear Headphones Cannot Be Worn When Deploying A MODSuit"
+    },
+    {
+     "url": "https://github.com/Bubberstation/Bubberstation/issues/3870",
+     "title": "10mm Auto Speedloader IHDR provides lethal bullets."
+    },
+    {
+     "url": "https://github.com/Bubberstation/Bubberstation/issues/4061",
+     "title": "Becoming slimeperson as taur breaks sprite"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hey-api/hey-api": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/hey-api/hey-api",
+   "description": "👨‍🚀 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
+   "period_examples": [
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4410",
+     "title": "feat(output): generate .gitattributes for committed clients"
+    },
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4414",
+     "title": "Python SDK: return an iterable page from a list operation"
+    },
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4398",
+     "title": "Python SDK wraps a $ref response in a per-operation RootModel, so callers unwrap .root"
+    }
+   ],
+   "n_period_examples_reviewable": 19
+  }
+ },
+ "egovernments/DIGIT-Frontend": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/egovernments/DIGIT-Frontend",
+   "description": "eGov Foundation's Open source repository of the DIGIT Frontend (WebApps)",
+   "period_examples": [
+    {
+     "url": "https://github.com/egovernments/DIGIT-Frontend/issues/2389",
+     "title": "Test case creation on Field types"
+    },
+    {
+     "url": "https://github.com/egovernments/DIGIT-Frontend/issues/2878",
+     "title": "Referal - Config creation"
+    },
+    {
+     "url": "https://github.com/egovernments/DIGIT-Frontend/issues/3039",
+     "title": "If user has multiple projects, File complaints module customizations doesnt change according to project selected"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "luratic-devs/upptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/luratic-devs/upptime",
+   "description": "📈 Uptime monitor and status page for Luratic, powered by @upptime",
+   "period_examples": [
+    {
+     "url": "https://github.com/luratic-devs/upptime/issues/890",
+     "title": "🛑 Datola is down"
+    },
+    {
+     "url": "https://github.com/luratic-devs/upptime/issues/845",
+     "title": "🛑 Datola is down"
+    },
+    {
+     "url": "https://github.com/luratic-devs/upptime/issues/834",
+     "title": "🛑 Luratic is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "felipesbs/bitrate-uptime": {
+  "exclude": true,
+  "reason": "Dedicated service availability incident log, with recurring machine-shaped downtime events.",
+  "evidence": {
+   "repository_url": "https://github.com/felipesbs/bitrate-uptime",
+   "description": "Upptime bot",
+   "period_examples": [
+    {
+     "url": "https://github.com/felipesbs/bitrate-uptime/issues/1987",
+     "title": "🛑 PasImpCh is down"
+    },
+    {
+     "url": "https://github.com/felipesbs/bitrate-uptime/issues/1207",
+     "title": "🛑 Share is down"
+    },
+    {
+     "url": "https://github.com/felipesbs/bitrate-uptime/issues/1219",
+     "title": "🛑 Share is down"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Courseplay/Courseplay_FS25": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Courseplay/Courseplay_FS25",
+   "description": "Courseplay for Farming Simulator 2025",
+   "period_examples": [
+    {
+     "url": "https://github.com/Courseplay/Courseplay_FS25/issues/616",
+     "title": "Fahrzeugverband Drescher (2x) und Ballenpressen (1x)"
+    },
+    {
+     "url": "https://github.com/Courseplay/Courseplay_FS25/issues/578",
+     "title": "Errors in der LOG"
+    },
+    {
+     "url": "https://github.com/Courseplay/Courseplay_FS25/issues/557",
+     "title": "Problem mit Courseplay"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ChrisTitusTech/winutil": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ChrisTitusTech/winutil",
+   "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+   "period_examples": [
+    {
+     "url": "https://github.com/ChrisTitusTech/winutil/issues/3225",
+     "title": "Plz add Faststone image viewer to applications"
+    },
+    {
+     "url": "https://github.com/ChrisTitusTech/winutil/issues/4135",
+     "title": "Unable to install media player"
+    },
+    {
+     "url": "https://github.com/ChrisTitusTech/winutil/issues/3527",
+     "title": "Brave sync on Brave debloat should be ommited"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "gray-mueller/online-food-order-apps": {
+  "exclude": true,
+  "reason": "Mirrored Enatega issue series; retained the earliest candidate in the fixed ordering only.",
+  "evidence": {
+   "repository_url": "https://github.com/gray-mueller/online-food-order-apps",
+   "description": "Online food order apps are fully customizable food delivery applications and are an all-in-one solution for managing orders and deliveries. Check out our product page for more information.",
+   "period_examples": [
+    {
+     "url": "https://github.com/gray-mueller/online-food-order-apps/issues/278",
+     "title": "Enatega Customer App: When user tries to update the Enatega customer app from play store while having the older enatega version in android, the app is not getting updated"
+    },
+    {
+     "url": "https://github.com/gray-mueller/online-food-order-apps/issues/958",
+     "title": "Entaega Customer Application: Change message content when ratings filter is applied"
+    },
+    {
+     "url": "https://github.com/gray-mueller/online-food-order-apps/issues/1006",
+     "title": "Enatega Customer Application : Filters are not being applied in the restaurant page in android"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "element-plus/element-plus": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/element-plus/element-plus",
+   "description": "🎉 A Vue.js 3 UI Library made by Element team",
+   "period_examples": [
+    {
+     "url": "https://github.com/element-plus/element-plus/issues/19844",
+     "title": "[Component] [cascader]  搜索的时候能否添加一个 slot ?"
+    },
+    {
+     "url": "https://github.com/element-plus/element-plus/issues/22776",
+     "title": "[Component] [tabs] When model-value is not the first tab, ElTabNav flickers on rerender from the first tab to the specified tab"
+    },
+    {
+     "url": "https://github.com/element-plus/element-plus/issues/20503",
+     "title": "[Component] [tree] el-tree 快速点击同一父级菜单下面的不同子菜单，将意外选中父级菜单而非点击的子菜单"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "SSWConsulting/SSW.Rules": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/SSWConsulting/SSW.Rules",
+   "description": "Generator for ssw.com.au/rules",
+   "period_examples": [
+    {
+     "url": "https://github.com/SSWConsulting/SSW.Rules/issues/1765",
+     "title": "✨Categories - Option"
+    },
+    {
+     "url": "https://github.com/SSWConsulting/SSW.Rules/issues/1716",
+     "title": "✨TinaCMS - Create basic template Components"
+    },
+    {
+     "url": "https://github.com/SSWConsulting/SSW.Rules/issues/1775",
+     "title": "✨Implement Media Management Option B"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "louis-e/arnis": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/louis-e/arnis",
+   "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+   "period_examples": [
+    {
+     "url": "https://github.com/louis-e/arnis/issues/323",
+     "title": "[FEATURE] Population data/данные о населении"
+    },
+    {
+     "url": "https://github.com/louis-e/arnis/issues/344",
+     "title": "[FEATURE] Add possibility to add entities"
+    },
+    {
+     "url": "https://github.com/louis-e/arnis/issues/297",
+     "title": "Set Minecraft save location"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "railmapgen/rmp-gallery": {
+  "exclude": true,
+  "reason": "Gallery using tracks of imported resources and submitted map works in issue threads.",
+  "evidence": {
+   "repository_url": "https://github.com/railmapgen/rmp-gallery",
+   "description": "Browse, set, and submit your RMP works here!",
+   "period_examples": [
+    {
+     "url": "https://github.com/railmapgen/rmp-gallery/issues/3734",
+     "title": "Resources: Update work of hefei"
+    },
+    {
+     "url": "https://github.com/railmapgen/rmp-gallery/issues/2719",
+     "title": "Resources: Update work of guangzhou"
+    },
+    {
+     "url": "https://github.com/railmapgen/rmp-gallery/issues/2475",
+     "title": "Donation: Update work of riodejaneiroperfectionver"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "lambertf917/swiggy-clone-app-with-source-code": {
+  "exclude": true,
+  "reason": "Mirrored Enatega issue series; retained the earliest candidate in the fixed ordering only.",
+  "evidence": {
+   "repository_url": "https://github.com/lambertf917/swiggy-clone-app-with-source-code",
+   "description": "Swiggy clone app with source code is a fully realized and customizable food delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information.",
+   "period_examples": [
+    {
+     "url": "https://github.com/lambertf917/swiggy-clone-app-with-source-code/issues/125",
+     "title": "Enatega Admin Dashboard: General Dropdown Menu Disappears After Changing Language (Vendor Login)"
+    },
+    {
+     "url": "https://github.com/lambertf917/swiggy-clone-app-with-source-code/issues/259",
+     "title": "Frontend related Issue-11"
+    },
+    {
+     "url": "https://github.com/lambertf917/swiggy-clone-app-with-source-code/issues/256",
+     "title": "Frontend related Issue-11"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "manticoresoftware/manticoresearch": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/manticoresoftware/manticoresearch",
+   "description": "Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.",
+   "period_examples": [
+    {
+     "url": "https://github.com/manticoresoftware/manticoresearch/issues/3171",
+     "title": "Crashing with Segmentation fault"
+    },
+    {
+     "url": "https://github.com/manticoresoftware/manticoresearch/issues/3180",
+     "title": "Crash caused by \"scroll=1\""
+    },
+    {
+     "url": "https://github.com/manticoresoftware/manticoresearch/issues/4274",
+     "title": "\"failed to open hitless_words_chunk0_0.txt\" in indextool"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "scala/scala3": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/scala/scala3",
+   "description": "The Scala 3 compiler, also known as Dotty.",
+   "period_examples": [
+    {
+     "url": "https://github.com/scala/scala3/issues/23047",
+     "title": "False positive warning: Unused import of a package"
+    },
+    {
+     "url": "https://github.com/scala/scala3/issues/24363",
+     "title": "scaladoc 3.3.7 crashes with NPE"
+    },
+    {
+     "url": "https://github.com/scala/scala3/issues/22586",
+     "title": "scala.jdk.FunctionWrappers.{AsJavaBiFunction, AsJavaConsumer, AsJavaFunction} not work  for use java spring ai framework"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "prisma/orm": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/prisma/orm",
+   "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+   "period_examples": [
+    {
+     "url": "https://github.com/prisma/orm/issues/30214",
+     "title": "Inverse relation metadata uses the primary identity instead of the referenced alternate unique key"
+    },
+    {
+     "url": "https://github.com/prisma/orm/issues/30207",
+     "title": "Nested default includes lose scalar result inference in rc.8"
+    },
+    {
+     "url": "https://github.com/prisma/orm/issues/30212",
+     "title": "deleteAll with include can return rows that the final DELETE did not affect"
+    }
+   ],
+   "n_period_examples_reviewable": 23
+  }
+ },
+ "ghostfolio/ghostfolio": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ghostfolio/ghostfolio",
+   "description": "Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍",
+   "period_examples": [
+    {
+     "url": "https://github.com/ghostfolio/ghostfolio/issues/5632",
+     "title": "Make safe withdrawal rate customizable in FIRE calculator"
+    },
+    {
+     "url": "https://github.com/ghostfolio/ghostfolio/issues/4344",
+     "title": "[FEATURE] Add activitiesCount to GET user endpoint"
+    },
+    {
+     "url": "https://github.com/ghostfolio/ghostfolio/issues/6168",
+     "title": "[BUG] Docker logs show \"No exchange rate for nullEUR\""
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "SDU-eScience/UCloud": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/SDU-eScience/UCloud",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/SDU-eScience/UCloud/issues/4548",
+     "title": " [File Preview] features in the Slurm integration #4341 "
+    },
+    {
+     "url": "https://github.com/SDU-eScience/UCloud/issues/5528",
+     "title": "[UI] Provider branding not used in various components"
+    },
+    {
+     "url": "https://github.com/SDU-eScience/UCloud/issues/4960",
+     "title": "IM2/K8s returns the same page of file even though `next` is included"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "kumahq/kuma": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/kumahq/kuma",
+   "description": "🐻 The multi-zone service mesh for containers, Kubernetes and VMs. Built with Envoy. CNCF Sandbox Project.",
+   "period_examples": [
+    {
+     "url": "https://github.com/kumahq/kuma/issues/14347",
+     "title": "KRI contains hash of synced resource"
+    },
+    {
+     "url": "https://github.com/kumahq/kuma/issues/16547",
+     "title": "Phase 6 — Universal e2e, user docs, MADR"
+    },
+    {
+     "url": "https://github.com/kumahq/kuma/issues/13009",
+     "title": "We need stronger validation on `targetRef`"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "freescout-help-desk/freescout": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/freescout-help-desk/freescout",
+   "description": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
+   "period_examples": [
+    {
+     "url": "https://github.com/freescout-help-desk/freescout/issues/4463",
+     "title": "CSV export does not provide “Custom Field” data for larger exports"
+    },
+    {
+     "url": "https://github.com/freescout-help-desk/freescout/issues/4451",
+     "title": "Automatic customer change issue"
+    },
+    {
+     "url": "https://github.com/freescout-help-desk/freescout/issues/4610",
+     "title": "Problem Webhook"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "casdoor/casdoor": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/casdoor/casdoor",
+   "description": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
+   "period_examples": [
+    {
+     "url": "https://github.com/casdoor/casdoor/issues/4416",
+     "title": "Failed to sign in: err: Failed to sign SAML assertion, undeclared namespace prefix: 'xsi'"
+    },
+    {
+     "url": "https://github.com/casdoor/casdoor/issues/4215",
+     "title": "Fixes critical bugs in the MetaMask snap connection flow that prevented proper snap installation and state updates."
+    },
+    {
+     "url": "https://github.com/casdoor/casdoor/issues/3640",
+     "title": "Enable MFA (APP) authentication for an LDAP user, but the QR code cannot be displayed due to a password verification error on the MFA binding screen."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "supabase/cli": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/supabase/cli",
+   "description": "Supabase CLI. Manage postgres migrations, run Supabase locally, deploy edge functions. Postgres backups. Generating types from your database schema.",
+   "period_examples": [
+    {
+     "url": "https://github.com/supabase/cli/issues/4632",
+     "title": "supabase_vector_project container is not ready: unhealthy"
+    },
+    {
+     "url": "https://github.com/supabase/cli/issues/3553",
+     "title": "Cannot pull/start supabase locally for existing project"
+    },
+    {
+     "url": "https://github.com/supabase/cli/issues/3613",
+     "title": "ERROR: 42501: permission denied for schema auth"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "firebase/firebase-ios-sdk": {
+  "exclude": false,
+  "reason": "Mixed software tracker including automatically generated Nightly Testing Report tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/firebase/firebase-ios-sdk",
+   "description": "Firebase SDK for Apple App Development",
+   "period_examples": [
+    {
+     "url": "https://github.com/firebase/firebase-ios-sdk/issues/15017",
+     "title": "Nightly Testing Report"
+    },
+    {
+     "url": "https://github.com/firebase/firebase-ios-sdk/issues/14602",
+     "title": "Nightly Testing Report"
+    },
+    {
+     "url": "https://github.com/firebase/firebase-ios-sdk/issues/14490",
+     "title": "SPM界面无法勾选☑️想要的库"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "sourcegit-org/sourcegit": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/sourcegit-org/sourcegit",
+   "description": "Windows/macOS/Linux GUI client for GIT users",
+   "period_examples": [
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/1267",
+     "title": "[Feature Request] Keyboard Shortcut(s) for switching Workspaces"
+    },
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/1334",
+     "title": "Custom actions are not shown in log"
+    },
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/927",
+     "title": "[bug/feature] Triple click doesn't select line"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "astropy/astropy": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/astropy/astropy",
+   "description": "Astronomy and astrophysics core library",
+   "period_examples": [
+    {
+     "url": "https://github.com/astropy/astropy/issues/17885",
+     "title": "MNT: upgrading to ruff 0.10"
+    },
+    {
+     "url": "https://github.com/astropy/astropy/issues/18456",
+     "title": "WHL: what should we do about mac-intel wheels ?"
+    },
+    {
+     "url": "https://github.com/astropy/astropy/issues/17695",
+     "title": "Simbad.query_objectids() results have id key lower-cased starting with version 0.4.8, but it was upper-cased before"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "dotnet/efcore": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/dotnet/efcore",
+   "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
+   "period_examples": [
+    {
+     "url": "https://github.com/dotnet/efcore/issues/35575",
+     "title": "\"The entity type requires a primary key to be defined\" error occurs when using SqlQuery"
+    },
+    {
+     "url": "https://github.com/dotnet/efcore/issues/36591",
+     "title": "SQLite Error 5: 'unable to delete/modify user-function due to active statements'"
+    },
+    {
+     "url": "https://github.com/dotnet/efcore/issues/35664",
+     "title": "How to use DatabaseGenerated DateTime value with InMemory provider?"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "MetaCubeX/mihomo": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/MetaCubeX/mihomo",
+   "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
+   "period_examples": [
+    {
+     "url": "https://github.com/MetaCubeX/mihomo/issues/1847",
+     "title": "[Feature] 代理链入口DIRECT模式下断开连接功能异常与代理链显示缺陷"
+    },
+    {
+     "url": "https://github.com/MetaCubeX/mihomo/issues/1909",
+     "title": "[Bug] 使用listeners连接到tunnels暴露的端口时，会提示reject loopback connection to"
+    },
+    {
+     "url": "https://github.com/MetaCubeX/mihomo/issues/2557",
+     "title": "[Bug] vemss节点 TCP协议 http伪装类型失效相关问题"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "SparkDevNetwork/Rock": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/SparkDevNetwork/Rock",
+   "description": "An open source CMS, Relationship Management System (RMS) and Church Management System (ChMS) all rolled into one.",
+   "period_examples": [
+    {
+     "url": "https://github.com/SparkDevNetwork/Rock/issues/6175",
+     "title": "Attribute Matrix Not Saving Person Entity Attribute In Workflow"
+    },
+    {
+     "url": "https://github.com/SparkDevNetwork/Rock/issues/6537",
+     "title": "Obsidian Registration Entry: Additional Waitlist Issues"
+    },
+    {
+     "url": "https://github.com/SparkDevNetwork/Rock/issues/6361",
+     "title": "Cancel payment plan tied to deleted event registration"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "mautic/mautic": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/mautic/mautic",
+   "description": "Mautic: Open Source Marketing Automation Software.",
+   "period_examples": [
+    {
+     "url": "https://github.com/mautic/mautic/issues/15611",
+     "title": "Transifex translation string incorrect when there are newlines"
+    },
+    {
+     "url": "https://github.com/mautic/mautic/issues/14977",
+     "title": "Landing Page Template Mono - Date entry - Year can not selected at Smartphon View"
+    },
+    {
+     "url": "https://github.com/mautic/mautic/issues/15610",
+     "title": "In the email list view are only the amount of parents sents displayed when there are translated emails"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Finto-ehdotus/YSE": {
+  "exclude": true,
+  "reason": "Vocabulary proposal/term catalogue tracker.",
+  "evidence": {
+   "repository_url": "https://github.com/Finto-ehdotus/YSE",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/Finto-ehdotus/YSE/issues/13907",
+     "title": "kehittyvät maat (kehitysmaat)"
+    },
+    {
+     "url": "https://github.com/Finto-ehdotus/YSE/issues/14303",
+     "title": "ruumiinkuva"
+    },
+    {
+     "url": "https://github.com/Finto-ehdotus/YSE/issues/13423",
+     "title": "Lewyn kappale"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "glfs-book/glfs": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/glfs-book/glfs",
+   "description": "This book covers the installation of graphics drivers, Steam, Wine, and more following a Linux From Scratch install.",
+   "period_examples": [
+    {
+     "url": "https://github.com/glfs-book/glfs/issues/74",
+     "title": "CONTRIBUTING.md: Add oxford comma rule"
+    },
+    {
+     "url": "https://github.com/glfs-book/glfs/issues/182",
+     "title": "SPIRV-LLVM-Translator: 20.1.0 -> 20.1.1"
+    },
+    {
+     "url": "https://github.com/glfs-book/glfs/issues/222",
+     "title": "libpng: 1.6.47 -> 1.6.48"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Jarrrk/HighLife": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Jarrrk/HighLife",
+   "description": "Open source feature configuration and issue tracker for the FiveM server HighLife Roleplay",
+   "period_examples": [
+    {
+     "url": "https://github.com/Jarrrk/HighLife/issues/7986",
+     "title": "Pulling out vehicles"
+    },
+    {
+     "url": "https://github.com/Jarrrk/HighLife/issues/7620",
+     "title": "NOESX 90 Branded Bodywork Options"
+    },
+    {
+     "url": "https://github.com/Jarrrk/HighLife/issues/7963",
+     "title": "Taco truck stops working if you enter your apartment"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "CatalogueOfLife/data": {
+  "exclude": true,
+  "reason": "Taxonomic content repository with species/authority correction records.",
+  "evidence": {
+   "repository_url": "https://github.com/CatalogueOfLife/data",
+   "description": "Repository for COL content",
+   "period_examples": [
+    {
+     "url": "https://github.com/CatalogueOfLife/data/issues/1137",
+     "title": "Feedback on Dolichovespula media (Retz., 1783)"
+    },
+    {
+     "url": "https://github.com/CatalogueOfLife/data/issues/1102",
+     "title": "Paleo check - Regression for Myrakeena sculpturata (Conrad, 1840)"
+    },
+    {
+     "url": "https://github.com/CatalogueOfLife/data/issues/886",
+     "title": "Gingkoales issues"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "pangeachat/client": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/pangeachat/client",
+   "description": "Learn a language while texting your friends",
+   "period_examples": [
+    {
+     "url": "https://github.com/pangeachat/client/issues/1725",
+     "title": "Move reply button to top bar"
+    },
+    {
+     "url": "https://github.com/pangeachat/client/issues/2743",
+     "title": "'You haven't invited anyone' tooltip too narrow"
+    },
+    {
+     "url": "https://github.com/pangeachat/client/issues/4842",
+     "title": "In user's L2 is localized, send localized version of lang code in TTS requests"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "twentyhq/twenty": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/twentyhq/twenty",
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "period_examples": [
+    {
+     "url": "https://github.com/twentyhq/twenty/issues/9494",
+     "title": "↔️ Side Panel"
+    },
+    {
+     "url": "https://github.com/twentyhq/twenty/issues/11411",
+     "title": "Failed email sync -> Can't reconnect email account"
+    },
+    {
+     "url": "https://github.com/twentyhq/twenty/issues/16381",
+     "title": "when changing size of column in companies section , a toast error with this text pops up : An error occurred."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "nirs/vmnet-helper": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/nirs/vmnet-helper",
+   "description": "High-performance network proxy connecting VMs to macOS vmnet",
+   "period_examples": [
+    {
+     "url": "https://github.com/nirs/vmnet-helper/issues/58",
+     "title": "vmnet-helper Go module"
+    },
+    {
+     "url": "https://github.com/nirs/vmnet-helper/issues/292",
+     "title": "Host kernel panic in in_finalize_cksum (dlil_input_vmenet0) with bridged vfkit VM on macOS 27.0.1"
+    },
+    {
+     "url": "https://github.com/nirs/vmnet-helper/issues/31",
+     "title": "Benchmark krunkit on M3 mac"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "pq-code-package/mldsa-native": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/pq-code-package/mldsa-native",
+   "description": "Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204",
+   "period_examples": [
+    {
+     "url": "https://github.com/pq-code-package/mldsa-native/issues/548",
+     "title": "HOL-Light: Prove AVX2 `poly_pointwise_montgomery`"
+    },
+    {
+     "url": "https://github.com/pq-code-package/mldsa-native/issues/32",
+     "title": "CBMC: Prove `polyt0_unpack`"
+    },
+    {
+     "url": "https://github.com/pq-code-package/mldsa-native/issues/62",
+     "title": "Add tests for extmu mode"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "itsamewayu/OLFallenDoll": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/itsamewayu/OLFallenDoll",
+   "description": "Overall repo for Operation Lovecraft: Fallen Doll by the Project Helius team.",
+   "period_examples": [
+    {
+     "url": "https://github.com/itsamewayu/OLFallenDoll/issues/3823",
+     "title": "My NEP worth $35 hasn't arrived in the game and I don't have access to the discord channel. My email is alexhillnice@gmail.com"
+    },
+    {
+     "url": "https://github.com/itsamewayu/OLFallenDoll/issues/3210",
+     "title": "赞助没收到最新通行证奖励NEP"
+    },
+    {
+     "url": "https://github.com/itsamewayu/OLFallenDoll/issues/2634",
+     "title": "2月6日赞助95$,四天了还没有收到！"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "elastic/kibana": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/elastic/kibana",
+   "description": "Your window into all of your data",
+   "period_examples": [
+    {
+     "url": "https://github.com/elastic/kibana/issues/226868",
+     "title": "[Security Solution] “Unmodified” Filter in Updates Table Returns No Results After Upgrade from 7.17.7 to 8.19"
+    },
+    {
+     "url": "https://github.com/elastic/kibana/issues/248321",
+     "title": "Metrics in Discover - Use `METRICS_INFO` to retrieve the metrics catalog"
+    },
+    {
+     "url": "https://github.com/elastic/kibana/issues/237795",
+     "title": "[Agent dashboards] POC: Create a Dashboards creation Agent"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "foundryvtt/foundryvtt": {
+  "exclude": true,
+  "reason": "Public tracker/documentation for the Foundry VTT product; no confirmed OSS software license.",
+  "evidence": {
+   "repository_url": "https://github.com/foundryvtt/foundryvtt",
+   "description": "Public issue tracking and documentation for Foundry Virtual Tabletop - software connecting RPG gamers in a shared multiplayer environment with an intuitive interface and powerful API.",
+   "period_examples": [
+    {
+     "url": "https://github.com/foundryvtt/foundryvtt/issues/12472",
+     "title": "Prelocalization of the inner element of a `TypedObjectField` is nonfunctional"
+    },
+    {
+     "url": "https://github.com/foundryvtt/foundryvtt/issues/12011",
+     "title": "Added `TokenMovementOperation#autoRotate` and `TokenMovementOperation#showRuler`, which can be modified in `TokenDocument#_preUpdateMovement` and the `preMoveToken` hook"
+    },
+    {
+     "url": "https://github.com/foundryvtt/foundryvtt/issues/12458",
+     "title": "Chat \"pop-up\" notifications no longer display"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "kcat/openal-soft": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/kcat/openal-soft",
+   "description": "OpenAL Soft is a software implementation of the OpenAL 3D audio API.",
+   "period_examples": [
+    {
+     "url": "https://github.com/kcat/openal-soft/issues/1154",
+     "title": "MSYS2, MinGW, GCC 15.1: \"gsl/gsl: No such file or directory\""
+    },
+    {
+     "url": "https://github.com/kcat/openal-soft/issues/1134",
+     "title": "باگ ها و محدودیت ها"
+    },
+    {
+     "url": "https://github.com/kcat/openal-soft/issues/1225",
+     "title": "cmake -DLIBTYPE=STATIC -DFORCE_STATIC_VCRT=ON .  does not seem to compile for static CRT"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "masslight/ottehr": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/masslight/ottehr",
+   "description": "Modular, Production-Ready, Open-Source EHR",
+   "period_examples": [
+    {
+     "url": "https://github.com/masslight/ottehr/issues/3087",
+     "title": "Add eRX ordered meds to medication history"
+    },
+    {
+     "url": "https://github.com/masslight/ottehr/issues/6143",
+     "title": "Handle empty space in smaple collection in house labs"
+    },
+    {
+     "url": "https://github.com/masslight/ottehr/issues/1329",
+     "title": "EHR. E2E. Visit information - Cancel visit"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "omegaup/omegaup": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/omegaup/omegaup",
+   "description": "omegaUp automatic programming contest evaluator & arena",
+   "period_examples": [
+    {
+     "url": "https://github.com/omegaup/omegaup/issues/8896",
+     "title": "[FEATURE]"
+    },
+    {
+     "url": "https://github.com/omegaup/omegaup/issues/9046",
+     "title": "[FEATURE] Automatic language detection for pasted code in the ephemeral grader"
+    },
+    {
+     "url": "https://github.com/omegaup/omegaup/issues/9064",
+     "title": "[BUG] MySQL version inconsistency between local development and CI environments."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "lowspace/lobe-chat": {
+  "exclude": true,
+  "reason": "Synchronization mirror with repeated identical Sync Fail tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/lowspace/lobe-chat",
+   "description": "🤯 Lobe Chat - an open-source, modern-design LLMs/AI chat framework. Supports Multi AI Providers( OpenAI / Claude 3 / Gemini / Ollama / Bedrock / Azure / Mistral / Perplexity ), Multi-Modals (Vision/TTS) and plugin system. One-click FREE deployment of your private ChatGPT chat application.",
+   "period_examples": [
+    {
+     "url": "https://github.com/lowspace/lobe-chat/issues/888",
+     "title": "🚨 同步失败 | Sync Fail"
+    },
+    {
+     "url": "https://github.com/lowspace/lobe-chat/issues/310",
+     "title": "🚨 同步失败 | Sync Fail"
+    },
+    {
+     "url": "https://github.com/lowspace/lobe-chat/issues/824",
+     "title": "🚨 同步失败 | Sync Fail"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "shader-slang/slang": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/shader-slang/slang",
+   "description": "Making it easier to work with shaders",
+   "period_examples": [
+    {
+     "url": "https://github.com/shader-slang/slang/issues/12998",
+     "title": "Design: varying-parameter semantics should live in the entry-point layout, not on IR struct fields (proper fix for #12997)"
+    },
+    {
+     "url": "https://github.com/shader-slang/slang/issues/8813",
+     "title": "Templated versions of ByteAddressBuffer Load and Store methods are generated with -profile sm_5_0"
+    },
+    {
+     "url": "https://github.com/shader-slang/slang/issues/6520",
+     "title": "Precompiled Target Benchmark: Ideal SPIR-V demonstration"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "cityofaustin/atd-data-tech": {
+  "exclude": true,
+  "reason": "City departmental service desk and operations tracker spanning municipal requests and hardware tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/cityofaustin/atd-data-tech",
+   "description": "Austin Transportation Data & Technology Services",
+   "period_examples": [
+    {
+     "url": "https://github.com/cityofaustin/atd-data-tech/issues/21382",
+     "title": "[Open Data] Audit EDP Assets synced with ArcGIS Online (AGOL)"
+    },
+    {
+     "url": "https://github.com/cityofaustin/atd-data-tech/issues/22489",
+     "title": "Need to add Randle Clark to Maximo, he will enter information in the system. His employee number is ..."
+    },
+    {
+     "url": "https://github.com/cityofaustin/atd-data-tech/issues/21983",
+     "title": "[URGENT] Need the G drive installed into my new computer."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "liuchuancong/pure_live": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/liuchuancong/pure_live",
+   "description": "纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/YY直播/Twitch直播/SOOP直播/M38自定义源应有尽有。",
+   "period_examples": [
+    {
+     "url": "https://github.com/liuchuancong/pure_live/issues/847",
+     "title": "[Bug] 抖音原画加载很慢"
+    },
+    {
+     "url": "https://github.com/liuchuancong/pure_live/issues/302",
+     "title": "为什么电视播放黑屏，而且有闪屏"
+    },
+    {
+     "url": "https://github.com/liuchuancong/pure_live/issues/355",
+     "title": "大佬增加一个清除历史记录的功能吧"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "NervJS/taro": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/NervJS/taro",
+   "description": "开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。",
+   "period_examples": [
+    {
+     "url": "https://github.com/NervJS/taro/issues/17591",
+     "title": "项目周报 (2025 年 4 月 19 日 - 2025 年 4 月 26 日)"
+    },
+    {
+     "url": "https://github.com/NervJS/taro/issues/18004",
+     "title": "项目周报 (2025 年 7 月 5 日 - 2025 年 7 月 12 日)"
+    },
+    {
+     "url": "https://github.com/NervJS/taro/issues/18943",
+     "title": "项目周报 (2026 年 2 月 28 日 - 2026 年 3 月 7 日)"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "craftcms/cms": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/craftcms/cms",
+   "description": "Build bespoke content experiences with Craft.",
+   "period_examples": [
+    {
+     "url": "https://github.com/craftcms/cms/issues/16871",
+     "title": "[5.x]: Buttons in Assets fields overflow with long selection labels (again)"
+    },
+    {
+     "url": "https://github.com/craftcms/cms/issues/17453",
+     "title": "[5.x]: \"Save as new Asset\" via Edit action in drawer menu not replacing originally selected Asset in the field"
+    },
+    {
+     "url": "https://github.com/craftcms/cms/issues/16875",
+     "title": "[5.x]: relatedToCategories on multisite does not work when one category is disabled on other site"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "holidayfhd/mac": {
+  "exclude": true,
+  "reason": "Repeated weekly report records.",
+  "evidence": {
+   "repository_url": "https://github.com/holidayfhd/mac",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/holidayfhd/mac/issues/1871",
+     "title": "项目周报 (2025 年 6 月 7 日 - 2025 年 6 月 14 日)"
+    },
+    {
+     "url": "https://github.com/holidayfhd/mac/issues/2719",
+     "title": "项目周报 (2026 年 2 月 14 日 - 2026 年 2 月 21 日)"
+    },
+    {
+     "url": "https://github.com/holidayfhd/mac/issues/1588",
+     "title": "项目周报 (2025 年 3 月 22 日 - 2025 年 3 月 29 日)"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "Megabit/Blazorise": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/Megabit/Blazorise",
+   "description": "Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma, AntDesign, and Material.",
+   "period_examples": [
+    {
+     "url": "https://github.com/Megabit/Blazorise/issues/6018",
+     "title": "Docs: invalid examples for icons installation"
+    },
+    {
+     "url": "https://github.com/Megabit/Blazorise/issues/5947",
+     "title": "DataGrid: add API that tells us if detail row is expanded or present"
+    },
+    {
+     "url": "https://github.com/Megabit/Blazorise/issues/6137",
+     "title": "[Bug]: DataGrid doesn't display new rows on re-render."
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "egoist/chatwise-releases": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/egoist/chatwise-releases",
+   "description": "The fastest AI Chatbot for any LLM",
+   "period_examples": [
+    {
+     "url": "https://github.com/egoist/chatwise-releases/issues/1136",
+     "title": "qwen3-vl"
+    },
+    {
+     "url": "https://github.com/egoist/chatwise-releases/issues/434",
+     "title": "Windows 深色模型不完善"
+    },
+    {
+     "url": "https://github.com/egoist/chatwise-releases/issues/236",
+     "title": "LaTeX 渲染问题"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "ddnet/ddnet": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/ddnet/ddnet",
+   "description": "DDraceNetwork, a free cooperative platformer game",
+   "period_examples": [
+    {
+     "url": "https://github.com/ddnet/ddnet/issues/9704",
+     "title": "Spectator cursor is shown in the center of tee on older DDNet servers"
+    },
+    {
+     "url": "https://github.com/ddnet/ddnet/issues/10180",
+     "title": "0.7 client crash in CGameClient::CClientData::UpdateRenderInfo"
+    },
+    {
+     "url": "https://github.com/ddnet/ddnet/issues/11504",
+     "title": "Some skins overlap with the `.` in bottom right UI"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "YoYoGames/GameMaker-Bugs": {
+  "exclude": true,
+  "reason": "Public bug tracker for GameMaker, without confirmed open-source software license.",
+  "evidence": {
+   "repository_url": "https://github.com/YoYoGames/GameMaker-Bugs",
+   "description": "Public tracking for GameMaker bugs",
+   "period_examples": [
+    {
+     "url": "https://github.com/YoYoGames/GameMaker-Bugs/issues/13649",
+     "title": "Videos cannot be loaded from AppData"
+    },
+    {
+     "url": "https://github.com/YoYoGames/GameMaker-Bugs/issues/9299",
+     "title": "you fucking copy cats"
+    },
+    {
+     "url": "https://github.com/YoYoGames/GameMaker-Bugs/issues/11417",
+     "title": "on_ui_layer and colspace not visible as built-in variables in debug mode"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "pi-base/data": {
+  "exclude": true,
+  "reason": "Database of topological counterexamples, with issue-based theorem and space submissions.",
+  "evidence": {
+   "repository_url": "https://github.com/pi-base/data",
+   "description": "A community database of topological counterexamples",
+   "period_examples": [
+    {
+     "url": "https://github.com/pi-base/data/issues/1204",
+     "title": "Theorem Suggestion: Gδ ​space ⇒ Countably metacompact (Potential Error in Counterexamples in Topology)"
+    },
+    {
+     "url": "https://github.com/pi-base/data/issues/1512",
+     "title": "Cozero complemented P61 for non-Tychonoff spaces"
+    },
+    {
+     "url": "https://github.com/pi-base/data/issues/1427",
+     "title": "Theorem Suggestion: GO-space + Dieudonne complete => paracompact"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "mdn/content": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/mdn/content",
+   "description": "The official source for MDN Web Docs content. Home to over 14,000 pages of documentation about HTML, CSS, JS, HTTP, Web APIs, and more.",
+   "period_examples": [
+    {
+     "url": "https://github.com/mdn/content/issues/37482",
+     "title": "Missing information"
+    },
+    {
+     "url": "https://github.com/mdn/content/issues/41197",
+     "title": "Unexpected CSS visibility animation type"
+    },
+    {
+     "url": "https://github.com/mdn/content/issues/41133",
+     "title": "[CSS] [Web API] Implement CSSStyleProperties and other recent CSSOM changes"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "fcitx/fcitx5": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/fcitx/fcitx5",
+   "description": "Next generation of fcitx, cross-platform input method framework.",
+   "period_examples": [
+    {
+     "url": "https://github.com/fcitx/fcitx5/issues/1536",
+     "title": "Input panel disappeared when switching between apps"
+    },
+    {
+     "url": "https://github.com/fcitx/fcitx5/issues/1510",
+     "title": "librime-lua plugin not loaded by fcitx5-rime on Fedora 43"
+    },
+    {
+     "url": "https://github.com/fcitx/fcitx5/issues/1441",
+     "title": "Fcitx5  5.1.15:   fcitx5-configtool fails with QDBusError(\"org.freedesktop.DBus.Error.NoReply\")"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "vercel/ai": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/vercel/ai",
+   "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+   "period_examples": [
+    {
+     "url": "https://github.com/vercel/ai/issues/7571",
+     "title": "[DOCS] Broken example link under \"useAssistant Removal\""
+    },
+    {
+     "url": "https://github.com/vercel/ai/issues/6916",
+     "title": "MCP + Groq  returns `failed_generation` when trying to use a tool with arguments"
+    },
+    {
+     "url": "https://github.com/vercel/ai/issues/11667",
+     "title": "[Feature Request] Add Soniox as a first-party provider"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "solid-design-system/solid": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/solid-design-system/solid",
+   "description": "Monorepo for Union Investment's Solid Design System.",
+   "period_examples": [
+    {
+     "url": "https://github.com/solid-design-system/solid/issues/2388",
+     "title": "feat[design]: ✨ sd-range and sd-audio fixes"
+    },
+    {
+     "url": "https://github.com/solid-design-system/solid/issues/2411",
+     "title": "feat[design]: ✨ datepicker new docs"
+    },
+    {
+     "url": "https://github.com/solid-design-system/solid/issues/2635",
+     "title": "feat[design]: ✨ update sd-map-marker design #2634"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "maestro-auth-test/build-result-analysis-test": {
+  "exclude": true,
+  "reason": "Fixture repository raising deployment test tickets.",
+  "evidence": {
+   "repository_url": "https://github.com/maestro-auth-test/build-result-analysis-test",
+   "description": "Test repository for build-result-analysis",
+   "period_examples": [
+    {
+     "url": "https://github.com/maestro-auth-test/build-result-analysis-test/issues/2158",
+     "title": "[POST DEPLOYMENT TEST ISSUE]"
+    },
+    {
+     "url": "https://github.com/maestro-auth-test/build-result-analysis-test/issues/2387",
+     "title": "[POST DEPLOYMENT TEST ISSUE]"
+    },
+    {
+     "url": "https://github.com/maestro-auth-test/build-result-analysis-test/issues/2095",
+     "title": "[POST DEPLOYMENT TEST ISSUE]"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "tarantool/tarantool": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/tarantool/tarantool",
+   "description": "Get your data in RAM. Get compute close to data. Enjoy the performance.",
+   "period_examples": [
+    {
+     "url": "https://github.com/tarantool/tarantool/issues/12530",
+     "title": "Potential data-race in relay"
+    },
+    {
+     "url": "https://github.com/tarantool/tarantool/issues/12323",
+     "title": "Drop the fiber pool limit"
+    },
+    {
+     "url": "https://github.com/tarantool/tarantool/issues/11108",
+     "title": "Truncate on synchronous space is asynchronous"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "NapNeko/NapCatQQ": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/NapNeko/NapCatQQ",
+   "description": "Modern protocol-side framework",
+   "period_examples": [
+    {
+     "url": "https://github.com/NapNeko/NapCatQQ/issues/1433",
+     "title": "[BUG]  WebUi接口调试菜单的 请求体 与 构造请求  无法加载"
+    },
+    {
+     "url": "https://github.com/NapNeko/NapCatQQ/issues/825",
+     "title": "[BUG] 发生错误 Error: 无法获取用户信息"
+    },
+    {
+     "url": "https://github.com/NapNeko/NapCatQQ/issues/867",
+     "title": "[BUG] 发送视频错误 提示找不回略缩图"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "elastic/integrations": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/elastic/integrations",
+   "description": null,
+   "period_examples": [
+    {
+     "url": "https://github.com/elastic/integrations/issues/17491",
+     "title": "[Cisco FTD]: FTD message 113005 incorrect Reason Parsing - Missing Value"
+    },
+    {
+     "url": "https://github.com/elastic/integrations/issues/18773",
+     "title": "[Stack 9.5.0-SNAPSHOT] [crowdstrike] Failing test daily: system test: (elastic-agent logs - streaming) in crowdstrike.falcon"
+    },
+    {
+     "url": "https://github.com/elastic/integrations/issues/13060",
+     "title": "[Crowdstrike] Handle unindexed ECS fields"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "hey-api/openapi-ts": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/hey-api/hey-api",
+   "description": "👨‍🚀 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
+   "period_examples": [
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4410",
+     "title": "feat(output): generate .gitattributes for committed clients"
+    },
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4414",
+     "title": "Python SDK: return an iterable page from a list operation"
+    },
+    {
+     "url": "https://github.com/hey-api/hey-api/issues/4398",
+     "title": "Python SDK wraps a $ref response in a per-operation RootModel, so callers unwrap .root"
+    }
+   ],
+   "n_period_examples_reviewable": 19
+  }
+ },
+ "bryntum/support": {
+  "exclude": false,
+  "reason": "MIT community edition source, mixed with support tickets for all Bryntum products.",
+  "evidence": {
+   "repository_url": "https://github.com/bryntum/bryntum",
+   "description": "Bryntum's high-performance JavaScript UI components: Grid, Scheduler, Gantt, Calendar and Kanban Task Board. MIT-licensed community edition source and the issue tracker for all Bryntum products.",
+   "period_examples": [
+    {
+     "url": "https://github.com/bryntum/support/issues/11792",
+     "title": "Nested tasks in TaskBoard"
+    },
+    {
+     "url": "https://github.com/bryntum/support/issues/10957",
+     "title": "`GroupSummary`'s renderer called 3 times on initial load"
+    },
+    {
+     "url": "https://github.com/bryntum/support/issues/11731",
+     "title": "Parameters getting undefined when dragging column into drag toolbar"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ },
+ "prisma/prisma": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/prisma/orm",
+   "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+   "period_examples": [
+    {
+     "url": "https://github.com/prisma/orm/issues/30214",
+     "title": "Inverse relation metadata uses the primary identity instead of the referenced alternate unique key"
+    },
+    {
+     "url": "https://github.com/prisma/orm/issues/30207",
+     "title": "Nested default includes lose scalar result inference in rc.8"
+    },
+    {
+     "url": "https://github.com/prisma/orm/issues/30212",
+     "title": "deleteAll with include can return rows that the final DELETE did not affect"
+    }
+   ],
+   "n_period_examples_reviewable": 23
+  }
+ },
+ "sourcegit-scm/sourcegit": {
+  "exclude": false,
+  "reason": "No project-level exclusion identified in the description and issue-title sample.",
+  "evidence": {
+   "repository_url": "https://github.com/sourcegit-org/sourcegit",
+   "description": "Windows/macOS/Linux GUI client for GIT users",
+   "period_examples": [
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/1267",
+     "title": "[Feature Request] Keyboard Shortcut(s) for switching Workspaces"
+    },
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/1334",
+     "title": "Custom actions are not shown in log"
+    },
+    {
+     "url": "https://github.com/sourcegit-scm/sourcegit/issues/927",
+     "title": "[bug/feature] Triple click doesn't select line"
+    }
+   ],
+   "n_period_examples_reviewable": 12
+  }
+ }
+}

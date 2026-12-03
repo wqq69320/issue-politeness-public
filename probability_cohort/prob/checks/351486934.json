@@ -1,0 +1,60 @@
+{
+ "repo": "gravitl/netmaker",
+ "repo_id": 351486934,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 15,
+  "2025Q2": 8,
+  "2025Q3": 14,
+  "2025Q4": 10,
+  "2026Q1": 8,
+  "2026Q2": 8,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 351486934,
+  "nameWithOwner": "gravitl/netmaker",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-03-25T15:33:08Z",
+  "description": "Netmaker is a WireGuard-powered Zero Trust networking platform for building fast, secure, and scalable virtual networks across clouds, devices, and infrastructure.",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "26c04faf41f5e7242d01dea8d752658231828e63"
+   }
+  },
+  "recent": {
+   "totalCount": 117
+  }
+ },
+ "frame_path": "screen-cache-v1/351486934/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "26c04faf41f5e7242d01dea8d752658231828e63",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "a6682fecdca482f70c6cc0cf46678d7519bdb938",
+    "spdx_id": null
+   }
+  }
+ }
+}

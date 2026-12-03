@@ -1,0 +1,500 @@
+{
+ "repo": "nicolargo/glances",
+ "repo_id": 2909429,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "LGPL-3.0",
+ "N_eligible": 199,
+ "quarter_counts": {
+  "2025Q1": 31,
+  "2025Q2": 19,
+  "2025Q3": 26,
+  "2025Q4": 26,
+  "2026Q1": 32,
+  "2026Q2": 20,
+  "2026Q3": 34
+ },
+ "pi_issue_given_repo": 0.5025125628140703,
+ "selected": [
+  {
+   "number": 3734,
+   "created_at": "2026-09-13T15:47:07Z"
+  },
+  {
+   "number": 3452,
+   "created_at": "2026-02-22T15:54:12Z"
+  },
+  {
+   "number": 3343,
+   "created_at": "2025-11-13T19:22:48Z"
+  },
+  {
+   "number": 3323,
+   "created_at": "2025-10-22T14:12:31Z"
+  },
+  {
+   "number": 3782,
+   "created_at": "2026-10-10T22:14:34Z"
+  },
+  {
+   "number": 3590,
+   "created_at": "2026-06-15T02:28:16Z"
+  },
+  {
+   "number": 3270,
+   "created_at": "2025-08-27T11:21:51Z"
+  },
+  {
+   "number": 3247,
+   "created_at": "2025-07-19T13:25:57Z"
+  },
+  {
+   "number": 3125,
+   "created_at": "2025-03-10T21:39:56Z"
+  },
+  {
+   "number": 3136,
+   "created_at": "2025-04-01T09:43:29Z"
+  },
+  {
+   "number": 3172,
+   "created_at": "2025-05-03T20:04:11Z"
+  },
+  {
+   "number": 3370,
+   "created_at": "2025-12-08T22:38:46Z"
+  },
+  {
+   "number": 3387,
+   "created_at": "2025-12-23T14:47:37Z"
+  },
+  {
+   "number": 3637,
+   "created_at": "2026-08-03T01:03:59Z"
+  },
+  {
+   "number": 3516,
+   "created_at": "2026-04-05T20:48:54Z"
+  },
+  {
+   "number": 3535,
+   "created_at": "2026-04-20T04:02:47Z"
+  },
+  {
+   "number": 3101,
+   "created_at": "2025-02-05T22:08:34Z"
+  },
+  {
+   "number": 3269,
+   "created_at": "2025-08-25T10:36:37Z"
+  },
+  {
+   "number": 3663,
+   "created_at": "2026-08-13T22:39:35Z"
+  },
+  {
+   "number": 3766,
+   "created_at": "2026-09-28T12:11:13Z"
+  },
+  {
+   "number": 3085,
+   "created_at": "2025-01-14T15:52:31Z"
+  },
+  {
+   "number": 3086,
+   "created_at": "2025-01-14T17:33:05Z"
+  },
+  {
+   "number": 3401,
+   "created_at": "2026-01-11T07:27:05Z"
+  },
+  {
+   "number": 3594,
+   "created_at": "2026-06-17T04:07:02Z"
+  },
+  {
+   "number": 3133,
+   "created_at": "2025-03-28T10:45:37Z"
+  },
+  {
+   "number": 3555,
+   "created_at": "2026-05-12T04:24:24Z"
+  },
+  {
+   "number": 3774,
+   "created_at": "2026-10-06T20:00:38Z"
+  },
+  {
+   "number": 3470,
+   "created_at": "2026-03-04T15:56:52Z"
+  },
+  {
+   "number": 3502,
+   "created_at": "2026-03-26T10:12:59Z"
+  },
+  {
+   "number": 3330,
+   "created_at": "2025-11-02T14:58:27Z"
+  },
+  {
+   "number": 3316,
+   "created_at": "2025-10-16T10:26:18Z"
+  },
+  {
+   "number": 3358,
+   "created_at": "2025-11-26T18:14:44Z"
+  },
+  {
+   "number": 3658,
+   "created_at": "2026-08-09T11:32:54Z"
+  },
+  {
+   "number": 3079,
+   "created_at": "2025-01-05T11:54:07Z"
+  },
+  {
+   "number": 3592,
+   "created_at": "2026-06-16T02:12:55Z"
+  },
+  {
+   "number": 3356,
+   "created_at": "2025-11-25T17:49:33Z"
+  },
+  {
+   "number": 3436,
+   "created_at": "2026-02-12T11:59:57Z"
+  },
+  {
+   "number": 3096,
+   "created_at": "2025-01-27T18:35:39Z"
+  },
+  {
+   "number": 3450,
+   "created_at": "2026-02-21T05:35:38Z"
+  },
+  {
+   "number": 3176,
+   "created_at": "2025-05-15T20:41:25Z"
+  },
+  {
+   "number": 3756,
+   "created_at": "2026-09-26T16:06:59Z"
+  },
+  {
+   "number": 3158,
+   "created_at": "2025-04-21T18:45:38Z"
+  },
+  {
+   "number": 3547,
+   "created_at": "2026-05-05T13:56:11Z"
+  },
+  {
+   "number": 3763,
+   "created_at": "2026-09-27T04:26:00Z"
+  },
+  {
+   "number": 3266,
+   "created_at": "2025-08-22T18:46:12Z"
+  },
+  {
+   "number": 3641,
+   "created_at": "2026-08-04T18:07:49Z"
+  },
+  {
+   "number": 3704,
+   "created_at": "2026-09-02T22:26:20Z"
+  },
+  {
+   "number": 3294,
+   "created_at": "2025-09-30T10:20:32Z"
+  },
+  {
+   "number": 3559,
+   "created_at": "2026-05-18T19:03:00Z"
+  },
+  {
+   "number": 3544,
+   "created_at": "2026-05-01T13:34:05Z"
+  },
+  {
+   "number": 3480,
+   "created_at": "2026-03-14T18:21:21Z"
+  },
+  {
+   "number": 3144,
+   "created_at": "2025-04-07T16:04:55Z"
+  },
+  {
+   "number": 3390,
+   "created_at": "2025-12-26T15:27:04Z"
+  },
+  {
+   "number": 3345,
+   "created_at": "2025-11-15T22:08:42Z"
+  },
+  {
+   "number": 3806,
+   "created_at": "2026-10-21T06:13:03Z"
+  },
+  {
+   "number": 3822,
+   "created_at": "2026-10-27T19:46:03Z"
+  },
+  {
+   "number": 3142,
+   "created_at": "2025-04-07T12:52:50Z"
+  },
+  {
+   "number": 3238,
+   "created_at": "2025-07-06T11:07:31Z"
+  },
+  {
+   "number": 3167,
+   "created_at": "2025-04-30T07:48:33Z"
+  },
+  {
+   "number": 3116,
+   "created_at": "2025-02-23T20:53:56Z"
+  },
+  {
+   "number": 3105,
+   "created_at": "2025-02-14T17:00:27Z"
+  },
+  {
+   "number": 3518,
+   "created_at": "2026-04-06T23:38:00Z"
+  },
+  {
+   "number": 3758,
+   "created_at": "2026-09-26T16:14:17Z"
+  },
+  {
+   "number": 3127,
+   "created_at": "2025-03-15T16:29:38Z"
+  },
+  {
+   "number": 3206,
+   "created_at": "2025-06-20T13:38:13Z"
+  },
+  {
+   "number": 3743,
+   "created_at": "2026-09-25T07:08:45Z"
+  },
+  {
+   "number": 3282,
+   "created_at": "2025-09-19T17:11:06Z"
+  },
+  {
+   "number": 3164,
+   "created_at": "2025-04-29T10:17:35Z"
+  },
+  {
+   "number": 3088,
+   "created_at": "2025-01-20T17:47:36Z"
+  },
+  {
+   "number": 3703,
+   "created_at": "2026-08-30T16:08:41Z"
+  },
+  {
+   "number": 3347,
+   "created_at": "2025-11-17T05:23:29Z"
+  },
+  {
+   "number": 3425,
+   "created_at": "2026-02-08T17:55:36Z"
+  },
+  {
+   "number": 3081,
+   "created_at": "2025-01-09T12:16:35Z"
+  },
+  {
+   "number": 3372,
+   "created_at": "2025-12-09T17:54:45Z"
+  },
+  {
+   "number": 3102,
+   "created_at": "2025-02-10T23:11:54Z"
+  },
+  {
+   "number": 3660,
+   "created_at": "2026-08-10T18:35:41Z"
+  },
+  {
+   "number": 3802,
+   "created_at": "2026-10-20T10:49:21Z"
+  },
+  {
+   "number": 3204,
+   "created_at": "2025-06-15T01:56:13Z"
+  },
+  {
+   "number": 3486,
+   "created_at": "2026-03-16T14:55:01Z"
+  },
+  {
+   "number": 3296,
+   "created_at": "2025-10-03T15:10:06Z"
+  },
+  {
+   "number": 3456,
+   "created_at": "2026-02-25T07:30:56Z"
+  },
+  {
+   "number": 3199,
+   "created_at": "2025-06-09T19:13:52Z"
+  },
+  {
+   "number": 3332,
+   "created_at": "2025-11-03T02:55:51Z"
+  },
+  {
+   "number": 3292,
+   "created_at": "2025-09-28T05:09:04Z"
+  },
+  {
+   "number": 3260,
+   "created_at": "2025-08-05T16:58:32Z"
+  },
+  {
+   "number": 3651,
+   "created_at": "2026-08-05T22:12:53Z"
+  },
+  {
+   "number": 3438,
+   "created_at": "2026-02-14T12:38:06Z"
+  },
+  {
+   "number": 3750,
+   "created_at": "2026-09-26T14:17:18Z"
+  },
+  {
+   "number": 3815,
+   "created_at": "2026-10-23T16:51:35Z"
+  },
+  {
+   "number": 3754,
+   "created_at": "2026-09-26T16:03:30Z"
+  },
+  {
+   "number": 3405,
+   "created_at": "2026-01-15T15:57:22Z"
+  },
+  {
+   "number": 3440,
+   "created_at": "2026-02-15T20:22:29Z"
+  },
+  {
+   "number": 3632,
+   "created_at": "2026-07-28T23:54:36Z"
+  },
+  {
+   "number": 3100,
+   "created_at": "2025-02-05T18:53:09Z"
+  },
+  {
+   "number": 3243,
+   "created_at": "2025-07-10T10:28:17Z"
+  },
+  {
+   "number": 3333,
+   "created_at": "2025-11-03T07:10:15Z"
+  },
+  {
+   "number": 3126,
+   "created_at": "2025-03-15T01:05:47Z"
+  },
+  {
+   "number": 3630,
+   "created_at": "2026-07-28T23:48:23Z"
+  },
+  {
+   "number": 3409,
+   "created_at": "2026-01-17T22:39:13Z"
+  },
+  {
+   "number": 3279,
+   "created_at": "2025-09-09T16:41:19Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "nicolargo/glances",
+  "databaseId": 2909429,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
+  "createdAt": "2011-12-04T08:49:15Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 2255
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "monitoring"
+     }
+    },
+    {
+     "topic": {
+      "name": "system"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal"
+     }
+    },
+    {
+     "topic": {
+      "name": "web"
+     }
+    },
+    {
+     "topic": {
+      "name": "restful"
+     }
+    },
+    {
+     "topic": {
+      "name": "restful-api"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9c8548e8f14c91d928784b2c1897e11c6ff47cf5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/2909429/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 293,
+ "license_evidence": {
+  "spdx_id": "LGPL-3.0",
+  "repo": "nicolargo/glances",
+  "note": "Project explicitly specifies LGPL version 3; COPYING includes LGPLv3.",
+  "source": "Manually inspected project grant",
+  "git_oid": "a960eac3bf688cfc732da84b3304c699c9f47cac",
+  "evidence": "https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/README.rst"
+ }
+}

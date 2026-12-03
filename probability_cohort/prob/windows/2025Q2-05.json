@@ -1,0 +1,278 @@
+{
+ "window": {
+  "window_id": "2025Q2-05",
+  "stratum": "2025Q2",
+  "offset_minute": 60147,
+  "start": "2025-05-12T18:27:00Z",
+  "end_exclusive": "2025-05-12T18:28:00Z"
+ },
+ "rows": [
+  {
+   "repo": "CEDStandards/CEDS-Data-Warehouse",
+   "number": 97,
+   "issue_id": 3057788846,
+   "created_at": "2025-05-12T18:27:00Z"
+  },
+  {
+   "repo": "foundryvtt/dnd5e",
+   "number": 5664,
+   "issue_id": 3057788986,
+   "created_at": "2025-05-12T18:27:04Z"
+  },
+  {
+   "repo": "ecoscapeteam/ecoscape-frontend",
+   "number": 24,
+   "issue_id": 3057789063,
+   "created_at": "2025-05-12T18:27:06Z"
+  },
+  {
+   "repo": "grafana/k6",
+   "number": 4783,
+   "issue_id": 3057789050,
+   "created_at": "2025-05-12T18:27:06Z"
+  },
+  {
+   "repo": "archcraft-os/archcraft",
+   "number": 425,
+   "issue_id": 3057789061,
+   "created_at": "2025-05-12T18:27:06Z"
+  },
+  {
+   "repo": "julialevine7/comm4190_S25_Using_LLMs_Blog",
+   "number": 3,
+   "issue_id": 3057789094,
+   "created_at": "2025-05-12T18:27:07Z"
+  },
+  {
+   "repo": "hyperweavers/nidhi",
+   "number": 25,
+   "issue_id": 3057789115,
+   "created_at": "2025-05-12T18:27:08Z"
+  },
+  {
+   "repo": "kortix-ai/CompanyOS",
+   "number": 289,
+   "issue_id": 3057789141,
+   "created_at": "2025-05-12T18:27:08Z"
+  },
+  {
+   "repo": "webcompat/web-bugs",
+   "number": 156368,
+   "issue_id": 3057789173,
+   "created_at": "2025-05-12T18:27:09Z"
+  },
+  {
+   "repo": "BootNodeDev/hyperlane-monorepo",
+   "number": 54,
+   "issue_id": 3057789189,
+   "created_at": "2025-05-12T18:27:10Z"
+  },
+  {
+   "repo": "bashirdk/DBZLF2-website",
+   "number": 66,
+   "issue_id": 3057789300,
+   "created_at": "2025-05-12T18:27:13Z"
+  },
+  {
+   "repo": "ASRCsoft/nwparray",
+   "number": 9,
+   "issue_id": 3057789307,
+   "created_at": "2025-05-12T18:27:13Z"
+  },
+  {
+   "repo": "oss-review-toolkit/ort",
+   "number": 10312,
+   "issue_id": 3057789351,
+   "created_at": "2025-05-12T18:27:14Z"
+  },
+  {
+   "repo": "reactwg/react-native-releases",
+   "number": 930,
+   "issue_id": 3057789697,
+   "created_at": "2025-05-12T18:27:15Z"
+  },
+  {
+   "repo": "dd3tech/status-page",
+   "number": 10856,
+   "issue_id": 3057789862,
+   "created_at": "2025-05-12T18:27:18Z"
+  },
+  {
+   "repo": "dd3tech/status-page",
+   "number": 10857,
+   "issue_id": 3057789929,
+   "created_at": "2025-05-12T18:27:19Z"
+  },
+  {
+   "repo": "dd3tech/status-page",
+   "number": 10858,
+   "issue_id": 3057790008,
+   "created_at": "2025-05-12T18:27:21Z"
+  },
+  {
+   "repo": "HDFGroup/hdfview",
+   "number": 355,
+   "issue_id": 3057789981,
+   "created_at": "2025-05-12T18:27:21Z"
+  },
+  {
+   "repo": "echovenancio/MiniStack",
+   "number": 23,
+   "issue_id": 3057790048,
+   "created_at": "2025-05-12T18:27:22Z"
+  },
+  {
+   "repo": "w3c/webappsec-dbsc",
+   "number": 178,
+   "issue_id": 3057790050,
+   "created_at": "2025-05-12T18:27:22Z"
+  },
+  {
+   "repo": "open-crosspost/open-crosspost-proxy-service",
+   "number": 16,
+   "issue_id": 3057790059,
+   "created_at": "2025-05-12T18:27:23Z"
+  },
+  {
+   "repo": "smallprogram/OpenWrtAction",
+   "number": 26,
+   "issue_id": 3057790112,
+   "created_at": "2025-05-12T18:27:24Z"
+  },
+  {
+   "repo": "augustas2/eldes",
+   "number": 49,
+   "issue_id": 3057790195,
+   "created_at": "2025-05-12T18:27:27Z"
+  },
+  {
+   "repo": "thecityny/2025-meet-your-mayor",
+   "number": 136,
+   "issue_id": 3057790272,
+   "created_at": "2025-05-12T18:27:29Z"
+  },
+  {
+   "repo": "ArcInstitute/cell-eval",
+   "number": 36,
+   "issue_id": 3057790279,
+   "created_at": "2025-05-12T18:27:29Z"
+  },
+  {
+   "repo": "saadtahmid/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 3057790378,
+   "created_at": "2025-05-12T18:27:31Z"
+  },
+  {
+   "repo": "agenda-tech-brasil/agenda-tech-brasil",
+   "number": 1018,
+   "issue_id": 3057790419,
+   "created_at": "2025-05-12T18:27:32Z"
+  },
+  {
+   "repo": "angelitopuntocom/skills-introduction-to-github",
+   "number": 1,
+   "issue_id": 3057790484,
+   "created_at": "2025-05-12T18:27:34Z"
+  },
+  {
+   "repo": "homersimpcode/InfraMate",
+   "number": 15,
+   "issue_id": 3057790570,
+   "created_at": "2025-05-12T18:27:37Z"
+  },
+  {
+   "repo": "angular/angular",
+   "number": 61282,
+   "issue_id": 3057790658,
+   "created_at": "2025-05-12T18:27:39Z"
+  },
+  {
+   "repo": "jjj201200/lobe-chat",
+   "number": 189,
+   "issue_id": 3057790689,
+   "created_at": "2025-05-12T18:27:39Z"
+  },
+  {
+   "repo": "tilt-dev/tilt",
+   "number": 6551,
+   "issue_id": 3057790713,
+   "created_at": "2025-05-12T18:27:40Z"
+  },
+  {
+   "repo": "scylladb/cassandra-stress",
+   "number": 83,
+   "issue_id": 3057790758,
+   "created_at": "2025-05-12T18:27:41Z"
+  },
+  {
+   "repo": "4GeeksAcademy/Final_Project-FS-PT-98-HSP",
+   "number": 5,
+   "issue_id": 3057791169,
+   "created_at": "2025-05-12T18:27:45Z"
+  },
+  {
+   "repo": "decentraland/unity-explorer",
+   "number": 4127,
+   "issue_id": 3057791188,
+   "created_at": "2025-05-12T18:27:46Z"
+  },
+  {
+   "repo": "Crazy-Marvin/upptime",
+   "number": 9518,
+   "issue_id": 3057791182,
+   "created_at": "2025-05-12T18:27:46Z"
+  },
+  {
+   "repo": "internshipsamyrai44/pictorial",
+   "number": 188,
+   "issue_id": 3057791223,
+   "created_at": "2025-05-12T18:27:47Z"
+  },
+  {
+   "repo": "erc-dharma/tfd-nusantara-philology",
+   "number": 206,
+   "issue_id": 3057791327,
+   "created_at": "2025-05-12T18:27:50Z"
+  },
+  {
+   "repo": "pyrefly-org/pyrefly",
+   "number": 187,
+   "issue_id": 3057791389,
+   "created_at": "2025-05-12T18:27:52Z"
+  },
+  {
+   "repo": "markusfisch/BinaryEye",
+   "number": 546,
+   "issue_id": 3057791491,
+   "created_at": "2025-05-12T18:27:55Z"
+  },
+  {
+   "repo": "damiano1996/incoder-plugin",
+   "number": 29,
+   "issue_id": 3057791489,
+   "created_at": "2025-05-12T18:27:55Z"
+  },
+  {
+   "repo": "insightsengineering/teal.modules.clinical",
+   "number": 1380,
+   "issue_id": 3057791514,
+   "created_at": "2025-05-12T18:27:56Z"
+  },
+  {
+   "repo": "sprinteins/oscd-plugins",
+   "number": 467,
+   "issue_id": 3057791576,
+   "created_at": "2025-05-12T18:27:57Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-05-12T18:27:00Z",
+   "end_exclusive": "2025-05-12T18:28:00Z",
+   "total_count": 43,
+   "incomplete_results": false,
+   "enumerated": 43
+  }
+ ]
+}

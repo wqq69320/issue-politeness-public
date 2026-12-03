@@ -1,0 +1,61 @@
+{
+ "repo": "ehkropf/conformality",
+ "repo_id": 979475060,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ehkropf/conformality",
+  "databaseId": 979475060,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Conformal mapping Swiss army knife (eventually)",
+  "createdAt": "2025-05-07T15:08:52Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 112
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "conformal-mapping"
+     }
+    },
+    {
+     "topic": {
+      "name": "numerical-methods"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42373fa1e360175d97177fe95e120f981d17e5d1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/979475060/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

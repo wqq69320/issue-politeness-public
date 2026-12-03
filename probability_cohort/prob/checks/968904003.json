@@ -1,0 +1,48 @@
+{
+ "repo": "FP-Studio/framepack-studio",
+ "repo_id": 968904003,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 43,
+  "2025Q3": 33,
+  "2025Q4": 11,
+  "2026Q1": 1,
+  "2026Q2": 3,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 968904003,
+  "nameWithOwner": "FP-Studio/framepack-studio",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-19T00:37:02Z",
+  "description": "Expanding FramePack into a multifunction video creation tool",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b07b77a10bd7fcc79a3c9b88873cf0afb04177cf"
+   }
+  },
+  "recent": {
+   "totalCount": 229
+  }
+ },
+ "frame_path": "screen-cache-v1/968904003/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

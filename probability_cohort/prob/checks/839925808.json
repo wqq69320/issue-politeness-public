@@ -1,0 +1,18 @@
+{
+ "repo": "alliancewebteam/uptime",
+ "repo_id": 839925808,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "alliancewebteam/uptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/alliancewebteam/uptime",
+  "evidence_urls": [
+   "https://github.com/alliancewebteam/uptime/issues/498",
+   "https://github.com/alliancewebteam/uptime/issues/7318",
+   "https://github.com/alliancewebteam/uptime/issues/7317"
+  ]
+ },
+ "frame_path": "screen-cache-v1/839925808/inventory.json"
+}

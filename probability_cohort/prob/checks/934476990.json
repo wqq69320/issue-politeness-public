@@ -1,0 +1,44 @@
+{
+ "repo": "tfnt128/Manutencao-Preventiva",
+ "repo_id": 934476990,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 934476990,
+  "nameWithOwner": "tfnt128/Manutencao-Preventiva",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-17T22:41:26Z",
+  "description": null,
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "16eca989f35ed2f75bab9e745cda073461b885e4"
+   }
+  },
+  "recent": {
+   "totalCount": 18
+  }
+ },
+ "frame_path": "screen-cache-v1/934476990/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

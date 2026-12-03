@@ -1,0 +1,50 @@
+{
+ "repo": "mind-inria/hidimstat",
+ "repo_id": 826001091,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mind-inria/hidimstat",
+  "databaseId": 826001091,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "HiDimStat: High-dimensional statistical inference tool for Python",
+  "createdAt": "2024-07-08T23:24:39Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 447
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0348220c516ed39efb69b93cc5734a16e89575c5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/826001091/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 185
+}

@@ -1,0 +1,74 @@
+{
+ "1296799024": {
+  "repo_id": 1296799024,
+  "repo": "the-omega-institute/trureturing",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 50,
+  "created_at": "2026-07-12T19:47:17Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ },
+ "1351953483": {
+  "repo_id": 1351953483,
+  "repo": "jgong5/ATOM",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 12,
+  "created_at": "2026-09-21T06:52:03Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ },
+ "733688630": {
+  "repo_id": 733688630,
+  "repo": "nodefony/nodefony-core",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 17,
+  "created_at": "2026-08-26T22:35:07Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ },
+ "556421325": {
+  "repo_id": 556421325,
+  "repo": "pkgxdev/pantry",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 1,
+  "created_at": "2022-10-27T00:06:16Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": false
+ },
+ "1171629794": {
+  "repo_id": 1171629794,
+  "repo": "QueryaHub/Querya-Desktop",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 37,
+  "created_at": "2026-05-28T06:55:34Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ },
+ "408858330": {
+  "repo_id": 408858330,
+  "repo": "raycast/extensions",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 15,
+  "created_at": "2021-10-13T20:59:49Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": false
+ },
+ "1301223206": {
+  "repo_id": 1301223206,
+  "repo": "sauso/nightlight",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 248,
+  "created_at": "2026-09-01T04:39:35Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ },
+ "1164582911": {
+  "repo_id": 1164582911,
+  "repo": "the-cloud-clockwork/agentihooks",
+  "source": "GitHub GraphQL repository.issues(first:1,orderBy:{field:CREATED_AT,direction:ASC}); no states or date filter",
+  "issue_number": 149,
+  "created_at": "2026-10-04T15:30:51Z",
+  "cutoff": "2025-07-01T00:00:00Z",
+  "proves_ineligible": true
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "uos-zetin/linetracer-counter",
+ "repo_id": 1007428570,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1007428570,
+  "nameWithOwner": "uos-zetin/linetracer-counter",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-06-24T01:43:24Z",
+  "description": "ZETIN 라인트레이서 대회 계수기 시스템",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ff596d27b0faf5d938b01d1dd0332a5f2d5faa70"
+   }
+  },
+  "recent": {
+   "totalCount": 124
+  }
+ },
+ "frame_path": "screen-cache-v1/1007428570/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "0anth/damage-counter",
+ "repo_id": 307300171,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "0anth/damage-counter",
+  "databaseId": 307300171,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2020-10-26T08:03:01Z",
+  "licenseInfo": {
+   "spdxId": "BSD-2-Clause"
+  },
+  "issues": {
+   "totalCount": 26
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d69450bf84a738c696fa71591cd3a9700562f236"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/307300171/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 6
+}

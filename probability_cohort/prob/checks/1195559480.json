@@ -1,0 +1,50 @@
+{
+ "repo": "solve4it/mycollections",
+ "repo_id": 1195559480,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "solve4it/mycollections",
+  "databaseId": 1195559480,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A personal collection management application with a plugin architecture",
+  "createdAt": "2026-03-29T20:01:55Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 199
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f255aeff846c31b084d9949a93be78bc0320403c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1195559480/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 171
+}

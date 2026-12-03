@@ -1,0 +1,62 @@
+{
+ "repo": "visnkmr/backgroundappslist",
+ "repo_id": 232514893,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 2,
+  "2025Q4": 4,
+  "2026Q1": 4,
+  "2026Q2": 4,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "visnkmr/backgroundappslist",
+  "databaseId": 232514893,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Force close apps that are running in the background. Made using Java, Gradle, Android Studio. #2 most downloaded app of all time for Fire TV for the respective category on Amazon Appstore.",
+  "createdAt": "2020-01-08T08:25:28Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2477
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "force-close-apps"
+     }
+    },
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "android"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d9dfb65e83473935b89f6f1f813c795cb112a916"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/232514893/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 1251
+}

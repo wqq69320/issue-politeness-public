@@ -1,0 +1,50 @@
+{
+ "repo": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+ "repo_id": 1327333955,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Winnie-The-POO-ARGBroker/Winnie-The-Gym",
+  "databaseId": 1327333955,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Repositorio de ABP de la materia FullStack II de ISPC",
+  "createdAt": "2026-08-08T02:03:30Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 261
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3370e8dd0cffadf62335242497e67b7a72c58b93"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1327333955/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 261
+}

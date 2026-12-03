@@ -1,0 +1,101 @@
+{
+ "repo": "SiliconLabsSoftware/z-wave-protocol-controller",
+ "repo_id": 1288140544,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 37
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SiliconLabsSoftware/z-wave-protocol-controller",
+  "databaseId": 1288140544,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The Z-Wave Protocol Controller is a Linux/macOS based central static controller application to control a Z-Wave network.",
+  "createdAt": "2026-07-03T10:04:45Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 161
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "embedded"
+     }
+    },
+    {
+     "topic": {
+      "name": "gateway"
+     }
+    },
+    {
+     "topic": {
+      "name": "silabs"
+     }
+    },
+    {
+     "topic": {
+      "name": "z-wave"
+     }
+    },
+    {
+     "topic": {
+      "name": "zpc"
+     }
+    },
+    {
+     "topic": {
+      "name": "community-contributions-accepted"
+     }
+    },
+    {
+     "topic": {
+      "name": "silicon-labs"
+     }
+    },
+    {
+     "topic": {
+      "name": "silicon-labs-security-maintained"
+     }
+    },
+    {
+     "topic": {
+      "name": "tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "zwave"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d2cfc155d94a581c151cbb60538044e0eb51905c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1288140544/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 134
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "qualcomm-linux/kernel",
+ "repo_id": 949779870,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 8,
+  "2025Q4": 26,
+  "2026Q1": 30,
+  "2026Q2": 38,
+  "2026Q3": 75
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "qualcomm-linux/kernel",
+  "databaseId": 949779870,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Linux Kernel for QLI mainline",
+  "createdAt": "2025-03-17T06:02:18Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 262
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fe6ff8d5d675c01793b9f051d16055dd4aa75244"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/949779870/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 227
+}

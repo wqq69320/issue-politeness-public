@@ -1,0 +1,101 @@
+{
+ "repo": "honua-io/honua-sdk-js",
+ "repo_id": 1171771524,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "honua-io/honua-sdk-js",
+  "databaseId": 1171771524,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "TypeScript geospatial SDK: one protocol-neutral contract over GeoServices REST, OGC API, STAC, WMS/WMTS/WFS, and OData — MapLibre-first runtime, GIS widget-migration codemod, and a platform-free MCP server.",
+  "createdAt": "2026-03-03T15:37:52Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 961
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "geojson"
+     }
+    },
+    {
+     "topic": {
+      "name": "geospatial"
+     }
+    },
+    {
+     "topic": {
+      "name": "gis"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "npm"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdk"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "honua"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "84f20f1545e842a0ebf8fa2e35b7813517c19539"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1171771524/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 714
+}

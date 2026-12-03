@@ -1,0 +1,86 @@
+{
+ "repo": "forge-ci/soldr",
+ "repo_id": 1208981112,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "forge-ci/soldr",
+  "databaseId": 1208981112,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Soldr makes Rust Tools appear instantly, caching makes build finish instantly. Powered by crgx and zccache",
+  "createdAt": "2026-04-13T01:24:52Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1626
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "build-cache"
+     }
+    },
+    {
+     "topic": {
+      "name": "cargo"
+     }
+    },
+    {
+     "topic": {
+      "name": "ci"
+     }
+    },
+    {
+     "topic": {
+      "name": "compiler-cache"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "toolchain"
+     }
+    },
+    {
+     "topic": {
+      "name": "zccache"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "78d8bc0a6fbe818b57d693bd17ee6267be245cac"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1208981112/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1364
+}

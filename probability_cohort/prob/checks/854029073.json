@@ -1,0 +1,48 @@
+{
+ "repo": "fstermann/starlib",
+ "repo_id": 854029073,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "fstermann/starlib",
+  "databaseId": 854029073,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Starlib is a DJ library management app.",
+  "createdAt": "2024-09-08T07:59:23Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 194
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b3bfafdca1b0f886bb750dd93661d1744e8bb60a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/854029073/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 194
+}

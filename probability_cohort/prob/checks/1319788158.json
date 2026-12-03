@@ -1,0 +1,91 @@
+{
+ "repo": "Panther114/Weport",
+ "repo_id": 1319788158,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Panther114/Weport",
+  "databaseId": 1319788158,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Weport — 轻量本地微信聊天记录导出工具 (Windows) · Electron + React · 10 种导出格式 · 通知弹窗 · 防撤回",
+  "createdAt": "2026-08-02T03:39:43Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 45
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "chat-exporter"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "wcdb"
+     }
+    },
+    {
+     "topic": {
+      "name": "wechat"
+     }
+    },
+    {
+     "topic": {
+      "name": "wechat-export"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2dfdd42c5af1379c5a6db2dbf706f82ec84fd777"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1319788158/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 36
+}

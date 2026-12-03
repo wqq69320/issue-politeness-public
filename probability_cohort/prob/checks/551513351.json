@@ -1,0 +1,46 @@
+{
+ "repo": "ComPlat/ChemistryKnowledgeBase",
+ "repo_id": 551513351,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 5,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 551513351,
+  "nameWithOwner": "ComPlat/ChemistryKnowledgeBase",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-10-14T14:41:59Z",
+  "description": "a project based on semantic media wiki - enriched with chemistry toolkits",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "322466d5931a9e7fad6c415e70f12abd0904630a"
+   }
+  },
+  "recent": {
+   "totalCount": 98
+  }
+ },
+ "frame_path": "screen-cache-v1/551513351/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 82
+}

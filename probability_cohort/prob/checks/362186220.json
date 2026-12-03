@@ -1,0 +1,17 @@
+{
+ "repo": "ohmysmtp/status",
+ "repo_id": 362186220,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "ohmysmtp/status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/ohmysmtp/status",
+  "evidence_urls": [
+   "https://github.com/ohmysmtp/status/issues/1189",
+   "https://github.com/ohmysmtp/status/issues/2040",
+   "https://github.com/ohmysmtp/status/issues/2039"
+  ]
+ }
+}

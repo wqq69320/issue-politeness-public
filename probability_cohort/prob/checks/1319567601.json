@@ -1,0 +1,50 @@
+{
+ "repo": "iteathen/uci-arena-installer",
+ "repo_id": 1319567601,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "iteathen/uci-arena-installer",
+  "databaseId": 1319567601,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Transactional cross-platform installer and release assembly for UCI Arena",
+  "createdAt": "2026-08-01T19:20:04Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "280d2262ea496a68978082efb679c8d0f5086a5e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1319567601/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 75
+}

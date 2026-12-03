@@ -1,0 +1,50 @@
+{
+ "repo": "pbauermeister/dfd",
+ "repo_id": 555063692,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pbauermeister/dfd",
+  "databaseId": 555063692,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Commandline tool to generate dataflow diagrams (DFD) images from text files, for Structured Analysis / Realtime methodology. [python, shell, svg]",
+  "createdAt": "2022-10-20T22:16:37Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 76
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "47e0813d021953d81e10a87fe7578d864cc13265"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/555063692/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 74
+}

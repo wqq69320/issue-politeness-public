@@ -1,0 +1,505 @@
+{
+ "repo": "rclone/rclone-ui",
+ "repo_id": 920598633,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 207,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 6,
+  "2025Q3": 24,
+  "2025Q4": 71,
+  "2026Q1": 52,
+  "2026Q2": 27,
+  "2026Q3": 19
+ },
+ "pi_issue_given_repo": 0.4830917874396135,
+ "selected": [
+  {
+   "number": 39,
+   "created_at": "2025-09-20T12:40:07Z"
+  },
+  {
+   "number": 166,
+   "created_at": "2026-03-06T17:26:12Z"
+  },
+  {
+   "number": 134,
+   "created_at": "2026-01-18T20:23:40Z"
+  },
+  {
+   "number": 97,
+   "created_at": "2025-12-08T07:35:37Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2026-02-06T00:07:57Z"
+  },
+  {
+   "number": 162,
+   "created_at": "2026-02-27T06:23:10Z"
+  },
+  {
+   "number": 165,
+   "created_at": "2026-03-04T01:19:33Z"
+  },
+  {
+   "number": 35,
+   "created_at": "2025-09-17T01:18:42Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2026-02-20T01:31:28Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2026-07-25T08:04:32Z"
+  },
+  {
+   "number": 171,
+   "created_at": "2026-03-11T19:18:16Z"
+  },
+  {
+   "number": 48,
+   "created_at": "2025-10-05T05:58:56Z"
+  },
+  {
+   "number": 198,
+   "created_at": "2026-04-12T12:17:32Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2025-12-15T11:48:19Z"
+  },
+  {
+   "number": 149,
+   "created_at": "2026-02-08T08:07:06Z"
+  },
+  {
+   "number": 40,
+   "created_at": "2025-09-22T14:26:02Z"
+  },
+  {
+   "number": 65,
+   "created_at": "2025-10-29T00:57:05Z"
+  },
+  {
+   "number": 66,
+   "created_at": "2025-10-29T04:17:12Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2026-10-12T16:18:09Z"
+  },
+  {
+   "number": 76,
+   "created_at": "2025-11-03T15:39:41Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2026-01-10T17:18:57Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2026-07-10T15:52:34Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2026-03-24T20:59:20Z"
+  },
+  {
+   "number": 211,
+   "created_at": "2026-05-17T15:58:56Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-12-12T18:45:57Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2026-03-23T17:35:53Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-12-12T12:02:31Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-11-01T14:06:24Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2026-08-24T07:52:49Z"
+  },
+  {
+   "number": 200,
+   "created_at": "2026-04-14T15:17:07Z"
+  },
+  {
+   "number": 59,
+   "created_at": "2025-10-24T18:46:51Z"
+  },
+  {
+   "number": 50,
+   "created_at": "2025-10-08T08:45:46Z"
+  },
+  {
+   "number": 99,
+   "created_at": "2025-12-08T23:25:54Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2026-01-25T22:17:25Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2026-02-04T01:44:29Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2025-11-26T23:42:51Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2026-07-01T04:39:33Z"
+  },
+  {
+   "number": 175,
+   "created_at": "2026-03-12T21:10:46Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2026-06-10T11:30:46Z"
+  },
+  {
+   "number": 230,
+   "created_at": "2026-07-21T20:25:46Z"
+  },
+  {
+   "number": 77,
+   "created_at": "2025-11-04T05:23:05Z"
+  },
+  {
+   "number": 164,
+   "created_at": "2026-03-03T21:20:25Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2026-02-20T09:04:38Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2026-05-29T18:52:35Z"
+  },
+  {
+   "number": 26,
+   "created_at": "2025-09-05T06:54:20Z"
+  },
+  {
+   "number": 172,
+   "created_at": "2026-03-11T19:23:12Z"
+  },
+  {
+   "number": 54,
+   "created_at": "2025-10-18T14:49:08Z"
+  },
+  {
+   "number": 57,
+   "created_at": "2025-10-24T11:11:38Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2026-06-29T02:23:14Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2026-06-05T20:48:06Z"
+  },
+  {
+   "number": 52,
+   "created_at": "2025-10-11T16:19:35Z"
+  },
+  {
+   "number": 154,
+   "created_at": "2026-02-18T15:37:16Z"
+  },
+  {
+   "number": 33,
+   "created_at": "2025-09-14T10:11:04Z"
+  },
+  {
+   "number": 74,
+   "created_at": "2025-11-02T12:59:00Z"
+  },
+  {
+   "number": 15,
+   "created_at": "2025-08-04T07:02:02Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-12-16T10:27:35Z"
+  },
+  {
+   "number": 89,
+   "created_at": "2025-11-19T06:47:25Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2026-03-12T10:17:12Z"
+  },
+  {
+   "number": 120,
+   "created_at": "2025-12-24T04:49:37Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2025-12-10T23:59:59Z"
+  },
+  {
+   "number": 209,
+   "created_at": "2026-05-11T22:47:48Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-12-15T20:12:45Z"
+  },
+  {
+   "number": 159,
+   "created_at": "2026-02-21T10:31:43Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2026-01-09T14:44:44Z"
+  },
+  {
+   "number": 94,
+   "created_at": "2025-11-30T20:22:26Z"
+  },
+  {
+   "number": 75,
+   "created_at": "2025-11-02T15:00:22Z"
+  },
+  {
+   "number": 180,
+   "created_at": "2026-03-16T17:51:36Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-12-12T18:55:26Z"
+  },
+  {
+   "number": 235,
+   "created_at": "2026-08-10T12:54:27Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-12-21T20:59:31Z"
+  },
+  {
+   "number": 27,
+   "created_at": "2025-09-10T03:01:15Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2026-06-07T21:42:12Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2026-04-18T21:08:04Z"
+  },
+  {
+   "number": 19,
+   "created_at": "2025-08-17T13:23:14Z"
+  },
+  {
+   "number": 104,
+   "created_at": "2025-12-11T14:55:28Z"
+  },
+  {
+   "number": 80,
+   "created_at": "2025-11-06T12:08:25Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2026-02-20T01:35:18Z"
+  },
+  {
+   "number": 62,
+   "created_at": "2025-10-28T17:43:32Z"
+  },
+  {
+   "number": 187,
+   "created_at": "2026-03-27T14:54:23Z"
+  },
+  {
+   "number": 85,
+   "created_at": "2025-11-14T07:51:28Z"
+  },
+  {
+   "number": 12,
+   "created_at": "2025-05-29T07:11:25Z"
+  },
+  {
+   "number": 141,
+   "created_at": "2026-01-28T18:01:28Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2026-04-17T12:11:35Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2026-02-15T09:13:05Z"
+  },
+  {
+   "number": 49,
+   "created_at": "2025-10-08T01:04:58Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2025-12-15T11:45:19Z"
+  },
+  {
+   "number": 95,
+   "created_at": "2025-12-01T17:15:04Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2026-05-09T18:57:31Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2026-05-21T02:55:53Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2026-01-04T12:33:00Z"
+  },
+  {
+   "number": 6,
+   "created_at": "2025-03-25T16:22:24Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-11-12T18:14:29Z"
+  },
+  {
+   "number": 53,
+   "created_at": "2025-10-11T18:32:00Z"
+  },
+  {
+   "number": 181,
+   "created_at": "2026-03-21T07:40:37Z"
+  },
+  {
+   "number": 31,
+   "created_at": "2025-09-12T17:42:26Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2026-04-28T07:47:15Z"
+  },
+  {
+   "number": 196,
+   "created_at": "2026-04-10T20:45:20Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2026-06-09T07:25:04Z"
+  },
+  {
+   "number": 151,
+   "created_at": "2026-02-09T13:56:04Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-11-16T02:38:16Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "rclone/rclone-ui",
+  "databaseId": 920598633,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The cross-platform GUI for rclone & S3.",
+  "createdAt": "2025-01-22T12:47:43Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 226
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextui"
+     }
+    },
+    {
+     "topic": {
+      "name": "rclone"
+     }
+    },
+    {
+     "topic": {
+      "name": "rclone-gui"
+     }
+    },
+    {
+     "topic": {
+      "name": "rsync"
+     }
+    },
+    {
+     "topic": {
+      "name": "s3"
+     }
+    },
+    {
+     "topic": {
+      "name": "tauri"
+     }
+    },
+    {
+     "topic": {
+      "name": "ftp"
+     }
+    },
+    {
+     "topic": {
+      "name": "fuse"
+     }
+    },
+    {
+     "topic": {
+      "name": "fuse-filesystem"
+     }
+    },
+    {
+     "topic": {
+      "name": "google-cloud-storage"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "820fa71ca73177586aeb61e5b649f41225bed955"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/920598633/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 215,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

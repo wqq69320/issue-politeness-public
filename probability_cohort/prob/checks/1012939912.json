@@ -1,0 +1,48 @@
+{
+ "repo": "gray-mueller/food-delivery-clone-app-using-react-native",
+ "repo_id": 1012939912,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 151,
+  "2025Q4": 103,
+  "2026Q1": 54,
+  "2026Q2": 125,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1012939912,
+  "nameWithOwner": "gray-mueller/food-delivery-clone-app-using-react-native",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-07-03T05:56:29Z",
+  "description": "Food delivery clone app using react native is a fully realized and customizable food delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8d9a9299628326b3002ea204a1f32d165d10181a"
+   }
+  },
+  "recent": {
+   "totalCount": 433
+  }
+ },
+ "frame_path": "screen-cache-v1/1012939912/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 433
+}

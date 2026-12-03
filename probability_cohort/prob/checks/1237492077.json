@@ -1,0 +1,42 @@
+{
+ "repo": "handsonsupply59-dot/UV-Coating-Mini-House-Theme-Acrylic-Beads-Various-Styles-Random-Mix",
+ "repo_id": 1237492077,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "handsonsupply59-dot/UV-Coating-Mini-House-Theme-Acrylic-Beads-Various-Styles-Random-Mix",
+  "databaseId": 1237492077,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "dd a dreamy and playful touch to your DIY creations with these adorable UV Coating Mini House Theme Acrylic Beads. Designed in various cute house styles, these beads feature bright colors, glossy UV coating, and charming tiny details that make every piece unique. The random mix includes different house shapes and color combinations.",
+  "createdAt": "2026-05-13T08:27:17Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 71
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": null
+ },
+ "frame_path": "screen-cache-v1/1237492077/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 71
+}

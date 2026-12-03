@@ -1,0 +1,18 @@
+{
+ "repo": "mitrasheamuskhanal/INS-Tracker",
+ "repo_id": 854010247,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "mitrasheamuskhanal/INS-Tracker",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/mitrasheamuskhanal/INS-Tracker",
+  "evidence_urls": [
+   "https://github.com/mitrasheamuskhanal/INS-Tracker/issues/468",
+   "https://github.com/mitrasheamuskhanal/INS-Tracker/issues/469",
+   "https://github.com/mitrasheamuskhanal/INS-Tracker/issues/735"
+  ]
+ },
+ "frame_path": "screen-cache-v1/854010247/inventory.json"
+}

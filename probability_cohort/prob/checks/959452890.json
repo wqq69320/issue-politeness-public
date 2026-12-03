@@ -1,0 +1,50 @@
+{
+ "repo": "HikaruEgashira/copilot-boost-mode",
+ "repo_id": 959452890,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "HikaruEgashira/copilot-boost-mode",
+  "databaseId": 959452890,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Better Copilot Agent Mode. fast, no rate limit",
+  "createdAt": "2025-04-02T20:04:24Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 93
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f194a861b48a7d29fb30f838bd713179de4d6bb3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/959452890/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 92
+}

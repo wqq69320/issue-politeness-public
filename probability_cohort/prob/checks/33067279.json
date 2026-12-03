@@ -1,0 +1,66 @@
+{
+ "repo": "jqno/equalsverifier",
+ "repo_id": 33067279,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 10,
+  "2025Q3": 7,
+  "2025Q4": 12,
+  "2026Q1": 3,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jqno/equalsverifier",
+  "databaseId": 33067279,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "EqualsVerifier can be used in Java unit tests to verify whether the contract for the equals and hashCode methods is met.",
+  "createdAt": "2015-03-29T09:12:21Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 376
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "equals"
+     }
+    },
+    {
+     "topic": {
+      "name": "testing"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ecfb600f344b2e330f324c22c7cc09d2adc98e2c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/33067279/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 37
+}

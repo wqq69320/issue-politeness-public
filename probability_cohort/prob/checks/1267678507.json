@@ -1,0 +1,81 @@
+{
+ "repo": "bambapappa/valflask",
+ "repo_id": 1267678507,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "bambapappa/valflask",
+  "databaseId": 1267678507,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Neutral, källspårad prislapp på svenska riksdagspartiers vallöften samt handlingar i riksdagen",
+  "createdAt": "2026-06-12T19:05:15Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 8704
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "election-data"
+     }
+    },
+    {
+     "topic": {
+      "name": "politik"
+     }
+    },
+    {
+     "topic": {
+      "name": "riksdagen"
+     }
+    },
+    {
+     "topic": {
+      "name": "utbildning"
+     }
+    },
+    {
+     "topic": {
+      "name": "utlovat"
+     }
+    },
+    {
+     "topic": {
+      "name": "val2026"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fc78c0ed54084b159a5d06f03dad163adcd26a50"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1267678507/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 8704
+}

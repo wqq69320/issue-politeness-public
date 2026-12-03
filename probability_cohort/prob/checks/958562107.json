@@ -1,0 +1,48 @@
+{
+ "repo": "2025-1-alpha/fe_geulowup",
+ "repo_id": 958562107,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "2025-1-alpha/fe_geulowup",
+  "databaseId": 958562107,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "국민대학교 2025-1 알파프로젝트 Geulow-Up (글로우업) Frontend(Next.js)",
+  "createdAt": "2025-04-01T11:59:24Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 44
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2237fdd23506a462f2f0ac92b8ac444916983a0e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/958562107/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

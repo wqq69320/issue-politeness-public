@@ -1,0 +1,48 @@
+{
+ "repo": "khorcarol/AgentOfThings",
+ "repo_id": 930890946,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 930890946,
+  "nameWithOwner": "khorcarol/AgentOfThings",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-11T11:35:25Z",
+  "description": "Peer-to-peer app for connecting to people with similar interests",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d10af60624978a489a207689a5842b1c410e33fb"
+   }
+  },
+  "recent": {
+   "totalCount": 84
+  }
+ },
+ "frame_path": "screen-cache-v1/930890946/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 84
+}

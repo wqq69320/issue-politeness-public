@@ -1,0 +1,434 @@
+{
+ "window": {
+  "window_id": "2026Q1-07",
+  "stratum": "2026Q1",
+  "offset_minute": 111524,
+  "start": "2026-03-19T10:44:00Z",
+  "end_exclusive": "2026-03-19T10:45:00Z"
+ },
+ "rows": [
+  {
+   "repo": "spring-projects/spring-framework",
+   "number": 36499,
+   "issue_id": 4100842040,
+   "created_at": "2026-03-19T10:44:00Z"
+  },
+  {
+   "repo": "CPNV-ES-BI-RIA-PROJECT/Orchestrator",
+   "number": 34,
+   "issue_id": 4100842022,
+   "created_at": "2026-03-19T10:44:00Z"
+  },
+  {
+   "repo": "AlbinHorlaville/EpicCombo-Godot",
+   "number": 4,
+   "issue_id": 4100842070,
+   "created_at": "2026-03-19T10:44:00Z"
+  },
+  {
+   "repo": "openremote/core",
+   "number": 2632,
+   "issue_id": 4100842149,
+   "created_at": "2026-03-19T10:44:01Z"
+  },
+  {
+   "repo": "vratislavbotricky/ai-lab-keystroke-minigame-974545",
+   "number": 216,
+   "issue_id": 4100842180,
+   "created_at": "2026-03-19T10:44:02Z"
+  },
+  {
+   "repo": "hubertciebiada/fleet-commander",
+   "number": 198,
+   "issue_id": 4100842222,
+   "created_at": "2026-03-19T10:44:02Z"
+  },
+  {
+   "repo": "dzianisv/codebridge-test",
+   "number": 585,
+   "issue_id": 4100842223,
+   "created_at": "2026-03-19T10:44:02Z"
+  },
+  {
+   "repo": "angelaprincy11/skills-hello-github-actions",
+   "number": 1,
+   "issue_id": 4100842283,
+   "created_at": "2026-03-19T10:44:03Z"
+  },
+  {
+   "repo": "maschnetwork/aws-lambda-graalvm-crt",
+   "number": 21,
+   "issue_id": 4100842261,
+   "created_at": "2026-03-19T10:44:03Z"
+  },
+  {
+   "repo": "googlemaps/android-maps-compose",
+   "number": 875,
+   "issue_id": 4100842260,
+   "created_at": "2026-03-19T10:44:03Z"
+  },
+  {
+   "repo": "jfmeyers/roslyn-lens",
+   "number": 62,
+   "issue_id": 4100842356,
+   "created_at": "2026-03-19T10:44:04Z"
+  },
+  {
+   "repo": "hubertciebiada/fleet-commander",
+   "number": 199,
+   "issue_id": 4100842337,
+   "created_at": "2026-03-19T10:44:04Z"
+  },
+  {
+   "repo": "VCyrilla/sentinel-enricher",
+   "number": 13,
+   "issue_id": 4100842323,
+   "created_at": "2026-03-19T10:44:04Z"
+  },
+  {
+   "repo": "hubertciebiada/fleet-commander",
+   "number": 200,
+   "issue_id": 4100842429,
+   "created_at": "2026-03-19T10:44:05Z"
+  },
+  {
+   "repo": "EffortlessMetrics/perl-lsp",
+   "number": 2193,
+   "issue_id": 4100842422,
+   "created_at": "2026-03-19T10:44:05Z"
+  },
+  {
+   "repo": "pankaj030989/skills-create-applications-with-the-copilot-cli",
+   "number": 3,
+   "issue_id": 4100842484,
+   "created_at": "2026-03-19T10:44:06Z"
+  },
+  {
+   "repo": "jfmeyers/roslyn-lens",
+   "number": 63,
+   "issue_id": 4100842453,
+   "created_at": "2026-03-19T10:44:06Z"
+  },
+  {
+   "repo": "ps-copilot-sandbox/copilot-agent-and-mcp",
+   "number": 9,
+   "issue_id": 4100842444,
+   "created_at": "2026-03-19T10:44:06Z"
+  },
+  {
+   "repo": "jfmeyers/roslyn-lens",
+   "number": 64,
+   "issue_id": 4100842563,
+   "created_at": "2026-03-19T10:44:07Z"
+  },
+  {
+   "repo": "sgl-project/sglang",
+   "number": 20932,
+   "issue_id": 4100842611,
+   "created_at": "2026-03-19T10:44:08Z"
+  },
+  {
+   "repo": "jfmeyers/roslyn-lens",
+   "number": 65,
+   "issue_id": 4100842658,
+   "created_at": "2026-03-19T10:44:09Z"
+  },
+  {
+   "repo": "RoshanaAccenture/skills-build-applications-w-copilot-agent-mode",
+   "number": 1,
+   "issue_id": 4100842763,
+   "created_at": "2026-03-19T10:44:10Z"
+  },
+  {
+   "repo": "alexkulya/pandaria_5.4.8",
+   "number": 1438,
+   "issue_id": 4100842710,
+   "created_at": "2026-03-19T10:44:10Z"
+  },
+  {
+   "repo": "openSenseMap/openSenseMap",
+   "number": 833,
+   "issue_id": 4100842824,
+   "created_at": "2026-03-19T10:44:11Z"
+  },
+  {
+   "repo": "abalajiksh/goserve",
+   "number": 1,
+   "issue_id": 4100842915,
+   "created_at": "2026-03-19T10:44:12Z"
+  },
+  {
+   "repo": "sauryeo/MoBaNet",
+   "number": 1,
+   "issue_id": 4100843133,
+   "created_at": "2026-03-19T10:44:14Z"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 36154,
+   "issue_id": 4100843177,
+   "created_at": "2026-03-19T10:44:14Z"
+  },
+  {
+   "repo": "T-rav/hydraflow",
+   "number": 4195,
+   "issue_id": 4100843214,
+   "created_at": "2026-03-19T10:44:15Z"
+  },
+  {
+   "repo": "EffortlessMetrics/perl-lsp",
+   "number": 2194,
+   "issue_id": 4100843265,
+   "created_at": "2026-03-19T10:44:16Z"
+  },
+  {
+   "repo": "T-rav/hydraflow",
+   "number": 4196,
+   "issue_id": 4100843300,
+   "created_at": "2026-03-19T10:44:16Z"
+  },
+  {
+   "repo": "eleiton/ollama-intel-arc",
+   "number": 42,
+   "issue_id": 4100843358,
+   "created_at": "2026-03-19T10:44:17Z"
+  },
+  {
+   "repo": "cedanl/Uitnodigingsregel",
+   "number": 22,
+   "issue_id": 4100843440,
+   "created_at": "2026-03-19T10:44:18Z"
+  },
+  {
+   "repo": "frank890417/taiwan-md",
+   "number": 72,
+   "issue_id": 4100843548,
+   "created_at": "2026-03-19T10:44:20Z"
+  },
+  {
+   "repo": "Mardudi55/ParkUZpp",
+   "number": 6,
+   "issue_id": 4100843641,
+   "created_at": "2026-03-19T10:44:21Z"
+  },
+  {
+   "repo": "DeVine-2025/DeVine_AI",
+   "number": 44,
+   "issue_id": 4100843826,
+   "created_at": "2026-03-19T10:44:24Z"
+  },
+  {
+   "repo": "liliMozi/openhanako",
+   "number": 112,
+   "issue_id": 4100844053,
+   "created_at": "2026-03-19T10:44:27Z"
+  },
+  {
+   "repo": "lambertf917/food-ordering-system-using-laravel",
+   "number": 643,
+   "issue_id": 4100844011,
+   "created_at": "2026-03-19T10:44:27Z"
+  },
+  {
+   "repo": "hucebot/OpenSoT",
+   "number": 3,
+   "issue_id": 4100844088,
+   "created_at": "2026-03-19T10:44:28Z"
+  },
+  {
+   "repo": "Eppie-io/Eppie-App",
+   "number": 1126,
+   "issue_id": 4100844210,
+   "created_at": "2026-03-19T10:44:29Z"
+  },
+  {
+   "repo": "g-kari/0g0-id",
+   "number": 62,
+   "issue_id": 4100844309,
+   "created_at": "2026-03-19T10:44:30Z"
+  },
+  {
+   "repo": "mrpmorris/AutoLocalize",
+   "number": 7,
+   "issue_id": 4100844272,
+   "created_at": "2026-03-19T10:44:30Z"
+  },
+  {
+   "repo": "EffortlessMetrics/perl-lsp",
+   "number": 2195,
+   "issue_id": 4100844528,
+   "created_at": "2026-03-19T10:44:31Z"
+  },
+  {
+   "repo": "tikv/pd",
+   "number": 10459,
+   "issue_id": 4100844484,
+   "created_at": "2026-03-19T10:44:31Z"
+  },
+  {
+   "repo": "phuongphh/TaxAssistant",
+   "number": 26,
+   "issue_id": 4100844694,
+   "created_at": "2026-03-19T10:44:33Z"
+  },
+  {
+   "repo": "typescript-eslint/typescript-eslint",
+   "number": 12146,
+   "issue_id": 4100844661,
+   "created_at": "2026-03-19T10:44:33Z"
+  },
+  {
+   "repo": "iptv-org/iptv",
+   "number": 34679,
+   "issue_id": 4100844886,
+   "created_at": "2026-03-19T10:44:36Z"
+  },
+  {
+   "repo": "microsoft/vscode-mssql",
+   "number": 21676,
+   "issue_id": 4100845081,
+   "created_at": "2026-03-19T10:44:39Z"
+  },
+  {
+   "repo": "semaphoreui/charts",
+   "number": 25,
+   "issue_id": 4100845136,
+   "created_at": "2026-03-19T10:44:40Z"
+  },
+  {
+   "repo": "COSC-499-W2025/capstone-project-team-3",
+   "number": 867,
+   "issue_id": 4100845256,
+   "created_at": "2026-03-19T10:44:41Z"
+  },
+  {
+   "repo": "holee9/orch-test-target",
+   "number": 51,
+   "issue_id": 4100845486,
+   "created_at": "2026-03-19T10:44:45Z"
+  },
+  {
+   "repo": "VCyrilla/sentinel-enricher",
+   "number": 14,
+   "issue_id": 4100845507,
+   "created_at": "2026-03-19T10:44:45Z"
+  },
+  {
+   "repo": "backstage/community-plugins",
+   "number": 8155,
+   "issue_id": 4100845522,
+   "created_at": "2026-03-19T10:44:46Z"
+  },
+  {
+   "repo": "jvukicev/graalvm-reachability-metadata",
+   "number": 155,
+   "issue_id": 4100845597,
+   "created_at": "2026-03-19T10:44:47Z"
+  },
+  {
+   "repo": "jvukicev/graalvm-reachability-metadata",
+   "number": 156,
+   "issue_id": 4100845629,
+   "created_at": "2026-03-19T10:44:47Z"
+  },
+  {
+   "repo": "EffortlessMetrics/perl-lsp",
+   "number": 2196,
+   "issue_id": 4100845643,
+   "created_at": "2026-03-19T10:44:47Z"
+  },
+  {
+   "repo": "tenstorrent/tt-metal",
+   "number": 40286,
+   "issue_id": 4100845575,
+   "created_at": "2026-03-19T10:44:47Z"
+  },
+  {
+   "repo": "jvukicev/graalvm-reachability-metadata",
+   "number": 157,
+   "issue_id": 4100845674,
+   "created_at": "2026-03-19T10:44:48Z"
+  },
+  {
+   "repo": "jvukicev/graalvm-reachability-metadata",
+   "number": 158,
+   "issue_id": 4100845701,
+   "created_at": "2026-03-19T10:44:48Z"
+  },
+  {
+   "repo": "nextcloud/all-in-one",
+   "number": 7778,
+   "issue_id": 4100845676,
+   "created_at": "2026-03-19T10:44:48Z"
+  },
+  {
+   "repo": "T-rav/hydraflow",
+   "number": 4197,
+   "issue_id": 4100845657,
+   "created_at": "2026-03-19T10:44:48Z"
+  },
+  {
+   "repo": "android/android-xr-unity-package",
+   "number": 19,
+   "issue_id": 4100845686,
+   "created_at": "2026-03-19T10:44:48Z"
+  },
+  {
+   "repo": "intcube-io/images",
+   "number": 1,
+   "issue_id": 4100845729,
+   "created_at": "2026-03-19T10:44:49Z"
+  },
+  {
+   "repo": "jvukicev/graalvm-reachability-metadata",
+   "number": 159,
+   "issue_id": 4100845770,
+   "created_at": "2026-03-19T10:44:49Z"
+  },
+  {
+   "repo": "T-rav/hydraflow",
+   "number": 4198,
+   "issue_id": 4100845752,
+   "created_at": "2026-03-19T10:44:49Z"
+  },
+  {
+   "repo": "pinecone-studio/team-10",
+   "number": 178,
+   "issue_id": 4100846044,
+   "created_at": "2026-03-19T10:44:51Z"
+  },
+  {
+   "repo": "NuvioMedia/NuvioTVSmart",
+   "number": 17,
+   "issue_id": 4100846137,
+   "created_at": "2026-03-19T10:44:52Z"
+  },
+  {
+   "repo": "prefix-dev/pixi",
+   "number": 5727,
+   "issue_id": 4100846124,
+   "created_at": "2026-03-19T10:44:52Z"
+  },
+  {
+   "repo": "kinczar/PasjaGotowania.pl",
+   "number": 43,
+   "issue_id": 4100846257,
+   "created_at": "2026-03-19T10:44:54Z"
+  },
+  {
+   "repo": "onegunsamurai/OpenLearning",
+   "number": 64,
+   "issue_id": 4100846628,
+   "created_at": "2026-03-19T10:44:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-03-19T10:44:00Z",
+   "end_exclusive": "2026-03-19T10:45:00Z",
+   "total_count": 69,
+   "incomplete_results": false,
+   "enumerated": 69
+  }
+ ]
+}

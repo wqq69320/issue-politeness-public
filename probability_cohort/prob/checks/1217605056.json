@@ -1,0 +1,101 @@
+{
+ "repo": "Richman-Tan/DementiaGuideAI",
+ "repo_id": 1217605056,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Richman-Tan/DementiaGuideAI",
+  "databaseId": 1217605056,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Avatar-based dementia-care assistant for iOS, Android and web — RAG chat with cited answers from a curated NZ knowledge base, delivered by a lip-synced 3D avatar (Expo/React Native · Vite · Unity · Supabase pgvector · OpenAI)",
+  "createdAt": "2026-04-22T03:40:18Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 21
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "accessibility"
+     }
+    },
+    {
+     "topic": {
+      "name": "avatar"
+     }
+    },
+    {
+     "topic": {
+      "name": "dementia-care"
+     }
+    },
+    {
+     "topic": {
+      "name": "expo"
+     }
+    },
+    {
+     "topic": {
+      "name": "healthcare"
+     }
+    },
+    {
+     "topic": {
+      "name": "lip-sync"
+     }
+    },
+    {
+     "topic": {
+      "name": "openai"
+     }
+    },
+    {
+     "topic": {
+      "name": "pgvector"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    },
+    {
+     "topic": {
+      "name": "react-native"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f97007bead03788d48d92b01fe4b731497c9914e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1217605056/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

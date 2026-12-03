@@ -1,0 +1,48 @@
+{
+ "repo": "sambit-giri/tools21cm",
+ "repo_id": 88035801,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 88035801,
+  "nameWithOwner": "sambit-giri/tools21cm",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2017-04-12T09:43:58Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dce6adcbaab33fd03500d1034981a4db41b067b2"
+   }
+  },
+  "recent": {
+   "totalCount": 30
+  }
+ },
+ "frame_path": "screen-cache-v1/88035801/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

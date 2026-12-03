@@ -1,0 +1,46 @@
+{
+ "repo": "nekoneko02/cat-brain",
+ "repo_id": 977386651,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 977386651,
+  "nameWithOwner": "nekoneko02/cat-brain",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-04T04:51:16Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3dae64ca53b4295f42d10d40f65b754bc1805d1f"
+   }
+  },
+  "recent": {
+   "totalCount": 109
+  }
+ },
+ "frame_path": "screen-cache-v1/977386651/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

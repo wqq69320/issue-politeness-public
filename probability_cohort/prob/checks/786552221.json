@@ -1,0 +1,48 @@
+{
+ "repo": "nowarp/misti",
+ "repo_id": 786552221,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 12,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 786552221,
+  "nameWithOwner": "nowarp/misti",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-04-14T19:59:09Z",
+  "description": "TON Static Analyzer",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2d6a5613b9675fb28e8bd72e8f87c38246fcca8b"
+   }
+  },
+  "recent": {
+   "totalCount": 160
+  }
+ },
+ "frame_path": "screen-cache-v1/786552221/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

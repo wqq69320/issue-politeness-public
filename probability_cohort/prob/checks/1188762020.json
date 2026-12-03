@@ -1,0 +1,101 @@
+{
+ "repo": "sipyourdrink-ltd/bernstein",
+ "repo_id": 1188762020,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 6,
+  "2026Q3": 57
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sipyourdrink-ltd/bernstein",
+  "databaseId": 1188762020,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open-source AI agent governance. Write the rules declaratively, Bernstein enforces them and produces the verifiable, replayable record. Free, Apache-2.0. https://bernstein.run",
+  "createdAt": "2026-03-22T14:52:26Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2824
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "deterministic-replay"
+     }
+    },
+    {
+     "topic": {
+      "name": "air-gap"
+     }
+    },
+    {
+     "topic": {
+      "name": "audit-trail"
+     }
+    },
+    {
+     "topic": {
+      "name": "provenance"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducibility"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-worktree"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-fleet"
+     }
+    },
+    {
+     "topic": {
+      "name": "parallel-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-infrastructure"
+     }
+    },
+    {
+     "topic": {
+      "name": "attestation"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8aeefb3d99fa86e4242a3b3aae7c0735c5fb09e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1188762020/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2328
+}

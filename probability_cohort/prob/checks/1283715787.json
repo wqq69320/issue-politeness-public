@@ -1,0 +1,50 @@
+{
+ "repo": "abdullahatrash/vibe-mistro",
+ "repo_id": 1283715787,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "abdullahatrash/vibe-mistro",
+  "databaseId": 1283715787,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-06-29T07:08:36Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 270
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "08bd4b626c3b0ddee462eb75bfce8c1c617a9c6f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1283715787/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 269
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "Sheng-wei-Tsai/gradland",
+ "repo_id": 1186939606,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Sheng-wei-Tsai/gradland",
+  "databaseId": 1186939606,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Career tools for international IT graduates in Australia. Next.js, Supabase, AI resume analysis and streaming workflows.",
+  "createdAt": "2026-03-20T06:43:54Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 730
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fa4215d3eccad3e7fcb2a96f08b23633f60f5e51"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1186939606/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 621
+}

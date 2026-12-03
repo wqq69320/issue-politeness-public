@@ -1,0 +1,50 @@
+{
+ "repo": "G-Braghin/Sistema-de-gestao",
+ "repo_id": 1366730641,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "G-Braghin/Sistema-de-gestao",
+  "databaseId": 1366730641,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-11T22:07:20Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 47
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "df95ff347fa43f0eded76a00be655a11204b92f3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1366730641/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "yangzongzhuan/RuoYi",
+ "repo_id": 215689781,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 3,
+  "2025Q3": 7,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 215689781,
+  "nameWithOwner": "yangzongzhuan/RuoYi",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-10-17T02:51:07Z",
+  "description": ":tada: (RuoYi)官方仓库 基于SpringBoot的权限管理系统 易读易懂、界面简洁美观。 核心技术采用Spring、MyBatis、Shiro没有任何其它重度依赖。直接运行即可用",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e49f6a3e6f09a60b00b4c9700bde3ec13863ba19"
+   }
+  },
+  "recent": {
+   "totalCount": 89
+  }
+ },
+ "frame_path": "screen-cache-v1/215689781/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40
+}

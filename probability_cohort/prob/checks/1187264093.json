@@ -1,0 +1,48 @@
+{
+ "repo": "arlenos/desktop-shell",
+ "repo_id": 1187264093,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 19,
+  "2026Q2": 74,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "arlenos/desktop-shell",
+  "databaseId": 1187264093,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Merged into the arlenos/arlen monorepo. Kept for history.",
+  "createdAt": "2026-03-20T14:25:40Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 97
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e4bfe059631a39d5c5a98758f8401faf4a37b02c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1187264093/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 97
+}

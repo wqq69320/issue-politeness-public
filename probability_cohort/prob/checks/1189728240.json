@@ -1,0 +1,48 @@
+{
+ "repo": "SE2Gruppe3/Saboteur",
+ "repo_id": 1189728240,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SE2Gruppe3/Saboteur",
+  "databaseId": 1189728240,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-23T15:56:59Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 70
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "79676261a34c6f9bfea90de023b46579bd7ff0d6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1189728240/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 70
+}

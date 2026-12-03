@@ -1,0 +1,71 @@
+{
+ "repo": "flclashx/FlClashX",
+ "repo_id": 1024997063,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 2,
+  "2025Q4": 11,
+  "2026Q1": 13,
+  "2026Q2": 16,
+  "2026Q3": 13
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "flclashx/FlClashX",
+  "databaseId": 1024997063,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A fork of the multi-platform proxy client FlClash, based on original Mihomo Core, simple and easy to use, open source and ad-free.",
+  "createdAt": "2025-07-23T15:02:07Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 128
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "remnawave"
+     }
+    },
+    {
+     "topic": {
+      "name": "mihomo"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxyclient"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8d778cfeaed188482c8ec73cea50a8ac1ada2540"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1024997063/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 111
+}

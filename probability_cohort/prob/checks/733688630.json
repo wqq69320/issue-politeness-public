@@ -1,0 +1,101 @@
+{
+ "repo": "nodefony/nodefony-core",
+ "repo_id": 733688630,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nodefony/nodefony-core",
+  "databaseId": 733688630,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Framework Node.js fullstack en TypeScript — HTTP et WebSocket dans le même contexte de contrôleur. Injection de dépendances, firewall, ORM, temps réel, console d'administration. ESM, Node ≥ 24.",
+  "createdAt": "2023-12-19T22:40:27Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 876
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "backend"
+     }
+    },
+    {
+     "topic": {
+      "name": "dependency-injection"
+     }
+    },
+    {
+     "topic": {
+      "name": "esm"
+     }
+    },
+    {
+     "topic": {
+      "name": "framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "fullstack"
+     }
+    },
+    {
+     "topic": {
+      "name": "http2"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodejs"
+     }
+    },
+    {
+     "topic": {
+      "name": "orm"
+     }
+    },
+    {
+     "topic": {
+      "name": "realtime"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "47874fd6369c259a0e64abef144fa169297d91d6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/733688630/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 674
+}

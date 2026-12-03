@@ -1,0 +1,66 @@
+{
+ "repo": "arcus-azure/arcus.security",
+ "repo_id": 152071995,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "arcus-azure/arcus.security",
+  "databaseId": 152071995,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Security for Azure development in a breeze.",
+  "createdAt": "2018-10-08T11:56:35Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 160
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "azure"
+     }
+    },
+    {
+     "topic": {
+      "name": "azure-key-vault"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2303d2996825aa9e93a56943395aca6b06f927ae"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/152071995/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

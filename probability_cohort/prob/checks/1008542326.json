@@ -1,0 +1,76 @@
+{
+ "repo": "swimmwatch/vk-mini-app-auth",
+ "repo_id": 1008542326,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "swimmwatch/vk-mini-app-auth",
+  "databaseId": 1008542326,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ":lock: Python package that implements VK Mini Apps authentication algorithms.",
+  "createdAt": "2025-06-25T17:50:40Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 635
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "authentication"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "vk"
+     }
+    },
+    {
+     "topic": {
+      "name": "vk-mini-apps"
+     }
+    },
+    {
+     "topic": {
+      "name": "vkontakte"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "91094921bda6426711980b29650d551dcfdbe2e6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1008542326/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 600
+}

@@ -1,0 +1,10 @@
+{
+  "10_bug_report.yml": [
+    "What is the issue?",
+    "Relevant log output",
+    "OS",
+    "GPU",
+    "CPU",
+    "Ollama version"
+  ]
+}

@@ -1,0 +1,459 @@
+{
+ "repo": "Cannoneers-of-Create/CreateBigCannons",
+ "repo_id": 510859946,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 203,
+ "quarter_counts": {
+  "2025Q1": 29,
+  "2025Q2": 20,
+  "2025Q3": 16,
+  "2025Q4": 14,
+  "2026Q1": 26,
+  "2026Q2": 73,
+  "2026Q3": 23
+ },
+ "pi_issue_given_repo": 0.49261083743842365,
+ "selected": [
+  {
+   "number": 858,
+   "created_at": "2026-03-15T15:37:01Z"
+  },
+  {
+   "number": 966,
+   "created_at": "2026-08-10T14:22:31Z"
+  },
+  {
+   "number": 890,
+   "created_at": "2026-04-26T03:38:51Z"
+  },
+  {
+   "number": 922,
+   "created_at": "2026-05-22T09:51:07Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2026-05-12T19:10:00Z"
+  },
+  {
+   "number": 766,
+   "created_at": "2025-03-23T18:40:56Z"
+  },
+  {
+   "number": 808,
+   "created_at": "2025-08-17T15:11:42Z"
+  },
+  {
+   "number": 814,
+   "created_at": "2025-09-26T23:04:57Z"
+  },
+  {
+   "number": 961,
+   "created_at": "2026-07-24T14:24:20Z"
+  },
+  {
+   "number": 870,
+   "created_at": "2026-04-14T17:29:39Z"
+  },
+  {
+   "number": 926,
+   "created_at": "2026-05-25T10:49:19Z"
+  },
+  {
+   "number": 777,
+   "created_at": "2025-05-07T07:07:34Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-05-06T08:22:38Z"
+  },
+  {
+   "number": 873,
+   "created_at": "2026-04-19T16:05:49Z"
+  },
+  {
+   "number": 829,
+   "created_at": "2025-11-27T19:20:21Z"
+  },
+  {
+   "number": 792,
+   "created_at": "2025-06-23T10:37:05Z"
+  },
+  {
+   "number": 746,
+   "created_at": "2025-01-21T08:55:12Z"
+  },
+  {
+   "number": 735,
+   "created_at": "2025-01-03T21:54:14Z"
+  },
+  {
+   "number": 888,
+   "created_at": "2026-04-25T06:16:05Z"
+  },
+  {
+   "number": 842,
+   "created_at": "2026-02-04T18:17:47Z"
+  },
+  {
+   "number": 796,
+   "created_at": "2025-06-26T20:02:09Z"
+  },
+  {
+   "number": 980,
+   "created_at": "2026-09-04T20:07:46Z"
+  },
+  {
+   "number": 740,
+   "created_at": "2025-01-10T15:41:35Z"
+  },
+  {
+   "number": 849,
+   "created_at": "2026-02-24T19:29:44Z"
+  },
+  {
+   "number": 764,
+   "created_at": "2025-03-09T08:18:34Z"
+  },
+  {
+   "number": 892,
+   "created_at": "2026-04-27T12:38:30Z"
+  },
+  {
+   "number": 769,
+   "created_at": "2025-03-29T13:48:19Z"
+  },
+  {
+   "number": 753,
+   "created_at": "2025-02-09T19:23:18Z"
+  },
+  {
+   "number": 887,
+   "created_at": "2026-04-24T20:23:38Z"
+  },
+  {
+   "number": 882,
+   "created_at": "2026-04-22T20:09:26Z"
+  },
+  {
+   "number": 875,
+   "created_at": "2026-04-21T13:50:04Z"
+  },
+  {
+   "number": 823,
+   "created_at": "2025-10-28T17:59:16Z"
+  },
+  {
+   "number": 886,
+   "created_at": "2026-04-24T13:57:32Z"
+  },
+  {
+   "number": 826,
+   "created_at": "2025-11-12T19:42:40Z"
+  },
+  {
+   "number": 946,
+   "created_at": "2026-06-12T17:36:14Z"
+  },
+  {
+   "number": 852,
+   "created_at": "2026-02-27T18:48:46Z"
+  },
+  {
+   "number": 745,
+   "created_at": "2025-01-21T08:18:35Z"
+  },
+  {
+   "number": 811,
+   "created_at": "2025-09-13T13:53:21Z"
+  },
+  {
+   "number": 855,
+   "created_at": "2026-03-04T21:27:58Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2025-07-12T22:54:42Z"
+  },
+  {
+   "number": 969,
+   "created_at": "2026-08-11T04:04:00Z"
+  },
+  {
+   "number": 862,
+   "created_at": "2026-03-27T20:24:02Z"
+  },
+  {
+   "number": 846,
+   "created_at": "2026-02-20T04:07:17Z"
+  },
+  {
+   "number": 896,
+   "created_at": "2026-04-29T12:38:05Z"
+  },
+  {
+   "number": 863,
+   "created_at": "2026-03-29T03:43:52Z"
+  },
+  {
+   "number": 971,
+   "created_at": "2026-08-14T20:35:30Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2026-05-31T12:39:37Z"
+  },
+  {
+   "number": 798,
+   "created_at": "2025-07-08T14:43:21Z"
+  },
+  {
+   "number": 872,
+   "created_at": "2026-04-19T01:58:19Z"
+  },
+  {
+   "number": 983,
+   "created_at": "2026-09-19T18:35:57Z"
+  },
+  {
+   "number": 838,
+   "created_at": "2026-01-04T07:44:50Z"
+  },
+  {
+   "number": 880,
+   "created_at": "2026-04-22T18:59:33Z"
+  },
+  {
+   "number": 936,
+   "created_at": "2026-06-01T15:10:00Z"
+  },
+  {
+   "number": 932,
+   "created_at": "2026-05-30T23:36:36Z"
+  },
+  {
+   "number": 804,
+   "created_at": "2025-07-22T12:15:55Z"
+  },
+  {
+   "number": 770,
+   "created_at": "2025-03-31T02:20:16Z"
+  },
+  {
+   "number": 830,
+   "created_at": "2025-11-28T15:25:45Z"
+  },
+  {
+   "number": 747,
+   "created_at": "2025-01-22T18:20:42Z"
+  },
+  {
+   "number": 941,
+   "created_at": "2026-06-05T13:40:26Z"
+  },
+  {
+   "number": 918,
+   "created_at": "2026-05-15T15:34:13Z"
+  },
+  {
+   "number": 919,
+   "created_at": "2026-05-20T09:13:43Z"
+  },
+  {
+   "number": 899,
+   "created_at": "2026-05-02T07:13:40Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2026-06-19T11:50:57Z"
+  },
+  {
+   "number": 750,
+   "created_at": "2025-01-27T12:02:00Z"
+  },
+  {
+   "number": 790,
+   "created_at": "2025-06-22T21:38:06Z"
+  },
+  {
+   "number": 884,
+   "created_at": "2026-04-23T18:24:09Z"
+  },
+  {
+   "number": 828,
+   "created_at": "2025-11-26T04:12:52Z"
+  },
+  {
+   "number": 984,
+   "created_at": "2026-09-21T05:44:16Z"
+  },
+  {
+   "number": 947,
+   "created_at": "2026-06-13T05:16:32Z"
+  },
+  {
+   "number": 791,
+   "created_at": "2025-06-23T05:02:56Z"
+  },
+  {
+   "number": 930,
+   "created_at": "2026-05-28T14:08:49Z"
+  },
+  {
+   "number": 943,
+   "created_at": "2026-06-11T02:29:28Z"
+  },
+  {
+   "number": 801,
+   "created_at": "2025-07-13T20:50:01Z"
+  },
+  {
+   "number": 776,
+   "created_at": "2025-05-05T23:31:21Z"
+  },
+  {
+   "number": 847,
+   "created_at": "2026-02-21T01:56:33Z"
+  },
+  {
+   "number": 781,
+   "created_at": "2025-06-07T16:06:47Z"
+  },
+  {
+   "number": 865,
+   "created_at": "2026-03-31T13:50:38Z"
+  },
+  {
+   "number": 917,
+   "created_at": "2026-05-15T13:23:37Z"
+  },
+  {
+   "number": 985,
+   "created_at": "2026-10-01T20:02:58Z"
+  },
+  {
+   "number": 958,
+   "created_at": "2026-07-14T15:05:48Z"
+  },
+  {
+   "number": 900,
+   "created_at": "2026-05-02T19:47:35Z"
+  },
+  {
+   "number": 818,
+   "created_at": "2025-10-25T23:43:41Z"
+  },
+  {
+   "number": 908,
+   "created_at": "2026-05-06T23:14:17Z"
+  },
+  {
+   "number": 934,
+   "created_at": "2026-06-01T07:54:03Z"
+  },
+  {
+   "number": 942,
+   "created_at": "2026-06-10T12:38:13Z"
+  },
+  {
+   "number": 788,
+   "created_at": "2025-06-22T19:09:20Z"
+  },
+  {
+   "number": 809,
+   "created_at": "2025-08-22T07:46:38Z"
+  },
+  {
+   "number": 739,
+   "created_at": "2025-01-08T21:10:21Z"
+  },
+  {
+   "number": 881,
+   "created_at": "2026-04-22T20:03:22Z"
+  },
+  {
+   "number": 927,
+   "created_at": "2026-05-25T16:51:08Z"
+  },
+  {
+   "number": 944,
+   "created_at": "2026-06-11T17:57:45Z"
+  },
+  {
+   "number": 924,
+   "created_at": "2026-05-23T10:49:02Z"
+  },
+  {
+   "number": 937,
+   "created_at": "2026-06-02T11:14:09Z"
+  },
+  {
+   "number": 760,
+   "created_at": "2025-03-01T16:45:54Z"
+  },
+  {
+   "number": 945,
+   "created_at": "2026-06-12T12:48:08Z"
+  },
+  {
+   "number": 749,
+   "created_at": "2025-01-23T19:44:14Z"
+  },
+  {
+   "number": 737,
+   "created_at": "2025-01-06T22:49:58Z"
+  },
+  {
+   "number": 784,
+   "created_at": "2025-06-19T20:31:03Z"
+  },
+  {
+   "number": 754,
+   "created_at": "2025-02-10T07:14:13Z"
+  },
+  {
+   "number": 953,
+   "created_at": "2026-06-23T18:28:28Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Cannoneers-of-Create/CreateBigCannons",
+  "databaseId": 510859946,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Minecraft mod for building large cannons with the Create mod.",
+  "createdAt": "2022-07-05T18:54:40Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 480
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "46a5d2ae9a53c1dc195919500e13f26ba812f2db"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/510859946/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 223,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "Cannoneers-of-Create/CreateBigCannons",
+  "note": "Code subject to the MIT license; separate noncommercial terms cover textures and models.",
+  "source": "Manually inspected project grant",
+  "git_oid": "a8767bd703ed9496daca0e32707fc308ec74c8e8",
+  "evidence": "https://github.com/Cannoneers-of-Create/CreateBigCannons/blob/46a5d2ae9a53c1dc195919500e13f26ba812f2db/LICENSE.md"
+ }
+}

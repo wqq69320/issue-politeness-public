@@ -1,0 +1,101 @@
+{
+ "repo": "tiffanie-Healy/angular-flower-delivery-app",
+ "repo_id": 1049529460,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 41,
+  "2025Q4": 169,
+  "2026Q1": 120,
+  "2026Q2": 70,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tiffanie-Healy/angular-flower-delivery-app",
+  "databaseId": 1049529460,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Angular Flower delivery app is a fully realized and customizable flower delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "createdAt": "2025-09-03T05:46:53Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 401
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "enatega"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "foodpanda-clone"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace-solution"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-vendor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c97b7820a955344b2f14755ecfe561b9537c5fdc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1049529460/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 401
+}

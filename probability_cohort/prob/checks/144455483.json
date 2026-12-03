@@ -1,0 +1,53 @@
+{
+ "repo": "RaiderIO/keystone.guru",
+ "repo_id": 144455483,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 57,
+  "2025Q2": 35,
+  "2025Q3": 44,
+  "2025Q4": 32,
+  "2026Q1": 24,
+  "2026Q2": 110,
+  "2026Q3": 380
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 144455483,
+  "nameWithOwner": "RaiderIO/keystone.guru",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-08-12T09:53:42Z",
+  "description": "A website where users can build and find their favorite routes for completing in Mythic Plus dungeons in World of Warcraft®",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ffc676e7b32c3e508df8b2f4bb689355ef93c4cd"
+   }
+  },
+  "recent": {
+   "totalCount": 1879
+  }
+ },
+ "frame_path": "screen-cache-v1/144455483/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1552,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "ffc676e7b32c3e508df8b2f4bb689355ef93c4cd",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

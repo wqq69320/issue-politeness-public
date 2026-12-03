@@ -1,0 +1,338 @@
+{
+ "repo": "Supergiovane/node-red-contrib-knx-ultimate",
+ "repo_id": 198852178,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 62,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 6,
+  "2025Q3": 10,
+  "2025Q4": 7,
+  "2026Q1": 7,
+  "2026Q2": 9,
+  "2026Q3": 8
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 502,
+   "created_at": "2026-04-08T17:41:17Z"
+  },
+  {
+   "number": 436,
+   "created_at": "2025-03-28T10:27:36Z"
+  },
+  {
+   "number": 434,
+   "created_at": "2025-03-18T09:09:34Z"
+  },
+  {
+   "number": 534,
+   "created_at": "2026-09-21T12:35:45Z"
+  },
+  {
+   "number": 472,
+   "created_at": "2025-11-11T19:42:33Z"
+  },
+  {
+   "number": 495,
+   "created_at": "2026-02-12T01:47:00Z"
+  },
+  {
+   "number": 506,
+   "created_at": "2026-04-25T08:12:24Z"
+  },
+  {
+   "number": 531,
+   "created_at": "2026-09-14T12:34:08Z"
+  },
+  {
+   "number": 466,
+   "created_at": "2025-10-06T12:05:39Z"
+  },
+  {
+   "number": 510,
+   "created_at": "2026-06-09T09:24:15Z"
+  },
+  {
+   "number": 464,
+   "created_at": "2025-09-26T11:54:12Z"
+  },
+  {
+   "number": 515,
+   "created_at": "2026-07-10T20:12:26Z"
+  },
+  {
+   "number": 455,
+   "created_at": "2025-08-05T21:34:13Z"
+  },
+  {
+   "number": 478,
+   "created_at": "2025-12-11T09:36:16Z"
+  },
+  {
+   "number": 445,
+   "created_at": "2025-05-10T06:54:56Z"
+  },
+  {
+   "number": 503,
+   "created_at": "2026-04-22T23:39:39Z"
+  },
+  {
+   "number": 509,
+   "created_at": "2026-06-09T07:50:04Z"
+  },
+  {
+   "number": 463,
+   "created_at": "2025-09-18T13:26:34Z"
+  },
+  {
+   "number": 512,
+   "created_at": "2026-06-15T08:02:38Z"
+  },
+  {
+   "number": 431,
+   "created_at": "2025-03-08T09:24:44Z"
+  },
+  {
+   "number": 451,
+   "created_at": "2025-07-28T08:37:54Z"
+  },
+  {
+   "number": 428,
+   "created_at": "2025-02-24T18:07:53Z"
+  },
+  {
+   "number": 536,
+   "created_at": "2026-10-23T22:15:58Z"
+  },
+  {
+   "number": 530,
+   "created_at": "2026-09-13T13:35:59Z"
+  },
+  {
+   "number": 481,
+   "created_at": "2026-01-05T09:15:09Z"
+  },
+  {
+   "number": 462,
+   "created_at": "2025-09-17T18:04:41Z"
+  },
+  {
+   "number": 438,
+   "created_at": "2025-03-30T13:48:47Z"
+  },
+  {
+   "number": 432,
+   "created_at": "2025-03-11T21:19:44Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2025-05-19T14:59:23Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2026-02-07T13:14:33Z"
+  },
+  {
+   "number": 433,
+   "created_at": "2025-03-16T19:28:17Z"
+  },
+  {
+   "number": 465,
+   "created_at": "2025-09-30T07:49:01Z"
+  },
+  {
+   "number": 447,
+   "created_at": "2025-05-24T11:25:17Z"
+  },
+  {
+   "number": 525,
+   "created_at": "2026-08-20T22:41:15Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2025-09-05T14:20:43Z"
+  },
+  {
+   "number": 468,
+   "created_at": "2025-10-29T08:23:41Z"
+  },
+  {
+   "number": 421,
+   "created_at": "2025-02-09T10:16:59Z"
+  },
+  {
+   "number": 417,
+   "created_at": "2025-01-08T16:18:18Z"
+  },
+  {
+   "number": 482,
+   "created_at": "2026-01-05T18:05:46Z"
+  },
+  {
+   "number": 493,
+   "created_at": "2026-02-10T09:01:36Z"
+  },
+  {
+   "number": 501,
+   "created_at": "2026-04-08T10:37:45Z"
+  },
+  {
+   "number": 449,
+   "created_at": "2025-07-22T15:33:34Z"
+  },
+  {
+   "number": 480,
+   "created_at": "2025-12-28T21:19:49Z"
+  },
+  {
+   "number": 523,
+   "created_at": "2026-08-19T19:49:18Z"
+  },
+  {
+   "number": 440,
+   "created_at": "2025-04-10T14:59:57Z"
+  },
+  {
+   "number": 415,
+   "created_at": "2025-01-07T09:23:08Z"
+  },
+  {
+   "number": 423,
+   "created_at": "2025-02-11T18:03:43Z"
+  },
+  {
+   "number": 441,
+   "created_at": "2025-04-25T14:48:26Z"
+  },
+  {
+   "number": 467,
+   "created_at": "2025-10-12T07:42:56Z"
+  },
+  {
+   "number": 490,
+   "created_at": "2026-02-06T09:15:58Z"
+  },
+  {
+   "number": 538,
+   "created_at": "2026-10-25T17:29:12Z"
+  },
+  {
+   "number": 420,
+   "created_at": "2025-02-09T10:11:43Z"
+  },
+  {
+   "number": 535,
+   "created_at": "2026-09-27T22:09:05Z"
+  },
+  {
+   "number": 505,
+   "created_at": "2026-04-25T07:55:20Z"
+  },
+  {
+   "number": 459,
+   "created_at": "2025-09-12T05:53:42Z"
+  },
+  {
+   "number": 443,
+   "created_at": "2025-05-07T19:46:12Z"
+  },
+  {
+   "number": 514,
+   "created_at": "2026-06-29T10:45:08Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2026-08-23T14:45:00Z"
+  },
+  {
+   "number": 461,
+   "created_at": "2025-09-14T21:24:57Z"
+  },
+  {
+   "number": 497,
+   "created_at": "2026-03-04T20:06:06Z"
+  },
+  {
+   "number": 469,
+   "created_at": "2025-10-30T07:40:42Z"
+  },
+  {
+   "number": 537,
+   "created_at": "2026-10-25T16:45:48Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Supergiovane/node-red-contrib-knx-ultimate",
+  "databaseId": 198852178,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Control your KNX intallation via Node-Red! A bunch of KNX nodes, with integrated Philips HUE control and ETS group address importer.",
+  "createdAt": "2019-07-25T14:59:09Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 415
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "node-red"
+     }
+    },
+    {
+     "topic": {
+      "name": "knx"
+     }
+    },
+    {
+     "topic": {
+      "name": "eib"
+     }
+    },
+    {
+     "topic": {
+      "name": "konnex"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodered"
+     }
+    },
+    {
+     "topic": {
+      "name": "iot"
+     }
+    },
+    {
+     "topic": {
+      "name": "hue"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "653b2fd94a0af5fd544687c2d320fa15e660827a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/198852178/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

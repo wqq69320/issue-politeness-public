@@ -1,0 +1,233 @@
+{
+ "repo": "nextflow-io/language-server",
+ "repo_id": 800013207,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 42,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 9,
+  "2025Q3": 5,
+  "2025Q4": 5,
+  "2026Q1": 4,
+  "2026Q2": 1,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 120,
+   "created_at": "2025-05-20T15:42:12Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2025-07-10T14:32:19Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-08-13T13:58:20Z"
+  },
+  {
+   "number": 169,
+   "created_at": "2026-07-28T16:48:05Z"
+  },
+  {
+   "number": 135,
+   "created_at": "2025-08-08T11:36:10Z"
+  },
+  {
+   "number": 94,
+   "created_at": "2025-01-14T10:06:23Z"
+  },
+  {
+   "number": 103,
+   "created_at": "2025-03-18T01:31:46Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2025-06-06T14:35:03Z"
+  },
+  {
+   "number": 161,
+   "created_at": "2026-07-08T16:37:33Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-06-26T07:48:36Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2026-06-26T08:07:20Z"
+  },
+  {
+   "number": 179,
+   "created_at": "2026-03-07T17:32:13Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2025-06-19T12:34:58Z"
+  },
+  {
+   "number": 192,
+   "created_at": "2026-10-23T14:41:46Z"
+  },
+  {
+   "number": 142,
+   "created_at": "2025-10-08T12:08:01Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2025-10-28T15:44:44Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2026-10-18T13:59:21Z"
+  },
+  {
+   "number": 119,
+   "created_at": "2025-05-16T13:37:17Z"
+  },
+  {
+   "number": 147,
+   "created_at": "2026-01-12T14:55:07Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2026-03-06T15:38:04Z"
+  },
+  {
+   "number": 178,
+   "created_at": "2025-11-19T19:02:17Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2025-06-26T09:10:22Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2025-03-14T10:57:28Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-03-25T11:29:55Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2025-01-13T11:15:35Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2025-10-14T20:00:18Z"
+  },
+  {
+   "number": 99,
+   "created_at": "2025-01-21T16:52:58Z"
+  },
+  {
+   "number": 175,
+   "created_at": "2026-08-09T09:23:38Z"
+  },
+  {
+   "number": 190,
+   "created_at": "2026-10-18T14:06:39Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-04-22T09:02:06Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2025-12-18T09:45:31Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2026-08-20T09:10:23Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2026-09-24T09:15:04Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2025-03-16T19:20:44Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2025-07-10T14:41:35Z"
+  },
+  {
+   "number": 162,
+   "created_at": "2026-07-08T16:53:07Z"
+  },
+  {
+   "number": 140,
+   "created_at": "2025-07-24T19:37:07Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2026-10-24T05:32:58Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-04-26T18:17:08Z"
+  },
+  {
+   "number": 125,
+   "created_at": "2025-06-24T05:40:49Z"
+  },
+  {
+   "number": 160,
+   "created_at": "2026-07-13T09:28:23Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2026-03-31T13:36:45Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "nextflow-io/language-server",
+  "databaseId": 800013207,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The Nextflow language server",
+  "createdAt": "2024-05-13T14:33:57Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 136
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "language-server-protocol"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextflow"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "126aaafbdf3cccb00c965e51495dad63f9930c23"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/800013207/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 71,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

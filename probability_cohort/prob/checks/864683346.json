@@ -1,0 +1,81 @@
+{
+ "repo": "eleiton/ollama-intel-arc",
+ "repo_id": 864683346,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 6,
+  "2025Q3": 12,
+  "2025Q4": 1,
+  "2026Q1": 3,
+  "2026Q2": 5,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "eleiton/ollama-intel-arc",
+  "databaseId": 864683346,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Make use of Intel Arc Series GPU to Run Ollama, StableDiffusion, Whisper and Open WebUI, for image generation, speech recognition and interaction with Large Language Models (LLM).",
+  "createdAt": "2024-09-28T21:57:28Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 31
+  },
+  "primaryLanguage": {
+   "name": "Dockerfile"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "intel-arc"
+     }
+    },
+    {
+     "topic": {
+      "name": "ollama"
+     }
+    },
+    {
+     "topic": {
+      "name": "openai-whisper"
+     }
+    },
+    {
+     "topic": {
+      "name": "stable-diffusion"
+     }
+    },
+    {
+     "topic": {
+      "name": "intel-gpu"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "16a5ef34bfeab457295e1b51e7b4b57f2f8a1cea"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/864683346/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

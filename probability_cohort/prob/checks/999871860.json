@@ -1,0 +1,17 @@
+{
+ "repo": "yanaiela/papers-feed",
+ "repo_id": 999871860,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "yanaiela/papers-feed",
+  "exclude": true,
+  "reason": "Paper-reading feed; issues store individual article/interaction records.",
+  "url": "https://github.com/yanaiela/papers-feed",
+  "evidence_urls": [
+   "https://github.com/yanaiela/papers-feed/issues/865",
+   "https://github.com/yanaiela/papers-feed/issues/867",
+   "https://github.com/yanaiela/papers-feed/issues/866"
+  ]
+ }
+}

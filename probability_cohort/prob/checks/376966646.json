@@ -1,0 +1,62 @@
+{
+ "repo": "ThatRozebudDude/FPS-Plus-Public",
+ "repo_id": 376966646,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 15,
+  "2025Q3": 8,
+  "2025Q4": 8,
+  "2026Q1": 3,
+  "2026Q2": 8,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ThatRozebudDude/FPS-Plus-Public",
+  "databaseId": 376966646,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2021-06-14T22:01:25Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 153
+  },
+  "primaryLanguage": {
+   "name": "Haxe"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "73b4693ea4781f6df2a015d6cb7b2fe1b4ad89d0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/376966646/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 55,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "73b4693ea4781f6df2a015d6cb7b2fe1b4ad89d0",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "cd46441fd245aaab6beb53267a384b18fbbe1230",
+    "spdx_id": null
+   }
+  }
+ }
+}

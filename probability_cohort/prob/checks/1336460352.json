@@ -1,0 +1,91 @@
+{
+ "repo": "Hallmanac/hall9k",
+ "repo_id": 1336460352,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Hallmanac/hall9k",
+  "databaseId": 1336460352,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A local-first daemon and CLI that turns tasks into reviewed pull requests by orchestrating AI coding agents on your own machine.",
+  "createdAt": "2026-08-16T23:38:51Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 410
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "csharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "dotnet"
+     }
+    },
+    {
+     "topic": {
+      "name": "event-sourcing"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "orchestration"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0bacd8771a8f513603954b308f98dabe994a6628"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1336460352/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 336
+}

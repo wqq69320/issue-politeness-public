@@ -1,0 +1,48 @@
+{
+ "repo": "Likelion-at-SMWU-14th/ParkSuBin",
+ "repo_id": 1169142061,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Likelion-at-SMWU-14th/ParkSuBin",
+  "databaseId": 1169142061,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "숙명여대 멋사 아기사자 박수빈🦁",
+  "createdAt": "2026-02-28T08:32:16Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 22
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c3f585aa8a1e9c8570342c8ac03fc8e4e7e034cf"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1169142061/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

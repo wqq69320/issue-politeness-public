@@ -1,0 +1,236 @@
+{
+ "window": {
+  "window_id": "2025Q1-02",
+  "stratum": "2025Q1",
+  "offset_minute": 18324,
+  "start": "2025-01-13T17:24:00Z",
+  "end_exclusive": "2025-01-13T17:25:00Z"
+ },
+ "rows": [
+  {
+   "repo": "code4policy/anti-displacement",
+   "number": 44,
+   "issue_id": 2784705342,
+   "created_at": "2025-01-13T17:24:00Z"
+  },
+  {
+   "repo": "kit-data-manager/ro-crate-java",
+   "number": 216,
+   "issue_id": 2784705423,
+   "created_at": "2025-01-13T17:24:02Z"
+  },
+  {
+   "repo": "daveencar03/circuitpy_flight_software_WITH_MODIFICATIONS_-DAVE-3-",
+   "number": 1,
+   "issue_id": 2784705394,
+   "created_at": "2025-01-13T17:24:02Z"
+  },
+  {
+   "repo": "dotnet/extensions",
+   "number": 5794,
+   "issue_id": 2784705461,
+   "created_at": "2025-01-13T17:24:03Z"
+  },
+  {
+   "repo": "DualEarth/deep_routing_lab",
+   "number": 3,
+   "issue_id": 2784705450,
+   "created_at": "2025-01-13T17:24:03Z"
+  },
+  {
+   "repo": "cmu-argus-2/Avionics-Mainboard",
+   "number": 8,
+   "issue_id": 2784705497,
+   "created_at": "2025-01-13T17:24:04Z"
+  },
+  {
+   "repo": "kit-sdq/artemis4j",
+   "number": 160,
+   "issue_id": 2784705498,
+   "created_at": "2025-01-13T17:24:04Z"
+  },
+  {
+   "repo": "Arize-ai/phoenix",
+   "number": 6022,
+   "issue_id": 2784705526,
+   "created_at": "2025-01-13T17:24:04Z"
+  },
+  {
+   "repo": "micseydel/tinker-casting",
+   "number": 12,
+   "issue_id": 2784705519,
+   "created_at": "2025-01-13T17:24:04Z"
+  },
+  {
+   "repo": "the-sam-sepiol/Tempura",
+   "number": 7,
+   "issue_id": 2784706063,
+   "created_at": "2025-01-13T17:24:10Z"
+  },
+  {
+   "repo": "microsoft/openvmm",
+   "number": 658,
+   "issue_id": 2784706094,
+   "created_at": "2025-01-13T17:24:10Z"
+  },
+  {
+   "repo": "DonnC/pywce",
+   "number": 10,
+   "issue_id": 2784706147,
+   "created_at": "2025-01-13T17:24:12Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 26876,
+   "issue_id": 2784706186,
+   "created_at": "2025-01-13T17:24:13Z"
+  },
+  {
+   "repo": "mozilla/FoxPuppet",
+   "number": 331,
+   "issue_id": 2784706277,
+   "created_at": "2025-01-13T17:24:15Z"
+  },
+  {
+   "repo": "Giougt/arduino_mecatronique_projet",
+   "number": 3,
+   "issue_id": 2784706328,
+   "created_at": "2025-01-13T17:24:16Z"
+  },
+  {
+   "repo": "algoResearch/AlgoResearch-Dev",
+   "number": 53,
+   "issue_id": 2784706341,
+   "created_at": "2025-01-13T17:24:17Z"
+  },
+  {
+   "repo": "alexschaafdesign/tcupapp",
+   "number": 1,
+   "issue_id": 2784706380,
+   "created_at": "2025-01-13T17:24:17Z"
+  },
+  {
+   "repo": "conorheffron/ironoc",
+   "number": 230,
+   "issue_id": 2784706390,
+   "created_at": "2025-01-13T17:24:18Z"
+  },
+  {
+   "repo": "erlangbureau/jamdb_oracle",
+   "number": 185,
+   "issue_id": 2784706486,
+   "created_at": "2025-01-13T17:24:20Z"
+  },
+  {
+   "repo": "emoacht/Monitorian",
+   "number": 671,
+   "issue_id": 2784706816,
+   "created_at": "2025-01-13T17:24:29Z"
+  },
+  {
+   "repo": "CARRIXK/boardwalk-games",
+   "number": 1,
+   "issue_id": 2784707166,
+   "created_at": "2025-01-13T17:24:31Z"
+  },
+  {
+   "repo": "letscloud-community/letscloud-cli",
+   "number": 6,
+   "issue_id": 2784707241,
+   "created_at": "2025-01-13T17:24:32Z"
+  },
+  {
+   "repo": "jackkoskie/chill-pill",
+   "number": 32,
+   "issue_id": 2784707315,
+   "created_at": "2025-01-13T17:24:34Z"
+  },
+  {
+   "repo": "ralna/GALAHAD",
+   "number": 369,
+   "issue_id": 2784707426,
+   "created_at": "2025-01-13T17:24:37Z"
+  },
+  {
+   "repo": "softwareconstruction240/autograder",
+   "number": 512,
+   "issue_id": 2784707484,
+   "created_at": "2025-01-13T17:24:38Z"
+  },
+  {
+   "repo": "CleverRaven/Cataclysm-DDA",
+   "number": 79146,
+   "issue_id": 2784707473,
+   "created_at": "2025-01-13T17:24:38Z"
+  },
+  {
+   "repo": "WCRP-CORDEX/simulation-status",
+   "number": 48,
+   "issue_id": 2784707573,
+   "created_at": "2025-01-13T17:24:40Z"
+  },
+  {
+   "repo": "algoResearch/AlgoResearch-Dev",
+   "number": 54,
+   "issue_id": 2784707716,
+   "created_at": "2025-01-13T17:24:44Z"
+  },
+  {
+   "repo": "revisit-studies/study",
+   "number": 552,
+   "issue_id": 2784707725,
+   "created_at": "2025-01-13T17:24:44Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 26877,
+   "issue_id": 2784707720,
+   "created_at": "2025-01-13T17:24:44Z"
+  },
+  {
+   "repo": "zfones/test",
+   "number": 1,
+   "issue_id": 2784707765,
+   "created_at": "2025-01-13T17:24:45Z"
+  },
+  {
+   "repo": "cmu-argus-2/Avionics-Mainboard",
+   "number": 9,
+   "issue_id": 2784707789,
+   "created_at": "2025-01-13T17:24:46Z"
+  },
+  {
+   "repo": "binSaed/flutter_cached_pdfview",
+   "number": 114,
+   "issue_id": 2784708003,
+   "created_at": "2025-01-13T17:24:52Z"
+  },
+  {
+   "repo": "wleepang/DesktopDeployR",
+   "number": 56,
+   "issue_id": 2784708176,
+   "created_at": "2025-01-13T17:24:53Z"
+  },
+  {
+   "repo": "Cafezinhu/godot-vr-simulator",
+   "number": 11,
+   "issue_id": 2784708455,
+   "created_at": "2025-01-13T17:24:56Z"
+  },
+  {
+   "repo": "JuliaMLechi/projetos-estudos",
+   "number": 2,
+   "issue_id": 2784708566,
+   "created_at": "2025-01-13T17:24:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-01-13T17:24:00Z",
+   "end_exclusive": "2025-01-13T17:25:00Z",
+   "total_count": 36,
+   "incomplete_results": false,
+   "enumerated": 36
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "repo": "eProsima/Fast-DDS",
+ "repo_id": 20296703,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 149,
+ "quarter_counts": {
+  "2025Q1": 23,
+  "2025Q2": 23,
+  "2025Q3": 14,
+  "2025Q4": 17,
+  "2026Q1": 19,
+  "2026Q2": 16,
+  "2026Q3": 23
+ },
+ "pi_issue_given_repo": 0.6711409395973155,
+ "selected": [
+  {
+   "number": 6338,
+   "created_at": "2026-03-21T07:14:22Z"
+  },
+  {
+   "number": 6352,
+   "created_at": "2026-04-02T05:00:04Z"
+  },
+  {
+   "number": 6524,
+   "created_at": "2026-09-03T10:56:44Z"
+  },
+  {
+   "number": 5575,
+   "created_at": "2025-01-15T00:44:24Z"
+  },
+  {
+   "number": 6567,
+   "created_at": "2026-10-09T13:46:51Z"
+  },
+  {
+   "number": 6306,
+   "created_at": "2026-02-10T06:12:44Z"
+  },
+  {
+   "number": 5936,
+   "created_at": "2025-07-15T08:16:58Z"
+  },
+  {
+   "number": 6596,
+   "created_at": "2026-10-26T15:35:02Z"
+  },
+  {
+   "number": 6315,
+   "created_at": "2026-02-19T15:09:13Z"
+  },
+  {
+   "number": 6391,
+   "created_at": "2026-05-08T19:14:19Z"
+  },
+  {
+   "number": 6492,
+   "created_at": "2026-07-30T03:17:16Z"
+  },
+  {
+   "number": 5574,
+   "created_at": "2025-01-14T09:28:59Z"
+  },
+  {
+   "number": 5820,
+   "created_at": "2025-05-22T07:51:30Z"
+  },
+  {
+   "number": 6330,
+   "created_at": "2026-03-15T20:19:52Z"
+  },
+  {
+   "number": 5737,
+   "created_at": "2025-03-29T03:01:17Z"
+  },
+  {
+   "number": 6439,
+   "created_at": "2026-06-20T08:29:36Z"
+  },
+  {
+   "number": 6113,
+   "created_at": "2025-10-21T03:11:45Z"
+  },
+  {
+   "number": 6502,
+   "created_at": "2026-08-10T11:45:25Z"
+  },
+  {
+   "number": 5576,
+   "created_at": "2025-01-15T02:45:57Z"
+  },
+  {
+   "number": 6162,
+   "created_at": "2025-11-10T10:30:27Z"
+  },
+  {
+   "number": 5792,
+   "created_at": "2025-05-01T11:46:27Z"
+  },
+  {
+   "number": 6346,
+   "created_at": "2026-03-25T15:50:46Z"
+  },
+  {
+   "number": 6509,
+   "created_at": "2026-08-20T06:56:19Z"
+  },
+  {
+   "number": 6513,
+   "created_at": "2026-08-27T16:01:16Z"
+  },
+  {
+   "number": 6366,
+   "created_at": "2026-04-11T05:22:39Z"
+  },
+  {
+   "number": 5703,
+   "created_at": "2025-03-12T14:43:06Z"
+  },
+  {
+   "number": 6309,
+   "created_at": "2026-02-11T02:42:51Z"
+  },
+  {
+   "number": 5781,
+   "created_at": "2025-04-24T03:39:15Z"
+  },
+  {
+   "number": 6350,
+   "created_at": "2026-03-31T08:35:32Z"
+  },
+  {
+   "number": 6334,
+   "created_at": "2026-03-19T04:16:04Z"
+  },
+  {
+   "number": 5815,
+   "created_at": "2025-05-15T17:27:24Z"
+  },
+  {
+   "number": 6403,
+   "created_at": "2026-05-19T14:57:13Z"
+  },
+  {
+   "number": 5937,
+   "created_at": "2025-07-15T14:31:52Z"
+  },
+  {
+   "number": 6147,
+   "created_at": "2025-11-04T11:54:08Z"
+  },
+  {
+   "number": 5880,
+   "created_at": "2025-06-18T10:22:33Z"
+  },
+  {
+   "number": 5727,
+   "created_at": "2025-03-21T06:31:43Z"
+  },
+  {
+   "number": 5686,
+   "created_at": "2025-03-05T11:16:59Z"
+  },
+  {
+   "number": 6062,
+   "created_at": "2025-09-30T06:51:03Z"
+  },
+  {
+   "number": 6213,
+   "created_at": "2025-12-08T07:57:54Z"
+  },
+  {
+   "number": 6400,
+   "created_at": "2026-05-18T02:52:21Z"
+  },
+  {
+   "number": 6500,
+   "created_at": "2026-08-07T08:51:58Z"
+  },
+  {
+   "number": 6485,
+   "created_at": "2026-07-22T08:17:05Z"
+  },
+  {
+   "number": 6187,
+   "created_at": "2025-11-23T15:51:13Z"
+  },
+  {
+   "number": 6254,
+   "created_at": "2026-01-13T23:33:06Z"
+  },
+  {
+   "number": 6578,
+   "created_at": "2026-10-15T03:46:02Z"
+  },
+  {
+   "number": 6587,
+   "created_at": "2026-10-20T07:17:39Z"
+  },
+  {
+   "number": 5651,
+   "created_at": "2025-02-13T12:46:52Z"
+  },
+  {
+   "number": 6501,
+   "created_at": "2026-08-07T14:51:59Z"
+  },
+  {
+   "number": 5900,
+   "created_at": "2025-06-24T06:24:10Z"
+  },
+  {
+   "number": 6470,
+   "created_at": "2026-07-09T21:02:08Z"
+  },
+  {
+   "number": 5790,
+   "created_at": "2025-04-30T06:32:13Z"
+  },
+  {
+   "number": 5753,
+   "created_at": "2025-04-05T05:56:37Z"
+  },
+  {
+   "number": 6117,
+   "created_at": "2025-10-22T06:42:55Z"
+  },
+  {
+   "number": 6516,
+   "created_at": "2026-08-28T10:36:06Z"
+  },
+  {
+   "number": 6489,
+   "created_at": "2026-07-29T09:39:13Z"
+  },
+  {
+   "number": 6362,
+   "created_at": "2026-04-10T11:10:40Z"
+  },
+  {
+   "number": 6173,
+   "created_at": "2025-11-16T15:22:01Z"
+  },
+  {
+   "number": 5862,
+   "created_at": "2025-06-09T18:36:48Z"
+  },
+  {
+   "number": 6359,
+   "created_at": "2026-04-08T16:11:30Z"
+  },
+  {
+   "number": 6134,
+   "created_at": "2025-10-31T15:07:30Z"
+  },
+  {
+   "number": 6593,
+   "created_at": "2026-10-25T08:39:56Z"
+  },
+  {
+   "number": 6224,
+   "created_at": "2025-12-24T10:20:25Z"
+  },
+  {
+   "number": 5844,
+   "created_at": "2025-05-30T10:34:20Z"
+  },
+  {
+   "number": 5726,
+   "created_at": "2025-03-21T00:21:01Z"
+  },
+  {
+   "number": 5734,
+   "created_at": "2025-03-27T06:09:23Z"
+  },
+  {
+   "number": 6383,
+   "created_at": "2026-04-29T02:03:39Z"
+  },
+  {
+   "number": 6300,
+   "created_at": "2026-02-08T19:57:45Z"
+  },
+  {
+   "number": 5835,
+   "created_at": "2025-05-29T05:08:54Z"
+  },
+  {
+   "number": 6193,
+   "created_at": "2025-11-25T12:20:36Z"
+  },
+  {
+   "number": 6560,
+   "created_at": "2026-10-01T09:53:19Z"
+  },
+  {
+   "number": 6361,
+   "created_at": "2026-04-10T10:27:30Z"
+  },
+  {
+   "number": 6054,
+   "created_at": "2025-09-22T05:21:47Z"
+  },
+  {
+   "number": 6592,
+   "created_at": "2026-10-25T08:39:49Z"
+  },
+  {
+   "number": 5904,
+   "created_at": "2025-06-27T06:53:26Z"
+  },
+  {
+   "number": 6401,
+   "created_at": "2026-05-18T03:03:44Z"
+  },
+  {
+   "number": 5847,
+   "created_at": "2025-05-31T16:51:48Z"
+  },
+  {
+   "number": 6535,
+   "created_at": "2026-09-14T19:42:15Z"
+  },
+  {
+   "number": 6053,
+   "created_at": "2025-09-22T05:10:05Z"
+  },
+  {
+   "number": 6594,
+   "created_at": "2026-10-25T11:42:50Z"
+  },
+  {
+   "number": 6512,
+   "created_at": "2026-08-27T12:16:57Z"
+  },
+  {
+   "number": 6570,
+   "created_at": "2026-10-12T20:32:02Z"
+  },
+  {
+   "number": 6323,
+   "created_at": "2026-02-27T23:38:25Z"
+  },
+  {
+   "number": 5732,
+   "created_at": "2025-03-26T07:04:52Z"
+  },
+  {
+   "number": 6551,
+   "created_at": "2026-09-25T13:16:17Z"
+  },
+  {
+   "number": 6365,
+   "created_at": "2026-04-11T04:23:02Z"
+  },
+  {
+   "number": 6364,
+   "created_at": "2026-04-11T04:06:48Z"
+  },
+  {
+   "number": 5915,
+   "created_at": "2025-07-01T18:00:53Z"
+  },
+  {
+   "number": 6514,
+   "created_at": "2026-08-28T03:25:38Z"
+  },
+  {
+   "number": 5976,
+   "created_at": "2025-08-06T10:24:06Z"
+  },
+  {
+   "number": 5934,
+   "created_at": "2025-07-15T06:55:23Z"
+  },
+  {
+   "number": 6528,
+   "created_at": "2026-09-06T12:05:47Z"
+  },
+  {
+   "number": 5787,
+   "created_at": "2025-04-27T07:43:07Z"
+  },
+  {
+   "number": 5584,
+   "created_at": "2025-01-21T07:20:54Z"
+  },
+  {
+   "number": 6321,
+   "created_at": "2026-02-26T06:31:39Z"
+  },
+  {
+   "number": 6291,
+   "created_at": "2026-01-30T17:24:42Z"
+  },
+  {
+   "number": 6597,
+   "created_at": "2026-10-26T16:19:41Z"
+  },
+  {
+   "number": 6331,
+   "created_at": "2026-03-15T20:22:30Z"
+  },
+  {
+   "number": 6171,
+   "created_at": "2025-11-16T15:13:37Z"
+  },
+  {
+   "number": 5757,
+   "created_at": "2025-04-08T13:05:16Z"
+  },
+  {
+   "number": 5577,
+   "created_at": "2025-01-15T07:52:36Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "eProsima/Fast-DDS",
+  "databaseId": 20296703,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The most complete DDS - Proven: Plenty of success cases. Looking for commercial support? Contact info@eprosima.com",
+  "createdAt": "2014-05-29T14:36:15Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1269
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "dds"
+     }
+    },
+    {
+     "topic": {
+      "name": "ros2"
+     }
+    },
+    {
+     "topic": {
+      "name": "rtps"
+     }
+    },
+    {
+     "topic": {
+      "name": "middleware"
+     }
+    },
+    {
+     "topic": {
+      "name": "cpp"
+     }
+    },
+    {
+     "topic": {
+      "name": "omg"
+     }
+    },
+    {
+     "topic": {
+      "name": "robotics"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastdds"
+     }
+    },
+    {
+     "topic": {
+      "name": "distributed-systems"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5fffb06c38252082b6ea49cdee7be64842850c7b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/20296703/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 155,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "window": {
+  "window_id": "2025Q2-01",
+  "stratum": "2025Q2",
+  "offset_minute": 290,
+  "start": "2025-04-01T04:50:00Z",
+  "end_exclusive": "2025-04-01T04:51:00Z"
+ },
+ "rows": [
+  {
+   "repo": "liamhays/ublox",
+   "number": 9,
+   "issue_id": 2962229287,
+   "created_at": "2025-04-01T04:50:07Z"
+  },
+  {
+   "repo": "zlincoln/allura-portfolio-site",
+   "number": 2,
+   "issue_id": 2962229289,
+   "created_at": "2025-04-01T04:50:07Z"
+  },
+  {
+   "repo": "tiagohillebrandt/aerofetch",
+   "number": 16,
+   "issue_id": 2962229285,
+   "created_at": "2025-04-01T04:50:07Z"
+  },
+  {
+   "repo": "Flow-Launcher/Flow.Launcher",
+   "number": 3409,
+   "issue_id": 2962229275,
+   "created_at": "2025-04-01T04:50:07Z"
+  },
+  {
+   "repo": "AY2425S2-CS2103T-T12-3/tp",
+   "number": 154,
+   "issue_id": 2962229314,
+   "created_at": "2025-04-01T04:50:08Z"
+  },
+  {
+   "repo": "Capsize-Games/airunner",
+   "number": 1222,
+   "issue_id": 2962229352,
+   "created_at": "2025-04-01T04:50:10Z"
+  },
+  {
+   "repo": "cheeseum-mods/possums",
+   "number": 1,
+   "issue_id": 2962229429,
+   "created_at": "2025-04-01T04:50:12Z"
+  },
+  {
+   "repo": "akfamily/akshare",
+   "number": 6014,
+   "issue_id": 2962229445,
+   "created_at": "2025-04-01T04:50:13Z"
+  },
+  {
+   "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+   "number": 113467,
+   "issue_id": 2962229556,
+   "created_at": "2025-04-01T04:50:17Z"
+  },
+  {
+   "repo": "navadhiti/upptime",
+   "number": 5747,
+   "issue_id": 2962229633,
+   "created_at": "2025-04-01T04:50:21Z"
+  },
+  {
+   "repo": "CyPwn/CyPwnStatus",
+   "number": 1946,
+   "issue_id": 2962229777,
+   "created_at": "2025-04-01T04:50:26Z"
+  },
+  {
+   "repo": "cheeseum-mods/possums",
+   "number": 2,
+   "issue_id": 2962229890,
+   "created_at": "2025-04-01T04:50:30Z"
+  },
+  {
+   "repo": "oasisprotocol/sapphire-paratime",
+   "number": 556,
+   "issue_id": 2962229909,
+   "created_at": "2025-04-01T04:50:31Z"
+  },
+  {
+   "repo": "IDNI/tau-lang",
+   "number": 26,
+   "issue_id": 2962229926,
+   "created_at": "2025-04-01T04:50:32Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1252,
+   "issue_id": 2962230107,
+   "created_at": "2025-04-01T04:50:40Z"
+  },
+  {
+   "repo": "SimonSchneider/chore-tracker",
+   "number": 14,
+   "issue_id": 2962230125,
+   "created_at": "2025-04-01T04:50:41Z"
+  },
+  {
+   "repo": "real-stanford/diffusion_policy",
+   "number": 144,
+   "issue_id": 2962230147,
+   "created_at": "2025-04-01T04:50:42Z"
+  },
+  {
+   "repo": "zlincoln/allura-portfolio-site",
+   "number": 3,
+   "issue_id": 2962230142,
+   "created_at": "2025-04-01T04:50:42Z"
+  },
+  {
+   "repo": "nowarp/misti",
+   "number": 343,
+   "issue_id": 2962230152,
+   "created_at": "2025-04-01T04:50:43Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1253,
+   "issue_id": 2962230156,
+   "created_at": "2025-04-01T04:50:43Z"
+  },
+  {
+   "repo": "v79/ProjectKuiper",
+   "number": 69,
+   "issue_id": 2962230161,
+   "created_at": "2025-04-01T04:50:43Z"
+  },
+  {
+   "repo": "4nswer-me/RetroGPT",
+   "number": 120,
+   "issue_id": 2962230191,
+   "created_at": "2025-04-01T04:50:45Z"
+  },
+  {
+   "repo": "coreruleset/coreruleset",
+   "number": 4074,
+   "issue_id": 2962230189,
+   "created_at": "2025-04-01T04:50:45Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1254,
+   "issue_id": 2962230238,
+   "created_at": "2025-04-01T04:50:47Z"
+  },
+  {
+   "repo": "i-celeste-aurora/m-ailabs-dataset",
+   "number": 7,
+   "issue_id": 2962230232,
+   "created_at": "2025-04-01T04:50:47Z"
+  },
+  {
+   "repo": "kubernetes-client/javascript",
+   "number": 2342,
+   "issue_id": 2962230266,
+   "created_at": "2025-04-01T04:50:49Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1255,
+   "issue_id": 2962230301,
+   "created_at": "2025-04-01T04:50:50Z"
+  },
+  {
+   "repo": "Deech08/whampy",
+   "number": 19,
+   "issue_id": 2962230369,
+   "created_at": "2025-04-01T04:50:53Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1256,
+   "issue_id": 2962230351,
+   "created_at": "2025-04-01T04:50:53Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1257,
+   "issue_id": 2962230425,
+   "created_at": "2025-04-01T04:50:56Z"
+  },
+  {
+   "repo": "zucca-devops-tooling/gradle-publisher",
+   "number": 5,
+   "issue_id": 2962230424,
+   "created_at": "2025-04-01T04:50:56Z"
+  },
+  {
+   "repo": "satpatisujan/icaros-uptime-qa",
+   "number": 1258,
+   "issue_id": 2962230486,
+   "created_at": "2025-04-01T04:50:58Z"
+  },
+  {
+   "repo": "AI-Coach-PT/ExerSights",
+   "number": 209,
+   "issue_id": 2962230495,
+   "created_at": "2025-04-01T04:50:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-04-01T04:50:00Z",
+   "end_exclusive": "2025-04-01T04:51:00Z",
+   "total_count": 33,
+   "incomplete_results": false,
+   "enumerated": 33
+  }
+ ]
+}

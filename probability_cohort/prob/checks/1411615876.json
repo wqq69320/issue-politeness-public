@@ -1,0 +1,48 @@
+{
+ "repo": "pagorainvestmentss/aura-nupcial",
+ "repo_id": 1411615876,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pagorainvestmentss/aura-nupcial",
+  "databaseId": 1411615876,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Aura Nupcial - convites de casamento digitais (Vite + React + TS)",
+  "createdAt": "2026-10-09T09:41:50Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 33
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "691ddb804b1bafd2f14da461a25fbab904dfbee7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1411615876/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

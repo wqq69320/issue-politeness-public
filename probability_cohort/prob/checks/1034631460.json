@@ -1,0 +1,17 @@
+{
+ "repo": "zzmtsvv/papers-feed",
+ "repo_id": 1034631460,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "zzmtsvv/papers-feed",
+  "exclude": true,
+  "reason": "Research paper reading feed; independent issue samples store paper or interaction records.",
+  "url": "https://github.com/zzmtsvv/papers-feed",
+  "evidence_urls": [
+   "https://github.com/zzmtsvv/papers-feed/issues/1",
+   "https://github.com/zzmtsvv/papers-feed/issues/30",
+   "https://github.com/zzmtsvv/papers-feed/issues/29"
+  ]
+ }
+}

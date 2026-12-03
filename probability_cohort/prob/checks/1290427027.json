@@ -1,0 +1,66 @@
+{
+ "repo": "Particle-Academy/prism",
+ "repo_id": 1290427027,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 51
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Particle-Academy/prism",
+  "databaseId": 1290427027,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A unified interface for working with LLMs in Laravel",
+  "createdAt": "2026-07-05T23:59:47Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 103
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "llms"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "030a8496a13a09dcadf58bf4c0b5215a5eafe6ee"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1290427027/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

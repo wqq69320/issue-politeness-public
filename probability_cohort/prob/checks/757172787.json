@@ -1,0 +1,37 @@
+{
+ "repo": "dotnet/ai-samples",
+ "repo_id": 757172787,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 757172787,
+  "nameWithOwner": "dotnet/ai-samples",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-02-14T00:00:22Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b4933e6302edc4840c69164679199c81b1d898ad"
+   }
+  },
+  "recent": {
+   "totalCount": 16
+  }
+ }
+}

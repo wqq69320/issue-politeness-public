@@ -1,0 +1,17 @@
+{
+ "repo": "uniab/upptime",
+ "repo_id": 482142019,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "uniab/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/uniab/upptime",
+  "evidence_urls": [
+   "https://github.com/uniab/upptime/issues/871",
+   "https://github.com/uniab/upptime/issues/1070",
+   "https://github.com/uniab/upptime/issues/1069"
+  ]
+ }
+}

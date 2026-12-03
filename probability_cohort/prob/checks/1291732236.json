@@ -1,0 +1,50 @@
+{
+ "repo": "jjbaumert/OgreNotes",
+ "repo_id": 1291732236,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jjbaumert/OgreNotes",
+  "databaseId": 1291732236,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Clean-room collaborative document/spreadsheet/chat platform in Rust",
+  "createdAt": "2026-07-07T03:57:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 134
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d5588578d9cec5a04030b8a790926760a4c3606f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1291732236/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 134
+}

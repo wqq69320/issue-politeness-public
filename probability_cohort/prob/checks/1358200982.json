@@ -1,0 +1,50 @@
+{
+ "repo": "samdu/topo",
+ "repo_id": 1358200982,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "samdu/topo",
+  "databaseId": 1358200982,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "One always-on mind per person, every Apple device a limb. Open, not-for-profit.",
+  "createdAt": "2026-09-05T13:06:56Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 295
+  },
+  "primaryLanguage": {
+   "name": "Swift"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4c510998411f861f94a0a995fb898b9c5baf3667"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1358200982/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 188
+}

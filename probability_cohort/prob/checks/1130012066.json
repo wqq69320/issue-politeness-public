@@ -1,0 +1,99 @@
+{
+ "repo": "BlackRoad-AI/blackroad-ai-memory-bridge",
+ "repo_id": 1130012066,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BlackRoad-AI/blackroad-ai-memory-bridge",
+  "databaseId": 1130012066,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "[MEMORY] system integration for BlackRoad AI models - enables collaboration and context",
+  "createdAt": "2026-01-07T22:47:35Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1249
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "blackroad"
+     }
+    },
+    {
+     "topic": {
+      "name": "blackroad-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "artificial-intelligence"
+     }
+    },
+    {
+     "topic": {
+      "name": "black-road"
+     }
+    },
+    {
+     "topic": {
+      "name": "edge-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "machine-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "ollama"
+     }
+    },
+    {
+     "topic": {
+      "name": "blackroad-ecosystem"
+     }
+    },
+    {
+     "topic": {
+      "name": "pave-tomorrow"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "68232d797be52c8fd8ee144e4022a348f9c5377f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1130012066/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

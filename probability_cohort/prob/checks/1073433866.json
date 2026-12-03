@@ -1,0 +1,76 @@
+{
+ "repo": "siddharthvaddem/openscreen",
+ "repo_id": 1073433866,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 51,
+  "2026Q1": 78,
+  "2026Q2": 176,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "siddharthvaddem/openscreen",
+  "databaseId": 1073433866,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+  "createdAt": "2025-10-10T05:36:55Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 368
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "pixijs"
+     }
+    },
+    {
+     "topic": {
+      "name": "screen-recorder"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "screen-capture"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ca8104c279da0d4b4481ec992ff103949e22c772"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1073433866/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 368
+}

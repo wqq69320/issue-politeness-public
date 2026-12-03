@@ -1,0 +1,248 @@
+{
+ "window": {
+  "window_id": "2025Q1-01",
+  "stratum": "2025Q1",
+  "offset_minute": 13933,
+  "start": "2025-01-10T16:13:00Z",
+  "end_exclusive": "2025-01-10T16:14:00Z"
+ },
+ "rows": [
+  {
+   "repo": "slucaci/book_store",
+   "number": 13,
+   "issue_id": 2780548937,
+   "created_at": "2025-01-10T16:13:00Z"
+  },
+  {
+   "repo": "pluim003/upptime",
+   "number": 7770,
+   "issue_id": 2780548987,
+   "created_at": "2025-01-10T16:13:01Z"
+  },
+  {
+   "repo": "NethServer/nethsecurity",
+   "number": 1014,
+   "issue_id": 2780549026,
+   "created_at": "2025-01-10T16:13:02Z"
+  },
+  {
+   "repo": "ebi-ait/submissions-workstream",
+   "number": 52,
+   "issue_id": 2780549085,
+   "created_at": "2025-01-10T16:13:04Z"
+  },
+  {
+   "repo": "slucaci/book_store",
+   "number": 14,
+   "issue_id": 2780549198,
+   "created_at": "2025-01-10T16:13:07Z"
+  },
+  {
+   "repo": "Utkarsh973/LIBRARY-MANAGEMENT-SYSTEM",
+   "number": 3,
+   "issue_id": 2780549315,
+   "created_at": "2025-01-10T16:13:11Z"
+  },
+  {
+   "repo": "NeDaA-HuSsEiN/cd13461-github-actions-project-starter",
+   "number": 4,
+   "issue_id": 2780549341,
+   "created_at": "2025-01-10T16:13:12Z"
+  },
+  {
+   "repo": "KhronosGroup/Vulkan-ValidationLayers",
+   "number": 9199,
+   "issue_id": 2780549680,
+   "created_at": "2025-01-10T16:13:14Z"
+  },
+  {
+   "repo": "Chromeninja/test_squadron_discord_bot",
+   "number": 55,
+   "issue_id": 2780549761,
+   "created_at": "2025-01-10T16:13:16Z"
+  },
+  {
+   "repo": "slucaci/book_store",
+   "number": 15,
+   "issue_id": 2780549800,
+   "created_at": "2025-01-10T16:13:17Z"
+  },
+  {
+   "repo": "AlexanderK88/c11_examensarbete_FE",
+   "number": 16,
+   "issue_id": 2780549779,
+   "created_at": "2025-01-10T16:13:17Z"
+  },
+  {
+   "repo": "pejotes/upptime",
+   "number": 4885,
+   "issue_id": 2780549885,
+   "created_at": "2025-01-10T16:13:20Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 19348,
+   "issue_id": 2780549902,
+   "created_at": "2025-01-10T16:13:21Z"
+  },
+  {
+   "repo": "blackdover/gitalk-comments",
+   "number": 2,
+   "issue_id": 2780549961,
+   "created_at": "2025-01-10T16:13:23Z"
+  },
+  {
+   "repo": "slucaci/book_store",
+   "number": 16,
+   "issue_id": 2780550040,
+   "created_at": "2025-01-10T16:13:25Z"
+  },
+  {
+   "repo": "petersonsenadevs/jornalia-api",
+   "number": 42,
+   "issue_id": 2780550066,
+   "created_at": "2025-01-10T16:13:26Z"
+  },
+  {
+   "repo": "ModificationStation/StationAPI",
+   "number": 148,
+   "issue_id": 2780550082,
+   "created_at": "2025-01-10T16:13:27Z"
+  },
+  {
+   "repo": "zacharee/Bifrost",
+   "number": 308,
+   "issue_id": 2780550211,
+   "created_at": "2025-01-10T16:13:31Z"
+  },
+  {
+   "repo": "alliancewebteam/uptime",
+   "number": 498,
+   "issue_id": 2780550222,
+   "created_at": "2025-01-10T16:13:31Z"
+  },
+  {
+   "repo": "rapyuta-robotics/turtlebot3-UE",
+   "number": 92,
+   "issue_id": 2780550264,
+   "created_at": "2025-01-10T16:13:32Z"
+  },
+  {
+   "repo": "slucaci/book_store",
+   "number": 17,
+   "issue_id": 2780550318,
+   "created_at": "2025-01-10T16:13:34Z"
+  },
+  {
+   "repo": "free-audio/clap-host",
+   "number": 51,
+   "issue_id": 2780550363,
+   "created_at": "2025-01-10T16:13:35Z"
+  },
+  {
+   "repo": "cbor-wg/cbor-packed",
+   "number": 23,
+   "issue_id": 2780550360,
+   "created_at": "2025-01-10T16:13:35Z"
+  },
+  {
+   "repo": "Richfletch92/Code-Star",
+   "number": 8,
+   "issue_id": 2786958809,
+   "created_at": "2025-01-10T16:13:37Z"
+  },
+  {
+   "repo": "AlexanderK88/c11_examensarbete_FE",
+   "number": 17,
+   "issue_id": 2780550882,
+   "created_at": "2025-01-10T16:13:42Z"
+  },
+  {
+   "repo": "sonquangtrung910/Thuat-Toan-Dijkstra",
+   "number": 1,
+   "issue_id": 2780550907,
+   "created_at": "2025-01-10T16:13:43Z"
+  },
+  {
+   "repo": "sars-cov-2-variants/lineage-proposals",
+   "number": 2354,
+   "issue_id": 2780550971,
+   "created_at": "2025-01-10T16:13:45Z"
+  },
+  {
+   "repo": "SLOths4/DoDomuDojade",
+   "number": 14,
+   "issue_id": 2780551003,
+   "created_at": "2025-01-10T16:13:46Z"
+  },
+  {
+   "repo": "ryansolid/dom-expressions",
+   "number": 392,
+   "issue_id": 2780550991,
+   "created_at": "2025-01-10T16:13:46Z"
+  },
+  {
+   "repo": "MattSScott/PlatformOcean",
+   "number": 37,
+   "issue_id": 2780551045,
+   "created_at": "2025-01-10T16:13:47Z"
+  },
+  {
+   "repo": "metrophilly/docs.metrophilly.org",
+   "number": 196,
+   "issue_id": 2780551029,
+   "created_at": "2025-01-10T16:13:47Z"
+  },
+  {
+   "repo": "syjung6967/upptime",
+   "number": 50,
+   "issue_id": 2780551065,
+   "created_at": "2025-01-10T16:13:48Z"
+  },
+  {
+   "repo": "gravitl/netmaker",
+   "number": 3295,
+   "issue_id": 2780551099,
+   "created_at": "2025-01-10T16:13:49Z"
+  },
+  {
+   "repo": "qoretechnologies/qore",
+   "number": 4918,
+   "issue_id": 2780551168,
+   "created_at": "2025-01-10T16:13:51Z"
+  },
+  {
+   "repo": "ComPlat/ChemistryKnowledgeBase",
+   "number": 286,
+   "issue_id": 2780551156,
+   "created_at": "2025-01-10T16:13:51Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 19349,
+   "issue_id": 2780551228,
+   "created_at": "2025-01-10T16:13:53Z"
+  },
+  {
+   "repo": "cosminaco/Guru99-Banking-Project",
+   "number": 4,
+   "issue_id": 2780551270,
+   "created_at": "2025-01-10T16:13:54Z"
+  },
+  {
+   "repo": "ebi-ait/submissions-workstream",
+   "number": 53,
+   "issue_id": 2780551334,
+   "created_at": "2025-01-10T16:13:56Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-01-10T16:13:00Z",
+   "end_exclusive": "2025-01-10T16:14:00Z",
+   "total_count": 38,
+   "incomplete_results": false,
+   "enumerated": 38
+  }
+ ]
+}

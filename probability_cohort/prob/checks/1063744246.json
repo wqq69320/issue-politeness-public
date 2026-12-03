@@ -1,0 +1,50 @@
+{
+ "repo": "kwegrz/ephemeral-broker",
+ "repo_id": 1063744246,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "kwegrz/ephemeral-broker",
+  "databaseId": 1063744246,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-25T04:08:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 36
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c7b5c03f4d642e4f95f8a0ac6e9643caae0af9a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1063744246/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 36
+}

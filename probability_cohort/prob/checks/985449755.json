@@ -1,0 +1,48 @@
+{
+ "repo": "concerned-us-citizen/protest-map",
+ "repo_id": 985449755,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "concerned-us-citizen/protest-map",
+  "databaseId": 985449755,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-05-17T19:36:16Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 175
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a37861fb94ab82fd50a1a3c90a9831ce8d3f00e7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/985449755/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

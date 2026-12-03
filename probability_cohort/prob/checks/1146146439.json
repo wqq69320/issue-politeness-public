@@ -1,0 +1,99 @@
+{
+ "repo": "JacobMitchell088/EcoRisk-AI",
+ "repo_id": 1146146439,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "JacobMitchell088/EcoRisk-AI",
+  "databaseId": 1146146439,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI powered endangered species screening for Illinois construction sites. GBIF biodiversity data, Redis caching, and OpenAI ecological analysis all seamlessly delivered to users",
+  "createdAt": "2026-01-30T17:24:40Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 47
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "bot-protection"
+     }
+    },
+    {
+     "topic": {
+      "name": "cloudflare"
+     }
+    },
+    {
+     "topic": {
+      "name": "construction-site"
+     }
+    },
+    {
+     "topic": {
+      "name": "endangered-species"
+     }
+    },
+    {
+     "topic": {
+      "name": "environment"
+     }
+    },
+    {
+     "topic": {
+      "name": "gbif"
+     }
+    },
+    {
+     "topic": {
+      "name": "maptiler"
+     }
+    },
+    {
+     "topic": {
+      "name": "planning"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2d973c6dd01b302b301af2d47b13c33f698a615f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1146146439/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

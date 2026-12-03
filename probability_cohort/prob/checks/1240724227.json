@@ -1,0 +1,48 @@
+{
+ "repo": "SecureBananaLabs/bug-bounty",
+ "repo_id": 1240724227,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2538,
+  "2026Q3": 1226
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SecureBananaLabs/bug-bounty",
+  "databaseId": 1240724227,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-05-16T13:43:49Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 4215
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c8b1db4a4b3cdab2694815db9e29a6c2fe92bcba"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1240724227/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4176
+}

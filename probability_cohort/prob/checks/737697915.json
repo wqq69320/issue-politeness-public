@@ -1,0 +1,46 @@
+{
+ "repo": "Zeldruck/Albion-Online-ZQRadar",
+ "repo_id": 737697915,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 7,
+  "2025Q3": 7,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 737697915,
+  "nameWithOwner": "Zeldruck/Albion-Online-ZQRadar",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-01-01T06:00:55Z",
+  "description": "Free Albion Online Radar",
+  "primaryLanguage": {
+   "name": "EJS"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ccadcda29085d817c9c89ce6615c8543480d21d3"
+   }
+  },
+  "recent": {
+   "totalCount": 33
+  }
+ },
+ "frame_path": "screen-cache-v1/737697915/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

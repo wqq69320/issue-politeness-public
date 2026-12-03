@@ -1,0 +1,48 @@
+{
+ "repo": "mephi-team/admin-bot",
+ "repo_id": 1112377172,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mephi-team/admin-bot",
+  "databaseId": 1112377172,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-12-08T14:41:09Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 46
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cf01ba3d69ecbfb180d9549c2cf6f30330d88a65"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1112377172/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46
+}

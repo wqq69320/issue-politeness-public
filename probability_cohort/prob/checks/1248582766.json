@@ -1,0 +1,96 @@
+{
+ "repo": "tv-winsen-luhe/meisterschaften",
+ "repo_id": 1248582766,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 45,
+  "2026Q3": 61
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tv-winsen-luhe/meisterschaften",
+  "databaseId": 1248582766,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Winsener Meisterschaften 2026 - Event-Site für die Vereinsmeisterschaft von TV Winsen/Luhe und TSV Winsen am 22./23.08.2026",
+  "createdAt": "2026-05-24T20:40:31Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 159
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "astro"
+     }
+    },
+    {
+     "topic": {
+      "name": "cloudflare-workers"
+     }
+    },
+    {
+     "topic": {
+      "name": "event-website"
+     }
+    },
+    {
+     "topic": {
+      "name": "static-site"
+     }
+    },
+    {
+     "topic": {
+      "name": "tailwindcss"
+     }
+    },
+    {
+     "topic": {
+      "name": "tennis"
+     }
+    },
+    {
+     "topic": {
+      "name": "tournament"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "vereinsmeisterschaft"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f74e8dc487c6b48091740ea87277735006e7bdda"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1248582766/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 159
+}

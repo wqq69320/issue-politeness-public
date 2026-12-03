@@ -1,0 +1,56 @@
+{
+ "repo": "the-cascade-protocol/cascade-bridge-spec",
+ "repo_id": 1359555002,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "the-cascade-protocol/cascade-bridge-spec",
+  "databaseId": 1359555002,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The Cascade Bridge Specification: the contract every Cascade Bridge Adapter and Bridge implementation follows. Draft.",
+  "createdAt": "2026-09-06T22:33:35Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 135
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cascade-protocol-v2"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "108754d469c4db01fd8341c22e79d7655046ea14"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1359555002/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 88
+}

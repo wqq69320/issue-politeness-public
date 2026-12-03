@@ -1,0 +1,48 @@
+{
+ "repo": "iAmSomething/idol-song-app",
+ "repo_id": 1174215436,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "iAmSomething/idol-song-app",
+  "databaseId": 1174215436,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-06T07:34:05Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 467
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "07a6ca5fe9c71f3b39bbbf13f2059efc7262cba2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1174215436/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

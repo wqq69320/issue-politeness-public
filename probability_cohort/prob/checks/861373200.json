@@ -1,0 +1,17 @@
+{
+ "repo": "h4arn/upptime",
+ "repo_id": 861373200,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "h4arn/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/h4arn/upptime",
+  "evidence_urls": [
+   "https://github.com/h4arn/upptime/issues/445",
+   "https://github.com/h4arn/upptime/issues/446",
+   "https://github.com/h4arn/upptime/issues/473"
+  ]
+ }
+}

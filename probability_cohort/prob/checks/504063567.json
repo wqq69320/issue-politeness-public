@@ -1,0 +1,204 @@
+{
+ "repo": "IgniteUI/igniteui-theming",
+ "repo_id": 504063567,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 38,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 12,
+  "2025Q3": 4,
+  "2025Q4": 3,
+  "2026Q1": 5,
+  "2026Q2": 3,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 385,
+   "created_at": "2025-01-29T21:55:17Z"
+  },
+  {
+   "number": 434,
+   "created_at": "2025-05-30T15:16:43Z"
+  },
+  {
+   "number": 470,
+   "created_at": "2025-09-15T14:35:08Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2026-06-17T10:52:16Z"
+  },
+  {
+   "number": 649,
+   "created_at": "2026-10-26T12:02:56Z"
+  },
+  {
+   "number": 428,
+   "created_at": "2025-05-19T14:46:53Z"
+  },
+  {
+   "number": 553,
+   "created_at": "2026-03-20T22:14:31Z"
+  },
+  {
+   "number": 610,
+   "created_at": "2026-09-30T20:43:30Z"
+  },
+  {
+   "number": 433,
+   "created_at": "2025-05-30T13:16:17Z"
+  },
+  {
+   "number": 421,
+   "created_at": "2025-05-07T10:23:16Z"
+  },
+  {
+   "number": 399,
+   "created_at": "2025-03-18T08:05:18Z"
+  },
+  {
+   "number": 499,
+   "created_at": "2025-11-14T09:54:54Z"
+  },
+  {
+   "number": 440,
+   "created_at": "2025-05-30T13:59:35Z"
+  },
+  {
+   "number": 536,
+   "created_at": "2026-02-20T08:19:36Z"
+  },
+  {
+   "number": 494,
+   "created_at": "2025-11-07T10:42:06Z"
+  },
+  {
+   "number": 540,
+   "created_at": "2026-02-24T14:45:19Z"
+  },
+  {
+   "number": 416,
+   "created_at": "2025-04-25T09:37:37Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2025-06-26T13:26:33Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2026-07-01T10:47:09Z"
+  },
+  {
+   "number": 414,
+   "created_at": "2025-04-14T12:15:25Z"
+  },
+  {
+   "number": 473,
+   "created_at": "2025-09-30T15:15:46Z"
+  },
+  {
+   "number": 568,
+   "created_at": "2026-04-17T12:04:00Z"
+  },
+  {
+   "number": 624,
+   "created_at": "2026-10-20T08:39:27Z"
+  },
+  {
+   "number": 422,
+   "created_at": "2025-05-08T07:47:36Z"
+  },
+  {
+   "number": 376,
+   "created_at": "2025-01-20T08:18:19Z"
+  },
+  {
+   "number": 554,
+   "created_at": "2026-03-21T00:27:56Z"
+  },
+  {
+   "number": 578,
+   "created_at": "2026-06-04T12:50:38Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2025-02-11T14:24:00Z"
+  },
+  {
+   "number": 611,
+   "created_at": "2026-09-30T20:43:33Z"
+  },
+  {
+   "number": 419,
+   "created_at": "2025-05-05T08:05:21Z"
+  },
+  {
+   "number": 465,
+   "created_at": "2025-09-10T14:00:17Z"
+  },
+  {
+   "number": 549,
+   "created_at": "2026-03-17T08:22:39Z"
+  },
+  {
+   "number": 393,
+   "created_at": "2025-03-04T14:34:42Z"
+  },
+  {
+   "number": 519,
+   "created_at": "2025-12-17T12:49:23Z"
+  },
+  {
+   "number": 415,
+   "created_at": "2025-04-15T11:46:37Z"
+  },
+  {
+   "number": 602,
+   "created_at": "2026-09-02T20:58:35Z"
+  },
+  {
+   "number": 412,
+   "created_at": "2025-04-08T15:14:54Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2025-07-02T07:36:09Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 504063567,
+  "nameWithOwner": "IgniteUI/igniteui-theming",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-06-16T07:54:42Z",
+  "description": "A set of Sass mixins, functions, and variables used to create themes for a variety of UI frameworks built by Infragistics.",
+  "primaryLanguage": {
+   "name": "SCSS"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "576956ffaaac3d5de343c0f69f52e7c9d03bfafa"
+   }
+  },
+  "recent": {
+   "totalCount": 108
+  }
+ },
+ "frame_path": "screen-cache-v1/504063567/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 93,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "liquidjestr-bot/skills-merge-of-legends-build",
+ "repo_id": 1257346744,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "liquidjestr-bot/skills-merge-of-legends-build",
+  "databaseId": 1257346744,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Quest: Merge of legends",
+  "createdAt": "2026-06-02T15:37:54Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 61
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d21913fd13c0a680815b561978c87f60e07db46f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1257346744/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 61
+}

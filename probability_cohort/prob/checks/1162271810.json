@@ -1,0 +1,101 @@
+{
+ "repo": "dwamianm/prism",
+ "repo_id": 1162271810,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dwamianm/prism",
+  "databaseId": 1162271810,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open-source memory for robots and AI agents. The engine behind Nenavi. It shows the source of a memory and keeps its history when your app makes a correction. Our promise: the newest truth wins.",
+  "createdAt": "2026-02-20T04:00:13Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 318
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "duckdb"
+     }
+    },
+    {
+     "topic": {
+      "name": "event-sourcing"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "memory"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "vector-search"
+     }
+    },
+    {
+     "topic": {
+      "name": "prme"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-memory"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2fe3513c5ba80132846fff9c6ce818097bf979d0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1162271810/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 181
+}

@@ -1,0 +1,17 @@
+{
+ "repo": "Nikoheld/fasrv-status",
+ "repo_id": 1319355926,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "Nikoheld/fasrv-status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/Nikoheld/fasrv-status",
+  "evidence_urls": [
+   "https://github.com/Nikoheld/fasrv-status/issues/3642",
+   "https://github.com/Nikoheld/fasrv-status/issues/5757",
+   "https://github.com/Nikoheld/fasrv-status/issues/17015"
+  ]
+ }
+}

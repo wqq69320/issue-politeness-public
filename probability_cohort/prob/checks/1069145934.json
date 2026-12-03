@@ -1,0 +1,48 @@
+{
+ "repo": "peereeeet/BACKEND-PROYECTO-EA",
+ "repo_id": 1069145934,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "peereeeet/BACKEND-PROYECTO-EA",
+  "databaseId": 1069145934,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-10-03T13:27:35Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 44
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3f23e150430cf0c7022cfe87be0ef536e6452d95"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1069145934/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 44
+}

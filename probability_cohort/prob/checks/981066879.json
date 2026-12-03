@@ -1,0 +1,17 @@
+{
+ "repo": "DeveloperAcademy-POSTECH/2025-SSG-M2",
+ "repo_id": 981066879,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "DeveloperAcademy-POSTECH/2025-SSG-M2",
+  "exclude": true,
+  "reason": "Swift study group knowledge-sharing notebooks, with named student-topic tickets.",
+  "url": "https://github.com/DeveloperAcademy-POSTECH/2025-SSG-M2",
+  "evidence_urls": [
+   "https://github.com/DeveloperAcademy-POSTECH/2025-SSG-M2/issues/59",
+   "https://github.com/DeveloperAcademy-POSTECH/2025-SSG-M2/issues/81",
+   "https://github.com/DeveloperAcademy-POSTECH/2025-SSG-M2/issues/80"
+  ]
+ }
+}

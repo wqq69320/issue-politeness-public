@@ -1,0 +1,48 @@
+{
+ "repo": "data-insider-nyc/sori",
+ "repo_id": 1184836385,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "data-insider-nyc/sori",
+  "databaseId": 1184836385,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "우리의 이야기, 우리의 소리 | 미국 한인들이 만들어가는 커뮤니티 — 어디서든, 누구든",
+  "createdAt": "2026-03-18T01:24:39Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 39
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9a205552172e1092de68d80510f3a1aacadc16b7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1184836385/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 39
+}

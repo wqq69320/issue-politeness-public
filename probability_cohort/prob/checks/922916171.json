@@ -1,0 +1,48 @@
+{
+ "repo": "johansolbakken/benchmark",
+ "repo_id": 922916171,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 922916171,
+  "nameWithOwner": "johansolbakken/benchmark",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-27T10:19:20Z",
+  "description": "A repository for benchmarking Optimistic Order-Preserving Hash Join (OOHJ) in MySQL using the Join Order Benchmark (JOB). Part of a Master’s thesis project, it includes scripts for setting up the database, running SQL queries, and evaluating performance.",
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b7e68fc6a965e8011c31ebf8fe4bf27992f63ed3"
+   }
+  },
+  "recent": {
+   "totalCount": 22
+  }
+ },
+ "frame_path": "screen-cache-v1/922916171/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

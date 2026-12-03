@@ -1,0 +1,48 @@
+{
+ "repo": "AleexanderrJ/Projektmetodik-uppgift-1",
+ "repo_id": 1253245099,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "AleexanderrJ/Projektmetodik-uppgift-1",
+  "databaseId": 1253245099,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Grön IT-policy",
+  "createdAt": "2026-05-29T09:23:01Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 35
+  },
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d3b28ac15de84e2dad027647937f735646f010de"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1253245099/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

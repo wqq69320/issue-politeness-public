@@ -1,0 +1,81 @@
+{
+ "repo": "benc-uk/kubeview",
+ "repo_id": 171526450,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 2,
+  "2025Q4": 1,
+  "2026Q1": 2,
+  "2026Q2": 2,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "benc-uk/kubeview",
+  "databaseId": 171526450,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "KubeView is a Kubernetes cluster visualization tool that provides a graphical representation of your cluster's resources and their relationships",
+  "createdAt": "2019-02-19T18:23:55Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 78
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "monitoring"
+     }
+    },
+    {
+     "topic": {
+      "name": "dashboard"
+     }
+    },
+    {
+     "topic": {
+      "name": "vuejs"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "spa"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0298cc9791f253c27d700badabb0bd0b77da579d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/171526450/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

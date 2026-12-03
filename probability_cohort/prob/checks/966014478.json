@@ -1,0 +1,48 @@
+{
+ "repo": "Heavrnl/nexus-terminal",
+ "repo_id": 966014478,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 4,
+  "2025Q3": 3,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 966014478,
+  "nameWithOwner": "Heavrnl/nexus-terminal",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-14T09:12:55Z",
+  "description": " 一款现代化的 Web SSH / RDP / VNC 客户端，提供独立桌面端，支持人机验证、2FA、界面定制、操作审计等强大功能。",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "afcf13662e438d4e5b4ca14de8e2cb34728567fb"
+   }
+  },
+  "recent": {
+   "totalCount": 119
+  }
+ },
+ "frame_path": "screen-cache-v1/966014478/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 98
+}

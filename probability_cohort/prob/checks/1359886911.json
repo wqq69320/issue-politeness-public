@@ -1,0 +1,46 @@
+{
+ "repo": "musaabMD/preventivemedicine",
+ "repo_id": 1359886911,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "musaabMD/preventivemedicine",
+  "databaseId": 1359886911,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-07T07:08:41Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 405
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fbf5e02a2c2a5cf02859b595d419ce677591272f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1359886911/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 405
+}

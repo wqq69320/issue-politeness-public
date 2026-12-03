@@ -1,0 +1,290 @@
+{
+ "window": {
+  "window_id": "2025Q2-03",
+  "stratum": "2025Q2",
+  "offset_minute": 53997,
+  "start": "2025-05-08T11:57:00Z",
+  "end_exclusive": "2025-05-08T11:58:00Z"
+ },
+ "rows": [
+  {
+   "repo": "home-assistant/core",
+   "number": 144475,
+   "issue_id": 3048778806,
+   "created_at": "2025-05-08T11:57:01Z"
+  },
+  {
+   "repo": "daniego2/minishell",
+   "number": 85,
+   "issue_id": 3048778896,
+   "created_at": "2025-05-08T11:57:02Z"
+  },
+  {
+   "repo": "unipept/unipept",
+   "number": 1666,
+   "issue_id": 3048779098,
+   "created_at": "2025-05-08T11:57:06Z"
+  },
+  {
+   "repo": "Antonenco/devops-capstone-project",
+   "number": 20,
+   "issue_id": 3048779060,
+   "created_at": "2025-05-08T11:57:06Z"
+  },
+  {
+   "repo": "NixOS/nixpkgs",
+   "number": 405210,
+   "issue_id": 3048779074,
+   "created_at": "2025-05-08T11:57:06Z"
+  },
+  {
+   "repo": "NothingNullNull/XUnity.AutoLLMTranslator",
+   "number": 4,
+   "issue_id": 3048779174,
+   "created_at": "2025-05-08T11:57:08Z"
+  },
+  {
+   "repo": "GlideClient/client",
+   "number": 11,
+   "issue_id": 3048779185,
+   "created_at": "2025-05-08T11:57:08Z"
+  },
+  {
+   "repo": "tutao/tutanota",
+   "number": 8975,
+   "issue_id": 3048779417,
+   "created_at": "2025-05-08T11:57:12Z"
+  },
+  {
+   "repo": "x-extends/vxe-table",
+   "number": 2911,
+   "issue_id": 3048779600,
+   "created_at": "2025-05-08T11:57:15Z"
+  },
+  {
+   "repo": "LibreChat-AI/LibreChat",
+   "number": 7279,
+   "issue_id": 3048779590,
+   "created_at": "2025-05-08T11:57:15Z"
+  },
+  {
+   "repo": "digitalfabrik/integreat-app",
+   "number": 3261,
+   "issue_id": 3048779693,
+   "created_at": "2025-05-08T11:57:17Z"
+  },
+  {
+   "repo": "tact-lang/create-tact",
+   "number": 10,
+   "issue_id": 3048779798,
+   "created_at": "2025-05-08T11:57:20Z"
+  },
+  {
+   "repo": "google/flatbuffers",
+   "number": 8595,
+   "issue_id": 3048779833,
+   "created_at": "2025-05-08T11:57:21Z"
+  },
+  {
+   "repo": "AHP15/playwright-tests",
+   "number": 23,
+   "issue_id": 3048779837,
+   "created_at": "2025-05-08T11:57:21Z"
+  },
+  {
+   "repo": "microsoft/PubSec-Info-Assistant",
+   "number": 986,
+   "issue_id": 3048779857,
+   "created_at": "2025-05-08T11:57:22Z"
+  },
+  {
+   "repo": "eclipse-openj9/openj9",
+   "number": 21823,
+   "issue_id": 3048779875,
+   "created_at": "2025-05-08T11:57:23Z"
+  },
+  {
+   "repo": "layer-3/nitrolite",
+   "number": 59,
+   "issue_id": 3048779900,
+   "created_at": "2025-05-08T11:57:24Z"
+  },
+  {
+   "repo": "pixlie/PixlieAI",
+   "number": 185,
+   "issue_id": 3048779984,
+   "created_at": "2025-05-08T11:57:26Z"
+  },
+  {
+   "repo": "prgrms-be-devcourse/NBE5-7-2-Team02",
+   "number": 6,
+   "issue_id": 3048779999,
+   "created_at": "2025-05-08T11:57:27Z"
+  },
+  {
+   "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+   "number": 118722,
+   "issue_id": 3048780066,
+   "created_at": "2025-05-08T11:57:29Z"
+  },
+  {
+   "repo": "annaaraujoifc/atividade_vue",
+   "number": 14,
+   "issue_id": 3048780103,
+   "created_at": "2025-05-08T11:57:30Z"
+  },
+  {
+   "repo": "layer-3/nitrolite",
+   "number": 60,
+   "issue_id": 3048780095,
+   "created_at": "2025-05-08T11:57:30Z"
+  },
+  {
+   "repo": "Erin-TS/INSY6212_Agile_Architects_Q3.2",
+   "number": 4,
+   "issue_id": 3048780176,
+   "created_at": "2025-05-08T11:57:32Z"
+  },
+  {
+   "repo": "zevano-elzan/Zevano-mobilindo",
+   "number": 1,
+   "issue_id": 3048780281,
+   "created_at": "2025-05-08T11:57:35Z"
+  },
+  {
+   "repo": "17Andri17/ExamTopics-Question-Viewer",
+   "number": 1,
+   "issue_id": 3048780330,
+   "created_at": "2025-05-08T11:57:36Z"
+  },
+  {
+   "repo": "layer-3/nitrolite",
+   "number": 61,
+   "issue_id": 3048780359,
+   "created_at": "2025-05-08T11:57:37Z"
+  },
+  {
+   "repo": "tensorflow/tensorflow",
+   "number": 92955,
+   "issue_id": 3048780469,
+   "created_at": "2025-05-08T11:57:40Z"
+  },
+  {
+   "repo": "GIScience/orstools-qgis-plugin",
+   "number": 308,
+   "issue_id": 3048780461,
+   "created_at": "2025-05-08T11:57:40Z"
+  },
+  {
+   "repo": "Deltares/Ribasim",
+   "number": 2274,
+   "issue_id": 3048780520,
+   "created_at": "2025-05-08T11:57:42Z"
+  },
+  {
+   "repo": "jensrossbach/node-red-contrib-chronos",
+   "number": 228,
+   "issue_id": 3048780582,
+   "created_at": "2025-05-08T11:57:43Z"
+  },
+  {
+   "repo": "ehhermans/cursus4",
+   "number": 16,
+   "issue_id": 3048780670,
+   "created_at": "2025-05-08T11:57:46Z"
+  },
+  {
+   "repo": "ncbi/pubchem-align3d",
+   "number": 2,
+   "issue_id": 3048780701,
+   "created_at": "2025-05-08T11:57:47Z"
+  },
+  {
+   "repo": "SayWess/Musicarr",
+   "number": 11,
+   "issue_id": 3048780799,
+   "created_at": "2025-05-08T11:57:50Z"
+  },
+  {
+   "repo": "SE2025TeamYutori/SE02_Yutnori",
+   "number": 11,
+   "issue_id": 3048780831,
+   "created_at": "2025-05-08T11:57:51Z"
+  },
+  {
+   "repo": "ErnWong/dotfiles",
+   "number": 57,
+   "issue_id": 3048780816,
+   "created_at": "2025-05-08T11:57:51Z"
+  },
+  {
+   "repo": "rubikpi-ai/linux",
+   "number": 10,
+   "issue_id": 3048780884,
+   "created_at": "2025-05-08T11:57:53Z"
+  },
+  {
+   "repo": "cmahnke/christianmahnke",
+   "number": 376,
+   "issue_id": 3048780900,
+   "created_at": "2025-05-08T11:57:53Z"
+  },
+  {
+   "repo": "mitrasheamuskhanal/INS-Tracker",
+   "number": 468,
+   "issue_id": 3048780914,
+   "created_at": "2025-05-08T11:57:53Z"
+  },
+  {
+   "repo": "nikita-x1/LYNXr",
+   "number": 110,
+   "issue_id": 3048780947,
+   "created_at": "2025-05-08T11:57:54Z"
+  },
+  {
+   "repo": "LashikaMoodley0102/Emergency-SOS-App-Caitlyn-and-Lashika",
+   "number": 1,
+   "issue_id": 3048780952,
+   "created_at": "2025-05-08T11:57:55Z"
+  },
+  {
+   "repo": "SunshineStream/Sunshine",
+   "number": 3860,
+   "issue_id": 3048781026,
+   "created_at": "2025-05-08T11:57:57Z"
+  },
+  {
+   "repo": "layer-3/nitrolite",
+   "number": 62,
+   "issue_id": 3048781034,
+   "created_at": "2025-05-08T11:57:57Z"
+  },
+  {
+   "repo": "fga-eps-mds/2025.1-SGI-Docs",
+   "number": 44,
+   "issue_id": 3048781035,
+   "created_at": "2025-05-08T11:57:57Z"
+  },
+  {
+   "repo": "mitrasheamuskhanal/INS-Tracker",
+   "number": 469,
+   "issue_id": 3048781036,
+   "created_at": "2025-05-08T11:57:57Z"
+  },
+  {
+   "repo": "ahmedkaludi/push-notification",
+   "number": 157,
+   "issue_id": 3048781108,
+   "created_at": "2025-05-08T11:57:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-05-08T11:57:00Z",
+   "end_exclusive": "2025-05-08T11:58:00Z",
+   "total_count": 45,
+   "incomplete_results": false,
+   "enumerated": 45
+  }
+ ]
+}

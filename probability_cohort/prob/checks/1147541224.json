@@ -1,0 +1,50 @@
+{
+ "repo": "KestrelSovereignAI/kestrel-sovereign",
+ "repo_id": 1147541224,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "KestrelSovereignAI/kestrel-sovereign",
+  "databaseId": 1147541224,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Constitutional AI Agent Framework with cryptographic identity (DIDs)",
+  "createdAt": "2026-02-01T22:36:34Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2229
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d74c877a260207c6881becb466ef6210390a3a87"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1147541224/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 1748
+}

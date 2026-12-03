@@ -1,0 +1,101 @@
+{
+ "repo": "raymondjames090/flower-ordering-app-angular",
+ "repo_id": 1054214649,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 48,
+  "2025Q4": 133,
+  "2026Q1": 63,
+  "2026Q2": 76,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "raymondjames090/flower-ordering-app-angular",
+  "databaseId": 1054214649,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Flower Ordering App Angular is a fully realized and customizable flower delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "createdAt": "2025-09-10T14:21:03Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 320
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "enatega"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "foodpanda-clone"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace-solution"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-vendor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dc252f1b2c17fafded4336535ac1c740eecdaa96"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1054214649/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 320
+}

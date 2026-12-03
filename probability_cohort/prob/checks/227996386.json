@@ -1,0 +1,46 @@
+{
+ "repo": "ahmedkaludi/push-notification",
+ "repo_id": 227996386,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 8,
+  "2025Q3": 4,
+  "2025Q4": 6,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 227996386,
+  "nameWithOwner": "ahmedkaludi/push-notification",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-12-14T09:18:55Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6150d7b2befc57607586f4cb22bfcf80971ed46d"
+   }
+  },
+  "recent": {
+   "totalCount": 64
+  }
+ },
+ "frame_path": "screen-cache-v1/227996386/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 39
+}

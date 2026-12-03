@@ -1,0 +1,50 @@
+{
+ "repo": "davidortinau/SentenceStudio",
+ "repo_id": 752040657,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "davidortinau/SentenceStudio",
+  "databaseId": 752040657,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Sentence Studio is a language learning application that empowers learners to practice their target language through interactive, AI-powered exercises.",
+  "createdAt": "2024-02-02T22:01:41Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 407
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "67bab84453dbe29ef9b7a2c172d74f999a4c9a44"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/752040657/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 125
+}

@@ -1,0 +1,480 @@
+{
+ "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+ "repo_id": 537167055,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 850,
+ "quarter_counts": {
+  "2025Q1": 108,
+  "2025Q2": 97,
+  "2025Q3": 76,
+  "2025Q4": 168,
+  "2026Q1": 146,
+  "2026Q2": 127,
+  "2026Q3": 103
+ },
+ "pi_issue_given_repo": 0.11764705882352941,
+ "selected": [
+  {
+   "number": 17876,
+   "created_at": "2025-10-06T15:52:47Z"
+  },
+  {
+   "number": 16361,
+   "created_at": "2025-06-12T16:02:56Z"
+  },
+  {
+   "number": 16054,
+   "created_at": "2025-02-05T12:05:16Z"
+  },
+  {
+   "number": 20697,
+   "created_at": "2025-12-04T19:56:50Z"
+  },
+  {
+   "number": 19023,
+   "created_at": "2025-10-27T17:19:39Z"
+  },
+  {
+   "number": 16401,
+   "created_at": "2025-06-26T23:03:38Z"
+  },
+  {
+   "number": 19344,
+   "created_at": "2025-11-02T12:04:23Z"
+  },
+  {
+   "number": 26036,
+   "created_at": "2026-07-27T11:49:32Z"
+  },
+  {
+   "number": 21256,
+   "created_at": "2025-12-20T22:46:43Z"
+  },
+  {
+   "number": 19570,
+   "created_at": "2025-11-07T07:38:35Z"
+  },
+  {
+   "number": 22010,
+   "created_at": "2026-02-01T10:33:06Z"
+  },
+  {
+   "number": 17662,
+   "created_at": "2025-09-25T19:43:23Z"
+  },
+  {
+   "number": 22027,
+   "created_at": "2026-02-01T18:15:19Z"
+  },
+  {
+   "number": 21594,
+   "created_at": "2026-01-15T14:11:54Z"
+  },
+  {
+   "number": 16188,
+   "created_at": "2025-03-23T19:56:11Z"
+  },
+  {
+   "number": 16129,
+   "created_at": "2025-03-02T21:33:26Z"
+  },
+  {
+   "number": 24643,
+   "created_at": "2026-05-25T18:10:24Z"
+  },
+  {
+   "number": 20468,
+   "created_at": "2025-11-28T15:14:38Z"
+  },
+  {
+   "number": 22267,
+   "created_at": "2026-02-08T22:52:20Z"
+  },
+  {
+   "number": 22669,
+   "created_at": "2026-02-20T04:33:59Z"
+  },
+  {
+   "number": 23861,
+   "created_at": "2026-04-09T11:19:14Z"
+  },
+  {
+   "number": 24800,
+   "created_at": "2026-06-02T19:53:30Z"
+  },
+  {
+   "number": 23604,
+   "created_at": "2026-03-24T20:48:42Z"
+  },
+  {
+   "number": 18001,
+   "created_at": "2025-10-10T08:21:06Z"
+  },
+  {
+   "number": 24200,
+   "created_at": "2026-04-28T15:42:49Z"
+  },
+  {
+   "number": 21366,
+   "created_at": "2025-12-26T07:54:04Z"
+  },
+  {
+   "number": 20844,
+   "created_at": "2025-12-09T19:36:15Z"
+  },
+  {
+   "number": 21547,
+   "created_at": "2026-01-06T04:18:23Z"
+  },
+  {
+   "number": 21621,
+   "created_at": "2026-01-19T10:43:51Z"
+  },
+  {
+   "number": 16282,
+   "created_at": "2025-05-10T05:44:12Z"
+  },
+  {
+   "number": 27353,
+   "created_at": "2026-10-16T13:23:11Z"
+  },
+  {
+   "number": 19562,
+   "created_at": "2025-11-06T12:54:55Z"
+  },
+  {
+   "number": 24889,
+   "created_at": "2026-06-05T23:11:55Z"
+  },
+  {
+   "number": 16189,
+   "created_at": "2025-03-23T19:57:15Z"
+  },
+  {
+   "number": 18733,
+   "created_at": "2025-10-24T12:40:44Z"
+  },
+  {
+   "number": 20667,
+   "created_at": "2025-12-04T08:53:13Z"
+  },
+  {
+   "number": 19565,
+   "created_at": "2025-11-06T17:02:20Z"
+  },
+  {
+   "number": 17109,
+   "created_at": "2025-08-18T12:16:11Z"
+  },
+  {
+   "number": 18544,
+   "created_at": "2025-10-21T09:43:51Z"
+  },
+  {
+   "number": 16417,
+   "created_at": "2025-07-05T07:26:39Z"
+  },
+  {
+   "number": 17626,
+   "created_at": "2025-09-23T14:34:31Z"
+  },
+  {
+   "number": 16286,
+   "created_at": "2025-05-12T11:00:26Z"
+  },
+  {
+   "number": 23484,
+   "created_at": "2026-03-20T11:29:13Z"
+  },
+  {
+   "number": 24564,
+   "created_at": "2026-05-20T09:57:24Z"
+  },
+  {
+   "number": 24290,
+   "created_at": "2026-05-04T05:27:48Z"
+  },
+  {
+   "number": 20706,
+   "created_at": "2025-12-04T23:04:30Z"
+  },
+  {
+   "number": 20999,
+   "created_at": "2025-12-13T12:43:39Z"
+  },
+  {
+   "number": 26472,
+   "created_at": "2026-08-18T20:25:11Z"
+  },
+  {
+   "number": 23167,
+   "created_at": "2026-03-10T10:20:06Z"
+  },
+  {
+   "number": 16184,
+   "created_at": "2025-03-22T17:57:00Z"
+  },
+  {
+   "number": 18357,
+   "created_at": "2025-10-16T22:15:37Z"
+  },
+  {
+   "number": 18811,
+   "created_at": "2025-10-25T08:21:06Z"
+  },
+  {
+   "number": 16294,
+   "created_at": "2025-05-16T12:40:46Z"
+  },
+  {
+   "number": 21222,
+   "created_at": "2025-12-19T10:22:08Z"
+  },
+  {
+   "number": 22601,
+   "created_at": "2026-02-18T11:16:34Z"
+  },
+  {
+   "number": 23217,
+   "created_at": "2026-03-11T18:23:59Z"
+  },
+  {
+   "number": 16254,
+   "created_at": "2025-04-24T23:45:45Z"
+  },
+  {
+   "number": 19022,
+   "created_at": "2025-10-27T16:37:39Z"
+  },
+  {
+   "number": 26578,
+   "created_at": "2026-08-26T15:30:12Z"
+  },
+  {
+   "number": 26000,
+   "created_at": "2026-07-24T16:25:33Z"
+  },
+  {
+   "number": 22236,
+   "created_at": "2026-02-08T00:29:07Z"
+  },
+  {
+   "number": 15954,
+   "created_at": "2025-01-02T20:31:31Z"
+  },
+  {
+   "number": 26294,
+   "created_at": "2026-08-07T10:06:31Z"
+  },
+  {
+   "number": 16258,
+   "created_at": "2025-04-28T13:52:23Z"
+  },
+  {
+   "number": 16041,
+   "created_at": "2025-02-01T07:40:25Z"
+  },
+  {
+   "number": 26427,
+   "created_at": "2026-08-15T16:12:15Z"
+  },
+  {
+   "number": 24515,
+   "created_at": "2026-05-17T17:55:14Z"
+  },
+  {
+   "number": 18702,
+   "created_at": "2025-10-23T18:06:23Z"
+  },
+  {
+   "number": 17710,
+   "created_at": "2025-09-28T16:05:36Z"
+  },
+  {
+   "number": 16393,
+   "created_at": "2025-06-24T03:42:27Z"
+  },
+  {
+   "number": 23807,
+   "created_at": "2026-04-06T15:21:24Z"
+  },
+  {
+   "number": 16334,
+   "created_at": "2025-06-01T08:42:15Z"
+  },
+  {
+   "number": 16452,
+   "created_at": "2025-07-12T01:09:26Z"
+  },
+  {
+   "number": 22571,
+   "created_at": "2026-02-17T09:02:22Z"
+  },
+  {
+   "number": 21462,
+   "created_at": "2025-12-31T17:14:30Z"
+  },
+  {
+   "number": 26349,
+   "created_at": "2026-08-09T20:46:08Z"
+  },
+  {
+   "number": 21601,
+   "created_at": "2026-01-17T10:13:28Z"
+  },
+  {
+   "number": 22834,
+   "created_at": "2026-02-25T16:36:08Z"
+  },
+  {
+   "number": 16186,
+   "created_at": "2025-03-22T22:22:58Z"
+  },
+  {
+   "number": 17340,
+   "created_at": "2025-09-03T11:21:04Z"
+  },
+  {
+   "number": 23836,
+   "created_at": "2026-04-08T07:14:21Z"
+  },
+  {
+   "number": 27005,
+   "created_at": "2026-09-23T07:10:21Z"
+  },
+  {
+   "number": 23952,
+   "created_at": "2026-04-14T08:14:17Z"
+  },
+  {
+   "number": 21890,
+   "created_at": "2026-01-27T20:14:03Z"
+  },
+  {
+   "number": 16284,
+   "created_at": "2025-05-10T16:43:32Z"
+  },
+  {
+   "number": 21605,
+   "created_at": "2026-01-18T15:47:28Z"
+  },
+  {
+   "number": 20587,
+   "created_at": "2025-12-01T19:51:45Z"
+  },
+  {
+   "number": 22366,
+   "created_at": "2026-02-11T15:10:06Z"
+  },
+  {
+   "number": 16430,
+   "created_at": "2025-07-10T18:21:18Z"
+  },
+  {
+   "number": 23842,
+   "created_at": "2026-04-08T15:01:04Z"
+  },
+  {
+   "number": 20263,
+   "created_at": "2025-11-22T21:17:01Z"
+  },
+  {
+   "number": 16098,
+   "created_at": "2025-02-21T03:02:16Z"
+  },
+  {
+   "number": 25120,
+   "created_at": "2026-06-17T11:15:27Z"
+  },
+  {
+   "number": 23041,
+   "created_at": "2026-03-06T21:53:08Z"
+  },
+  {
+   "number": 21602,
+   "created_at": "2026-01-17T10:47:18Z"
+  },
+  {
+   "number": 27297,
+   "created_at": "2026-10-12T08:39:11Z"
+  },
+  {
+   "number": 24276,
+   "created_at": "2026-05-03T10:25:06Z"
+  },
+  {
+   "number": 23098,
+   "created_at": "2026-03-08T18:47:24Z"
+  },
+  {
+   "number": 23633,
+   "created_at": "2026-03-26T22:31:55Z"
+  },
+  {
+   "number": 27219,
+   "created_at": "2026-10-07T12:07:20Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+  "databaseId": 537167055,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Debloated fork of the extension \"I don't care about cookies\"",
+  "createdAt": "2022-09-15T18:55:17Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 24339
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "browser-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "chrome-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "firefox"
+     }
+    },
+    {
+     "topic": {
+      "name": "firefox-addon"
+     }
+    },
+    {
+     "topic": {
+      "name": "firefox-extension"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d4728187136f973c9fd59266b7f629a8228ea144"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/537167055/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 8286,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

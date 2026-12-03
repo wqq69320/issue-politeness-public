@@ -1,0 +1,50 @@
+{
+ "repo": "nembutal-sw/meetback",
+ "repo_id": 1340225905,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nembutal-sw/meetback",
+  "databaseId": 1340225905,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "1st_teamProject",
+  "createdAt": "2026-08-20T03:04:28Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 99
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fdc1f0924e6058b0c109323317cdac4669cfd5f7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1340225905/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 99
+}

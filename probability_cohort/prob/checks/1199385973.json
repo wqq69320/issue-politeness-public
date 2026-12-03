@@ -1,0 +1,50 @@
+{
+ "repo": "wavenumber-eng/altium_monkey",
+ "repo_id": 1199385973,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 13,
+  "2026Q3": 49
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "wavenumber-eng/altium_monkey",
+  "databaseId": 1199385973,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Python toolkit and CLI (altium-cruncher / acr) for reading, authoring, analyzing, manufacturing, and rendering Altium Designer files.",
+  "createdAt": "2026-04-02T09:49:29Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 76
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "06650533106beb4eb28e2b6c2488ad073791fce2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1199385973/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 67
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "Gakuto1112/Stormworks-JapaneseTranslation",
+ "repo_id": 406019722,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 406019722,
+  "nameWithOwner": "Gakuto1112/Stormworks-JapaneseTranslation",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-09-13T15:05:14Z",
+  "description": "Stormworks: Build and Rescueを日本語化する翻訳データ",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "02d41d5f6b58bebf42d2ff2358320db0d122cc14"
+   }
+  },
+  "recent": {
+   "totalCount": 32
+  }
+ },
+ "frame_path": "screen-cache-v1/406019722/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

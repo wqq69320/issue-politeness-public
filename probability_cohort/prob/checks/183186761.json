@@ -1,0 +1,50 @@
+{
+ "repo": "razorpay/razorpay-flutter",
+ "repo_id": 183186761,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 10,
+  "2025Q2": 11,
+  "2025Q3": 2,
+  "2025Q4": 9,
+  "2026Q1": 8,
+  "2026Q2": 9,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "razorpay/razorpay-flutter",
+  "databaseId": 183186761,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Razorpay Flutter Plugin",
+  "createdAt": "2019-04-24T08:41:53Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 367
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d6d1d4ad1ba250bc90d160c98f4352cb7ab3a377"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/183186761/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

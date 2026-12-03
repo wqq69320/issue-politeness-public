@@ -1,0 +1,101 @@
+{
+ "repo": "amitshekhariitbhu/PRDownloader",
+ "repo_id": 110373758,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "amitshekhariitbhu/PRDownloader",
+  "databaseId": 110373758,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "PRDownloader - A file downloader library for Android with pause and resume support",
+  "createdAt": "2017-11-11T19:29:38Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 187
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "filedownloader"
+     }
+    },
+    {
+     "topic": {
+      "name": "downloader"
+     }
+    },
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "library"
+     }
+    },
+    {
+     "topic": {
+      "name": "breakpoint"
+     }
+    },
+    {
+     "topic": {
+      "name": "http"
+     }
+    },
+    {
+     "topic": {
+      "name": "https"
+     }
+    },
+    {
+     "topic": {
+      "name": "resume"
+     }
+    },
+    {
+     "topic": {
+      "name": "pause"
+     }
+    },
+    {
+     "topic": {
+      "name": "download-manager"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "611b12c86f61a7a30d8edb735110450c79b2637a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/110373758/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 7
+}

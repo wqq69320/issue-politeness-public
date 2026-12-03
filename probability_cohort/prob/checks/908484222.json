@@ -1,0 +1,101 @@
+{
+ "repo": "jonas-grgt/ktea",
+ "repo_id": 908484222,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 3,
+  "2025Q3": 6,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jonas-grgt/ktea",
+  "databaseId": 908484222,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Kafka TUI client",
+  "createdAt": "2024-12-26T07:23:52Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 80
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "bubbletea"
+     }
+    },
+    {
+     "topic": {
+      "name": "huh"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-client"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-ui"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal"
+     }
+    },
+    {
+     "topic": {
+      "name": "tui"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "avro"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "967805ffd968da8a7f6ed04a207611d3b70b323c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/908484222/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78
+}

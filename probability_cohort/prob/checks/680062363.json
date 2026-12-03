@@ -1,0 +1,48 @@
+{
+ "repo": "mmhh1910/k8s_searchagent_freelance",
+ "repo_id": 680062363,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 680062363,
+  "nameWithOwner": "mmhh1910/k8s_searchagent_freelance",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-08-18T08:52:05Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d326d255dc0fddbae370f8f809fcfa0126fb84cf"
+   }
+  },
+  "recent": {
+   "totalCount": 24
+  }
+ },
+ "frame_path": "screen-cache-v1/680062363/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 24
+}

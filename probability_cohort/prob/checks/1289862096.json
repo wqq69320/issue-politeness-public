@@ -1,0 +1,50 @@
+{
+ "repo": "WindWang2/paleo-workbench",
+ "repo_id": 1289862096,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WindWang2/paleo-workbench",
+  "databaseId": 1289862096,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Paleogeographic map compilation desktop workbench",
+  "createdAt": "2026-07-05T09:42:56Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 1054
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1997d83b685707f69ba5d179414c97dd07822c4a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1289862096/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1054
+}

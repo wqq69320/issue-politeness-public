@@ -1,0 +1,99 @@
+{
+ "repo": "Galya808/helpdesk-platform",
+ "repo_id": 1318404968,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Galya808/helpdesk-platform",
+  "databaseId": 1318404968,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Production-ready helpdesk platform built with FastAPI, PostgreSQL and Next.js, featuring RBAC, async persistence, tests, CI/CD and observability.",
+  "createdAt": "2026-07-31T13:57:01Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 30
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "asyncio"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "github-actions"
+     }
+    },
+    {
+     "topic": {
+      "name": "jwt-authentication"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "postgresql"
+     }
+    },
+    {
+     "topic": {
+      "name": "pytest"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest-api"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "94df7d81152b2cecdd71f6200805fa3fdc3ba538"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1318404968/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

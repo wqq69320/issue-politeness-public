@@ -1,0 +1,48 @@
+{
+ "repo": "Ryoukhi/connect_express",
+ "repo_id": 1100487358,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Ryoukhi/connect_express",
+  "databaseId": 1100487358,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-11-20T10:48:44Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 41
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ce1506ebcac2e9e36da4dcfc63aee3da895d8b3a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1100487358/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 41
+}

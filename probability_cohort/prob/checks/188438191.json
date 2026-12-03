@@ -1,0 +1,452 @@
+{
+ "repo": "tradingview/lightweight-charts",
+ "repo_id": 188438191,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 155,
+ "quarter_counts": {
+  "2025Q1": 46,
+  "2025Q2": 29,
+  "2025Q3": 31,
+  "2025Q4": 24,
+  "2026Q1": 13,
+  "2026Q2": 6,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": 0.6451612903225806,
+ "selected": [
+  {
+   "number": 1926,
+   "created_at": "2025-07-17T15:27:27Z"
+  },
+  {
+   "number": 1820,
+   "created_at": "2025-02-19T16:11:23Z"
+  },
+  {
+   "number": 1938,
+   "created_at": "2025-08-03T13:38:20Z"
+  },
+  {
+   "number": 2080,
+   "created_at": "2026-04-21T13:00:50Z"
+  },
+  {
+   "number": 2001,
+   "created_at": "2025-10-30T11:56:12Z"
+  },
+  {
+   "number": 2043,
+   "created_at": "2026-01-08T20:43:28Z"
+  },
+  {
+   "number": 1970,
+   "created_at": "2025-09-02T12:01:48Z"
+  },
+  {
+   "number": 1877,
+   "created_at": "2025-04-28T20:11:29Z"
+  },
+  {
+   "number": 1798,
+   "created_at": "2025-01-31T15:41:10Z"
+  },
+  {
+   "number": 1935,
+   "created_at": "2025-07-31T15:48:21Z"
+  },
+  {
+   "number": 1936,
+   "created_at": "2025-08-01T07:35:59Z"
+  },
+  {
+   "number": 1867,
+   "created_at": "2025-04-16T12:27:20Z"
+  },
+  {
+   "number": 1929,
+   "created_at": "2025-07-21T10:55:06Z"
+  },
+  {
+   "number": 2013,
+   "created_at": "2025-11-20T12:37:32Z"
+  },
+  {
+   "number": 1810,
+   "created_at": "2025-02-12T09:41:56Z"
+  },
+  {
+   "number": 1896,
+   "created_at": "2025-06-10T07:45:12Z"
+  },
+  {
+   "number": 1943,
+   "created_at": "2025-08-06T15:45:51Z"
+  },
+  {
+   "number": 1951,
+   "created_at": "2025-08-13T12:51:08Z"
+  },
+  {
+   "number": 2061,
+   "created_at": "2026-02-12T19:32:03Z"
+  },
+  {
+   "number": 2017,
+   "created_at": "2025-11-28T15:06:49Z"
+  },
+  {
+   "number": 1913,
+   "created_at": "2025-06-27T13:43:17Z"
+  },
+  {
+   "number": 1908,
+   "created_at": "2025-06-21T04:42:06Z"
+  },
+  {
+   "number": 2021,
+   "created_at": "2025-12-03T10:48:29Z"
+  },
+  {
+   "number": 1772,
+   "created_at": "2025-01-13T13:58:53Z"
+  },
+  {
+   "number": 1777,
+   "created_at": "2025-01-23T13:44:27Z"
+  },
+  {
+   "number": 1918,
+   "created_at": "2025-07-07T02:13:05Z"
+  },
+  {
+   "number": 1971,
+   "created_at": "2025-09-10T02:13:44Z"
+  },
+  {
+   "number": 2054,
+   "created_at": "2026-01-19T18:08:03Z"
+  },
+  {
+   "number": 1985,
+   "created_at": "2025-10-06T12:05:36Z"
+  },
+  {
+   "number": 1900,
+   "created_at": "2025-06-16T13:03:40Z"
+  },
+  {
+   "number": 1816,
+   "created_at": "2025-02-14T22:26:39Z"
+  },
+  {
+   "number": 1837,
+   "created_at": "2025-03-21T16:05:51Z"
+  },
+  {
+   "number": 1770,
+   "created_at": "2025-01-09T00:03:00Z"
+  },
+  {
+   "number": 2154,
+   "created_at": "2026-10-01T06:13:55Z"
+  },
+  {
+   "number": 1836,
+   "created_at": "2025-03-14T16:13:06Z"
+  },
+  {
+   "number": 1870,
+   "created_at": "2025-04-19T22:03:08Z"
+  },
+  {
+   "number": 1991,
+   "created_at": "2025-10-16T17:20:47Z"
+  },
+  {
+   "number": 2002,
+   "created_at": "2025-11-05T08:19:09Z"
+  },
+  {
+   "number": 1872,
+   "created_at": "2025-04-21T09:39:20Z"
+  },
+  {
+   "number": 1941,
+   "created_at": "2025-08-05T20:36:14Z"
+  },
+  {
+   "number": 1844,
+   "created_at": "2025-03-27T09:46:10Z"
+  },
+  {
+   "number": 2005,
+   "created_at": "2025-11-07T06:00:14Z"
+  },
+  {
+   "number": 2069,
+   "created_at": "2026-02-20T11:56:21Z"
+  },
+  {
+   "number": 1791,
+   "created_at": "2025-01-30T17:20:27Z"
+  },
+  {
+   "number": 1928,
+   "created_at": "2025-07-20T07:00:17Z"
+  },
+  {
+   "number": 1815,
+   "created_at": "2025-02-14T18:54:19Z"
+  },
+  {
+   "number": 1902,
+   "created_at": "2025-06-18T01:03:35Z"
+  },
+  {
+   "number": 1959,
+   "created_at": "2025-08-22T11:37:33Z"
+  },
+  {
+   "number": 1963,
+   "created_at": "2025-08-29T11:42:22Z"
+  },
+  {
+   "number": 2062,
+   "created_at": "2026-02-13T07:03:00Z"
+  },
+  {
+   "number": 2031,
+   "created_at": "2025-12-18T08:31:48Z"
+  },
+  {
+   "number": 1812,
+   "created_at": "2025-02-12T23:36:26Z"
+  },
+  {
+   "number": 1976,
+   "created_at": "2025-09-14T14:29:10Z"
+  },
+  {
+   "number": 2030,
+   "created_at": "2025-12-17T15:45:05Z"
+  },
+  {
+   "number": 1860,
+   "created_at": "2025-04-10T07:27:00Z"
+  },
+  {
+   "number": 1980,
+   "created_at": "2025-09-28T07:15:26Z"
+  },
+  {
+   "number": 1947,
+   "created_at": "2025-08-08T19:48:29Z"
+  },
+  {
+   "number": 1986,
+   "created_at": "2025-10-06T18:47:17Z"
+  },
+  {
+   "number": 1775,
+   "created_at": "2025-01-18T16:07:52Z"
+  },
+  {
+   "number": 2006,
+   "created_at": "2025-11-08T08:09:10Z"
+  },
+  {
+   "number": 1850,
+   "created_at": "2025-03-30T15:30:52Z"
+  },
+  {
+   "number": 1933,
+   "created_at": "2025-07-30T12:16:46Z"
+  },
+  {
+   "number": 2049,
+   "created_at": "2026-01-19T03:47:58Z"
+  },
+  {
+   "number": 2087,
+   "created_at": "2026-05-03T17:18:01Z"
+  },
+  {
+   "number": 2057,
+   "created_at": "2026-02-04T08:13:01Z"
+  },
+  {
+   "number": 1859,
+   "created_at": "2025-04-09T16:16:06Z"
+  },
+  {
+   "number": 1828,
+   "created_at": "2025-03-02T23:42:01Z"
+  },
+  {
+   "number": 2035,
+   "created_at": "2025-12-25T09:05:42Z"
+  },
+  {
+   "number": 1819,
+   "created_at": "2025-02-19T12:40:24Z"
+  },
+  {
+   "number": 1847,
+   "created_at": "2025-03-28T04:10:51Z"
+  },
+  {
+   "number": 1853,
+   "created_at": "2025-04-03T11:56:47Z"
+  },
+  {
+   "number": 1873,
+   "created_at": "2025-04-22T16:53:15Z"
+  },
+  {
+   "number": 1990,
+   "created_at": "2025-10-15T14:58:34Z"
+  },
+  {
+   "number": 2083,
+   "created_at": "2026-04-28T07:25:21Z"
+  },
+  {
+   "number": 1907,
+   "created_at": "2025-06-20T10:05:50Z"
+  },
+  {
+   "number": 1808,
+   "created_at": "2025-02-11T19:50:33Z"
+  },
+  {
+   "number": 2101,
+   "created_at": "2026-07-02T23:52:26Z"
+  },
+  {
+   "number": 1875,
+   "created_at": "2025-04-28T02:26:40Z"
+  },
+  {
+   "number": 2046,
+   "created_at": "2026-01-15T12:25:44Z"
+  },
+  {
+   "number": 1968,
+   "created_at": "2025-09-02T05:39:53Z"
+  },
+  {
+   "number": 1825,
+   "created_at": "2025-02-24T16:37:49Z"
+  },
+  {
+   "number": 1960,
+   "created_at": "2025-08-25T18:33:27Z"
+  },
+  {
+   "number": 1920,
+   "created_at": "2025-07-10T20:51:54Z"
+  },
+  {
+   "number": 2138,
+   "created_at": "2026-09-11T01:59:43Z"
+  },
+  {
+   "number": 1793,
+   "created_at": "2025-01-30T19:18:24Z"
+  },
+  {
+   "number": 2009,
+   "created_at": "2025-11-12T15:14:24Z"
+  },
+  {
+   "number": 1886,
+   "created_at": "2025-05-14T11:58:22Z"
+  },
+  {
+   "number": 2082,
+   "created_at": "2026-04-23T13:56:57Z"
+  },
+  {
+   "number": 1924,
+   "created_at": "2025-07-14T15:29:16Z"
+  },
+  {
+   "number": 1769,
+   "created_at": "2025-01-07T12:45:21Z"
+  },
+  {
+   "number": 1848,
+   "created_at": "2025-03-28T04:17:55Z"
+  },
+  {
+   "number": 1994,
+   "created_at": "2025-10-21T09:33:51Z"
+  },
+  {
+   "number": 1992,
+   "created_at": "2025-10-17T04:29:07Z"
+  },
+  {
+   "number": 1857,
+   "created_at": "2025-04-09T13:54:53Z"
+  },
+  {
+   "number": 1964,
+   "created_at": "2025-08-29T14:35:42Z"
+  },
+  {
+   "number": 1827,
+   "created_at": "2025-03-02T21:19:52Z"
+  },
+  {
+   "number": 1988,
+   "created_at": "2025-10-09T02:51:28Z"
+  },
+  {
+   "number": 1796,
+   "created_at": "2025-01-31T10:25:33Z"
+  },
+  {
+   "number": 1824,
+   "created_at": "2025-02-24T13:22:45Z"
+  },
+  {
+   "number": 1802,
+   "created_at": "2025-02-06T10:33:07Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 188438191,
+  "nameWithOwner": "tradingview/lightweight-charts",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-05-24T14:41:49Z",
+  "description": "Performant financial charts built with HTML5 canvas",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cd3aba9b3dcb84782398eb9a8aa12bd07f414022"
+   }
+  },
+  "recent": {
+   "totalCount": 243
+  }
+ },
+ "frame_path": "screen-cache-v1/188438191/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 157,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

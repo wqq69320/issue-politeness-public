@@ -1,0 +1,48 @@
+{
+ "repo": "Deathhush/vscode-portfolio-insight",
+ "repo_id": 1001210204,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1001210204,
+  "nameWithOwner": "Deathhush/vscode-portfolio-insight",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-06-13T02:21:34Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "050d9343d2e5b34202bc7c7ce6e7595c19db0ed7"
+   }
+  },
+  "recent": {
+   "totalCount": 38
+  }
+ },
+ "frame_path": "screen-cache-v1/1001210204/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 38
+}

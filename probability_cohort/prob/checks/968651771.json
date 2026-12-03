@@ -1,0 +1,48 @@
+{
+ "repo": "NV-Phong/NV-Phong",
+ "repo_id": 968651771,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NV-Phong/NV-Phong",
+  "databaseId": 968651771,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A monorepo build for my portfolio and for developing and testing new user interfaces.",
+  "createdAt": "2025-04-18T13:27:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 46
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f30a719c61ec42469a5431ad2b8cd1d5bbfe5f71"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/968651771/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46
+}

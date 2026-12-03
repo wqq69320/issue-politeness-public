@@ -1,0 +1,48 @@
+{
+ "repo": "Binse-Park/Parser-android-s-dumpstate",
+ "repo_id": 307444382,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Binse-Park/Parser-android-s-dumpstate",
+  "databaseId": 307444382,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Parser to analysis a dumpstate file from android model.",
+  "createdAt": "2020-10-26T16:59:04Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1397
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ab1a2c993d90260f4f0c191908f518b408ab5944"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/307444382/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 187
+}

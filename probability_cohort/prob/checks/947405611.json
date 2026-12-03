@@ -1,0 +1,48 @@
+{
+ "repo": "alexis1007/Project_1_Revature",
+ "repo_id": 947405611,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 947405611,
+  "nameWithOwner": "alexis1007/Project_1_Revature",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-12T16:28:27Z",
+  "description": "Loan Management System: Full-stack app with Spring Boot & React for seamless loan processing.",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bebc31e284b0f60a3fc99b89bf475d15c56c92bd"
+   }
+  },
+  "recent": {
+   "totalCount": 73
+  }
+ },
+ "frame_path": "screen-cache-v1/947405611/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 73
+}

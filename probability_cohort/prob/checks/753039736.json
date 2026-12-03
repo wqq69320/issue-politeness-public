@@ -1,0 +1,46 @@
+{
+ "repo": "BeAPI/beapi-blocks-theme",
+ "repo_id": 753039736,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 753039736,
+  "nameWithOwner": "BeAPI/beapi-blocks-theme",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-02-05T10:54:48Z",
+  "description": "FSE WordPress friendly Front-End framework.",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "476bf41921a894c17daf2c2e33c6ee5242f15f90"
+   }
+  },
+  "recent": {
+   "totalCount": 59
+  }
+ },
+ "frame_path": "screen-cache-v1/753039736/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 59
+}

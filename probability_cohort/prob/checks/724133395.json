@@ -1,0 +1,50 @@
+{
+ "repo": "graalvm/graalvm-community-jdk21u",
+ "repo_id": 724133395,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "graalvm/graalvm-community-jdk21u",
+  "databaseId": 724133395,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Maintenance repository for GraalVM Community for JDK 21.",
+  "createdAt": "2023-11-27T13:17:32Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 131
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c8be60976622d31a631ab01dea7c6d6b3b23fab1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/724133395/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

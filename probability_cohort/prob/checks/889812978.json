@@ -1,0 +1,48 @@
+{
+ "repo": "LeahKorol/remez",
+ "repo_id": 889812978,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 889812978,
+  "nameWithOwner": "LeahKorol/remez",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-11-17T09:59:42Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "80b4442db4fd2b0223cfa0d12da9962988d3ea08"
+   }
+  },
+  "recent": {
+   "totalCount": 175
+  }
+ },
+ "frame_path": "screen-cache-v1/889812978/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,44 @@
+{
+ "repo": "phetsims/wave-on-a-string",
+ "repo_id": 11745452,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 5,
+  "2025Q3": 19,
+  "2025Q4": 10,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 11745452,
+  "nameWithOwner": "phetsims/wave-on-a-string",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2013-07-29T17:34:34Z",
+  "description": "\"Wave on a String\" is an educational simulation in HTML5, by PhET Interactive Simulations.",
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "53d6bab6a9561d67ccdf16f5d96bdd5b7478ae2b"
+   }
+  },
+  "recent": {
+   "totalCount": 98
+  }
+ },
+ "frame_path": "screen-cache-v1/11745452/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 76
+}

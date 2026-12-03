@@ -1,0 +1,457 @@
+{
+ "repo": "OSGeo/gdal",
+ "repo_id": 6148317,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 819,
+ "quarter_counts": {
+  "2025Q1": 110,
+  "2025Q2": 111,
+  "2025Q3": 108,
+  "2025Q4": 95,
+  "2026Q1": 101,
+  "2026Q2": 149,
+  "2026Q3": 111
+ },
+ "pi_issue_given_repo": 0.1221001221001221,
+ "selected": [
+  {
+   "number": 14437,
+   "created_at": "2026-04-24T02:07:35Z"
+  },
+  {
+   "number": 13823,
+   "created_at": "2026-02-01T22:52:19Z"
+  },
+  {
+   "number": 12182,
+   "created_at": "2025-04-20T06:12:04Z"
+  },
+  {
+   "number": 12661,
+   "created_at": "2025-06-27T02:54:36Z"
+  },
+  {
+   "number": 13796,
+   "created_at": "2026-01-28T18:47:27Z"
+  },
+  {
+   "number": 11598,
+   "created_at": "2025-01-07T16:51:12Z"
+  },
+  {
+   "number": 15442,
+   "created_at": "2026-10-27T07:00:40Z"
+  },
+  {
+   "number": 14962,
+   "created_at": "2026-07-20T15:01:35Z"
+  },
+  {
+   "number": 14248,
+   "created_at": "2026-03-29T09:09:03Z"
+  },
+  {
+   "number": 14657,
+   "created_at": "2026-05-26T11:09:12Z"
+  },
+  {
+   "number": 14464,
+   "created_at": "2026-04-28T13:56:59Z"
+  },
+  {
+   "number": 15303,
+   "created_at": "2026-09-29T14:00:53Z"
+  },
+  {
+   "number": 12893,
+   "created_at": "2025-08-08T17:23:49Z"
+  },
+  {
+   "number": 11845,
+   "created_at": "2025-02-12T23:59:38Z"
+  },
+  {
+   "number": 13274,
+   "created_at": "2025-10-23T07:43:38Z"
+  },
+  {
+   "number": 13841,
+   "created_at": "2026-02-04T17:18:41Z"
+  },
+  {
+   "number": 12170,
+   "created_at": "2025-04-18T12:35:54Z"
+  },
+  {
+   "number": 11686,
+   "created_at": "2025-01-17T22:28:07Z"
+  },
+  {
+   "number": 11765,
+   "created_at": "2025-01-31T01:55:06Z"
+  },
+  {
+   "number": 15289,
+   "created_at": "2026-09-24T18:38:58Z"
+  },
+  {
+   "number": 13699,
+   "created_at": "2026-01-14T10:31:25Z"
+  },
+  {
+   "number": 14004,
+   "created_at": "2026-02-25T10:57:35Z"
+  },
+  {
+   "number": 12348,
+   "created_at": "2025-05-12T09:24:37Z"
+  },
+  {
+   "number": 12781,
+   "created_at": "2025-07-23T20:30:46Z"
+  },
+  {
+   "number": 15337,
+   "created_at": "2026-10-04T17:58:20Z"
+  },
+  {
+   "number": 12094,
+   "created_at": "2025-04-07T07:40:57Z"
+  },
+  {
+   "number": 14431,
+   "created_at": "2026-04-23T10:17:46Z"
+  },
+  {
+   "number": 14964,
+   "created_at": "2026-07-21T09:30:47Z"
+  },
+  {
+   "number": 12216,
+   "created_at": "2025-04-28T13:34:06Z"
+  },
+  {
+   "number": 14430,
+   "created_at": "2026-04-23T04:39:34Z"
+  },
+  {
+   "number": 11937,
+   "created_at": "2025-03-09T21:44:19Z"
+  },
+  {
+   "number": 15265,
+   "created_at": "2026-09-17T15:22:23Z"
+  },
+  {
+   "number": 15050,
+   "created_at": "2026-08-19T13:00:10Z"
+  },
+  {
+   "number": 12938,
+   "created_at": "2025-08-19T19:57:47Z"
+  },
+  {
+   "number": 12145,
+   "created_at": "2025-04-15T04:53:19Z"
+  },
+  {
+   "number": 13324,
+   "created_at": "2025-11-01T07:31:30Z"
+  },
+  {
+   "number": 13944,
+   "created_at": "2026-02-18T14:52:12Z"
+  },
+  {
+   "number": 11889,
+   "created_at": "2025-02-27T18:38:52Z"
+  },
+  {
+   "number": 13050,
+   "created_at": "2025-09-08T18:43:27Z"
+  },
+  {
+   "number": 12628,
+   "created_at": "2025-06-21T22:40:32Z"
+  },
+  {
+   "number": 13143,
+   "created_at": "2025-09-30T09:47:24Z"
+  },
+  {
+   "number": 11753,
+   "created_at": "2025-01-29T17:21:00Z"
+  },
+  {
+   "number": 13992,
+   "created_at": "2026-02-22T08:40:51Z"
+  },
+  {
+   "number": 14546,
+   "created_at": "2026-05-11T13:58:28Z"
+  },
+  {
+   "number": 14406,
+   "created_at": "2026-04-20T14:37:18Z"
+  },
+  {
+   "number": 14548,
+   "created_at": "2026-05-11T14:27:27Z"
+  },
+  {
+   "number": 11597,
+   "created_at": "2025-01-07T16:37:23Z"
+  },
+  {
+   "number": 14444,
+   "created_at": "2026-04-25T01:22:05Z"
+  },
+  {
+   "number": 14314,
+   "created_at": "2026-04-09T15:48:48Z"
+  },
+  {
+   "number": 13550,
+   "created_at": "2025-12-12T03:39:36Z"
+  },
+  {
+   "number": 13703,
+   "created_at": "2026-01-15T12:17:05Z"
+  },
+  {
+   "number": 13799,
+   "created_at": "2026-01-29T09:40:56Z"
+  },
+  {
+   "number": 11913,
+   "created_at": "2025-03-04T01:50:31Z"
+  },
+  {
+   "number": 12532,
+   "created_at": "2025-06-06T09:45:30Z"
+  },
+  {
+   "number": 15053,
+   "created_at": "2026-08-19T16:53:48Z"
+  },
+  {
+   "number": 14473,
+   "created_at": "2026-04-30T05:27:46Z"
+  },
+  {
+   "number": 12962,
+   "created_at": "2025-08-26T22:48:36Z"
+  },
+  {
+   "number": 12614,
+   "created_at": "2025-06-20T08:09:16Z"
+  },
+  {
+   "number": 12192,
+   "created_at": "2025-04-22T07:31:34Z"
+  },
+  {
+   "number": 14545,
+   "created_at": "2026-05-11T13:52:27Z"
+  },
+  {
+   "number": 11782,
+   "created_at": "2025-02-02T02:31:36Z"
+  },
+  {
+   "number": 12695,
+   "created_at": "2025-07-03T07:29:41Z"
+  },
+  {
+   "number": 13006,
+   "created_at": "2025-09-01T09:50:08Z"
+  },
+  {
+   "number": 13677,
+   "created_at": "2026-01-09T20:57:30Z"
+  },
+  {
+   "number": 12027,
+   "created_at": "2025-03-27T10:31:18Z"
+  },
+  {
+   "number": 12322,
+   "created_at": "2025-05-09T09:42:05Z"
+  },
+  {
+   "number": 14970,
+   "created_at": "2026-07-22T22:12:33Z"
+  },
+  {
+   "number": 13237,
+   "created_at": "2025-10-17T18:51:18Z"
+  },
+  {
+   "number": 12919,
+   "created_at": "2025-08-14T12:41:08Z"
+  },
+  {
+   "number": 11767,
+   "created_at": "2025-01-31T02:03:10Z"
+  },
+  {
+   "number": 11974,
+   "created_at": "2025-03-17T15:08:51Z"
+  },
+  {
+   "number": 15124,
+   "created_at": "2026-08-31T13:09:18Z"
+  },
+  {
+   "number": 15239,
+   "created_at": "2026-09-14T19:49:16Z"
+  },
+  {
+   "number": 12121,
+   "created_at": "2025-04-10T12:46:54Z"
+  },
+  {
+   "number": 13938,
+   "created_at": "2026-02-17T13:31:44Z"
+  },
+  {
+   "number": 13095,
+   "created_at": "2025-09-18T09:17:29Z"
+  },
+  {
+   "number": 14076,
+   "created_at": "2026-03-05T23:47:27Z"
+  },
+  {
+   "number": 13566,
+   "created_at": "2025-12-15T11:56:14Z"
+  },
+  {
+   "number": 14221,
+   "created_at": "2026-03-24T12:20:03Z"
+  },
+  {
+   "number": 14185,
+   "created_at": "2026-03-19T20:44:46Z"
+  },
+  {
+   "number": 15437,
+   "created_at": "2026-10-24T09:11:11Z"
+  },
+  {
+   "number": 14353,
+   "created_at": "2026-04-14T15:07:53Z"
+  },
+  {
+   "number": 14526,
+   "created_at": "2026-05-11T00:01:41Z"
+  },
+  {
+   "number": 12511,
+   "created_at": "2025-06-03T07:50:52Z"
+  },
+  {
+   "number": 13259,
+   "created_at": "2025-10-21T14:47:27Z"
+  },
+  {
+   "number": 14968,
+   "created_at": "2026-07-22T13:03:15Z"
+  },
+  {
+   "number": 13178,
+   "created_at": "2025-10-05T15:03:16Z"
+  },
+  {
+   "number": 12730,
+   "created_at": "2025-07-08T10:57:05Z"
+  },
+  {
+   "number": 13777,
+   "created_at": "2026-01-26T10:04:16Z"
+  },
+  {
+   "number": 12650,
+   "created_at": "2025-06-26T04:33:55Z"
+  },
+  {
+   "number": 14938,
+   "created_at": "2026-07-09T14:16:54Z"
+  },
+  {
+   "number": 14446,
+   "created_at": "2026-04-25T18:49:23Z"
+  },
+  {
+   "number": 14039,
+   "created_at": "2026-02-28T10:53:17Z"
+  },
+  {
+   "number": 11853,
+   "created_at": "2025-02-14T08:11:06Z"
+  },
+  {
+   "number": 12855,
+   "created_at": "2025-08-04T11:27:37Z"
+  },
+  {
+   "number": 12899,
+   "created_at": "2025-08-09T21:45:08Z"
+  },
+  {
+   "number": 13882,
+   "created_at": "2026-02-09T14:05:39Z"
+  },
+  {
+   "number": 15279,
+   "created_at": "2026-09-21T15:10:40Z"
+  },
+  {
+   "number": 15280,
+   "created_at": "2026-09-21T15:10:42Z"
+  },
+  {
+   "number": 12552,
+   "created_at": "2025-06-10T18:05:18Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 6148317,
+  "nameWithOwner": "OSGeo/gdal",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2012-10-09T21:39:58Z",
+  "description": "GDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3834e515ee4c61c5b160c08435119cab47ae4dfa"
+   }
+  },
+  "recent": {
+   "totalCount": 1294
+  }
+ },
+ "frame_path": "screen-cache-v1/6148317/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1070,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "OSGeo/gdal",
+  "note": "The GDAL/OGR General section supplies the complete standard MIT grant. The same file enumerates terms of third-party components.",
+  "source": "Manually inspected project grant",
+  "git_oid": "cd24b533bddcf6971fa61ef2622abd1a90b188fc",
+  "evidence": "https://github.com/OSGeo/gdal/blob/3834e515ee4c61c5b160c08435119cab47ae4dfa/LICENSE.TXT"
+ }
+}

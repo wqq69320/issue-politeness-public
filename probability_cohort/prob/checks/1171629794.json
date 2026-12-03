@@ -1,0 +1,101 @@
+{
+ "repo": "QueryaHub/Querya-Desktop",
+ "repo_id": 1171629794,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "QueryaHub/Querya-Desktop",
+  "databaseId": 1171629794,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Modern, open-source, high-performance cross-platform database studio for PostgreSQL, MySQL, SQLite, Redis, and MongoDB with 2D virtualized grid, DML staging buffer, and multi-session workspaces.",
+  "createdAt": "2026-03-03T12:46:29Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 948
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "dart"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-grid"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-client"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-gui"
+     }
+    },
+    {
+     "topic": {
+      "name": "database-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "dbms"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "flutter-desktop"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a64ef960939b158e013c828488ee7cdd02638d42"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1171629794/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 854
+}

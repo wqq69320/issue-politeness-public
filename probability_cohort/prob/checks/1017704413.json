@@ -1,0 +1,46 @@
+{
+ "repo": "KB-PBL-GGABEES/kb_refit_client",
+ "repo_id": 1017704413,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1017704413,
+  "nameWithOwner": "KB-PBL-GGABEES/kb_refit_client",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-07-11T01:10:38Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b37c3702152dd603c1b7665a455a0f9b679485e3"
+   }
+  },
+  "recent": {
+   "totalCount": 54
+  }
+ },
+ "frame_path": "screen-cache-v1/1017704413/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 54
+}

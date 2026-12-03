@@ -1,0 +1,96 @@
+{
+ "repo": "vendurehq/nextjs-starter-vendure",
+ "repo_id": 1070648047,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 6,
+  "2026Q1": 5,
+  "2026Q2": 5,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vendurehq/nextjs-starter-vendure",
+  "databaseId": 1070648047,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Official Next.js 16 starter for Vendure",
+  "createdAt": "2025-10-06T08:47:04Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 23
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-commerce"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-starter"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-starter-kit"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-storefront"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-template"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs-typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs16"
+     }
+    },
+    {
+     "topic": {
+      "name": "vendure"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7d06ae00e09684512ad13ef45077f06de838dc3d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1070648047/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

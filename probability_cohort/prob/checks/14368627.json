@@ -1,0 +1,50 @@
+{
+ "repo": "llaske/sugarizer",
+ "repo_id": 14368627,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 27,
+  "2025Q2": 1,
+  "2025Q3": 2,
+  "2025Q4": 35,
+  "2026Q1": 157,
+  "2026Q2": 54,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "llaske/sugarizer",
+  "databaseId": 14368627,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Sugarizer is a web implementation of the Sugar platform to run on any device or browser",
+  "createdAt": "2013-11-13T15:53:42Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1003
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "60ccdbcb004de1a706749c7314edfa0d160288b4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/14368627/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 292
+}

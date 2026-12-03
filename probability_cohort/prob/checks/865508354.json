@@ -1,0 +1,46 @@
+{
+ "repo": "Bhumir2503/Exerkin",
+ "repo_id": 865508354,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 865508354,
+  "nameWithOwner": "Bhumir2503/Exerkin",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-30T16:40:24Z",
+  "description": "A cross-platform fitness tracking app built with React Native, featuring real-time workout logging, reusable routines, analytics dashboards, and cloud-synced user data.",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "509f03a3daed1ddd1df4d5ccbcb03e12187cb8b4"
+   }
+  },
+  "recent": {
+   "totalCount": 55
+  }
+ },
+ "frame_path": "screen-cache-v1/865508354/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 55
+}

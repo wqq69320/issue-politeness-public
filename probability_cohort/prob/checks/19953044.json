@@ -1,0 +1,452 @@
+{
+ "repo": "google/flatbuffers",
+ "repo_id": 19953044,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 227,
+ "quarter_counts": {
+  "2025Q1": 32,
+  "2025Q2": 28,
+  "2025Q3": 27,
+  "2025Q4": 41,
+  "2026Q1": 32,
+  "2026Q2": 31,
+  "2026Q3": 31
+ },
+ "pi_issue_given_repo": 0.44052863436123346,
+ "selected": [
+  {
+   "number": 9189,
+   "created_at": "2026-07-30T02:15:48Z"
+  },
+  {
+   "number": 9071,
+   "created_at": "2026-05-02T04:19:16Z"
+  },
+  {
+   "number": 8716,
+   "created_at": "2025-09-30T18:53:08Z"
+  },
+  {
+   "number": 9249,
+   "created_at": "2026-09-14T22:16:07Z"
+  },
+  {
+   "number": 8732,
+   "created_at": "2025-10-20T09:03:17Z"
+  },
+  {
+   "number": 8487,
+   "created_at": "2025-01-16T05:45:02Z"
+  },
+  {
+   "number": 9091,
+   "created_at": "2026-05-12T19:40:14Z"
+  },
+  {
+   "number": 8612,
+   "created_at": "2025-06-11T00:23:14Z"
+  },
+  {
+   "number": 8532,
+   "created_at": "2025-02-18T14:30:30Z"
+  },
+  {
+   "number": 9416,
+   "created_at": "2026-10-18T20:39:58Z"
+  },
+  {
+   "number": 9223,
+   "created_at": "2026-09-04T17:44:13Z"
+  },
+  {
+   "number": 8718,
+   "created_at": "2025-10-04T10:43:21Z"
+  },
+  {
+   "number": 8927,
+   "created_at": "2026-02-12T18:42:22Z"
+  },
+  {
+   "number": 8688,
+   "created_at": "2025-09-04T13:20:40Z"
+  },
+  {
+   "number": 8916,
+   "created_at": "2026-01-29T15:21:13Z"
+  },
+  {
+   "number": 8670,
+   "created_at": "2025-08-13T10:56:42Z"
+  },
+  {
+   "number": 8723,
+   "created_at": "2025-10-15T17:48:57Z"
+  },
+  {
+   "number": 9253,
+   "created_at": "2026-09-14T22:19:13Z"
+  },
+  {
+   "number": 9191,
+   "created_at": "2026-07-31T11:37:51Z"
+  },
+  {
+   "number": 8596,
+   "created_at": "2025-05-12T14:03:40Z"
+  },
+  {
+   "number": 9175,
+   "created_at": "2026-07-17T22:55:48Z"
+  },
+  {
+   "number": 8667,
+   "created_at": "2025-08-12T21:11:25Z"
+  },
+  {
+   "number": 8571,
+   "created_at": "2025-04-04T15:16:29Z"
+  },
+  {
+   "number": 8522,
+   "created_at": "2025-02-05T17:48:29Z"
+  },
+  {
+   "number": 8715,
+   "created_at": "2025-09-30T15:27:22Z"
+  },
+  {
+   "number": 9050,
+   "created_at": "2026-04-17T16:22:42Z"
+  },
+  {
+   "number": 9178,
+   "created_at": "2026-07-17T23:08:00Z"
+  },
+  {
+   "number": 9152,
+   "created_at": "2026-06-23T12:39:13Z"
+  },
+  {
+   "number": 9093,
+   "created_at": "2026-05-15T06:25:06Z"
+  },
+  {
+   "number": 8783,
+   "created_at": "2025-11-18T06:09:59Z"
+  },
+  {
+   "number": 9238,
+   "created_at": "2026-09-11T18:26:14Z"
+  },
+  {
+   "number": 8479,
+   "created_at": "2025-01-13T05:49:12Z"
+  },
+  {
+   "number": 8648,
+   "created_at": "2025-07-26T14:54:25Z"
+  },
+  {
+   "number": 9064,
+   "created_at": "2026-04-27T13:46:18Z"
+  },
+  {
+   "number": 8728,
+   "created_at": "2025-10-17T19:34:24Z"
+  },
+  {
+   "number": 8790,
+   "created_at": "2025-11-19T09:08:20Z"
+  },
+  {
+   "number": 8587,
+   "created_at": "2025-04-30T14:25:26Z"
+  },
+  {
+   "number": 8598,
+   "created_at": "2025-05-14T15:55:05Z"
+  },
+  {
+   "number": 9428,
+   "created_at": "2026-10-22T05:17:12Z"
+  },
+  {
+   "number": 8543,
+   "created_at": "2025-02-27T18:56:21Z"
+  },
+  {
+   "number": 8894,
+   "created_at": "2026-01-01T11:18:46Z"
+  },
+  {
+   "number": 8483,
+   "created_at": "2025-01-14T20:33:36Z"
+  },
+  {
+   "number": 8759,
+   "created_at": "2025-11-06T05:25:21Z"
+  },
+  {
+   "number": 8705,
+   "created_at": "2025-09-23T22:10:41Z"
+  },
+  {
+   "number": 8599,
+   "created_at": "2025-05-14T16:14:36Z"
+  },
+  {
+   "number": 9170,
+   "created_at": "2026-07-10T11:36:34Z"
+  },
+  {
+   "number": 8533,
+   "created_at": "2025-02-19T06:31:55Z"
+  },
+  {
+   "number": 8560,
+   "created_at": "2025-03-19T17:55:55Z"
+  },
+  {
+   "number": 8527,
+   "created_at": "2025-02-14T17:02:26Z"
+  },
+  {
+   "number": 8562,
+   "created_at": "2025-03-21T20:31:15Z"
+  },
+  {
+   "number": 9255,
+   "created_at": "2026-09-14T22:19:59Z"
+  },
+  {
+   "number": 8843,
+   "created_at": "2025-12-10T17:33:01Z"
+  },
+  {
+   "number": 8691,
+   "created_at": "2025-09-09T09:40:02Z"
+  },
+  {
+   "number": 9069,
+   "created_at": "2026-04-29T18:33:42Z"
+  },
+  {
+   "number": 8881,
+   "created_at": "2025-12-23T11:53:15Z"
+  },
+  {
+   "number": 8737,
+   "created_at": "2025-10-27T16:24:37Z"
+  },
+  {
+   "number": 8902,
+   "created_at": "2026-01-07T10:11:42Z"
+  },
+  {
+   "number": 8950,
+   "created_at": "2026-03-04T23:10:41Z"
+  },
+  {
+   "number": 8490,
+   "created_at": "2025-01-19T03:21:18Z"
+  },
+  {
+   "number": 8726,
+   "created_at": "2025-10-17T19:25:27Z"
+  },
+  {
+   "number": 9177,
+   "created_at": "2026-07-17T23:03:07Z"
+  },
+  {
+   "number": 8906,
+   "created_at": "2026-01-19T02:07:11Z"
+  },
+  {
+   "number": 9001,
+   "created_at": "2026-03-28T09:09:15Z"
+  },
+  {
+   "number": 8949,
+   "created_at": "2026-03-04T23:10:12Z"
+  },
+  {
+   "number": 8641,
+   "created_at": "2025-07-16T05:07:10Z"
+  },
+  {
+   "number": 8608,
+   "created_at": "2025-06-05T17:53:40Z"
+  },
+  {
+   "number": 8555,
+   "created_at": "2025-03-12T23:57:52Z"
+  },
+  {
+   "number": 8917,
+   "created_at": "2026-02-01T21:38:02Z"
+  },
+  {
+   "number": 8682,
+   "created_at": "2025-08-23T13:23:51Z"
+  },
+  {
+   "number": 9127,
+   "created_at": "2026-06-10T09:44:37Z"
+  },
+  {
+   "number": 9052,
+   "created_at": "2026-04-18T23:19:53Z"
+  },
+  {
+   "number": 8791,
+   "created_at": "2025-11-19T12:04:20Z"
+  },
+  {
+   "number": 9099,
+   "created_at": "2026-05-22T05:38:07Z"
+  },
+  {
+   "number": 8944,
+   "created_at": "2026-02-27T13:59:34Z"
+  },
+  {
+   "number": 8653,
+   "created_at": "2025-08-01T05:20:10Z"
+  },
+  {
+   "number": 8789,
+   "created_at": "2025-11-19T07:15:47Z"
+  },
+  {
+   "number": 8860,
+   "created_at": "2025-12-17T08:14:25Z"
+  },
+  {
+   "number": 8501,
+   "created_at": "2025-01-23T05:23:15Z"
+  },
+  {
+   "number": 8531,
+   "created_at": "2025-02-18T14:23:13Z"
+  },
+  {
+   "number": 8607,
+   "created_at": "2025-06-02T20:47:52Z"
+  },
+  {
+   "number": 8556,
+   "created_at": "2025-03-15T18:08:54Z"
+  },
+  {
+   "number": 8957,
+   "created_at": "2026-03-06T19:33:13Z"
+  },
+  {
+   "number": 8793,
+   "created_at": "2025-11-19T17:43:31Z"
+  },
+  {
+   "number": 8699,
+   "created_at": "2025-09-17T12:44:17Z"
+  },
+  {
+   "number": 9221,
+   "created_at": "2026-09-04T16:26:46Z"
+  },
+  {
+   "number": 8899,
+   "created_at": "2026-01-06T10:19:09Z"
+  },
+  {
+   "number": 9111,
+   "created_at": "2026-05-30T16:48:55Z"
+  },
+  {
+   "number": 8687,
+   "created_at": "2025-09-04T01:37:59Z"
+  },
+  {
+   "number": 9051,
+   "created_at": "2026-04-17T22:33:28Z"
+  },
+  {
+   "number": 8474,
+   "created_at": "2025-01-03T01:54:48Z"
+  },
+  {
+   "number": 8986,
+   "created_at": "2026-03-19T21:10:22Z"
+  },
+  {
+   "number": 8573,
+   "created_at": "2025-04-08T12:17:10Z"
+  },
+  {
+   "number": 9059,
+   "created_at": "2026-04-22T16:20:58Z"
+  },
+  {
+   "number": 9070,
+   "created_at": "2026-04-30T13:43:24Z"
+  },
+  {
+   "number": 8609,
+   "created_at": "2025-06-09T14:48:30Z"
+  },
+  {
+   "number": 8652,
+   "created_at": "2025-07-31T02:31:19Z"
+  },
+  {
+   "number": 8594,
+   "created_at": "2025-05-06T10:27:01Z"
+  },
+  {
+   "number": 8938,
+   "created_at": "2026-02-24T20:28:51Z"
+  },
+  {
+   "number": 9144,
+   "created_at": "2026-06-19T14:57:14Z"
+  },
+  {
+   "number": 8523,
+   "created_at": "2025-02-06T14:23:21Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 19953044,
+  "nameWithOwner": "google/flatbuffers",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2014-05-19T18:33:01Z",
+  "description": "FlatBuffers: Memory Efficient Serialization Library",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5eb190f00005b8dd1aa4f7ab2db9f01a39e3c76d"
+   }
+  },
+  "recent": {
+   "totalCount": 376
+  }
+ },
+ "frame_path": "screen-cache-v1/19953044/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 255,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

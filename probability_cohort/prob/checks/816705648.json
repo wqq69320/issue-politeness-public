@@ -1,0 +1,48 @@
+{
+ "repo": "EOEPCA/resource-discovery",
+ "repo_id": 816705648,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 816705648,
+  "nameWithOwner": "EOEPCA/resource-discovery",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-06-18T08:49:02Z",
+  "description": "Resource Discovery",
+  "primaryLanguage": {
+   "name": "Dockerfile"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "06d1d0fea6c0e824fd1fe4aafd37b18e0de75f0b"
+   }
+  },
+  "recent": {
+   "totalCount": 206
+  }
+ },
+ "frame_path": "screen-cache-v1/816705648/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

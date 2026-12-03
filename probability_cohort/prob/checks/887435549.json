@@ -1,0 +1,61 @@
+{
+ "repo": "AI4quantum/maestro",
+ "repo_id": 887435549,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 21,
+  "2025Q3": 49,
+  "2025Q4": 8,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "AI4quantum/maestro",
+  "databaseId": 887435549,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Maestro orchestrates agents and multiagent workflows in a declarative fashion",
+  "createdAt": "2024-11-12T18:33:24Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 304
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "multiagent-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6faf59a32a7efda7bec763510fdd9297995e7393"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/887435549/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

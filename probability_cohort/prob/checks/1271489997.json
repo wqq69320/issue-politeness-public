@@ -1,0 +1,101 @@
+{
+ "repo": "LoZazaMastro/Playhub",
+ "repo_id": 1271489997,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "LoZazaMastro/Playhub",
+  "databaseId": 1271489997,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Your Windows gaming PC, with the soul of a gaming console.",
+  "createdAt": "2026-06-16T18:02:33Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 24
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "decky"
+     }
+    },
+    {
+     "topic": {
+      "name": "decky-loader"
+     }
+    },
+    {
+     "topic": {
+      "name": "decky-lossless-scaling"
+     }
+    },
+    {
+     "topic": {
+      "name": "decky-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "decky-store"
+     }
+    },
+    {
+     "topic": {
+      "name": "deckyloader"
+     }
+    },
+    {
+     "topic": {
+      "name": "gaming"
+     }
+    },
+    {
+     "topic": {
+      "name": "gaming-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "gaming-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "gaming-tools"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "025cf97e92b31bfa83a7ddf9f012397270f62be2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1271489997/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 17
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "en-wl/wordlist",
+ "repo_id": 22406292,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 1,
+  "2025Q3": 2,
+  "2025Q4": 5,
+  "2026Q1": 14,
+  "2026Q2": 7,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "en-wl/wordlist",
+  "databaseId": 22406292,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "English Speller Database (ESDB)",
+  "createdAt": "2014-07-30T03:32:54Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 513
+  },
+  "primaryLanguage": {
+   "name": "Perl"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f7f278cd811efadb2439be5e514b7eacfe099444"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/22406292/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 111
+}

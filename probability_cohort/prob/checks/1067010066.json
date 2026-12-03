@@ -1,0 +1,48 @@
+{
+ "repo": "Raphael-Mabille/The_404_room",
+ "repo_id": 1067010066,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Raphael-Mabille/The_404_room",
+  "databaseId": 1067010066,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Godot game for keimyung university project",
+  "createdAt": "2025-09-30T09:03:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 89
+  },
+  "primaryLanguage": {
+   "name": "GDScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4e8228680902f1653a6b7248c420f86ef26c9fa1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1067010066/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 89
+}

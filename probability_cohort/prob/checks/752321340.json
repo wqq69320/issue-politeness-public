@@ -1,0 +1,46 @@
+{
+ "repo": "jobin-512/event-front-end",
+ "repo_id": 752321340,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 752321340,
+  "nameWithOwner": "jobin-512/event-front-end",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-02-03T16:17:05Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fd476d49a2c524f71b49e49eb00588e5c39a680b"
+   }
+  },
+  "recent": {
+   "totalCount": 313
+  }
+ },
+ "frame_path": "screen-cache-v1/752321340/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

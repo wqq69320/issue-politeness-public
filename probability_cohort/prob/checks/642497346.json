@@ -1,0 +1,60 @@
+{
+ "repo": "langfuse/langfuse",
+ "repo_id": 642497346,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 258,
+  "2025Q2": 256,
+  "2025Q3": 390,
+  "2025Q4": 324,
+  "2026Q1": 281,
+  "2026Q2": 205,
+  "2026Q3": 367
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 642497346,
+  "nameWithOwner": "langfuse/langfuse",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-05-18T17:47:09Z",
+  "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "25d95384fe065a616a264b9ad25256d76a8b6bd3"
+   }
+  },
+  "recent": {
+   "totalCount": 2841
+  }
+ },
+ "frame_path": "screen-cache-v1/642497346/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2397,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "25d95384fe065a616a264b9ad25256d76a8b6bd3",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "eaa2e5e444c8634f35b2a1137f7ea06e8353f475",
+    "spdx_id": null
+   }
+  }
+ }
+}

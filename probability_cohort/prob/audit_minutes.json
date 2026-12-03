@@ -1,0 +1,10 @@
+{
+ "completed_bins": 58,
+ "repo_frames": 67,
+ "repo_issue_total": 226504,
+ "expected_per_repo_api": 12,
+ "matched": 12,
+ "api_only": [],
+ "global_search_only": [],
+ "note": "Compares a non-independent convenience set of prior complete official repository issue inventories. IDs matched by repository name and issue number."
+}

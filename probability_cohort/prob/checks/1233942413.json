@@ -1,0 +1,86 @@
+{
+ "repo": "dpkay-io/terminal-studio",
+ "repo_id": 1233942413,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 11,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dpkay-io/terminal-studio",
+  "databaseId": 1233942413,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GPU-accelerated terminal multiplexer with workspaces, file browser, git integration, and markdown preview",
+  "createdAt": "2026-05-09T14:45:43Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 49
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "egui"
+     }
+    },
+    {
+     "topic": {
+      "name": "gpu-accelerated"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal-multiplexer"
+     }
+    },
+    {
+     "topic": {
+      "name": "tui"
+     }
+    },
+    {
+     "topic": {
+      "name": "wgpu"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "50dbe21b58af1b42945f02b8ab77648203f98503"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1233942413/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

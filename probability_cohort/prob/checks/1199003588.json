@@ -1,0 +1,48 @@
+{
+ "repo": "void-sdk/void",
+ "repo_id": 1199003588,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 11,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "void-sdk/void",
+  "databaseId": 1199003588,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-02T01:06:09Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1891f0d4657b61402274a77bae96240a135d7deb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1199003588/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 75
+}

@@ -1,0 +1,505 @@
+{
+ "repo": "hyperion-project/hyperion.ng",
+ "repo_id": 61202664,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 114,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 19,
+  "2025Q3": 16,
+  "2025Q4": 19,
+  "2026Q1": 15,
+  "2026Q2": 16,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": 0.8771929824561403,
+ "selected": [
+  {
+   "number": 1894,
+   "created_at": "2025-07-22T11:34:37Z"
+  },
+  {
+   "number": 1970,
+   "created_at": "2026-01-11T19:59:51Z"
+  },
+  {
+   "number": 1835,
+   "created_at": "2025-02-02T10:05:29Z"
+  },
+  {
+   "number": 2016,
+   "created_at": "2026-05-15T11:46:01Z"
+  },
+  {
+   "number": 1911,
+   "created_at": "2025-09-21T21:07:17Z"
+  },
+  {
+   "number": 1889,
+   "created_at": "2025-06-30T15:04:47Z"
+  },
+  {
+   "number": 1925,
+   "created_at": "2025-10-15T08:05:34Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2026-04-03T10:14:27Z"
+  },
+  {
+   "number": 1829,
+   "created_at": "2025-01-19T23:32:11Z"
+  },
+  {
+   "number": 1828,
+   "created_at": "2025-01-16T07:02:57Z"
+  },
+  {
+   "number": 1865,
+   "created_at": "2025-05-13T12:00:55Z"
+  },
+  {
+   "number": 2039,
+   "created_at": "2026-09-07T16:52:57Z"
+  },
+  {
+   "number": 1910,
+   "created_at": "2025-09-18T06:47:52Z"
+  },
+  {
+   "number": 1942,
+   "created_at": "2025-11-27T12:30:34Z"
+  },
+  {
+   "number": 1837,
+   "created_at": "2025-02-13T18:49:16Z"
+  },
+  {
+   "number": 2023,
+   "created_at": "2026-07-12T20:58:37Z"
+  },
+  {
+   "number": 1962,
+   "created_at": "2026-01-05T15:46:54Z"
+  },
+  {
+   "number": 1881,
+   "created_at": "2025-06-19T14:11:08Z"
+  },
+  {
+   "number": 2002,
+   "created_at": "2026-04-15T18:30:48Z"
+  },
+  {
+   "number": 1857,
+   "created_at": "2025-04-19T00:56:46Z"
+  },
+  {
+   "number": 2007,
+   "created_at": "2026-05-05T11:52:52Z"
+  },
+  {
+   "number": 1956,
+   "created_at": "2025-12-27T16:11:47Z"
+  },
+  {
+   "number": 1955,
+   "created_at": "2025-12-27T12:30:36Z"
+  },
+  {
+   "number": 1823,
+   "created_at": "2025-01-03T16:26:36Z"
+  },
+  {
+   "number": 1979,
+   "created_at": "2026-02-06T14:42:36Z"
+  },
+  {
+   "number": 1997,
+   "created_at": "2026-04-07T13:17:18Z"
+  },
+  {
+   "number": 1999,
+   "created_at": "2026-04-12T12:15:54Z"
+  },
+  {
+   "number": 2019,
+   "created_at": "2026-06-28T12:02:00Z"
+  },
+  {
+   "number": 2035,
+   "created_at": "2026-08-26T06:12:45Z"
+  },
+  {
+   "number": 1921,
+   "created_at": "2025-10-04T02:36:34Z"
+  },
+  {
+   "number": 1961,
+   "created_at": "2026-01-05T08:43:23Z"
+  },
+  {
+   "number": 2012,
+   "created_at": "2026-05-11T21:44:09Z"
+  },
+  {
+   "number": 1882,
+   "created_at": "2025-06-19T15:28:48Z"
+  },
+  {
+   "number": 1897,
+   "created_at": "2025-07-27T19:38:37Z"
+  },
+  {
+   "number": 1871,
+   "created_at": "2025-06-12T16:14:15Z"
+  },
+  {
+   "number": 2062,
+   "created_at": "2026-10-13T18:08:36Z"
+  },
+  {
+   "number": 1832,
+   "created_at": "2025-01-30T14:26:28Z"
+  },
+  {
+   "number": 2024,
+   "created_at": "2026-07-27T10:25:24Z"
+  },
+  {
+   "number": 2005,
+   "created_at": "2026-05-03T05:59:40Z"
+  },
+  {
+   "number": 1904,
+   "created_at": "2025-09-02T23:26:42Z"
+  },
+  {
+   "number": 2065,
+   "created_at": "2026-10-26T11:17:05Z"
+  },
+  {
+   "number": 1913,
+   "created_at": "2025-09-28T12:51:03Z"
+  },
+  {
+   "number": 1989,
+   "created_at": "2026-03-14T20:06:08Z"
+  },
+  {
+   "number": 2050,
+   "created_at": "2026-10-01T12:07:36Z"
+  },
+  {
+   "number": 1902,
+   "created_at": "2025-09-02T14:25:17Z"
+  },
+  {
+   "number": 1841,
+   "created_at": "2025-02-26T21:39:27Z"
+  },
+  {
+   "number": 1934,
+   "created_at": "2025-11-11T06:58:04Z"
+  },
+  {
+   "number": 1899,
+   "created_at": "2025-08-14T14:12:38Z"
+  },
+  {
+   "number": 1928,
+   "created_at": "2025-10-31T22:28:22Z"
+  },
+  {
+   "number": 1870,
+   "created_at": "2025-06-12T14:16:43Z"
+  },
+  {
+   "number": 2000,
+   "created_at": "2026-04-15T18:23:03Z"
+  },
+  {
+   "number": 1886,
+   "created_at": "2025-06-24T19:34:12Z"
+  },
+  {
+   "number": 1932,
+   "created_at": "2025-11-03T15:23:08Z"
+  },
+  {
+   "number": 2057,
+   "created_at": "2026-10-05T18:03:02Z"
+  },
+  {
+   "number": 2042,
+   "created_at": "2026-09-15T20:12:49Z"
+  },
+  {
+   "number": 2059,
+   "created_at": "2026-10-07T17:33:25Z"
+  },
+  {
+   "number": 1880,
+   "created_at": "2025-06-18T17:05:25Z"
+  },
+  {
+   "number": 1938,
+   "created_at": "2025-11-16T11:23:59Z"
+  },
+  {
+   "number": 1980,
+   "created_at": "2026-02-11T06:10:18Z"
+  },
+  {
+   "number": 2046,
+   "created_at": "2026-09-20T13:22:14Z"
+  },
+  {
+   "number": 1996,
+   "created_at": "2026-04-07T08:30:55Z"
+  },
+  {
+   "number": 1981,
+   "created_at": "2026-02-12T20:24:30Z"
+  },
+  {
+   "number": 2061,
+   "created_at": "2026-10-13T15:27:59Z"
+  },
+  {
+   "number": 1964,
+   "created_at": "2026-01-08T10:32:16Z"
+  },
+  {
+   "number": 1953,
+   "created_at": "2025-12-20T21:17:57Z"
+  },
+  {
+   "number": 1863,
+   "created_at": "2025-05-02T06:28:00Z"
+  },
+  {
+   "number": 1872,
+   "created_at": "2025-06-12T20:11:05Z"
+  },
+  {
+   "number": 1936,
+   "created_at": "2025-11-13T14:51:00Z"
+  },
+  {
+   "number": 1974,
+   "created_at": "2026-01-25T20:22:57Z"
+  },
+  {
+   "number": 1990,
+   "created_at": "2026-03-28T19:10:26Z"
+  },
+  {
+   "number": 2022,
+   "created_at": "2026-07-12T12:28:12Z"
+  },
+  {
+   "number": 2045,
+   "created_at": "2026-09-20T13:14:02Z"
+  },
+  {
+   "number": 1944,
+   "created_at": "2025-12-01T17:21:02Z"
+  },
+  {
+   "number": 1896,
+   "created_at": "2025-07-24T11:15:30Z"
+  },
+  {
+   "number": 1887,
+   "created_at": "2025-06-25T21:33:27Z"
+  },
+  {
+   "number": 1874,
+   "created_at": "2025-06-12T23:00:13Z"
+  },
+  {
+   "number": 1838,
+   "created_at": "2025-02-13T18:58:40Z"
+  },
+  {
+   "number": 1947,
+   "created_at": "2025-12-07T15:04:03Z"
+  },
+  {
+   "number": 1969,
+   "created_at": "2026-01-11T18:07:05Z"
+  },
+  {
+   "number": 1885,
+   "created_at": "2025-06-24T11:30:48Z"
+  },
+  {
+   "number": 1891,
+   "created_at": "2025-07-09T11:07:26Z"
+  },
+  {
+   "number": 2008,
+   "created_at": "2026-05-05T11:56:25Z"
+  },
+  {
+   "number": 1853,
+   "created_at": "2025-04-17T20:52:47Z"
+  },
+  {
+   "number": 1903,
+   "created_at": "2025-09-02T19:20:08Z"
+  },
+  {
+   "number": 2038,
+   "created_at": "2026-09-07T16:49:33Z"
+  },
+  {
+   "number": 1824,
+   "created_at": "2025-01-14T07:26:08Z"
+  },
+  {
+   "number": 1859,
+   "created_at": "2025-04-25T20:36:25Z"
+  },
+  {
+   "number": 1905,
+   "created_at": "2025-09-04T10:58:05Z"
+  },
+  {
+   "number": 1978,
+   "created_at": "2026-02-06T14:38:01Z"
+  },
+  {
+   "number": 1939,
+   "created_at": "2025-11-20T04:04:43Z"
+  },
+  {
+   "number": 1923,
+   "created_at": "2025-10-09T16:31:56Z"
+  },
+  {
+   "number": 2041,
+   "created_at": "2026-09-15T15:48:45Z"
+  },
+  {
+   "number": 1916,
+   "created_at": "2025-10-01T17:12:06Z"
+  },
+  {
+   "number": 1830,
+   "created_at": "2025-01-27T14:42:32Z"
+  },
+  {
+   "number": 2001,
+   "created_at": "2026-04-15T18:27:50Z"
+  },
+  {
+   "number": 1948,
+   "created_at": "2025-12-10T17:22:57Z"
+  },
+  {
+   "number": 1968,
+   "created_at": "2026-01-11T13:07:01Z"
+  },
+  {
+   "number": 2015,
+   "created_at": "2026-05-15T11:44:04Z"
+  },
+  {
+   "number": 1985,
+   "created_at": "2026-02-24T18:33:03Z"
+  },
+  {
+   "number": 1862,
+   "created_at": "2025-05-01T06:23:56Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "hyperion-project/hyperion.ng",
+  "databaseId": 61202664,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The successor to Hyperion aka Hyperion Next Generation",
+  "createdAt": "2016-06-15T11:24:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 990
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "hyperion"
+     }
+    },
+    {
+     "topic": {
+      "name": "ambilight"
+     }
+    },
+    {
+     "topic": {
+      "name": "hue"
+     }
+    },
+    {
+     "topic": {
+      "name": "adalight"
+     }
+    },
+    {
+     "topic": {
+      "name": "ws281x"
+     }
+    },
+    {
+     "topic": {
+      "name": "effects"
+     }
+    },
+    {
+     "topic": {
+      "name": "capture"
+     }
+    },
+    {
+     "topic": {
+      "name": "rpi"
+     }
+    },
+    {
+     "topic": {
+      "name": "raspberry"
+     }
+    },
+    {
+     "topic": {
+      "name": "mood"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a671812904b5a20e83030ba5f95655a0ff7d5dc9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/61202664/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 122,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

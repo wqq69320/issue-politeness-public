@@ -1,0 +1,48 @@
+{
+ "repo": "ArcInstitute/cell-eval",
+ "repo_id": 977449045,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 27,
+  "2025Q3": 8,
+  "2025Q4": 6,
+  "2026Q1": 6,
+  "2026Q2": 4,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 977449045,
+  "nameWithOwner": "ArcInstitute/cell-eval",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-04T08:32:46Z",
+  "description": "Comprehensive suite for evaluating perturbation prediction models",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6928cf8bd7a706040ccfd13119e4085726dee64a"
+   }
+  },
+  "recent": {
+   "totalCount": 126
+  }
+ },
+ "frame_path": "screen-cache-v1/977449045/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 125
+}

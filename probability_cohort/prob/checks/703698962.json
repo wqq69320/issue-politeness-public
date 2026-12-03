@@ -1,0 +1,48 @@
+{
+ "repo": "graphql/graphql-federation-spec",
+ "repo_id": 703698962,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 36,
+  "2025Q2": 5,
+  "2025Q3": 3,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 2,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 703698962,
+  "nameWithOwner": "graphql/graphql-federation-spec",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-10-11T18:24:35Z",
+  "description": "GraphQL Federation specification",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "46b070fd4c80ace312e7433cdd91f38ea937dabe"
+   }
+  },
+  "recent": {
+   "totalCount": 101
+  }
+ },
+ "frame_path": "screen-cache-v1/703698962/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69
+}

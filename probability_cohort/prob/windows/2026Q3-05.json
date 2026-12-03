@@ -1,0 +1,554 @@
+{
+ "window": {
+  "window_id": "2026Q3-05",
+  "stratum": "2026Q3",
+  "offset_minute": 98115,
+  "start": "2026-09-07T03:15:00Z",
+  "end_exclusive": "2026-09-07T03:16:00Z"
+ },
+ "rows": [
+  {
+   "repo": "s8lap/bezel-lang",
+   "number": 4029,
+   "issue_id": 5369591468,
+   "created_at": "2026-09-07T03:15:00Z"
+  },
+  {
+   "repo": "mo9a7i/time_now",
+   "number": 56433,
+   "issue_id": 5369591517,
+   "created_at": "2026-09-07T03:15:00Z"
+  },
+  {
+   "repo": "HDVinnie/TrackerHub",
+   "number": 41302,
+   "issue_id": 5369591448,
+   "created_at": "2026-09-07T03:15:00Z"
+  },
+  {
+   "repo": "okube-ai/laktory",
+   "number": 659,
+   "issue_id": 5369591728,
+   "created_at": "2026-09-07T03:15:02Z"
+  },
+  {
+   "repo": "muscaestar/muscaestar.github.io",
+   "number": 7,
+   "issue_id": 5369591687,
+   "created_at": "2026-09-07T03:15:02Z"
+  },
+  {
+   "repo": "oosaka0123-sudo/osaka-nextbus",
+   "number": 127,
+   "issue_id": 5369591684,
+   "created_at": "2026-09-07T03:15:02Z"
+  },
+  {
+   "repo": "pragmaticalabs/pragmatica",
+   "number": 923,
+   "issue_id": 5369591647,
+   "created_at": "2026-09-07T03:15:02Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 6,
+   "issue_id": 5369591828,
+   "created_at": "2026-09-07T03:15:03Z"
+  },
+  {
+   "repo": "satyanshpandey/learning-ai",
+   "number": 10,
+   "issue_id": 5369591870,
+   "created_at": "2026-09-07T03:15:04Z"
+  },
+  {
+   "repo": "natosys/Battlefield-Casualty-Handling",
+   "number": 300,
+   "issue_id": 5369591990,
+   "created_at": "2026-09-07T03:15:05Z"
+  },
+  {
+   "repo": "luceat-lux-vestra/erdMaid",
+   "number": 68,
+   "issue_id": 5369591944,
+   "created_at": "2026-09-07T03:15:05Z"
+  },
+  {
+   "repo": "no-trbl-2-u/martial-havoc",
+   "number": 36,
+   "issue_id": 5369592153,
+   "created_at": "2026-09-07T03:15:06Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 7,
+   "issue_id": 5369592283,
+   "created_at": "2026-09-07T03:15:08Z"
+  },
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "number": 12895,
+   "issue_id": 5369592419,
+   "created_at": "2026-09-07T03:15:09Z"
+  },
+  {
+   "repo": "dayrooms/dayrooms",
+   "number": 1,
+   "issue_id": 5369592492,
+   "created_at": "2026-09-07T03:15:10Z"
+  },
+  {
+   "repo": "CSCI-435-SE/excalidraw",
+   "number": 6,
+   "issue_id": 5369592610,
+   "created_at": "2026-09-07T03:15:11Z"
+  },
+  {
+   "repo": "Moshuiwang/lingxi",
+   "number": 657,
+   "issue_id": 5369592614,
+   "created_at": "2026-09-07T03:15:11Z"
+  },
+  {
+   "repo": "gitbutlerapp/gitbutler",
+   "number": 15758,
+   "issue_id": 5369592777,
+   "created_at": "2026-09-07T03:15:13Z"
+  },
+  {
+   "repo": "Particle-Academy/prism",
+   "number": 35,
+   "issue_id": 5369592796,
+   "created_at": "2026-09-07T03:15:13Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 8,
+   "issue_id": 5369592838,
+   "created_at": "2026-09-07T03:15:13Z"
+  },
+  {
+   "repo": "the-cascade-protocol/cascade-bridge-spec",
+   "number": 11,
+   "issue_id": 5369593036,
+   "created_at": "2026-09-07T03:15:15Z"
+  },
+  {
+   "repo": "Moshuiwang/lingxi",
+   "number": 658,
+   "issue_id": 5369593032,
+   "created_at": "2026-09-07T03:15:15Z"
+  },
+  {
+   "repo": "chuspeeism/dashi-taskboard",
+   "number": 381,
+   "issue_id": 5369593108,
+   "created_at": "2026-09-07T03:15:16Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 9,
+   "issue_id": 5369593206,
+   "created_at": "2026-09-07T03:15:17Z"
+  },
+  {
+   "repo": "the-cascade-protocol/cascade-bridge-spec",
+   "number": 12,
+   "issue_id": 5369593191,
+   "created_at": "2026-09-07T03:15:17Z"
+  },
+  {
+   "repo": "jamesc/beamtalk",
+   "number": 3759,
+   "issue_id": 5369593401,
+   "created_at": "2026-09-07T03:15:19Z"
+  },
+  {
+   "repo": "dmarx/papers-feed",
+   "number": 13966,
+   "issue_id": 5369593638,
+   "created_at": "2026-09-07T03:15:21Z"
+  },
+  {
+   "repo": "OpenMinis/OpenMinis",
+   "number": 319,
+   "issue_id": 5369593585,
+   "created_at": "2026-09-07T03:15:21Z"
+  },
+  {
+   "repo": "arddluma/awesome-list-rpc-nodes-providers",
+   "number": 1577,
+   "issue_id": 5369593605,
+   "created_at": "2026-09-07T03:15:21Z"
+  },
+  {
+   "repo": "chrishzc/Labor_union",
+   "number": 261,
+   "issue_id": 5369593753,
+   "created_at": "2026-09-07T03:15:22Z"
+  },
+  {
+   "repo": "elanthus/news-briefing",
+   "number": 182,
+   "issue_id": 5369593761,
+   "created_at": "2026-09-07T03:15:22Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 10,
+   "issue_id": 5369593777,
+   "created_at": "2026-09-07T03:15:23Z"
+  },
+  {
+   "repo": "s8lap/bezel-lang",
+   "number": 4030,
+   "issue_id": 5369593969,
+   "created_at": "2026-09-07T03:15:24Z"
+  },
+  {
+   "repo": "useon/coffit",
+   "number": 13,
+   "issue_id": 5369594018,
+   "created_at": "2026-09-07T03:15:25Z"
+  },
+  {
+   "repo": "crownthrive1/CrownThrive-OS",
+   "number": 3859,
+   "issue_id": 5369593983,
+   "created_at": "2026-09-07T03:15:25Z"
+  },
+  {
+   "repo": "elanthus/news-briefing",
+   "number": 183,
+   "issue_id": 5369594218,
+   "created_at": "2026-09-07T03:15:27Z"
+  },
+  {
+   "repo": "Morrison-Lab/ai-config",
+   "number": 3311,
+   "issue_id": 5369594374,
+   "created_at": "2026-09-07T03:15:28Z"
+  },
+  {
+   "repo": "worldbank/metadata-editor",
+   "number": 42,
+   "issue_id": 5369594379,
+   "created_at": "2026-09-07T03:15:28Z"
+  },
+  {
+   "repo": "open-gsd/gsd-core",
+   "number": 4466,
+   "issue_id": 5369594363,
+   "created_at": "2026-09-07T03:15:28Z"
+  },
+  {
+   "repo": "Neil-Moonvale/care-notes",
+   "number": 2,
+   "issue_id": 5369594480,
+   "created_at": "2026-09-07T03:15:29Z"
+  },
+  {
+   "repo": "rentruewang/aioway",
+   "number": 557,
+   "issue_id": 5369594610,
+   "created_at": "2026-09-07T03:15:31Z"
+  },
+  {
+   "repo": "sm06224/PKC3",
+   "number": 766,
+   "issue_id": 5369594772,
+   "created_at": "2026-09-07T03:15:32Z"
+  },
+  {
+   "repo": "natosys/Battlefield-Casualty-Handling",
+   "number": 301,
+   "issue_id": 5369594818,
+   "created_at": "2026-09-07T03:15:33Z"
+  },
+  {
+   "repo": "gustavo-hsilva79/Nanobo",
+   "number": 20,
+   "issue_id": 5369594898,
+   "created_at": "2026-09-07T03:15:33Z"
+  },
+  {
+   "repo": "elanthus/news-briefing",
+   "number": 184,
+   "issue_id": 5369594987,
+   "created_at": "2026-09-07T03:15:34Z"
+  },
+  {
+   "repo": "tnakamura0/1v1-battle-game",
+   "number": 43,
+   "issue_id": 5369594918,
+   "created_at": "2026-09-07T03:15:34Z"
+  },
+  {
+   "repo": "okube-ai/laktory",
+   "number": 660,
+   "issue_id": 5369595103,
+   "created_at": "2026-09-07T03:15:35Z"
+  },
+  {
+   "repo": "sethdford/shipwright",
+   "number": 4576,
+   "issue_id": 5369595204,
+   "created_at": "2026-09-07T03:15:36Z"
+  },
+  {
+   "repo": "anthony-chaudhary/fak",
+   "number": 12007,
+   "issue_id": 5369595317,
+   "created_at": "2026-09-07T03:15:37Z"
+  },
+  {
+   "repo": "Khanhnv26/Mini-Waybill-Platform---VNPT-Cloud",
+   "number": 10,
+   "issue_id": 5369595234,
+   "created_at": "2026-09-07T03:15:37Z"
+  },
+  {
+   "repo": "Moshuiwang/lingxi",
+   "number": 659,
+   "issue_id": 5369595279,
+   "created_at": "2026-09-07T03:15:37Z"
+  },
+  {
+   "repo": "elanthus/news-briefing",
+   "number": 185,
+   "issue_id": 5369595369,
+   "created_at": "2026-09-07T03:15:38Z"
+  },
+  {
+   "repo": "Bigelazo/u-roadmaps",
+   "number": 77,
+   "issue_id": 5369595332,
+   "created_at": "2026-09-07T03:15:38Z"
+  },
+  {
+   "repo": "whale-net/everything",
+   "number": 1951,
+   "issue_id": 5369595426,
+   "created_at": "2026-09-07T03:15:38Z"
+  },
+  {
+   "repo": "anita-agasaveeran/issues-api-testbed",
+   "number": 1,
+   "issue_id": 5369595493,
+   "created_at": "2026-09-07T03:15:39Z"
+  },
+  {
+   "repo": "forge-ci/soldr",
+   "number": 3157,
+   "issue_id": 5369595639,
+   "created_at": "2026-09-07T03:15:40Z"
+  },
+  {
+   "repo": "mcodesas/barlytics-frontend-flutter",
+   "number": 127,
+   "issue_id": 5369595603,
+   "created_at": "2026-09-07T03:15:40Z"
+  },
+  {
+   "repo": "novalabil25-lab/belajar-vibe-coding",
+   "number": 2,
+   "issue_id": 5369595714,
+   "created_at": "2026-09-07T03:15:41Z"
+  },
+  {
+   "repo": "stSoftwareAU/NEAT-AI-Backpropagation",
+   "number": 129,
+   "issue_id": 5369595690,
+   "created_at": "2026-09-07T03:15:41Z"
+  },
+  {
+   "repo": "vitalharmony/harmonic-forge",
+   "number": 502,
+   "issue_id": 5369595688,
+   "created_at": "2026-09-07T03:15:41Z"
+  },
+  {
+   "repo": "orka-agents/orka",
+   "number": 516,
+   "issue_id": 5369595860,
+   "created_at": "2026-09-07T03:15:42Z"
+  },
+  {
+   "repo": "elanthus/news-briefing",
+   "number": 186,
+   "issue_id": 5369595799,
+   "created_at": "2026-09-07T03:15:42Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-polandcentral",
+   "number": 49,
+   "issue_id": 5369595932,
+   "created_at": "2026-09-07T03:15:43Z"
+  },
+  {
+   "repo": "anightmonarch/codex-bridge-chatgpt",
+   "number": 1,
+   "issue_id": 5369595910,
+   "created_at": "2026-09-07T03:15:43Z"
+  },
+  {
+   "repo": "microsoft/vscode-remote-release",
+   "number": 11843,
+   "issue_id": 5369595978,
+   "created_at": "2026-09-07T03:15:44Z"
+  },
+  {
+   "repo": "madmax983/waymaker",
+   "number": 95,
+   "issue_id": 5369596106,
+   "created_at": "2026-09-07T03:15:45Z"
+  },
+  {
+   "repo": "LuciusCao/agent-legion",
+   "number": 504,
+   "issue_id": 5369596134,
+   "created_at": "2026-09-07T03:15:45Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-spaincentral",
+   "number": 45,
+   "issue_id": 5369596194,
+   "created_at": "2026-09-07T03:15:45Z"
+  },
+  {
+   "repo": "navertalk/chatbot-api",
+   "number": 309,
+   "issue_id": 5369596230,
+   "created_at": "2026-09-07T03:15:46Z"
+  },
+  {
+   "repo": "FlawlessNa/Legends",
+   "number": 127,
+   "issue_id": 5369596239,
+   "created_at": "2026-09-07T03:15:46Z"
+  },
+  {
+   "repo": "runhli/routine-vnet-e2e-southindia",
+   "number": 49,
+   "issue_id": 5369596283,
+   "created_at": "2026-09-07T03:15:46Z"
+  },
+  {
+   "repo": "feel-flow/ff-dev-toolkit",
+   "number": 91,
+   "issue_id": 5369596387,
+   "created_at": "2026-09-07T03:15:47Z"
+  },
+  {
+   "repo": "ericwkw/FCB-stats-vercel",
+   "number": 10,
+   "issue_id": 5369596325,
+   "created_at": "2026-09-07T03:15:47Z"
+  },
+  {
+   "repo": "anthony-chaudhary/fak",
+   "number": 12008,
+   "issue_id": 5369596408,
+   "created_at": "2026-09-07T03:15:48Z"
+  },
+  {
+   "repo": "anthony-chaudhary/fak",
+   "number": 12009,
+   "issue_id": 5369596618,
+   "created_at": "2026-09-07T03:15:50Z"
+  },
+  {
+   "repo": "Aur-Dev-re/veille-jeux-retro",
+   "number": 42928,
+   "issue_id": 5369596853,
+   "created_at": "2026-09-07T03:15:52Z"
+  },
+  {
+   "repo": "emeryberger/CSrankings",
+   "number": 14631,
+   "issue_id": 5369596819,
+   "created_at": "2026-09-07T03:15:52Z"
+  },
+  {
+   "repo": "anthony-chaudhary/fak",
+   "number": 12010,
+   "issue_id": 5369596835,
+   "created_at": "2026-09-07T03:15:52Z"
+  },
+  {
+   "repo": "madmax983/waymaker",
+   "number": 96,
+   "issue_id": 5369596957,
+   "created_at": "2026-09-07T03:15:53Z"
+  },
+  {
+   "repo": "Panther114/Weport",
+   "number": 18,
+   "issue_id": 5369597084,
+   "created_at": "2026-09-07T03:15:54Z"
+  },
+  {
+   "repo": "y-krn/wiz-mobile-rpg",
+   "number": 1122,
+   "issue_id": 5369597053,
+   "created_at": "2026-09-07T03:15:54Z"
+  },
+  {
+   "repo": "shaun-mathew/atlas",
+   "number": 11,
+   "issue_id": 5369597208,
+   "created_at": "2026-09-07T03:15:56Z"
+  },
+  {
+   "repo": "witt-bit/jetbrains-version-control",
+   "number": 2,
+   "issue_id": 5369597303,
+   "created_at": "2026-09-07T03:15:56Z"
+  },
+  {
+   "repo": "DriftingLi/FL",
+   "number": 661,
+   "issue_id": 5369597239,
+   "created_at": "2026-09-07T03:15:56Z"
+  },
+  {
+   "repo": "sofimica2525/mdc_repo",
+   "number": 504,
+   "issue_id": 5369597373,
+   "created_at": "2026-09-07T03:15:57Z"
+  },
+  {
+   "repo": "jaseci-labs/jac",
+   "number": 9012,
+   "issue_id": 5369597463,
+   "created_at": "2026-09-07T03:15:58Z"
+  },
+  {
+   "repo": "egohygiene/relay",
+   "number": 58,
+   "issue_id": 5369597419,
+   "created_at": "2026-09-07T03:15:58Z"
+  },
+  {
+   "repo": "SadeCW/dj-set-planner",
+   "number": 16,
+   "issue_id": 5369597506,
+   "created_at": "2026-09-07T03:15:59Z"
+  },
+  {
+   "repo": "telegramdesktop/tdesktop",
+   "number": 31257,
+   "issue_id": 5369597573,
+   "created_at": "2026-09-07T03:15:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-09-07T03:15:00Z",
+   "end_exclusive": "2026-09-07T03:16:00Z",
+   "total_count": 89,
+   "incomplete_results": false,
+   "enumerated": 89
+  }
+ ]
+}

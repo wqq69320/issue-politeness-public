@@ -1,0 +1,46 @@
+{
+ "repo": "runhli/routine-vnet-e2e-switzerlandnorth",
+ "repo_id": 1356499746,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "runhli/routine-vnet-e2e-switzerlandnorth",
+  "databaseId": 1356499746,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Dedicated GitHub issue-event target for Routine VNet E2E tests in switzerlandnorth.",
+  "createdAt": "2026-09-03T22:54:04Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2027
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3089aed36140f45097a90c51c2705dbe97ed2146"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1356499746/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1227
+}

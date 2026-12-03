@@ -1,0 +1,61 @@
+{
+ "repo": "lynx-family/lynx-website",
+ "repo_id": 942000668,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lynx-family/lynx-website",
+  "databaseId": 942000668,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Official Website of the Lynx Family",
+  "createdAt": "2025-03-03T12:10:48Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 128
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "lynx"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2f63d7409ccfb9a901d479e0b4b9020a6bfaa219"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/942000668/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 71
+}

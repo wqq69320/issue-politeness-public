@@ -1,0 +1,101 @@
+{
+ "repo": "GeniePod/genie-claw",
+ "repo_id": 1211474003,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 192,
+  "2026Q3": 105
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "GeniePod/genie-claw",
+  "databaseId": 1211474003,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🦞 Low-latency, limited-context AI harness for private on-device homes.",
+  "createdAt": "2026-04-15T12:34:22Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 325
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "harness"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "privacy-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "security-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "home-automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "smart-home"
+     }
+    },
+    {
+     "topic": {
+      "name": "limited-context"
+     }
+    },
+    {
+     "topic": {
+      "name": "openclaw"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agent-at-home"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "02a577d09d110050e95cade1ae7c2022987048f6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1211474003/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 325
+}

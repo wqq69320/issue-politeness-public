@@ -1,0 +1,48 @@
+{
+ "repo": "magellan2/magellan2",
+ "repo_id": 215827146,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 215827146,
+  "nameWithOwner": "magellan2/magellan2",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-10-17T15:33:48Z",
+  "description": "Magellan is a full-featured client tool for the play-by-e-mail game Eressea, Allanon and other PBeM",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cd3b14a8ba933b7176317c528d894976946ccea0"
+   }
+  },
+  "recent": {
+   "totalCount": 63
+  }
+ },
+ "frame_path": "screen-cache-v1/215827146/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

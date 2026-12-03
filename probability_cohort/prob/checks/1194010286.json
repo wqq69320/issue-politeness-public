@@ -1,0 +1,84 @@
+{
+ "repo": "neinna/AdmitDay",
+ "repo_id": 1194010286,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "neinna/AdmitDay",
+  "databaseId": 1194010286,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "NYC High School AI Application Navigator",
+  "createdAt": "2026-03-27T20:24:12Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 375
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "admissions"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "coding-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "evals"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "nyc-schools"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edd3c03c67b99fa6db2a485e5c9676f0ca475166"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1194010286/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 257
+}

@@ -1,0 +1,66 @@
+{
+ "repo": "experintellia/data_dealer",
+ "repo_id": 1223991625,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "experintellia/data_dealer",
+  "databaseId": 1223991625,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Data Dealer fork - to revive this game as a standalone webxdc app, playable without hosting any servers",
+  "createdAt": "2026-04-28T21:19:40Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 92
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "webxdc"
+     }
+    },
+    {
+     "topic": {
+      "name": "educational"
+     }
+    },
+    {
+     "topic": {
+      "name": "game"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39bdf07f55acfd58f0a618ce3ccb5ca8d7621f34"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1223991625/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 92
+}

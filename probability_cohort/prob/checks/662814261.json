@@ -1,0 +1,60 @@
+{
+ "repo": "w3c/webappsec-dbsc",
+ "repo_id": 662814261,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 10,
+  "2025Q2": 12,
+  "2025Q3": 9,
+  "2025Q4": 4,
+  "2026Q1": 2,
+  "2026Q2": 12,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 662814261,
+  "nameWithOwner": "w3c/webappsec-dbsc",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-07-06T00:27:27Z",
+  "description": "Device Bound Session Credentials: A Protocol for Protecting From Cookie Theft",
+  "primaryLanguage": {
+   "name": "Bikeshed"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3f0424f86e47e59a51b29f3cca4ec7920c263cb7"
+   }
+  },
+  "recent": {
+   "totalCount": 94
+  }
+ },
+ "frame_path": "screen-cache-v1/662814261/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 67,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "3f0424f86e47e59a51b29f3cca4ec7920c263cb7",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "4c9ce920f437884e257535173c4b6ab9a4208403",
+    "spdx_id": null
+   }
+  }
+ }
+}

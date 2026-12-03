@@ -1,0 +1,50 @@
+{
+ "repo": "ThinkIbrokeIt/waychain",
+ "repo_id": 1287865278,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ThinkIbrokeIt/waychain",
+  "databaseId": 1287865278,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "WayChain L1 — consensus, frontend, contracts, and specs in one monorepo",
+  "createdAt": "2026-07-03T04:28:17Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 126
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ad723091285b7c769712f36216f505cbdabd6e0a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1287865278/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 122
+}

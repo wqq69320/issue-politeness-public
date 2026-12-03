@@ -1,0 +1,89 @@
+{
+ "repo": "NhiBuaa/knora-agent",
+ "repo_id": 1318186900,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NhiBuaa/knora-agent",
+  "databaseId": 1318186900,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Workspace-scoped AI support and knowledge agent with cited RAG, PDF ingestion and measurable evaluation.",
+  "createdAt": "2026-07-31T09:40:50Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 118
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "evaluation"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "pgvector"
+     }
+    },
+    {
+     "topic": {
+      "name": "postgresql"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "37f2903ed903559db9e4c0e5edc22108b5c67467"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1318186900/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 111
+}

@@ -1,0 +1,500 @@
+{
+ "repo": "apecloud/kubeblocks-addons",
+ "repo_id": 714955042,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 279,
+ "quarter_counts": {
+  "2025Q1": 21,
+  "2025Q2": 20,
+  "2025Q3": 20,
+  "2025Q4": 31,
+  "2026Q1": 10,
+  "2026Q2": 56,
+  "2026Q3": 118
+ },
+ "pi_issue_given_repo": 0.35842293906810035,
+ "selected": [
+  {
+   "number": 3069,
+   "created_at": "2026-07-06T11:52:26Z"
+  },
+  {
+   "number": 2908,
+   "created_at": "2026-06-23T20:48:45Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2025-09-10T06:53:50Z"
+  },
+  {
+   "number": 3295,
+   "created_at": "2026-08-05T04:19:47Z"
+  },
+  {
+   "number": 2481,
+   "created_at": "2026-03-05T08:48:22Z"
+  },
+  {
+   "number": 1429,
+   "created_at": "2025-01-20T15:36:32Z"
+  },
+  {
+   "number": 3061,
+   "created_at": "2026-07-06T10:06:54Z"
+  },
+  {
+   "number": 3151,
+   "created_at": "2026-07-11T15:54:23Z"
+  },
+  {
+   "number": 2641,
+   "created_at": "2026-05-13T13:55:34Z"
+  },
+  {
+   "number": 3065,
+   "created_at": "2026-07-06T11:36:18Z"
+  },
+  {
+   "number": 2321,
+   "created_at": "2025-12-10T07:33:40Z"
+  },
+  {
+   "number": 3253,
+   "created_at": "2026-07-23T09:02:57Z"
+  },
+  {
+   "number": 2674,
+   "created_at": "2026-05-25T12:09:18Z"
+  },
+  {
+   "number": 2455,
+   "created_at": "2026-02-20T03:19:56Z"
+  },
+  {
+   "number": 3103,
+   "created_at": "2026-07-07T12:47:07Z"
+  },
+  {
+   "number": 3060,
+   "created_at": "2026-07-06T10:06:31Z"
+  },
+  {
+   "number": 1437,
+   "created_at": "2025-01-24T03:02:10Z"
+  },
+  {
+   "number": 2248,
+   "created_at": "2025-11-18T01:34:35Z"
+  },
+  {
+   "number": 2292,
+   "created_at": "2025-12-03T14:42:41Z"
+  },
+  {
+   "number": 2571,
+   "created_at": "2026-04-11T03:53:46Z"
+  },
+  {
+   "number": 3122,
+   "created_at": "2026-07-10T17:06:36Z"
+  },
+  {
+   "number": 2553,
+   "created_at": "2026-04-08T09:56:39Z"
+  },
+  {
+   "number": 2456,
+   "created_at": "2026-02-23T08:12:38Z"
+  },
+  {
+   "number": 1416,
+   "created_at": "2025-01-15T11:35:59Z"
+  },
+  {
+   "number": 2543,
+   "created_at": "2026-04-04T09:40:16Z"
+  },
+  {
+   "number": 3058,
+   "created_at": "2026-07-06T09:32:50Z"
+  },
+  {
+   "number": 3234,
+   "created_at": "2026-07-18T01:20:35Z"
+  },
+  {
+   "number": 1902,
+   "created_at": "2025-08-18T03:27:10Z"
+  },
+  {
+   "number": 2693,
+   "created_at": "2026-05-28T22:20:19Z"
+  },
+  {
+   "number": 1751,
+   "created_at": "2025-06-26T04:44:29Z"
+  },
+  {
+   "number": 2934,
+   "created_at": "2026-06-24T11:33:42Z"
+  },
+  {
+   "number": 3147,
+   "created_at": "2026-07-11T15:54:06Z"
+  },
+  {
+   "number": 1991,
+   "created_at": "2025-09-10T03:41:23Z"
+  },
+  {
+   "number": 3250,
+   "created_at": "2026-07-22T19:22:46Z"
+  },
+  {
+   "number": 2820,
+   "created_at": "2026-06-13T11:16:04Z"
+  },
+  {
+   "number": 2107,
+   "created_at": "2025-10-13T01:26:43Z"
+  },
+  {
+   "number": 3119,
+   "created_at": "2026-07-10T17:06:16Z"
+  },
+  {
+   "number": 3221,
+   "created_at": "2026-07-15T15:51:40Z"
+  },
+  {
+   "number": 3578,
+   "created_at": "2026-10-26T02:40:26Z"
+  },
+  {
+   "number": 3007,
+   "created_at": "2026-07-04T02:59:14Z"
+  },
+  {
+   "number": 2665,
+   "created_at": "2026-05-24T12:07:36Z"
+  },
+  {
+   "number": 2138,
+   "created_at": "2025-10-21T06:02:56Z"
+  },
+  {
+   "number": 3022,
+   "created_at": "2026-07-06T05:58:16Z"
+  },
+  {
+   "number": 1882,
+   "created_at": "2025-08-10T08:29:16Z"
+  },
+  {
+   "number": 2367,
+   "created_at": "2026-01-03T17:15:21Z"
+  },
+  {
+   "number": 1738,
+   "created_at": "2025-06-23T09:34:48Z"
+  },
+  {
+   "number": 3056,
+   "created_at": "2026-07-06T09:02:10Z"
+  },
+  {
+   "number": 3073,
+   "created_at": "2026-07-06T12:56:09Z"
+  },
+  {
+   "number": 1907,
+   "created_at": "2025-08-20T06:58:49Z"
+  },
+  {
+   "number": 2983,
+   "created_at": "2026-07-02T15:46:30Z"
+  },
+  {
+   "number": 2589,
+   "created_at": "2026-04-17T16:47:04Z"
+  },
+  {
+   "number": 1780,
+   "created_at": "2025-07-08T08:36:11Z"
+  },
+  {
+   "number": 1659,
+   "created_at": "2025-05-07T04:31:03Z"
+  },
+  {
+   "number": 2569,
+   "created_at": "2026-04-10T15:08:53Z"
+  },
+  {
+   "number": 2706,
+   "created_at": "2026-05-31T13:02:32Z"
+  },
+  {
+   "number": 1634,
+   "created_at": "2025-04-23T07:59:08Z"
+  },
+  {
+   "number": 1506,
+   "created_at": "2025-03-03T08:16:34Z"
+  },
+  {
+   "number": 3293,
+   "created_at": "2026-08-05T02:16:59Z"
+  },
+  {
+   "number": 3004,
+   "created_at": "2026-07-04T02:58:33Z"
+  },
+  {
+   "number": 3009,
+   "created_at": "2026-07-04T02:59:40Z"
+  },
+  {
+   "number": 2349,
+   "created_at": "2025-12-24T12:36:51Z"
+  },
+  {
+   "number": 3118,
+   "created_at": "2026-07-10T16:47:27Z"
+  },
+  {
+   "number": 3087,
+   "created_at": "2026-07-06T15:52:32Z"
+  },
+  {
+   "number": 1397,
+   "created_at": "2025-01-10T05:35:52Z"
+  },
+  {
+   "number": 3111,
+   "created_at": "2026-07-08T16:35:41Z"
+  },
+  {
+   "number": 1557,
+   "created_at": "2025-03-27T08:08:30Z"
+  },
+  {
+   "number": 1757,
+   "created_at": "2025-06-29T15:27:19Z"
+  },
+  {
+   "number": 1491,
+   "created_at": "2025-02-24T08:25:56Z"
+  },
+  {
+   "number": 2821,
+   "created_at": "2026-06-14T06:25:51Z"
+  },
+  {
+   "number": 3146,
+   "created_at": "2026-07-11T15:54:05Z"
+  },
+  {
+   "number": 3120,
+   "created_at": "2026-07-10T17:06:25Z"
+  },
+  {
+   "number": 2973,
+   "created_at": "2026-07-02T06:16:50Z"
+  },
+  {
+   "number": 2595,
+   "created_at": "2026-04-21T15:02:16Z"
+  },
+  {
+   "number": 1517,
+   "created_at": "2025-03-06T05:51:12Z"
+  },
+  {
+   "number": 3145,
+   "created_at": "2026-07-11T15:54:04Z"
+  },
+  {
+   "number": 1712,
+   "created_at": "2025-06-16T12:23:10Z"
+  },
+  {
+   "number": 2967,
+   "created_at": "2026-07-01T06:58:04Z"
+  },
+  {
+   "number": 1758,
+   "created_at": "2025-06-30T16:11:01Z"
+  },
+  {
+   "number": 1439,
+   "created_at": "2025-01-27T09:31:27Z"
+  },
+  {
+   "number": 1656,
+   "created_at": "2025-05-06T08:34:28Z"
+  },
+  {
+   "number": 3150,
+   "created_at": "2026-07-11T15:54:22Z"
+  },
+  {
+   "number": 1791,
+   "created_at": "2025-07-11T02:51:20Z"
+  },
+  {
+   "number": 2168,
+   "created_at": "2025-10-30T01:22:06Z"
+  },
+  {
+   "number": 3169,
+   "created_at": "2026-07-13T02:06:37Z"
+  },
+  {
+   "number": 1410,
+   "created_at": "2025-01-15T03:58:49Z"
+  },
+  {
+   "number": 2563,
+   "created_at": "2026-04-10T08:27:23Z"
+  },
+  {
+   "number": 3046,
+   "created_at": "2026-07-06T07:19:28Z"
+  },
+  {
+   "number": 3089,
+   "created_at": "2026-07-06T15:54:17Z"
+  },
+  {
+   "number": 2534,
+   "created_at": "2026-04-03T13:35:00Z"
+  },
+  {
+   "number": 1558,
+   "created_at": "2025-03-29T12:12:28Z"
+  },
+  {
+   "number": 3079,
+   "created_at": "2026-07-06T15:43:28Z"
+  },
+  {
+   "number": 3026,
+   "created_at": "2026-07-06T06:37:07Z"
+  },
+  {
+   "number": 3220,
+   "created_at": "2026-07-15T15:19:25Z"
+  },
+  {
+   "number": 3148,
+   "created_at": "2026-07-11T15:54:19Z"
+  },
+  {
+   "number": 2560,
+   "created_at": "2026-04-10T06:58:36Z"
+  },
+  {
+   "number": 2996,
+   "created_at": "2026-07-03T05:31:40Z"
+  },
+  {
+   "number": 2072,
+   "created_at": "2025-09-25T09:48:45Z"
+  },
+  {
+   "number": 3019,
+   "created_at": "2026-07-06T05:51:31Z"
+  },
+  {
+   "number": 1568,
+   "created_at": "2025-04-02T03:08:20Z"
+  },
+  {
+   "number": 2987,
+   "created_at": "2026-07-02T15:55:48Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "apecloud/kubeblocks-addons",
+  "databaseId": 714955042,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "KubeBlocks add-ons.",
+  "createdAt": "2023-11-06T07:34:50Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 586
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "elasticsearch"
+     }
+    },
+    {
+     "topic": {
+      "name": "helm"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "mongodb"
+     }
+    },
+    {
+     "topic": {
+      "name": "mysql"
+     }
+    },
+    {
+     "topic": {
+      "name": "postgresql"
+     }
+    },
+    {
+     "topic": {
+      "name": "rabbitmq"
+     }
+    },
+    {
+     "topic": {
+      "name": "redis"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cf7f30e591b6f3cd80267073a817fa82de92303e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/714955042/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 337,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

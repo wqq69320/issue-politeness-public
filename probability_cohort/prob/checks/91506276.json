@@ -1,0 +1,71 @@
+{
+ "repo": "deprekate/PHANOTATE",
+ "repo_id": 91506276,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "deprekate/PHANOTATE",
+  "databaseId": 91506276,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "PHANOTATE: a gene caller for phages. ",
+  "createdAt": "2017-05-16T21:30:09Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 29
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "genomics"
+     }
+    },
+    {
+     "topic": {
+      "name": "phage"
+     }
+    },
+    {
+     "topic": {
+      "name": "annotation"
+     }
+    },
+    {
+     "topic": {
+      "name": "annotate-phage-genomes"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8b4e728171adc7d900ccbc59f9606bfd585e138c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/91506276/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3
+}

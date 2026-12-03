@@ -1,0 +1,50 @@
+{
+ "repo": "lobinuxsoft/OhMyDialogSystem",
+ "repo_id": 1121946499,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lobinuxsoft/OhMyDialogSystem",
+  "databaseId": 1121946499,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI-powered dialogue system addon for Godot 4.5 with visual editor, persistent memories, localization, and TTS",
+  "createdAt": "2025-12-23T20:41:43Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 125
+  },
+  "primaryLanguage": {
+   "name": "GDScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cf8770162da5feeb5ce8ded4a1fa922c0c68c31b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1121946499/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

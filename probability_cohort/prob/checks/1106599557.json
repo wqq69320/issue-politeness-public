@@ -1,0 +1,48 @@
+{
+ "repo": "Roni-Aba/SH-Safe",
+ "repo_id": 1106599557,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Roni-Aba/SH-Safe",
+  "databaseId": 1106599557,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-11-29T15:14:12Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 22
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9b748bab96d3d8f33a1a3754741dc1212e27b05c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1106599557/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

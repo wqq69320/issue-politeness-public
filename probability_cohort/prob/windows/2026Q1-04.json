@@ -1,0 +1,272 @@
+{
+ "window": {
+  "window_id": "2026Q1-04",
+  "stratum": "2026Q1",
+  "offset_minute": 84226,
+  "start": "2026-02-28T11:46:00Z",
+  "end_exclusive": "2026-02-28T11:47:00Z"
+ },
+ "rows": [
+  {
+   "repo": "cilium/cilium-cli",
+   "number": 3197,
+   "issue_id": 4004520410,
+   "created_at": "2026-02-28T11:46:00Z"
+  },
+  {
+   "repo": "colmwoods/Mood-Garden",
+   "number": 21,
+   "issue_id": 4004520433,
+   "created_at": "2026-02-28T11:46:01Z"
+  },
+  {
+   "repo": "BlackRoad-Studio/canvas-studio",
+   "number": 869,
+   "issue_id": 4004520519,
+   "created_at": "2026-02-28T11:46:05Z"
+  },
+  {
+   "repo": "timburgan/timburgan",
+   "number": 43644,
+   "issue_id": 4004520539,
+   "created_at": "2026-02-28T11:46:06Z"
+  },
+  {
+   "repo": "RapidAI/RapidOCRDocs",
+   "number": 44,
+   "issue_id": 4004520553,
+   "created_at": "2026-02-28T11:46:07Z"
+  },
+  {
+   "repo": "BlackRoad-AI/blackroad-ai-ollama",
+   "number": 743,
+   "issue_id": 4004520596,
+   "created_at": "2026-02-28T11:46:08Z"
+  },
+  {
+   "repo": "BoardGameClubs/BoardGameClubs",
+   "number": 25,
+   "issue_id": 4004520598,
+   "created_at": "2026-02-28T11:46:08Z"
+  },
+  {
+   "repo": "Iquana-tool/frontend-react",
+   "number": 147,
+   "issue_id": 4004520628,
+   "created_at": "2026-02-28T11:46:10Z"
+  },
+  {
+   "repo": "Tsipkat16/my-chef",
+   "number": 9,
+   "issue_id": 4004520661,
+   "created_at": "2026-02-28T11:46:11Z"
+  },
+  {
+   "repo": "BlackRoad-Archive/security-audits",
+   "number": 938,
+   "issue_id": 4004520644,
+   "created_at": "2026-02-28T11:46:11Z"
+  },
+  {
+   "repo": "h4arn/upptime",
+   "number": 445,
+   "issue_id": 4004520671,
+   "created_at": "2026-02-28T11:46:12Z"
+  },
+  {
+   "repo": "altaurog/pgcopy",
+   "number": 54,
+   "issue_id": 4004520708,
+   "created_at": "2026-02-28T11:46:14Z"
+  },
+  {
+   "repo": "BlackRoad-AI/blackroad-ai-memory-bridge",
+   "number": 879,
+   "issue_id": 4004520834,
+   "created_at": "2026-02-28T11:46:20Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 16,
+   "issue_id": 4004520870,
+   "created_at": "2026-02-28T11:46:21Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 17,
+   "issue_id": 4004520906,
+   "created_at": "2026-02-28T11:46:22Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 18,
+   "issue_id": 4004520929,
+   "created_at": "2026-02-28T11:46:24Z"
+  },
+  {
+   "repo": "hacktegic/meshtastic-prometheus-exporter",
+   "number": 232,
+   "issue_id": 4004520936,
+   "created_at": "2026-02-28T11:46:24Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 19,
+   "issue_id": 4004520948,
+   "created_at": "2026-02-28T11:46:25Z"
+  },
+  {
+   "repo": "jalare123456789-gif/project",
+   "number": 1,
+   "issue_id": 4004520964,
+   "created_at": "2026-02-28T11:46:25Z"
+  },
+  {
+   "repo": "Kas-tle/java2bedrock.sh",
+   "number": 67169,
+   "issue_id": 4004520978,
+   "created_at": "2026-02-28T11:46:26Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 20,
+   "issue_id": 4004520977,
+   "created_at": "2026-02-28T11:46:26Z"
+  },
+  {
+   "repo": "EngineerCafeJP/engineercafe-navigator",
+   "number": 129,
+   "issue_id": 4004520972,
+   "created_at": "2026-02-28T11:46:26Z"
+  },
+  {
+   "repo": "RWS-NL/fis-crawler",
+   "number": 21,
+   "issue_id": 4004520999,
+   "created_at": "2026-02-28T11:46:27Z"
+  },
+  {
+   "repo": "BlackRoad-AI/lucidia-3d-wilderness",
+   "number": 851,
+   "issue_id": 4004521021,
+   "created_at": "2026-02-28T11:46:28Z"
+  },
+  {
+   "repo": "Tsipkat16/my-chef",
+   "number": 10,
+   "issue_id": 4004521049,
+   "created_at": "2026-02-28T11:46:29Z"
+  },
+  {
+   "repo": "hassansaei/HKOCA-tools",
+   "number": 2,
+   "issue_id": 4004521094,
+   "created_at": "2026-02-28T11:46:31Z"
+  },
+  {
+   "repo": "BlackRoad-Archive/community",
+   "number": 853,
+   "issue_id": 4004521134,
+   "created_at": "2026-02-28T11:46:33Z"
+  },
+  {
+   "repo": "forrtproject/forrtproject.github.io",
+   "number": 668,
+   "issue_id": 4004521168,
+   "created_at": "2026-02-28T11:46:34Z"
+  },
+  {
+   "repo": "BlackRoad-Archive/k8s-operators",
+   "number": 895,
+   "issue_id": 4004521186,
+   "created_at": "2026-02-28T11:46:35Z"
+  },
+  {
+   "repo": "datavoid-team/monitor",
+   "number": 1922,
+   "issue_id": 4004521187,
+   "created_at": "2026-02-28T11:46:35Z"
+  },
+  {
+   "repo": "lotsendev/lotsen",
+   "number": 149,
+   "issue_id": 4004521249,
+   "created_at": "2026-02-28T11:46:38Z"
+  },
+  {
+   "repo": "SpookyServices/Spookhost-Hosting-Servers-Status",
+   "number": 57722,
+   "issue_id": 4004521293,
+   "created_at": "2026-02-28T11:46:39Z"
+  },
+  {
+   "repo": "Crazy-Marvin/upptime",
+   "number": 13664,
+   "issue_id": 4004521343,
+   "created_at": "2026-02-28T11:46:42Z"
+  },
+  {
+   "repo": "LeonardoTrapani/better-skills",
+   "number": 39,
+   "issue_id": 4004521361,
+   "created_at": "2026-02-28T11:46:43Z"
+  },
+  {
+   "repo": "andreiserban123/smart-trips",
+   "number": 1,
+   "issue_id": 4004521362,
+   "created_at": "2026-02-28T11:46:43Z"
+  },
+  {
+   "repo": "LLEIDAHACKERS/things-backend",
+   "number": 19,
+   "issue_id": 4004521389,
+   "created_at": "2026-02-28T11:46:44Z"
+  },
+  {
+   "repo": "h4arn/upptime",
+   "number": 446,
+   "issue_id": 4004521379,
+   "created_at": "2026-02-28T11:46:44Z"
+  },
+  {
+   "repo": "An0n-xen/BlueBalls",
+   "number": 1,
+   "issue_id": 4004521387,
+   "created_at": "2026-02-28T11:46:44Z"
+  },
+  {
+   "repo": "BratishkaDurovaTg/se-toolkit-lab-4",
+   "number": 1,
+   "issue_id": 4004521484,
+   "created_at": "2026-02-28T11:46:48Z"
+  },
+  {
+   "repo": "timburgan/timburgan",
+   "number": 43645,
+   "issue_id": 4004521536,
+   "created_at": "2026-02-28T11:46:51Z"
+  },
+  {
+   "repo": "ehkropf/conformality",
+   "number": 91,
+   "issue_id": 4004521630,
+   "created_at": "2026-02-28T11:46:55Z"
+  },
+  {
+   "repo": "osmandapp/OsmAnd",
+   "number": 24543,
+   "issue_id": 4004521676,
+   "created_at": "2026-02-28T11:46:57Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-02-28T11:46:00Z",
+   "end_exclusive": "2026-02-28T11:47:00Z",
+   "total_count": 42,
+   "incomplete_results": false,
+   "enumerated": 42
+  }
+ ]
+}

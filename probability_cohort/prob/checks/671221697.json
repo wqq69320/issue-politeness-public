@@ -1,0 +1,61 @@
+{
+ "repo": "muxinc/player.style",
+ "repo_id": 671221697,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "muxinc/player.style",
+  "databaseId": 671221697,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A fresh collection of media player themes for every use case!",
+  "createdAt": "2023-07-26T20:29:05Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 63
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "htmlmediaelement"
+     }
+    },
+    {
+     "topic": {
+      "name": "media-chrome"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2bb67f57ff7319d735f26897baead054af910fb1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/671221697/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 14
+}

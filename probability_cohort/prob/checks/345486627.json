@@ -1,0 +1,48 @@
+{
+ "repo": "lqdev/luisquintanilla.me",
+ "repo_id": 345486627,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lqdev/luisquintanilla.me",
+  "databaseId": 345486627,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "My personal website",
+  "createdAt": "2021-03-08T00:30:01Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1366
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "875e5a264e653f40e33c6d30e838b2dd58918328"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/345486627/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 344
+}

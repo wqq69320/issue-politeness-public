@@ -1,0 +1,48 @@
+{
+ "repo": "TheDocGuy/TheDocGuy.github.io",
+ "repo_id": 897615683,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TheDocGuy/TheDocGuy.github.io",
+  "databaseId": 897615683,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "This repository hosts my personal portfolio website powered by GitHub Pages. It showcases my professional journey, technical writing projects, and blog posts about best practices in documentation, automation, and team management. The site is designed to reflect my passion for sustainable documentation and efficient collaboration tools.",
+  "createdAt": "2024-12-02T23:51:19Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 21
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e89989fa6e9c110f0ae1a1e0caedbeea7a58248b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/897615683/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

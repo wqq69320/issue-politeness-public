@@ -1,0 +1,76 @@
+{
+ "repo": "christopher-buss/rbx-forge",
+ "repo_id": 1072503391,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "christopher-buss/rbx-forge",
+  "databaseId": 1072503391,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Fully managed dev loop for roblox-ts and Luau Rojo projects.",
+  "createdAt": "2025-10-08T20:10:10Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 143
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "luau"
+     }
+    },
+    {
+     "topic": {
+      "name": "rbxts"
+     }
+    },
+    {
+     "topic": {
+      "name": "roblox"
+     }
+    },
+    {
+     "topic": {
+      "name": "rojo"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ee177cb7a5c13232ff9013fb75a6f747cca3e1e1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1072503391/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 123
+}

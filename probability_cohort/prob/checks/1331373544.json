@@ -1,0 +1,86 @@
+{
+ "repo": "stSoftwareAU/NEAT-AI-Backpropagation",
+ "repo_id": 1331373544,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 52
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "stSoftwareAU/NEAT-AI-Backpropagation",
+  "databaseId": 1331373544,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Experimental: standalone Rust backpropagation for production NEAT-AI creatures. Continues blame through IF/MIN/MAX — prove a rust_scorer win before TypeScript comes out.",
+  "createdAt": "2026-08-11T21:39:01Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 134
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "backpropagation"
+     }
+    },
+    {
+     "topic": {
+      "name": "experimental"
+     }
+    },
+    {
+     "topic": {
+      "name": "genetic-algorithm"
+     }
+    },
+    {
+     "topic": {
+      "name": "machine-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "neat"
+     }
+    },
+    {
+     "topic": {
+      "name": "neuroevolution"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "50e69652fa00ed352987c07c122e7ae302d5d3cb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1331373544/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 131
+}

@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "projects": 156,
+  "phase2_candidates": 1251,
+  "eligible_before_final_draw": 156,
+  "unresolved_nonexcluded": 25,
+  "window_bins": 58,
+  "phase3_design": "census_certified",
+  "certified_project_census": true,
+  "initial_draw_projects": 80,
+  "initial_draw_issue_ids_preserved": 6265,
+  "additional_projects_after_initial_draw": 76,
+  "sampled": 13733,
+  "content_fetched": 13733,
+  "resp7_known": 13728,
+  "resp7_yes": 6948,
+  "per_project_draw_min": 23,
+  "per_project_draw_max": 100,
+  "selected_forks": 3,
+  "selected_archived": 3,
+  "sha256": "b48832b9dbee9369b10d5984a82b744771de2708c534c5e7db0fb044b1a82243",
+  "overlap_previous_57": 2,
+  "overlap_previous_10000_issues": 1,
+  "overlap_original_four": [
+    "denoland/deno"
+  ]
+}

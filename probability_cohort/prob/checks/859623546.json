@@ -1,0 +1,390 @@
+{
+ "repo": "stark81/VutronMusic",
+ "repo_id": 859623546,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 84,
+ "quarter_counts": {
+  "2025Q1": 15,
+  "2025Q2": 20,
+  "2025Q3": 20,
+  "2025Q4": 11,
+  "2026Q1": 3,
+  "2026Q2": 5,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 140,
+   "created_at": "2025-05-18T08:22:31Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2025-09-01T14:09:07Z"
+  },
+  {
+   "number": 88,
+   "created_at": "2025-02-12T02:49:24Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2025-04-27T15:16:49Z"
+  },
+  {
+   "number": 261,
+   "created_at": "2025-08-15T14:14:24Z"
+  },
+  {
+   "number": 402,
+   "created_at": "2026-07-03T12:28:12Z"
+  },
+  {
+   "number": 215,
+   "created_at": "2025-07-16T03:32:35Z"
+  },
+  {
+   "number": 324,
+   "created_at": "2025-11-20T17:31:37Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2025-10-29T15:48:35Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-07-22T14:51:36Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2025-06-05T07:40:58Z"
+  },
+  {
+   "number": 411,
+   "created_at": "2026-08-07T16:03:37Z"
+  },
+  {
+   "number": 306,
+   "created_at": "2025-10-24T01:46:03Z"
+  },
+  {
+   "number": 335,
+   "created_at": "2025-12-06T06:09:45Z"
+  },
+  {
+   "number": 422,
+   "created_at": "2026-10-25T16:07:44Z"
+  },
+  {
+   "number": 141,
+   "created_at": "2025-05-18T08:39:51Z"
+  },
+  {
+   "number": 80,
+   "created_at": "2025-01-08T11:22:10Z"
+  },
+  {
+   "number": 365,
+   "created_at": "2026-03-28T20:31:36Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2025-08-26T12:27:40Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-02-27T14:58:13Z"
+  },
+  {
+   "number": 105,
+   "created_at": "2025-03-08T11:05:15Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2025-06-05T07:25:22Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2025-02-25T08:32:30Z"
+  },
+  {
+   "number": 163,
+   "created_at": "2025-07-02T01:31:38Z"
+  },
+  {
+   "number": 119,
+   "created_at": "2025-04-14T18:22:08Z"
+  },
+  {
+   "number": 423,
+   "created_at": "2026-10-25T16:15:38Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-06-11T20:10:41Z"
+  },
+  {
+   "number": 103,
+   "created_at": "2025-03-06T21:45:41Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2025-03-05T10:43:18Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2025-04-25T07:56:23Z"
+  },
+  {
+   "number": 412,
+   "created_at": "2026-08-28T12:40:44Z"
+  },
+  {
+   "number": 82,
+   "created_at": "2025-01-10T10:41:48Z"
+  },
+  {
+   "number": 128,
+   "created_at": "2025-04-25T08:20:29Z"
+  },
+  {
+   "number": 303,
+   "created_at": "2025-10-11T14:13:56Z"
+  },
+  {
+   "number": 396,
+   "created_at": "2026-06-24T02:30:20Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-02-11T05:10:11Z"
+  },
+  {
+   "number": 212,
+   "created_at": "2025-07-15T07:51:46Z"
+  },
+  {
+   "number": 266,
+   "created_at": "2025-08-18T02:05:15Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2025-04-20T17:02:30Z"
+  },
+  {
+   "number": 414,
+   "created_at": "2026-09-07T07:39:03Z"
+  },
+  {
+   "number": 121,
+   "created_at": "2025-04-15T15:27:30Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-03-16T08:18:16Z"
+  },
+  {
+   "number": 248,
+   "created_at": "2025-08-04T00:59:32Z"
+  },
+  {
+   "number": 160,
+   "created_at": "2025-06-21T07:59:32Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2026-04-21T05:12:17Z"
+  },
+  {
+   "number": 351,
+   "created_at": "2026-01-30T10:01:47Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2025-07-09T07:46:59Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2025-08-17T02:59:37Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-01-16T06:36:30Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-05-11T03:13:18Z"
+  },
+  {
+   "number": 159,
+   "created_at": "2025-06-21T05:20:59Z"
+  },
+  {
+   "number": 387,
+   "created_at": "2026-05-16T01:43:21Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2025-11-01T04:40:02Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2025-04-30T17:20:52Z"
+  },
+  {
+   "number": 419,
+   "created_at": "2026-10-11T17:12:45Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2025-08-19T03:12:03Z"
+  },
+  {
+   "number": 253,
+   "created_at": "2025-08-08T08:02:15Z"
+  },
+  {
+   "number": 120,
+   "created_at": "2025-04-15T02:28:26Z"
+  },
+  {
+   "number": 339,
+   "created_at": "2025-12-21T01:41:48Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2025-04-23T05:38:25Z"
+  },
+  {
+   "number": 409,
+   "created_at": "2026-07-29T11:53:55Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-03-08T16:56:28Z"
+  },
+  {
+   "number": 304,
+   "created_at": "2025-10-11T14:51:22Z"
+  },
+  {
+   "number": 383,
+   "created_at": "2026-04-29T01:06:33Z"
+  },
+  {
+   "number": 401,
+   "created_at": "2026-07-03T12:04:30Z"
+  },
+  {
+   "number": 164,
+   "created_at": "2025-07-02T06:37:14Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-08-12T15:42:11Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2025-08-31T04:39:46Z"
+  },
+  {
+   "number": 373,
+   "created_at": "2026-04-08T05:20:25Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-03-11T08:49:46Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2025-05-19T03:08:58Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2025-08-03T05:05:59Z"
+  },
+  {
+   "number": 79,
+   "created_at": "2025-01-07T01:52:26Z"
+  },
+  {
+   "number": 291,
+   "created_at": "2025-09-23T04:35:25Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2025-10-31T12:55:04Z"
+  },
+  {
+   "number": 337,
+   "created_at": "2025-12-06T12:36:00Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-07-17T01:50:50Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2025-10-03T07:54:18Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-03-24T14:09:16Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2025-04-03T02:57:46Z"
+  },
+  {
+   "number": 352,
+   "created_at": "2026-02-02T06:04:08Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2025-08-16T06:30:51Z"
+  },
+  {
+   "number": 150,
+   "created_at": "2025-06-03T08:35:22Z"
+  },
+  {
+   "number": 415,
+   "created_at": "2026-09-07T08:02:14Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "stark81/VutronMusic",
+  "databaseId": 859623546,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "高颜值的第三方网易云播放器；通过自写插件可支持其他线上音乐服务；支持流媒体音乐，如navidrome、jellyfin、emby；支持本地音乐播放、离线歌单、逐字歌词、桌面歌词、Touch Bar歌词、Mac状态栏歌词显示、Linux-gnome与Linux-kde桌面状态栏歌词显示；支持降调降速，支持自定义主题等。支持 Windows / macOS / Linux :electron: ",
+  "createdAt": "2024-09-19T01:54:01Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 254
+  },
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "67bd1f4dc3de7bf3fd9760dad0dd32f17a98cee9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/859623546/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 231,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

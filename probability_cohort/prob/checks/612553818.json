@@ -1,0 +1,48 @@
+{
+ "repo": "sprinteins/oscd-plugins",
+ "repo_id": 612553818,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 612553818,
+  "nameWithOwner": "sprinteins/oscd-plugins",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-03-11T09:45:51Z",
+  "description": "Built OpenSCD Plugins",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4a51d16b0e46fda33acbb175ee81276861130430"
+   }
+  },
+  "recent": {
+   "totalCount": 368
+  }
+ },
+ "frame_path": "screen-cache-v1/612553818/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 60
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "lambertjamesd/n64brew2025",
+ "repo_id": 1112024435,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 9,
+  "2026Q2": 8,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lambertjamesd/n64brew2025",
+  "databaseId": 1112024435,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Our team entry for the 2025 brew game jam",
+  "createdAt": "2025-12-08T03:28:47Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e04b1e79916abc5afca4c26cfec5440926513aee"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1112024435/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

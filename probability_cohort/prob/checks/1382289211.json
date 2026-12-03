@@ -1,0 +1,101 @@
+{
+ "repo": "jdmacleod/kitchen-erp",
+ "repo_id": 1382289211,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jdmacleod/kitchen-erp",
+  "databaseId": 1382289211,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Self-hosted household kitchen system: vendors, products, purchases, and normalized price history. Decimal money, append-only facts, no required outbound calls.",
+  "createdAt": "2026-09-22T20:02:59Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 126
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cooklang"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "fastapi"
+     }
+    },
+    {
+     "topic": {
+      "name": "grocery"
+     }
+    },
+    {
+     "topic": {
+      "name": "household"
+     }
+    },
+    {
+     "topic": {
+      "name": "kitchen"
+     }
+    },
+    {
+     "topic": {
+      "name": "ocr"
+     }
+    },
+    {
+     "topic": {
+      "name": "postgis"
+     }
+    },
+    {
+     "topic": {
+      "name": "postgresql"
+     }
+    },
+    {
+     "topic": {
+      "name": "price-comparison"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ccc696f12418a1e39e2bfd603debdfdf61bce5eb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1382289211/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109
+}

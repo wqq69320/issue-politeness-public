@@ -1,0 +1,76 @@
+{
+ "repo": "cel-expr/cel-java",
+ "repo_id": 587078119,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 10,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "cel-expr/cel-java",
+  "databaseId": 587078119,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Fast, portable, non-Turing complete expression evaluation with gradual typing (Java)",
+  "createdAt": "2023-01-09T22:47:41Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cel"
+     }
+    },
+    {
+     "topic": {
+      "name": "expression"
+     }
+    },
+    {
+     "topic": {
+      "name": "expression-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "expression-parser"
+     }
+    },
+    {
+     "topic": {
+      "name": "java"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cfae1fc1952963384648ac1626ef95fbcb04e155"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/587078119/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26
+}

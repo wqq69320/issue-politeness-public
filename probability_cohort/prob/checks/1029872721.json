@@ -1,0 +1,50 @@
+{
+ "repo": "nickytonline/mcp-typescript-template",
+ "repo_id": 1029872721,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nickytonline/mcp-typescript-template",
+  "databaseId": 1029872721,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "TypeScript template for building MCP servers",
+  "createdAt": "2025-07-31T17:56:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 21
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c36cc5ec954cbffa1d0dddd3b146d91e6642508e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1029872721/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

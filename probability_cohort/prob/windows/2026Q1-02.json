@@ -1,0 +1,314 @@
+{
+ "window": {
+  "window_id": "2026Q1-02",
+  "stratum": "2026Q1",
+  "offset_minute": 35782,
+  "start": "2026-01-25T20:22:00Z",
+  "end_exclusive": "2026-01-25T20:23:00Z"
+ },
+ "rows": [
+  {
+   "repo": "doen1el/calibre-web-companion",
+   "number": 114,
+   "issue_id": 3853806863,
+   "created_at": "2026-01-25T20:22:00Z"
+  },
+  {
+   "repo": "LevRoz630/daily-research-digest",
+   "number": 5,
+   "issue_id": 3853806881,
+   "created_at": "2026-01-25T20:22:01Z"
+  },
+  {
+   "repo": "shonakam/ft_transcendence",
+   "number": 86,
+   "issue_id": 3853806899,
+   "created_at": "2026-01-25T20:22:02Z"
+  },
+  {
+   "repo": "LevRoz630/daily-research-digest",
+   "number": 6,
+   "issue_id": 3853806911,
+   "created_at": "2026-01-25T20:22:03Z"
+  },
+  {
+   "repo": "LevRoz630/daily-research-digest",
+   "number": 7,
+   "issue_id": 3853807077,
+   "created_at": "2026-01-25T20:22:04Z"
+  },
+  {
+   "repo": "cyberwitchery/sbom-diff",
+   "number": 2,
+   "issue_id": 3853807111,
+   "created_at": "2026-01-25T20:22:06Z"
+  },
+  {
+   "repo": "LevRoz630/daily-research-digest",
+   "number": 8,
+   "issue_id": 3853807114,
+   "created_at": "2026-01-25T20:22:06Z"
+  },
+  {
+   "repo": "Gerencia-de-configuracao-e-mudancas/projeto-final-theboyz",
+   "number": 9,
+   "issue_id": 3853807117,
+   "created_at": "2026-01-25T20:22:07Z"
+  },
+  {
+   "repo": "MochiYuzuma/Minecraft-Plugins",
+   "number": 1,
+   "issue_id": 3853807142,
+   "created_at": "2026-01-25T20:22:08Z"
+  },
+  {
+   "repo": "comedy-portal/frontend",
+   "number": 186,
+   "issue_id": 3853807140,
+   "created_at": "2026-01-25T20:22:08Z"
+  },
+  {
+   "repo": "UMC-PRODUCT/umc-product-iOS",
+   "number": 122,
+   "issue_id": 3853807408,
+   "created_at": "2026-01-25T20:22:15Z"
+  },
+  {
+   "repo": "kingnstarpancard-code/axis_automation",
+   "number": 2094,
+   "issue_id": 3853807450,
+   "created_at": "2026-01-25T20:22:18Z"
+  },
+  {
+   "repo": "MossFrog/Startpage-Campsite",
+   "number": 1,
+   "issue_id": 3853807459,
+   "created_at": "2026-01-25T20:22:18Z"
+  },
+  {
+   "repo": "kingnstarpancard-code/axis_automation",
+   "number": 2095,
+   "issue_id": 3853807463,
+   "created_at": "2026-01-25T20:22:19Z"
+  },
+  {
+   "repo": "kingnstarpancard-code/axis_automation",
+   "number": 2096,
+   "issue_id": 3853807474,
+   "created_at": "2026-01-25T20:22:19Z"
+  },
+  {
+   "repo": "LevRoz630/daily-research-digest",
+   "number": 9,
+   "issue_id": 3853807470,
+   "created_at": "2026-01-25T20:22:19Z"
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "number": 19094,
+   "issue_id": 3853807485,
+   "created_at": "2026-01-25T20:22:20Z"
+  },
+  {
+   "repo": "bstadt/cc_daemon",
+   "number": 82,
+   "issue_id": 3853807506,
+   "created_at": "2026-01-25T20:22:21Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 78356,
+   "issue_id": 3853807507,
+   "created_at": "2026-01-25T20:22:21Z"
+  },
+  {
+   "repo": "srabm/HiveMaps",
+   "number": 14,
+   "issue_id": 3853807596,
+   "created_at": "2026-01-25T20:22:26Z"
+  },
+  {
+   "repo": "azahar-emu/azahar",
+   "number": 1691,
+   "issue_id": 3853807607,
+   "created_at": "2026-01-25T20:22:26Z"
+  },
+  {
+   "repo": "RoBorregos/home2",
+   "number": 652,
+   "issue_id": 3853807603,
+   "created_at": "2026-01-25T20:22:26Z"
+  },
+  {
+   "repo": "dracula/jetbrains",
+   "number": 106,
+   "issue_id": 3853807620,
+   "created_at": "2026-01-25T20:22:27Z"
+  },
+  {
+   "repo": "patiabhishek123/FlowMail",
+   "number": 1,
+   "issue_id": 3853807612,
+   "created_at": "2026-01-25T20:22:27Z"
+  },
+  {
+   "repo": "ChaseHuegel/swordfish-engine",
+   "number": 415,
+   "issue_id": 3853807615,
+   "created_at": "2026-01-25T20:22:27Z"
+  },
+  {
+   "repo": "olibrian/obrian_uptime",
+   "number": 1199,
+   "issue_id": 3853807808,
+   "created_at": "2026-01-25T20:22:29Z"
+  },
+  {
+   "repo": "MuthonduG/trade_king",
+   "number": 2,
+   "issue_id": 3853807843,
+   "created_at": "2026-01-25T20:22:30Z"
+  },
+  {
+   "repo": "pkp/pkp-lib",
+   "number": 12242,
+   "issue_id": 3853807849,
+   "created_at": "2026-01-25T20:22:31Z"
+  },
+  {
+   "repo": "JavascriptWTF/JavascriptWTF.github.io",
+   "number": 24,
+   "issue_id": 3853807915,
+   "created_at": "2026-01-25T20:22:32Z"
+  },
+  {
+   "repo": "lucas-baggio/logicore-api",
+   "number": 14,
+   "issue_id": 3853808054,
+   "created_at": "2026-01-25T20:22:34Z"
+  },
+  {
+   "repo": "andreasronge/ptc_runner",
+   "number": 760,
+   "issue_id": 3853808095,
+   "created_at": "2026-01-25T20:22:36Z"
+  },
+  {
+   "repo": "test-bounty-orga/bounty-test-repo",
+   "number": 1,
+   "issue_id": 3853808119,
+   "created_at": "2026-01-25T20:22:37Z"
+  },
+  {
+   "repo": "xtool-org/xtool",
+   "number": 197,
+   "issue_id": 3853808131,
+   "created_at": "2026-01-25T20:22:38Z"
+  },
+  {
+   "repo": "alireza0/s-ui",
+   "number": 977,
+   "issue_id": 3853808167,
+   "created_at": "2026-01-25T20:22:40Z"
+  },
+  {
+   "repo": "chrisvel/tududi",
+   "number": 797,
+   "issue_id": 3853808173,
+   "created_at": "2026-01-25T20:22:40Z"
+  },
+  {
+   "repo": "iinnesperado/Visit-the-lab",
+   "number": 2,
+   "issue_id": 3853808210,
+   "created_at": "2026-01-25T20:22:41Z"
+  },
+  {
+   "repo": "plankanban/planka",
+   "number": 1500,
+   "issue_id": 3853808325,
+   "created_at": "2026-01-25T20:22:42Z"
+  },
+  {
+   "repo": "lobinuxsoft/OhMyDialogSystem",
+   "number": 226,
+   "issue_id": 3853808233,
+   "created_at": "2026-01-25T20:22:42Z"
+  },
+  {
+   "repo": "kzi-nastava/mrs-team23-Zgazeni-sendvic",
+   "number": 67,
+   "issue_id": 3853808402,
+   "created_at": "2026-01-25T20:22:43Z"
+  },
+  {
+   "repo": "NextCommunity/NextCommunity.github.io",
+   "number": 219,
+   "issue_id": 3853808386,
+   "created_at": "2026-01-25T20:22:43Z"
+  },
+  {
+   "repo": "NVIDIA-BioNeMo/nvMolKit",
+   "number": 74,
+   "issue_id": 3853808433,
+   "created_at": "2026-01-25T20:22:45Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 162538,
+   "issue_id": 3853808482,
+   "created_at": "2026-01-25T20:22:47Z"
+  },
+  {
+   "repo": "BIU-Distributed-Lab/DistributedComputingSimulator",
+   "number": 28,
+   "issue_id": 3853808749,
+   "created_at": "2026-01-25T20:22:52Z"
+  },
+  {
+   "repo": "jmcasimar/audd",
+   "number": 7,
+   "issue_id": 3853808745,
+   "created_at": "2026-01-25T20:22:52Z"
+  },
+  {
+   "repo": "hyperion-project/hyperion.ng",
+   "number": 1974,
+   "issue_id": 3853808826,
+   "created_at": "2026-01-25T20:22:57Z"
+  },
+  {
+   "repo": "AndrewGuenther/fck-nat",
+   "number": 124,
+   "issue_id": 3853808836,
+   "created_at": "2026-01-25T20:22:57Z"
+  },
+  {
+   "repo": "hackclub/hcb",
+   "number": 12735,
+   "issue_id": 3853808844,
+   "created_at": "2026-01-25T20:22:57Z"
+  },
+  {
+   "repo": "MCG-NJU/SADRNet",
+   "number": 31,
+   "issue_id": 3853808856,
+   "created_at": "2026-01-25T20:22:58Z"
+  },
+  {
+   "repo": "everycure-org/matrix-indication-list",
+   "number": 24,
+   "issue_id": 3853808853,
+   "created_at": "2026-01-25T20:22:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-01-25T20:22:00Z",
+   "end_exclusive": "2026-01-25T20:23:00Z",
+   "total_count": 49,
+   "incomplete_results": false,
+   "enumerated": 49
+  }
+ ]
+}

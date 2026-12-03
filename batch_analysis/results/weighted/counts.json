@@ -1,0 +1,20 @@
+{
+  "drawn": 13733,
+  "projects": 156,
+  "eligible_frame_total_observed_projects": 141776,
+  "original_excluded": 478,
+  "duplicate_after_exclusions": 0,
+  "no_score_or_sent_after_exclusions_and_duplicates": 2,
+  "base": 13253,
+  "base_b2_sd": 0.09851039779838203,
+  "base_reply_unknown": 4,
+  "base_maintainer_unknown": 0,
+  "paired_opening_domain": 4811,
+  "no_edit_timestamp_base": 9742,
+  "pairwise_project_probabilities": 12090,
+  "sha256": {
+    "frozen_issues": "b48832b9dbee9369b10d5984a82b744771de2708c534c5e7db0fb044b1a82243",
+    "analysis_features": "ce8ff7f2e55fc92037cca6650e5a80958ea056a0ccd6e2b0a6b276980c6f74cb",
+    "extended_followup": "8080be5d9c4f7479a2ff3b6b3623dec5c88d21a3311bca3dec7d7c7f031e7579"
+  }
+}

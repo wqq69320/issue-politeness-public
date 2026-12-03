@@ -1,0 +1,50 @@
+{
+ "repo": "TheLarkInn/aipm",
+ "repo_id": 1177042583,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TheLarkInn/aipm",
+  "databaseId": 1177042583,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI Plugin Manager",
+  "createdAt": "2026-03-09T16:29:00Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 5481
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "842b855d3bbd0bbe6494eae63e27ed8648b39f3e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1177042583/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2791
+}

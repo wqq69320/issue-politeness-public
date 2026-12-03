@@ -1,0 +1,101 @@
+{
+ "repo": "ordinary9843/gitizens",
+ "repo_id": 1265228125,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ordinary9843/gitizens",
+  "databaseId": 1265228125,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A git-native civilization loop — laws are Issues, votes are reactions, AI agents propose & narrate, the world ticks every 8 hours. Loop Engineering in action.",
+  "createdAt": "2026-06-10T15:25:13Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1598
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "civilization"
+     }
+    },
+    {
+     "topic": {
+      "name": "community"
+     }
+    },
+    {
+     "topic": {
+      "name": "democracy"
+     }
+    },
+    {
+     "topic": {
+      "name": "game"
+     }
+    },
+    {
+     "topic": {
+      "name": "github-actions"
+     }
+    },
+    {
+     "topic": {
+      "name": "simulation"
+     }
+    },
+    {
+     "topic": {
+      "name": "voting"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "autonomous"
+     }
+    },
+    {
+     "topic": {
+      "name": "loop-engineering"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4f5775d7e1b846f9faddb9d07a3b7ea8b212fc74"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1265228125/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1540
+}

@@ -1,0 +1,86 @@
+{
+ "repo": "OpenEngine/OpenEngine",
+ "repo_id": 1329952240,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "OpenEngine/OpenEngine",
+  "databaseId": 1329952240,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Define your SDLC as a graph and run every change through it on Claude Code, Codex, and your own agents.",
+  "createdAt": "2026-08-10T15:08:05Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 441
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "graphs"
+     }
+    },
+    {
+     "topic": {
+      "name": "loops"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdlc"
+     }
+    },
+    {
+     "topic": {
+      "name": "software-factory"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "langgraph"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "30e69ebd9b64c7989867b9bc8e8c276861cc6b45"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1329952240/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 382
+}

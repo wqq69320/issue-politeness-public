@@ -1,0 +1,50 @@
+{
+ "repo": "yiftahb/landrace",
+ "repo_id": 1367577720,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yiftahb/landrace",
+  "databaseId": 1367577720,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Local-first SDLC orchestrator. Explicit workflow state machine, agent-agnostic, extendable, built-in observability.",
+  "createdAt": "2026-09-12T18:20:31Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 107
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ac95e15bb656f89fc5aaa4215b4a15e7842b63fd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1367577720/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 74
+}

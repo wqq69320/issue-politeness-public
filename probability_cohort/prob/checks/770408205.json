@@ -1,0 +1,452 @@
+{
+ "repo": "frequency-chain/gateway",
+ "repo_id": 770408205,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 166,
+ "quarter_counts": {
+  "2025Q1": 41,
+  "2025Q2": 39,
+  "2025Q3": 53,
+  "2025Q4": 10,
+  "2026Q1": 12,
+  "2026Q2": 11,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": 0.6024096385542169,
+ "selected": [
+  {
+   "number": 932,
+   "created_at": "2025-08-27T00:19:38Z"
+  },
+  {
+   "number": 897,
+   "created_at": "2025-07-21T20:26:51Z"
+  },
+  {
+   "number": 744,
+   "created_at": "2025-03-14T14:53:48Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2025-08-05T19:56:10Z"
+  },
+  {
+   "number": 915,
+   "created_at": "2025-08-07T14:52:37Z"
+  },
+  {
+   "number": 871,
+   "created_at": "2025-06-26T18:33:26Z"
+  },
+  {
+   "number": 1049,
+   "created_at": "2026-05-12T20:38:33Z"
+  },
+  {
+   "number": 973,
+   "created_at": "2025-09-25T17:13:56Z"
+  },
+  {
+   "number": 1022,
+   "created_at": "2026-03-18T21:34:31Z"
+  },
+  {
+   "number": 939,
+   "created_at": "2025-08-27T00:47:35Z"
+  },
+  {
+   "number": 772,
+   "created_at": "2025-03-31T20:41:39Z"
+  },
+  {
+   "number": 866,
+   "created_at": "2025-06-25T00:03:10Z"
+  },
+  {
+   "number": 1034,
+   "created_at": "2026-04-02T21:16:05Z"
+  },
+  {
+   "number": 958,
+   "created_at": "2025-09-05T21:02:01Z"
+  },
+  {
+   "number": 971,
+   "created_at": "2025-09-24T18:15:14Z"
+  },
+  {
+   "number": 984,
+   "created_at": "2025-10-06T21:14:54Z"
+  },
+  {
+   "number": 878,
+   "created_at": "2025-06-30T12:45:18Z"
+  },
+  {
+   "number": 725,
+   "created_at": "2025-02-25T20:18:28Z"
+  },
+  {
+   "number": 844,
+   "created_at": "2025-06-09T22:35:13Z"
+  },
+  {
+   "number": 1028,
+   "created_at": "2026-03-31T15:41:17Z"
+  },
+  {
+   "number": 847,
+   "created_at": "2025-06-10T19:50:46Z"
+  },
+  {
+   "number": 1004,
+   "created_at": "2026-01-08T16:49:15Z"
+  },
+  {
+   "number": 864,
+   "created_at": "2025-06-24T20:45:29Z"
+  },
+  {
+   "number": 992,
+   "created_at": "2025-10-15T23:25:14Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2025-04-09T15:52:30Z"
+  },
+  {
+   "number": 943,
+   "created_at": "2025-08-29T18:25:30Z"
+  },
+  {
+   "number": 887,
+   "created_at": "2025-07-11T16:24:48Z"
+  },
+  {
+   "number": 701,
+   "created_at": "2025-01-29T22:10:02Z"
+  },
+  {
+   "number": 806,
+   "created_at": "2025-04-10T20:14:40Z"
+  },
+  {
+   "number": 885,
+   "created_at": "2025-07-09T23:29:56Z"
+  },
+  {
+   "number": 745,
+   "created_at": "2025-03-14T22:37:20Z"
+  },
+  {
+   "number": 1002,
+   "created_at": "2025-12-08T20:13:24Z"
+  },
+  {
+   "number": 1009,
+   "created_at": "2026-01-13T17:52:56Z"
+  },
+  {
+   "number": 909,
+   "created_at": "2025-08-04T21:39:52Z"
+  },
+  {
+   "number": 970,
+   "created_at": "2025-09-22T19:02:43Z"
+  },
+  {
+   "number": 949,
+   "created_at": "2025-09-03T16:03:14Z"
+  },
+  {
+   "number": 889,
+   "created_at": "2025-07-14T15:53:10Z"
+  },
+  {
+   "number": 997,
+   "created_at": "2025-11-25T01:47:16Z"
+  },
+  {
+   "number": 774,
+   "created_at": "2025-04-01T15:10:41Z"
+  },
+  {
+   "number": 867,
+   "created_at": "2025-06-25T19:09:26Z"
+  },
+  {
+   "number": 750,
+   "created_at": "2025-03-20T21:06:30Z"
+  },
+  {
+   "number": 935,
+   "created_at": "2025-08-27T00:44:44Z"
+  },
+  {
+   "number": 883,
+   "created_at": "2025-07-07T16:45:46Z"
+  },
+  {
+   "number": 940,
+   "created_at": "2025-08-27T21:21:06Z"
+  },
+  {
+   "number": 1036,
+   "created_at": "2026-04-07T19:48:11Z"
+  },
+  {
+   "number": 753,
+   "created_at": "2025-03-21T20:36:44Z"
+  },
+  {
+   "number": 832,
+   "created_at": "2025-05-20T15:10:32Z"
+  },
+  {
+   "number": 823,
+   "created_at": "2025-05-02T14:38:49Z"
+  },
+  {
+   "number": 881,
+   "created_at": "2025-07-01T18:34:20Z"
+  },
+  {
+   "number": 712,
+   "created_at": "2025-02-15T16:29:57Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2025-10-15T23:15:08Z"
+  },
+  {
+   "number": 798,
+   "created_at": "2025-04-05T16:40:47Z"
+  },
+  {
+   "number": 703,
+   "created_at": "2025-01-31T21:49:52Z"
+  },
+  {
+   "number": 945,
+   "created_at": "2025-09-02T20:51:40Z"
+  },
+  {
+   "number": 700,
+   "created_at": "2025-01-16T17:30:57Z"
+  },
+  {
+   "number": 777,
+   "created_at": "2025-04-01T17:48:09Z"
+  },
+  {
+   "number": 865,
+   "created_at": "2025-06-24T21:34:41Z"
+  },
+  {
+   "number": 762,
+   "created_at": "2025-03-27T20:58:04Z"
+  },
+  {
+   "number": 934,
+   "created_at": "2025-08-27T00:41:01Z"
+  },
+  {
+   "number": 926,
+   "created_at": "2025-08-12T20:33:33Z"
+  },
+  {
+   "number": 1017,
+   "created_at": "2026-02-03T20:40:17Z"
+  },
+  {
+   "number": 702,
+   "created_at": "2025-01-30T21:08:17Z"
+  },
+  {
+   "number": 993,
+   "created_at": "2025-10-15T23:37:34Z"
+  },
+  {
+   "number": 780,
+   "created_at": "2025-04-01T21:34:04Z"
+  },
+  {
+   "number": 787,
+   "created_at": "2025-04-02T20:14:14Z"
+  },
+  {
+   "number": 1048,
+   "created_at": "2026-05-12T19:40:37Z"
+  },
+  {
+   "number": 917,
+   "created_at": "2025-08-07T19:32:58Z"
+  },
+  {
+   "number": 969,
+   "created_at": "2025-09-22T18:26:44Z"
+  },
+  {
+   "number": 892,
+   "created_at": "2025-07-14T20:17:12Z"
+  },
+  {
+   "number": 755,
+   "created_at": "2025-03-24T15:53:25Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2025-03-03T16:13:36Z"
+  },
+  {
+   "number": 819,
+   "created_at": "2025-04-29T16:26:59Z"
+  },
+  {
+   "number": 727,
+   "created_at": "2025-02-26T19:16:44Z"
+  },
+  {
+   "number": 730,
+   "created_at": "2025-03-05T20:07:43Z"
+  },
+  {
+   "number": 855,
+   "created_at": "2025-06-17T00:59:11Z"
+  },
+  {
+   "number": 737,
+   "created_at": "2025-03-10T18:12:13Z"
+  },
+  {
+   "number": 748,
+   "created_at": "2025-03-19T19:27:14Z"
+  },
+  {
+   "number": 998,
+   "created_at": "2025-12-04T19:14:24Z"
+  },
+  {
+   "number": 705,
+   "created_at": "2025-01-31T21:50:11Z"
+  },
+  {
+   "number": 809,
+   "created_at": "2025-04-10T20:43:07Z"
+  },
+  {
+   "number": 824,
+   "created_at": "2025-05-02T18:39:57Z"
+  },
+  {
+   "number": 1005,
+   "created_at": "2026-01-09T21:56:35Z"
+  },
+  {
+   "number": 723,
+   "created_at": "2025-02-25T19:54:33Z"
+  },
+  {
+   "number": 1014,
+   "created_at": "2026-01-20T20:33:04Z"
+  },
+  {
+   "number": 721,
+   "created_at": "2025-02-24T18:56:19Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2025-09-04T17:40:27Z"
+  },
+  {
+   "number": 768,
+   "created_at": "2025-03-31T12:20:40Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2025-04-02T21:21:14Z"
+  },
+  {
+   "number": 822,
+   "created_at": "2025-05-02T13:59:42Z"
+  },
+  {
+   "number": 1041,
+   "created_at": "2026-04-22T14:02:28Z"
+  },
+  {
+   "number": 719,
+   "created_at": "2025-02-21T21:47:04Z"
+  },
+  {
+   "number": 1032,
+   "created_at": "2026-04-02T16:29:08Z"
+  },
+  {
+   "number": 961,
+   "created_at": "2025-09-09T20:46:47Z"
+  },
+  {
+   "number": 715,
+   "created_at": "2025-02-15T16:30:25Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2025-08-27T00:20:28Z"
+  },
+  {
+   "number": 751,
+   "created_at": "2025-03-21T13:14:29Z"
+  },
+  {
+   "number": 953,
+   "created_at": "2025-09-04T21:25:10Z"
+  },
+  {
+   "number": 906,
+   "created_at": "2025-08-04T15:39:58Z"
+  },
+  {
+   "number": 1026,
+   "created_at": "2026-03-26T18:03:22Z"
+  },
+  {
+   "number": 794,
+   "created_at": "2025-04-03T22:54:52Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 770408205,
+  "nameWithOwner": "frequency-chain/gateway",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-11T13:57:38Z",
+  "description": "Frequency Developer Gateway to interface with DSNP over Frequency",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d165522d1eb5a4b51eab36b29014e84fb10e5f66"
+   }
+  },
+  "recent": {
+   "totalCount": 200
+  }
+ },
+ "frame_path": "screen-cache-v1/770408205/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 185,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

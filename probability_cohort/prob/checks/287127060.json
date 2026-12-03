@@ -1,0 +1,259 @@
+{
+ "repo": "swyddfa/esbonio",
+ "repo_id": 287127060,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 51,
+ "quarter_counts": {
+  "2025Q1": 19,
+  "2025Q2": 8,
+  "2025Q3": 7,
+  "2025Q4": 3,
+  "2026Q1": 5,
+  "2026Q2": 8,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1107,
+   "created_at": "2026-04-26T04:02:09Z"
+  },
+  {
+   "number": 1018,
+   "created_at": "2025-08-01T13:27:41Z"
+  },
+  {
+   "number": 1059,
+   "created_at": "2025-11-21T12:36:31Z"
+  },
+  {
+   "number": 1005,
+   "created_at": "2025-06-25T11:25:23Z"
+  },
+  {
+   "number": 984,
+   "created_at": "2025-04-03T08:39:56Z"
+  },
+  {
+   "number": 974,
+   "created_at": "2025-03-08T05:47:49Z"
+  },
+  {
+   "number": 1099,
+   "created_at": "2026-04-11T08:25:40Z"
+  },
+  {
+   "number": 1120,
+   "created_at": "2026-06-12T17:08:34Z"
+  },
+  {
+   "number": 949,
+   "created_at": "2025-01-20T12:44:40Z"
+  },
+  {
+   "number": 987,
+   "created_at": "2025-04-08T13:10:28Z"
+  },
+  {
+   "number": 1142,
+   "created_at": "2026-09-10T14:29:33Z"
+  },
+  {
+   "number": 1026,
+   "created_at": "2025-08-30T10:21:08Z"
+  },
+  {
+   "number": 1035,
+   "created_at": "2025-09-28T09:47:17Z"
+  },
+  {
+   "number": 1002,
+   "created_at": "2025-05-30T00:27:06Z"
+  },
+  {
+   "number": 1024,
+   "created_at": "2025-08-15T01:28:12Z"
+  },
+  {
+   "number": 998,
+   "created_at": "2025-05-09T07:59:56Z"
+  },
+  {
+   "number": 1079,
+   "created_at": "2026-02-17T20:21:53Z"
+  },
+  {
+   "number": 1103,
+   "created_at": "2026-04-17T15:54:58Z"
+  },
+  {
+   "number": 979,
+   "created_at": "2025-03-20T09:28:17Z"
+  },
+  {
+   "number": 968,
+   "created_at": "2025-02-23T16:51:55Z"
+  },
+  {
+   "number": 1074,
+   "created_at": "2026-02-05T13:55:46Z"
+  },
+  {
+   "number": 945,
+   "created_at": "2025-01-16T17:52:51Z"
+  },
+  {
+   "number": 1066,
+   "created_at": "2026-01-08T19:45:53Z"
+  },
+  {
+   "number": 942,
+   "created_at": "2025-01-08T23:16:39Z"
+  },
+  {
+   "number": 1115,
+   "created_at": "2026-05-22T21:11:14Z"
+  },
+  {
+   "number": 997,
+   "created_at": "2025-05-04T09:26:38Z"
+  },
+  {
+   "number": 1065,
+   "created_at": "2026-01-07T14:46:50Z"
+  },
+  {
+   "number": 1046,
+   "created_at": "2025-11-07T03:10:29Z"
+  },
+  {
+   "number": 963,
+   "created_at": "2025-02-01T16:46:54Z"
+  },
+  {
+   "number": 1113,
+   "created_at": "2026-05-22T16:00:36Z"
+  },
+  {
+   "number": 973,
+   "created_at": "2025-03-02T04:08:51Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2025-04-24T00:37:44Z"
+  },
+  {
+   "number": 1017,
+   "created_at": "2025-07-23T16:54:58Z"
+  },
+  {
+   "number": 1013,
+   "created_at": "2025-07-07T10:01:24Z"
+  },
+  {
+   "number": 938,
+   "created_at": "2025-01-05T22:42:32Z"
+  },
+  {
+   "number": 948,
+   "created_at": "2025-01-20T11:49:13Z"
+  },
+  {
+   "number": 943,
+   "created_at": "2025-01-13T11:47:29Z"
+  },
+  {
+   "number": 1100,
+   "created_at": "2026-04-11T08:57:42Z"
+  },
+  {
+   "number": 965,
+   "created_at": "2025-02-22T03:48:56Z"
+  },
+  {
+   "number": 969,
+   "created_at": "2025-02-26T18:16:16Z"
+  },
+  {
+   "number": 962,
+   "created_at": "2025-02-01T16:45:04Z"
+  },
+  {
+   "number": 1114,
+   "created_at": "2026-05-22T16:09:24Z"
+  },
+  {
+   "number": 955,
+   "created_at": "2025-01-28T12:20:09Z"
+  },
+  {
+   "number": 935,
+   "created_at": "2025-01-01T08:28:02Z"
+  },
+  {
+   "number": 1087,
+   "created_at": "2026-03-27T20:40:37Z"
+  },
+  {
+   "number": 1054,
+   "created_at": "2025-11-11T12:35:55Z"
+  },
+  {
+   "number": 1016,
+   "created_at": "2025-07-13T01:36:55Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2025-01-20T12:56:11Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2025-01-22T14:58:01Z"
+  },
+  {
+   "number": 990,
+   "created_at": "2025-04-24T00:32:44Z"
+  },
+  {
+   "number": 975,
+   "created_at": "2025-03-08T06:31:42Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 287127060,
+  "nameWithOwner": "swyddfa/esbonio",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-08-12T22:24:42Z",
+  "description": "A language server for working with Sphinx projects. ",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "85cfd59ca9244deb07343aef71ea50cb6efc4c9f"
+   }
+  },
+  "recent": {
+   "totalCount": 104
+  }
+ },
+ "frame_path": "screen-cache-v1/287127060/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "swyddfa/esbonio",
+  "note": "The project marks its language server, editor extension and extension package MIT and links their licenses.",
+  "source": "Manually inspected project grant",
+  "git_oid": "5c516f832d36a3c26b04c50436674e5dead9a933",
+  "evidence": "https://github.com/swyddfa/esbonio/blob/85cfd59ca9244deb07343aef71ea50cb6efc4c9f/README.md"
+ }
+}

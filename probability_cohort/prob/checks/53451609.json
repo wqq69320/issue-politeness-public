@@ -1,0 +1,50 @@
+{
+ "repo": "dimiro1/health",
+ "repo_id": 53451609,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 4,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 3,
+  "2026Q3": 9
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dimiro1/health",
+  "databaseId": 53451609,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An easy to use, extensible health check library for Go applications.",
+  "createdAt": "2016-03-08T23:04:43Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 33
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e388c68d7d7e0c9e32da69166af04273420a6d64"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/53451609/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

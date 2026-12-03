@@ -1,0 +1,37 @@
+{
+ "repo": "kunalabs-io/sui-client-gen",
+ "repo_id": 624630236,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 624630236,
+  "nameWithOwner": "kunalabs-io/sui-client-gen",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-04-06T22:42:46Z",
+  "description": "A tool for generating TS SDKs for Sui Move smart contracts.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "360e3d4f3079346c3f79316960e0f5486f4af91a"
+   }
+  },
+  "recent": {
+   "totalCount": 7
+  }
+ }
+}

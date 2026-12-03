@@ -1,0 +1,48 @@
+{
+ "repo": "WCRP-CMIP/Variable-Registry",
+ "repo_id": 1011894707,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 21,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WCRP-CMIP/Variable-Registry",
+  "databaseId": 1011894707,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "TESTING ONLY: A placeholder and scratch space for developing the variable registry. ",
+  "createdAt": "2025-07-01T13:48:26Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 43
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "13f1a4a0782c5f4e2073fb6de99d748f74c9c9e6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1011894707/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 43
+}

@@ -1,0 +1,96 @@
+{
+ "repo": "mihasm/obsidian-autosave-control",
+ "repo_id": 861878927,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 2,
+  "2025Q4": 1,
+  "2026Q1": 3,
+  "2026Q2": 14,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mihasm/obsidian-autosave-control",
+  "databaseId": 861878927,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An Obsidian plugin for overriding the default auto-save frequency.",
+  "createdAt": "2024-09-23T16:58:11Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 37
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "disable-auto-update"
+     }
+    },
+    {
+     "topic": {
+      "name": "obsidian-md"
+     }
+    },
+    {
+     "topic": {
+      "name": "obsidian-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "synchronization"
+     }
+    },
+    {
+     "topic": {
+      "name": "synchronization-service"
+     }
+    },
+    {
+     "topic": {
+      "name": "auto-save-control"
+     }
+    },
+    {
+     "topic": {
+      "name": "file-save-interval"
+     }
+    },
+    {
+     "topic": {
+      "name": "obsidian-file-save"
+     }
+    },
+    {
+     "topic": {
+      "name": "save-frequency"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2f302714e4d96f6df2cc4cddf44d79428f1d06b1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/861878927/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

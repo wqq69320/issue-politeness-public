@@ -1,0 +1,50 @@
+{
+ "repo": "canonical/charm-integration-testing",
+ "repo_id": 904842610,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 23,
+  "2026Q1": 34,
+  "2026Q2": 65,
+  "2026Q3": 105
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "canonical/charm-integration-testing",
+  "databaseId": 904842610,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A collection of Pytest-based tests for Charm Integration Testing, focusing on validating the deployment and interoperability of charms.",
+  "createdAt": "2024-12-17T16:50:33Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 444
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "60a33dc2b3c3ff2115085e4d69cbc3e40534737d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/904842610/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 396
+}

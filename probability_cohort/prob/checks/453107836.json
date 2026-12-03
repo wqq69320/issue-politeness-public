@@ -1,0 +1,37 @@
+{
+ "repo": "free-audio/clap-host",
+ "repo_id": 453107836,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 453107836,
+  "nameWithOwner": "free-audio/clap-host",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-01-28T14:57:22Z",
+  "description": "Reference Host",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c8ce3ee3800fc605d31ffb077991004f26e8cb03"
+   }
+  },
+  "recent": {
+   "totalCount": 8
+  }
+ }
+}

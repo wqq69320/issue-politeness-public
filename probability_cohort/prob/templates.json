@@ -1,0 +1,6180 @@
+[
+ {
+  "repo": "117HD/RLHD",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "828a758e2f3bf16fcb73b8e4d7e62f8451004288"
+   }
+  },
+  "scope": "local",
+  "source_repo": "117HD/RLHD",
+  "source_commit": "828a758e2f3bf16fcb73b8e4d7e62f8451004288",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/Bug_report.md": {
+    "file_oid": "b029c62dbf9cd5d41cb48ba1c269db828d73fc91",
+    "kind": "markdown",
+    "name": "🐛 Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/Feature_request.md": {
+    "file_oid": "e5352c7033c90092bd15fec3453de6e8fa49e330",
+    "kind": "markdown",
+    "name": "🚀  Feature Request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "ARM-software/SDS-Framework",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "49b798a80b51235e1104e835023ecd8c89edf931"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ARM-software/SDS-Framework",
+  "source_commit": "49b798a80b51235e1104e835023ecd8c89edf931",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yaml": {
+    "file_oid": "af32a67aa054eca91edb518fc5957fc3881b1e8e",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Problem statement",
+     "Steps To Reproduce"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "0ab1bdbf11f156923d45e50e595500c987d2a107",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Adyen/adyen-flutter",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "3671b938d50a2b55cf26787d158147f6d65f6f22"
+   }
+  },
+  "scope": "owner_default",
+  "source_repo": "Adyen/.github",
+  "source_commit": "9c84f62f9ed08772eeca0ace0e27b8b94f373854",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "1299739a757712e27278e7c0f01548e02fc967ac",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "11fc491ef1dae316f2b06bbb40eaba9c757fdfd1",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "AndrewGuenther/fck-nat",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "e4a64e5a5359d33be0904e7537ea033e5c1290fe"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Automattic/harper",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "0a3f9a0ef2f651058440e224c8e80cefbb1bcbf5"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Automattic/harper",
+  "source_commit": "0a3f9a0ef2f651058440e224c8e80cefbb1bcbf5",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "5347d3d08229e1c84e18329f60b46a5f2c3ea042",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Describe the bug",
+     "To Reproduce",
+     "Expected behavior",
+     "Screenshots",
+     "Platform",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/report-false-negative.md": {
+    "file_oid": "d91087383757e25929731280b94539b598d57b4c",
+    "kind": "markdown",
+    "name": "Report False Negative",
+    "headings": [
+     "What text was missed?",
+     "Why should this have been flagged?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/report-false-positive.md": {
+    "file_oid": "1a6a068c0cc4492d61e183bb48235b17473cc3be",
+    "kind": "markdown",
+    "name": "Report False Positive",
+    "headings": [
+     "What got flagged?",
+     "Why is this incorrect?",
+     "Example of correct usage"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/report-grammatical-error.md": {
+    "file_oid": "3eb6b25e390f513e6ad9aeb0cae1c74558127fe2",
+    "kind": "markdown",
+    "name": "Report Grammatical Error",
+    "headings": [
+     "The Error",
+     "Examples (2-3)",
+     "References",
+     "Potential Edge Cases"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/suggest-a-feature.md": {
+    "file_oid": "bba10254153876e067df6f307d2a726ba7140435",
+    "kind": "markdown",
+    "name": "Suggest a Feature",
+    "headings": [
+     "What problem does this solve?",
+     "Proposed Solution",
+     "Examples",
+     "Component",
+     "Additional Context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "Azure/azure-functions-core-tools",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "1390deee73b10ef63e7e673f41d3c9e36a548aa7"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Azure/azure-functions-core-tools",
+  "source_commit": "1390deee73b10ef63e7e673f41d3c9e36a548aa7",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01-bug-report.yml": {
+    "file_oid": "aa12035fb0b5a7627d8aaadb1260035ac5b66860",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Version",
+     "Description",
+     "Steps to reproduce"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02-feature-request.yml": {
+    "file_oid": "b7e2caf9c0c8a1af702c176a0c8c38bec116ebcb",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Description"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03-v5-bug-report.yml": {
+    "file_oid": "5261f76683ecbd535fc0e6c7d348d04a78b43b09",
+    "kind": "issue_form",
+    "name": "V5 Bug Report",
+    "headings": [
+     "Version",
+     "OS / shell",
+     "Stack",
+     "Description",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Actual behavior",
+     "Stack trace / logs"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04-v5-validation-scenario.yml": {
+    "file_oid": "0785698274c5b85d220c24f9bbe103eaabe9f066",
+    "kind": "issue_form",
+    "name": "V5 Validation Scenario",
+    "headings": [
+     "Scenario and motivation",
+     "Command area",
+     "Stack",
+     "CLI version reference (`func --version`)",
+     "Environment and prerequisites",
+     "Steps and inputs",
+     "Observable pass criteria",
+     "Coverage variations",
+     "Related coverage and source"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "Cannoneers-of-Create/CreateBigCannons",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "create-v6-1.21.1",
+   "target": {
+    "oid": "46a5d2ae9a53c1dc195919500e13f26ba812f2db"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "ClickHouse/clickhouse-java",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "27d63e9414a9d278c2b598ce3754f50d2144310b"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ClickHouse/clickhouse-java",
+  "source_commit": "27d63e9414a9d278c2b598ce3754f50d2144310b",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "903ca7a0b4f03fcbcdff8e78c0a53ca2e2bcc754",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Description",
+     "Steps to reproduce",
+     "Error Log or Exception StackTrace",
+     "Expected Behaviour",
+     "Code Example",
+     "Configuration",
+     "Client Configuration",
+     "Environment",
+     "ClickHouse Server"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "aa6535b6666c7c7afba8d1bb7461702026a06980",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": [
+     "Use case",
+     "Describe the solution you'd like",
+     "Describe the alternatives you've considered",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/v2-feedback.md": {
+    "file_oid": "807a1b9205f35de0fa43f254af9c6609b6ccd4e3",
+    "kind": "markdown",
+    "name": "V2 Feedback",
+    "headings": [
+     "Describe your feedback",
+     "Code example"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "CrossPaste/crosspaste-desktop",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5fcfa6b1767157165df82e23064b4b27e1f257ed"
+   }
+  },
+  "scope": "local",
+  "source_repo": "CrossPaste/crosspaste-desktop",
+  "source_commit": "5fcfa6b1767157165df82e23064b4b27e1f257ed",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "1077330a1b804066c658c240d7c10705094e4994",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "How frequently does the bug occur?",
+     "Description",
+     "Stacktrace & log output",
+     "Can you reproduce the bug?",
+     "Reproduction Steps",
+     "Version",
+     "OS"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.yml": {
+    "file_oid": "d77853bb388cb6c0c89ebcfb7842a328bd0c6605",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Solution",
+     "Alternatives",
+     "How important is this improvement for you?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "DaxStudio/DaxStudio",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "2ba04ee4a92e246309f09dd069fae9d8a4087f60"
+   }
+  },
+  "scope": "local",
+  "source_repo": "DaxStudio/DaxStudio",
+  "source_commit": "2ba04ee4a92e246309f09dd069fae9d8a4087f60",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "891c61775486e471e1b455eae087a70c1db71567",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "ccdd0aa26fa69805396dbbb8f7df86adab45b64f",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Deltares/Ribasim",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "18ab3e24da346dbe6c41d649ecabbe0b77741a03"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Deltares/Ribasim",
+  "source_commit": "18ab3e24da346dbe6c41d649ecabbe0b77741a03",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "83cc8e0da4ec10dabb7ddea00cd292993403d2bc",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "DependencyTrack/frontend",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "530ffef6a4a406e90e86bb3d79f72fb8da9b66c0"
+   }
+  },
+  "scope": "local",
+  "source_repo": "DependencyTrack/frontend",
+  "source_commit": "530ffef6a4a406e90e86bb3d79f72fb8da9b66c0",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/defect-report.yml": {
+    "file_oid": "d7dda7aa69a05948b4d4c10bf3fa6e30b9920dc9",
+    "kind": "issue_form",
+    "name": "Defect Report",
+    "headings": [
+     "Current Behavior",
+     "Steps to Reproduce",
+     "Expected Behavior",
+     "Dependency-Track Frontend Version",
+     "Browser",
+     "Browser Version",
+     "Operating System",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/enhancement-request.yml": {
+    "file_oid": "ad6912be604dbf196e8888d7d8b5096a74dbc3bd",
+    "kind": "issue_form",
+    "name": "Enhancement Request",
+    "headings": [
+     "Current Behavior",
+     "Proposed Behavior",
+     "Checklist"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "development",
+   "target": {
+    "oid": "37cc46130aaf75985fd88079172890a40cba2e51"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "ElementsProject/lightning",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "5fefae08fc947e40d15fcf14908dc3ecad9190ec"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ElementsProject/lightning",
+  "source_commit": "5fefae08fc947e40d15fcf14908dc3ecad9190ec",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE.md": {
+    "file_oid": "979e91ef99e9eeabf039015dd460b77259ea95e2",
+    "kind": "markdown",
+    "name": "ISSUE_TEMPLATE.md",
+    "headings": [
+     "Issue and Steps to Reproduce",
+     "`getinfo` output"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "EtheaDev/StyledComponents",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "f95b5a05654ce917be24c915c1cf3910a8c570c2"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Expensify/App",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "2e98c7584d76f0b5b6dd67835496b72be679e398"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Expensify/App",
+  "source_commit": "2e98c7584d76f0b5b6dd67835496b72be679e398",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/Accessibility.md": {
+    "file_oid": "8df648f7c36b1209f9e3b3e32354f539f2189b91",
+    "kind": "markdown",
+    "name": "Accessibility issue template",
+    "headings": [
+     "Action Performed:",
+     "Expected Result:",
+     "Actual Result:",
+     "Workaround:",
+     "Area issue was found in:",
+     "Failed WCAG checkpoints",
+     "User impact:",
+     "Suggested resolution:",
+     "Platforms:",
+     "Screenshots/Videos"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/DesignDoc.md": {
+    "file_oid": "9696046ef7a3c66b8628a3a373dd75e861e52a4e",
+    "kind": "markdown",
+    "name": "Design Doc tracking issue",
+    "headings": [
+     "Proposal",
+     "Tasks"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/DesignDocIssue.md": {
+    "file_oid": "706296b45f351923199c906b97ae5ab0c960de68",
+    "kind": "markdown",
+    "name": "Design Doc Project Issue Template",
+    "headings": [
+     "Part of the <Project Name> project",
+     "Feature Description",
+     "Manual Test Steps",
+     "Automated Tests"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Exploratory.md": {
+    "file_oid": "3aa876eafe0fa1f005ee5a5f0c5cd0be4a769841",
+    "kind": "markdown",
+    "name": "Exploratory issue template",
+    "headings": [
+     "Action Performed:",
+     "Expected Result:",
+     "Actual Result:",
+     "Workaround:",
+     "Platforms:",
+     "Screenshots/Videos"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Internal.md": {
+    "file_oid": "d8b6588685889431e4d7c4947e75a5f3d18d7787",
+    "kind": "markdown",
+    "name": "Open an internal issue for a backend fix",
+    "headings": [
+     "Action Performed:",
+     "Expected Result:",
+     "Actual Result:",
+     "Screenshots/Videos"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/NewLibraryRequest.md": {
+    "file_oid": "bd370970420e95b848336f27071e368fdcc5682c",
+    "kind": "markdown",
+    "name": "New Library Request",
+    "headings": [
+     "Name of library:",
+     "Details"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/NewPatchTemplate.md": {
+    "file_oid": "37dcb17546e814a7c75a5a057faaf9922314ed29",
+    "kind": "markdown",
+    "name": "Patch Tracking",
+    "headings": [
+     "Patch Information",
+     "Patch Details",
+     "Reason for Patch",
+     "Changes Made",
+     "Upstream Status",
+     "Related Information",
+     "Additional Notes",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/OnboardOffboardExpertContributor.md": {
+    "file_oid": "f10c204dcf140f0ccd665e47362974a9d9aa09b7",
+    "kind": "markdown",
+    "name": "Onboard or offboard an expert contributor from the team",
+    "headings": [
+     "Requester Tasks",
+     "Expert Contributor Details",
+     "Ring0 Tasks"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Performance.md": {
+    "file_oid": "78ef432c7d7de000c0f24f715f2ec0b6c29965b8",
+    "kind": "markdown",
+    "name": "Report a performance issue",
+    "headings": [
+     "What performance issue do we need to solve?",
+     "What is the impact of this on end-users?",
+     "List any benchmarks that show the severity of the issue",
+     "Proposed solution (if any)",
+     "List any benchmarks after implementing the changes to show impacts of the proposed solution (if any)",
+     "Platforms:"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Standard.md": {
+    "file_oid": "ceada83530a9e35b5d413cc344d9a656bdde8f0c",
+    "kind": "markdown",
+    "name": "Standard issue template",
+    "headings": [
+     "Action Performed:",
+     "Expected Result:",
+     "Actual Result:",
+     "Workaround:",
+     "Platforms:",
+     "Screenshots/Videos"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/TooltipsTemplate.md": {
+    "file_oid": "882d88f6ccfbe16bc65383ebb9f2e9d55d0bae83",
+    "kind": "markdown",
+    "name": "Tooltips Template",
+    "headings": [
+     "Problem",
+     "Solution",
+     "What is the purpose of the tooltip?",
+     "How should the tooltip look",
+     "Condition",
+     "Decide the prioritisation"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "FAIRDataTeam/FAIRDataPoint",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "c30b350881e15351f8ea21ae605f8025aa4c6bf0"
+   }
+  },
+  "scope": "local",
+  "source_repo": "FAIRDataTeam/FAIRDataPoint",
+  "source_commit": "c30b350881e15351f8ea21ae605f8025aa4c6bf0",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.md": {
+    "file_oid": "540e3f78f0e1d07be046cc290ddc5373c241cbad",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.md": {
+    "file_oid": "19f881377d6e7dc4920c16c215b1e0c94392c727",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/question.md": {
+    "file_oid": "aea0bff98b830c39dda012511f3eac5c5a22b1ec",
+    "kind": "markdown",
+    "name": "Question",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Faugus/faugus-launcher",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "b5dc0941ac0167d8bf49fe5bf4fb6afb5a3a189a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Faugus/faugus-launcher",
+  "source_commit": "b5dc0941ac0167d8bf49fe5bf4fb6afb5a3a189a",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "53a250db1c0ce6e86f4602a287c6b867378b69cc",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Before submitting",
+     "Distro",
+     "Desktop environment",
+     "Faugus package",
+     "Description",
+     "Terminal logs",
+     "Screenshots (if applicable)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "5ea2a200355f3cbf846a3e00df129a4b7cee3da8",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "FilOzone/filecoin-pay",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "04ded6af6c15c4b5d98545f393dc656004d4aede"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "GnuCash-Pocket/gnucash-android",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "3e8a9a976a0aa8d20c8d0edb1fe7c0dbaf950501"
+   }
+  },
+  "scope": "local",
+  "source_repo": "GnuCash-Pocket/gnucash-android",
+  "source_commit": "3e8a9a976a0aa8d20c8d0edb1fe7c0dbaf950501",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE.md": {
+    "file_oid": "712606ac3bf033ede1acbb3cebf0994a8060d4f3",
+    "kind": "markdown",
+    "name": "ISSUE_TEMPLATE.md",
+    "headings": [
+     "Steps to reproduce the behaviour",
+     "Expected behaviour",
+     "Actual behaviour",
+     "Software specifications",
+     "Suggested Resolution"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "HumanSignal/label-studio",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "develop",
+   "target": {
+    "oid": "2323516385b01bae0565be0a048de072466be439"
+   }
+  },
+  "scope": "local",
+  "source_repo": "HumanSignal/label-studio",
+  "source_commit": "2323516385b01bae0565be0a048de072466be439",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "7072dfe3a3bf0d8c6073cf5094afef6999012e81",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/content_creator_program.md": {
+    "file_oid": "59d72233e3ad37059c213b96e0c36682dc8b685a",
+    "kind": "markdown",
+    "name": "Content creator program",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/custom.md": {
+    "file_oid": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "kind": "markdown",
+    "name": "custom.md",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "a27874f142d23e8ebe78823818ccdcbef36e6148",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "IgniteUI/igniteui-theming",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "576956ffaaac3d5de343c0f69f52e7c9d03bfafa"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Jackett/Jackett",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "9b6cc9d22ae0ed2cee7d1420078d563ff9cf80a4"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Jackett/Jackett",
+  "source_commit": "9b6cc9d22ae0ed2cee7d1420078d563ff9cf80a4",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "d1761cf1948d756f77cd2e529889db6c0c5f88be",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Have you checked our Troubleshooting page for your issue?",
+     "Is there already an issue for your problem?",
+     "Have you read our Contributing Guidelines?",
+     "Have you ACTUALLY checked all these?",
+     "Environment",
+     "Description",
+     "Logged Error Messages",
+     "Screenshots"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/docs_request.yml": {
+    "file_oid": "c1d43550e18452ad74e9b91cc7cc9a720b3b7fa0",
+    "kind": "issue_form",
+    "name": "Documentation request",
+    "headings": [
+     "Have you read our current Readme and Wiki?",
+     "Is there already a request for this change?",
+     "Readme or Wiki?",
+     "Details"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "6d2fd5785b3e5f0295947523056895e580875426",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Is there already a request for your feature?",
+     "Is your feature request related to a problem? Please describe.",
+     "Describe the solution you'd like",
+     "Describe alternatives you've considered"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/indexer-request.yml": {
+    "file_oid": "fb417f65dab0dd077a50e9cb3942bb2e9358b27c",
+    "kind": "issue_form",
+    "name": "Indexer request",
+    "headings": [
+     "Have you read our Contributing Guidelines?",
+     "Is there already a request for your tracker?",
+     "Type",
+     "Tracker details"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "KhronosGroup/Vulkan-ValidationLayers",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "888c8659141f60f84340c0120d37b42201630bac"
+   }
+  },
+  "scope": "local",
+  "source_repo": "KhronosGroup/Vulkan-ValidationLayers",
+  "source_commit": "888c8659141f60f84340c0120d37b42201630bac",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "1eeca223d6db195cdbe638248781996709c99445",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Koromix/koffi",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "2294ba0fa05b6edf1c87c6d9fbe8c66e98b313fe"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Mahmud0808/ColorBlendr",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "f78629dafa571aeb8c4c17c40ea265087ae9a31e"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Mahmud0808/ColorBlendr",
+  "source_commit": "f78629dafa571aeb8c4c17c40ea265087ae9a31e",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yaml": {
+    "file_oid": "21b8a57761e66a1330432f04912eff3f32aa7dcb",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Before submitting",
+     "App version",
+     "Work method",
+     "Root manager",
+     "Device",
+     "Android version and build",
+     "OS / skin",
+     "Describe the bug",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Logs",
+     "Screenshots or screen recording",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yaml": {
+    "file_oid": "ab8b676268b14364d85baaa5a26bf4c4d7ce690f",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Before submitting",
+     "Area of the app",
+     "Describe the feature",
+     "What problem does it solve?",
+     "Examples",
+     "Alternatives you tried",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "MobileGL-Dev/MobileGlues-release",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "0a0b9f16cf7956ad2f094a29e979b37c7f50b527"
+   }
+  },
+  "scope": "local",
+  "source_repo": "MobileGL-Dev/MobileGlues-release",
+  "source_commit": "0a0b9f16cf7956ad2f094a29e979b37c7f50b527",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "fc3a195c32bc2a25e5a523bddee8ce5d9c81838c",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Mudlet/Mudlet",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "development",
+   "target": {
+    "oid": "e27207123cd5f803b9f844f54de7308dc8a41d56"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Mudlet/Mudlet",
+  "source_commit": "e27207123cd5f803b9f844f54de7308dc8a41d56",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01-bug-report.md": {
+    "file_oid": "63fed36bebccea38e4d6e3cfb5c811b1cf0da18c",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Brief summary of issue:",
+     "Steps to reproduce the issue:",
+     "Error output",
+     "Extra information, such as the Mudlet version, operating system and ideas for how to solve:"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02-feature-request.md": {
+    "file_oid": "16546ef9c263d4056f1b5d283b8287acd3589fdf",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": [
+     "Description of requested feature:",
+     "Reasons for adding feature:",
+     "Expected result of feature",
+     "Extra information, such as ideas for how to implement:"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "OSGeo/gdal",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "3834e515ee4c61c5b160c08435119cab47ae4dfa"
+   }
+  },
+  "scope": "local",
+  "source_repo": "OSGeo/gdal",
+  "source_commit": "3834e515ee4c61c5b160c08435119cab47ae4dfa",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/10_bug_report.yml": {
+    "file_oid": "f8aab639fb4d82dc970be7a233a3a4c16579a23c",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "What is the bug?",
+     "Steps to reproduce the issue",
+     "Versions and provenance",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/20_feature_request.yml": {
+    "file_oid": "c9b7d0c11d10346c328a63e463ef349449fb0c47",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Feature description",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "d4728187136f973c9fd59266b7f629a8228ea144"
+   }
+  },
+  "scope": "local",
+  "source_repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+  "source_commit": "d4728187136f973c9fd59266b7f629a8228ea144",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/website_request.yml": {
+    "file_oid": "d50ea9dd41af9476820c0a0d5e35d08e426d588d",
+    "kind": "issue_form",
+    "name": "Website request",
+    "headings": [
+     "Website URL",
+     "What browser are u using?",
+     "Version",
+     "Notes"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "OpenIdentityPlatform/OpenDJ",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "3a13fe291b53c7e6c784169ac77d5f3ea26ea577"
+   }
+  },
+  "scope": "local",
+  "source_repo": "OpenIdentityPlatform/OpenDJ",
+  "source_commit": "3a13fe291b53c7e6c784169ac77d5f3ea26ea577",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/Bug_report.md": {
+    "file_oid": "d898138c1d72bc42faef8c2ae44fcfc0995cc537",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/Feature_request.md": {
+    "file_oid": "3b33969285b0684cada3790ef0b98a9e9c5f8808",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "PixiEditor/PixiEditor",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "14e9caadfa5fb0ee05c4a1d127bbea55372dcbab"
+   }
+  },
+  "scope": "local",
+  "source_repo": "PixiEditor/PixiEditor",
+  "source_commit": "14e9caadfa5fb0ee05c4a1d127bbea55372dcbab",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "3d2fe05f183d175ed2cbc57201b16b12db08946e",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Feature Description",
+     "Steps how to use this feature",
+     "Code of Conduct"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/report_a_bug.yml": {
+    "file_oid": "2681ef0d23579b3c41b7b2e0e642e2d8d86f12e9",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Bug Description",
+     "Steps how to trigger the issue",
+     "How did you download the software?",
+     "Version Channel",
+     "Version Number",
+     "Operating System",
+     "OS Version",
+     "Additional Context",
+     "Code of Conduct"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "Pryaxis/TShock",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "general-devel",
+   "target": {
+    "oid": "b25b3e5bf59870e08175a33df3f8a9c7fc9958c1"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Pryaxis/TShock",
+  "source_commit": "b25b3e5bf59870e08175a33df3f8a9c7fc9958c1",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/defect-report.md": {
+    "file_oid": "918d5ab78057c207c83ca831fc1d49e5b400cf87",
+    "kind": "markdown",
+    "name": "Defect report",
+    "headings": [
+     "Reproduction steps (if applicable)?",
+     "Any stack traces or error messages (if known)?",
+     "Any screenshots?",
+     "Any log messages from files that end in `.log` or `.txt`? What are the last 100 log messages from the server console?",
+     "What plugins and what versions of those plugins are you running?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "28865d5c39efd46b132eb498952a69bb092a67dc",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Rello/analytics",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "86f3347c8e577651c4c78ad37ed861d25ff00a97"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "RimSort/RimSort",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "a5e5eec1d5c394cde949f0fd157c876aa1911578"
+   }
+  },
+  "scope": "local",
+  "source_repo": "RimSort/RimSort",
+  "source_commit": "a5e5eec1d5c394cde949f0fd157c876aa1911578",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "32c8dfdc57f77a6863e27f8f71a2bacc5e221812",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Release Type",
+     "Version",
+     "Operating System",
+     "Relevant logs",
+     "Describe the bug",
+     "Additional context",
+     "Code of Conduct",
+     "Duplicate Issue Check",
+     "Wiki/FAQ Check"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "eb27c890cc6a352c9b4eaed96006f2ec83d134b8",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Origin of idea",
+     "Suggestion/proposed solution?",
+     "Alternatives considered",
+     "Additional context",
+     "Code of Conduct",
+     "Duplicate Issue Check",
+     "Wiki/FAQ Check"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "SeedSigner/seedsigner",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "dev",
+   "target": {
+    "oid": "6295ac070cbb02a381c069d00e42e1a4764c8da9"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Sienna-Platform/PowerNetworkMatrices.jl",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "a970385fd1a24459f44f8e105776a2561b3d34f6"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "SpikeInterface/spikeinterface",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "b4ca1e0cb0b81f0a522baa4208f6be35c5285fbf"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Supergiovane/node-red-contrib-knx-ultimate",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "653b2fd94a0af5fd544687c2d320fa15e660827a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Supergiovane/node-red-contrib-knx-ultimate",
+  "source_commit": "653b2fd94a0af5fd544687c2d320fa15e660827a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "72efee7c808ade3fe69ed52ee0877c3ca3a7d3d2",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "Tasshack/dreame-vacuum",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "fec086caf064f2681e8bcc7be20a0d0ef54f444d"
+   }
+  },
+  "scope": "local",
+  "source_repo": "Tasshack/dreame-vacuum",
+  "source_commit": "fec086caf064f2681e8bcc7be20a0d0ef54f444d",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "f0f5adf5a37c8b717b80e4bdc6c0a6a06ec8499b",
+    "kind": "markdown",
+    "name": "Integration · Bug Report",
+    "headings": [
+     "Summary",
+     "Environment",
+     "Steps to Reproduce",
+     "Expected Behavior",
+     "Actual Behavior",
+     "Logs",
+     "Screenshots",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug_report_card.md": {
+    "file_oid": "b3bedf341daf9626ba61f872eb2c44fad5dcdcd0",
+    "kind": "markdown",
+    "name": "Dreame Vacuum Card · Bug Report",
+    "headings": [
+     "Summary",
+     "Environment",
+     "Steps to Reproduce",
+     "Expected Behavior",
+     "Actual Behavior",
+     "Screenshots or Screen Recording",
+     "Logs",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "4652d186cf0cc9993f57b61bed574d4e081b6f89",
+    "kind": "markdown",
+    "name": "Integration · Feature Request",
+    "headings": [
+     "Problem or Need",
+     "Proposed Solution",
+     "Alternatives Considered",
+     "Additional Context",
+     "Environment",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request_card.md": {
+    "file_oid": "58315390404471c68e3d4ef060f1a1411bbe5873",
+    "kind": "markdown",
+    "name": "Dreame Vacuum Card · Feature Request",
+    "headings": [
+     "Problem or Need",
+     "Proposed Solution",
+     "Alternatives Considered",
+     "Mockups or Examples",
+     "Environment",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/new_model_support.md": {
+    "file_oid": "0ae0738a7c60348df0c12efb3818c67ced3de0cb",
+    "kind": "markdown",
+    "name": "Integration · New Model Support",
+    "headings": [
+     "Device",
+     "Unsupported Device Log",
+     "Additional Context",
+     "Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.md": {
+    "file_oid": "e487973d9cb1722374659c63c5f83316a4a75747",
+    "kind": "markdown",
+    "name": "Question · Integration or Dreame Vacuum Card",
+    "headings": [
+     "Question",
+     "What You Tried",
+     "Environment",
+     "Checklist"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "TheGammaSqueeze/GammaOSNext",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "3ed709a29b26625f8cd52f98e164c98acb609beb"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "ba5212109a70f0a9e1532f49952f0123b6d240fc"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "Wh1isper/mcp-email-server",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "546aacfe932cbee7613cdd061487c3150a803b66"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "WhatYouThing/NoFrills",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "7ad90b09283b1f45f7849290c994d5e462fc05ca"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "WordPress/two-factor",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "fc403e7e40a30cd238872d499b804539fb98ec19"
+   }
+  },
+  "scope": "local",
+  "source_repo": "WordPress/two-factor",
+  "source_commit": "fc403e7e40a30cd238872d499b804539fb98ec19",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/1-bug-report.yml": {
+    "file_oid": "a1d05c392139ec6c74893387626479f96ae27943",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Describe the bug",
+     "Steps to Reproduce",
+     "Screenshots, screen recording, code snippet",
+     "Environment information",
+     "Please confirm that you have searched existing issues in this repository.",
+     "Please confirm that you have tested with all plugins deactivated except Two-Factor."
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/2-enhancement.yml": {
+    "file_oid": "e50dee2862d6ebe7a96ba64ee78a6e3f684236ae",
+    "kind": "issue_form",
+    "name": "Enhancement",
+    "headings": [
+     "Is your enhancement related to a problem? Please describe.",
+     "Proposed Solution",
+     "Designs",
+     "Describe alternatives you've considered",
+     "Please confirm that you have searched existing issues in this repository."
+    ]
+   }
+  }
+ },
+ {
+  "repo": "alibaba/ROLL",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "601c24422668167398de317ab48019e50faaf6ec"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "alireza0/s-ui",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "df0de2ced1a3e017a4de97f56fa6b32c22968a60"
+   }
+  },
+  "scope": "local",
+  "source_repo": "alireza0/s-ui",
+  "source_commit": "df0de2ced1a3e017a4de97f56fa6b32c22968a60",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "f3d5c415e090be510b646e88a7a523cdbab93d14",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "11fc491ef1dae316f2b06bbb40eaba9c757fdfd1",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/question-template.md": {
+    "file_oid": "790bdf8d2e26fb37f9ab0fae2235d2c8e35646dd",
+    "kind": "markdown",
+    "name": "Question template",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "an-anime-team/the-honkers-railway-launcher",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "f3a0b5ac17d28ccc3b7ed50c0488c3a03b22afe3"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "ankitects/anki",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "7ae6c3d6871b598f25e00054f02267aa7138c05a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ankitects/anki",
+  "source_commit": "7ae6c3d6871b598f25e00054f02267aa7138c05a",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.md": {
+    "file_oid": "475f80b7a08d78c81098253a0ecf797284b38b99",
+    "kind": "markdown",
+    "name": "Problem report",
+    "headings": [
+     "Problem description",
+     "What you expected instead",
+     "Steps to reproduce",
+     "Debug info",
+     "Who is affected, and how often?",
+     "How do you deal with it today?",
+     "Proposed solution",
+     "Related links"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "apache/arrow",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "3223556686b586e54823110f625e70aea33d277c"
+   }
+  },
+  "scope": "local",
+  "source_repo": "apache/arrow",
+  "source_commit": "3223556686b586e54823110f625e70aea33d277c",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yaml": {
+    "file_oid": "e19998b74f6a2d7c36b9421ebf688d091c3af4ee",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Describe the bug, including details regarding any error messages, version, and platform.",
+     "Component(s)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yaml": {
+    "file_oid": "2f6e9970e4238bb3aa1c1e6fcbff0adb07bf6a26",
+    "kind": "issue_form",
+    "name": "Enhancement Request",
+    "headings": [
+     "Describe the enhancement requested",
+     "Component(s)"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "apache/hertzbeat",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "05898771098aafcfdd3acb60520a910e587f8757"
+   }
+  },
+  "scope": "local",
+  "source_repo": "apache/hertzbeat",
+  "source_commit": "05898771098aafcfdd3acb60520a910e587f8757",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "file_oid": "b5a31a7a1e01eee390fded075e863408b975d75e",
+    "kind": "issue_form",
+    "name": "🐛 Bug Report",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Current Behavior",
+     "Expected Behavior",
+     "Steps To Reproduce",
+     "Environment",
+     "Debug logs",
+     "Anything else?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.yml": {
+    "file_oid": "243bb9238533a45bc1eb144ff173afc5ae0db5e7",
+    "kind": "issue_form",
+    "name": "🚀 Feature Request",
+    "headings": [
+     "Feature Request",
+     "Is your feature request related to a problem? Please describe",
+     "Describe the solution you'd like",
+     "Describe alternatives you've considered",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "36daafa74409c16bfd0d331326b288afbf219c6c",
+    "kind": "issue_form",
+    "name": "🤔 Question",
+    "headings": [
+     "Question"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/task.yml": {
+    "file_oid": "4e46853cead79e659d13980d6d18a02fdc7b6736",
+    "kind": "issue_form",
+    "name": "🚀 Task",
+    "headings": [
+     "Description",
+     "Task List"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/volunteer.yml": {
+    "file_oid": "2729f39b1fe464daec021879476dbc36d2c7a6d1",
+    "kind": "issue_form",
+    "name": "🤔 Volunteer",
+    "headings": [
+     "Volunteer help"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "apache/incubator-seata",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "2.x",
+   "target": {
+    "oid": "d262f4b9871f396ca77be74db8b52bd6ae4b7556"
+   }
+  },
+  "scope": "local",
+  "source_repo": "apache/incubator-seata",
+  "source_commit": "d262f4b9871f396ca77be74db8b52bd6ae4b7556",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/BUG_REPORT.yml": {
+    "file_oid": "f4cb77f0b1d7cab592e8e7e7cab954d732f93090",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Check Ahead",
+     "Ⅰ. Issue Description",
+     "Ⅱ. Describe what happened",
+     "Ⅲ. Describe what you expected to happen",
+     "Ⅳ. How to reproduce it (as minimally and precisely as possible)",
+     "Ⅴ. Anything else we need to know?",
+     "Ⅵ. Environment"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/FEATURE_REQUEST.yml": {
+    "file_oid": "6fc3f1884a6851fafa6e5cc6bb0bfa5b1fd35ae4",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Check Ahead",
+     "Why you need it?",
+     "How it could be?",
+     "Other related information"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "apecloud/kubeblocks-addons",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "cf7f30e591b6f3cd80267073a817fa82de92303e"
+   }
+  },
+  "scope": "local",
+  "source_repo": "apecloud/kubeblocks-addons",
+  "source_commit": "cf7f30e591b6f3cd80267073a817fa82de92303e",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "ba43548748e82771c289882a7a3469f66cfcfaaf",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "d0de15cb1d829484bcb361d81066bbc495210c10",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/improvement-request.md": {
+    "file_oid": "971d160d1f75ebb13bcf815c3a5053b9e21dfd18",
+    "kind": "markdown",
+    "name": "Improvement request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "archcraft-os/archcraft",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "310a3cb83f20a70569c6ad0621e6d200f08fd6f3"
+   }
+  },
+  "scope": "local",
+  "source_repo": "archcraft-os/archcraft",
+  "source_commit": "310a3cb83f20a70569c6ad0621e6d200f08fd6f3",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE.md": {
+    "file_oid": "998c591d510752384b465a5392656249686b9c8a",
+    "kind": "markdown",
+    "name": "ISSUE_TEMPLATE.md",
+    "headings": [
+     "Prerequisites",
+     "Detailed Description",
+     "Feature request",
+     "Expected Behavior",
+     "Current Behavior",
+     "Failure Information (for bugs)",
+     "Steps to Reproduce",
+     "Context",
+     "Failure Logs"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "backstage/community-plugins",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "aa19cfc4a31b7ff63d5146c4afce55bec96b6fe1"
+   }
+  },
+  "scope": "local",
+  "source_repo": "backstage/community-plugins",
+  "source_commit": "aa19cfc4a31b7ff63d5146c4afce55bec96b6fe1",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/1-bug.yaml": {
+    "file_oid": "2775007ee5feaa63018c8fdec18b36c0a2b1af6a",
+    "kind": "issue_form",
+    "name": "🐛 Plugin Bug Report",
+    "headings": [
+     "Workspace",
+     "📜 Description",
+     "👍 Expected behavior",
+     "👎 Actual Behavior with Screenshots",
+     "👟 Reproduction steps",
+     "📃 Provide the context for the Bug.",
+     "👀 Have you spent some time to check if this bug has been raised before?",
+     "🏢 Have you read the Code of Conduct?",
+     "Are you willing to submit PR?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/2-feature.yaml": {
+    "file_oid": "d6627f05fc58880158f1290d895c6906f4d55477",
+    "kind": "issue_form",
+    "name": "🚀 Plugin Feature",
+    "headings": [
+     "Workspace",
+     "🔖 Feature description",
+     "🎤 Context",
+     "✌️ Possible Implementation",
+     "👀 Have you spent some time to check if this feature request has been raised before?",
+     "🏢 Have you read the Code of Conduct?",
+     "Are you willing to submit PR?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/3-plugin.yaml": {
+    "file_oid": "627b7abe955927fb791c6fef4417ae5476985807",
+    "kind": "issue_form",
+    "name": "🔌 New Plugin",
+    "headings": [
+     "🔖 Summary",
+     "🌐 Project website (if applicable)",
+     "✌️ Context",
+     "👀 Have you spent some time to check if this plugin request has been raised before?",
+     "✍️ Are you willing to maintain the plugin?",
+     "🏢 Have you read the Code of Conduct?",
+     "Are you willing to submit PR?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/4-issue.yaml": {
+    "file_oid": "771ab6b26e16b55e74ca753892ace68e0a1d7245",
+    "kind": "issue_form",
+    "name": "🔧 Plugins Repository Issue",
+    "headings": [
+     "📜 Description",
+     "👍 Expected behavior",
+     "👎 Current Behavior",
+     "👟 Reproduction steps",
+     "📃 Provide the context for the Bug.",
+     "👀 Have you spent some time to check if this bug has been raised before?",
+     "🏢 Have you read the Code of Conduct?",
+     "Are you willing to submit PR?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "berkeley-dsep-infra/datahub",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "staging",
+   "target": {
+    "oid": "f3155d6219bf23997dea7b349ad80454f209565a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "berkeley-dsep-infra/datahub",
+  "source_commit": "f3155d6219bf23997dea7b349ad80454f209565a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/add_admin_config_request.yml": {
+    "file_oid": "4462a1575439589028bc407470dc7a58c7ce17cf",
+    "kind": "issue_form",
+    "name": "Request Elevated Privileges for Course Staff",
+    "headings": [
+     "Your Name",
+     "Affiliated Course Name",
+     "bCourses ID(s)",
+     "Role",
+     "Hub URL",
+     "End Date",
+     "Request Deadline"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/add_memory_config_request.yml": {
+    "file_oid": "026bb77504430365ab0484a0172aee8228a38687",
+    "kind": "issue_form",
+    "name": "Increase RAM Request",
+    "headings": [
+     "Hub URL",
+     "Affiliated Course Name",
+     "What is the Academic Guide URL for this class?",
+     "bCourses ID(s)",
+     "How many students do you expect in this class?",
+     "How much RAM per user is needed?",
+     "Why does this class need this much RAM?",
+     "By what date (MM/DD/YYYY) do you want this request to be fulfilled?",
+     "End Date",
+     "Any additional information we should know about?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/add_shared_directories_request.yml": {
+    "file_oid": "fe18f35d33ad8e43b180d0cfdf667947ca57a745",
+    "kind": "issue_form",
+    "name": "Setup shared directories",
+    "headings": [
+     "Your Name",
+     "Affiliated Course Name",
+     "bCourses ID(s)",
+     "Role",
+     "Hub URL",
+     "End Date",
+     "Request Deadline"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "a198260dbf367696f3ab00ebc281b07cace911c5",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Bug description",
+     "Environment & setup",
+     "How to reproduce"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/cpu_template.yml": {
+    "file_oid": "c01dfdef2b5496a11ca6b4185274141586a1521c",
+    "kind": "issue_form",
+    "name": "CPU Request",
+    "headings": [
+     "Reason for the request",
+     "Student Count",
+     "Duration for this request",
+     "Deadline for this request",
+     "Additional inputs"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/data_archival_request.yml": {
+    "file_oid": "e8edd8ab6376c0e4804e15f537595c7d397e25cd",
+    "kind": "issue_form",
+    "name": "Data Retrieval Request",
+    "headings": [
+     "Your UC Berkeley Email Address",
+     "Link to Your Datahub Folder"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/featurerequest.md": {
+    "file_oid": "d091e82389f375bce8068aab577a97e9838e8e2d",
+    "kind": "markdown",
+    "name": "New Enhancement Request",
+    "headings": [
+     "Summary",
+     "User Stories",
+     "Acceptance criteria",
+     "Important information",
+     "Tasks to complete"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/package_request.yml": {
+    "file_oid": "d227d98db274e474839556edee351c1b3a96a6ce",
+    "kind": "issue_form",
+    "name": "Package Addition/Change Request.",
+    "headings": [
+     "Package Name",
+     "Package Version",
+     "Hub URL",
+     "Reproducible test case",
+     "Course Name",
+     "Semester Details",
+     "Installation Deadline"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/performance_issue.yml": {
+    "file_oid": "a495415f042af20491d1c03894b9ef5db70cf519",
+    "kind": "issue_form",
+    "name": "Bug Report for Performance Issues",
+    "headings": [
+     "Your Role",
+     "Affiliated Course Name",
+     "Hub URL",
+     "URL to the notebook file (.ipynb, .rmd etc..) with solutions",
+     "How to reproduce",
+     "Number of Impacted Students",
+     "Severity of the Issue",
+     "Issue timeline",
+     "Snapshots of issue",
+     "Additional comments"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/remove_admin_config_request.yml": {
+    "file_oid": "76e409ee3056cd50a9fdd9491da9f8de8c449722",
+    "kind": "issue_form",
+    "name": "Remove Elevated Privileges for Course Staff at the End of the Course (Intended for DataHub Admins only)",
+    "headings": [
+     "Course Name(s)",
+     "bCourses ID(s)",
+     "Hub URL"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/remove_memory_config_request.yml": {
+    "file_oid": "ab4a9bce9667234f8266c48df69a9177bd10ecf6",
+    "kind": "issue_form",
+    "name": "Decrease RAM Request (Intended for Datahub admins only)",
+    "headings": [
+     "Hub URL",
+     "Which class is this request for?",
+     "bCourses ID(s)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/remove_shared_directories_request.yml": {
+    "file_oid": "333df3ad5adefc1705365de66331fdfc0b70128d",
+    "kind": "issue_form",
+    "name": "Remove Configurations for Shared Directories (Intended for DataHub Admins only)",
+    "headings": [
+     "Course Name(s)",
+     "bCourses ID(s)",
+     "Hub URL"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/resourcescheduler.yml": {
+    "file_oid": "fc14345a97499b2355d114530a2909cbd9b0b491",
+    "kind": "issue_form",
+    "name": "Request to schedule events to increase compute",
+    "headings": [
+     "Course Name",
+     "Detailed Requirements",
+     "Semester Details",
+     "Request Deadline"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "brainlid/langchain",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "432cccd242d00c8181824cf0945aa7fa792e2101"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "chrisvel/tududi",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "9d48f26ca34f5b6905473f79670dbc6d6e01288b"
+   }
+  },
+  "scope": "local",
+  "source_repo": "chrisvel/tududi",
+  "source_commit": "9d48f26ca34f5b6905473f79670dbc6d6e01288b",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "6dae0e67a9bb5c74ee6dd2c03d4dea968178aecf",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Description",
+     "Steps to Reproduce",
+     "Expected Behavior",
+     "Actual Behavior",
+     "Operating System",
+     "Browser",
+     "Tududi Version",
+     "Screenshots",
+     "Additional Context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "coreruleset/coreruleset",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "8c92792bce182c654ba04e22018710209891d6ea"
+   }
+  },
+  "scope": "local",
+  "source_repo": "coreruleset/coreruleset",
+  "source_commit": "8c92792bce182c654ba04e22018710209891d6ea",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01_false-positive.md": {
+    "file_oid": "8dfb24b590bb585bbcbd4d4922668f0858bc613a",
+    "kind": "markdown",
+    "name": "False positive",
+    "headings": [
+     "Description",
+     "How to reproduce the misbehavior (-> curl call)",
+     "Logs",
+     "Your Environment",
+     "Confirmation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02_false-negative.md": {
+    "file_oid": "76a9b4a907b3979d3009a21ae8cc0147ca9908b7",
+    "kind": "markdown",
+    "name": "False negative",
+    "headings": [
+     "Description",
+     "How to reproduce the misbehavior (-> curl call)",
+     "Logs",
+     "Your Environment",
+     "Confirmation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03_bug-report.md": {
+    "file_oid": "689b2b2a65e24c72cf22c276f99e9f7ce0f2e353",
+    "kind": "markdown",
+    "name": "🐞 Bug report",
+    "headings": [
+     "Describe the bug",
+     "Steps to reproduce",
+     "Expected behaviour",
+     "Actual behaviour",
+     "Additional context",
+     "Your Environment"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04_feature.md": {
+    "file_oid": "00aa211d94e7f7ae8f045611d0a8e490af3cb726",
+    "kind": "markdown",
+    "name": "🚀 Feature request",
+    "headings": [
+     "Motivation",
+     "Proposed solution",
+     "Alternatives",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/06_meeting-agenda.md": {
+    "file_oid": "ea3981345befe83bb8e6bebe2fbab12152f9aed2",
+    "kind": "markdown",
+    "name": "Meeting Agenda",
+    "headings": [
+     "What happened in the meantime since the chat last month",
+     "Outside Development",
+     "Inside Development",
+     "Rules",
+     "CRS Sandbox",
+     "Security",
+     "Plugins",
+     "Documentation and Public Relations",
+     "Project Administration and Sponsor relationships",
+     "Tools",
+     "Containers",
+     "Rules development, key project numbers",
+     "PRs that have been merged since the last meeting",
+     "Open PRs",
+     "Open PRs marked *DRAFT* or *work in progress* or *needs action*",
+     "How to get to our slack and join the meeting?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/new_issue.yaml": {
+    "file_oid": "ae02ee73ef6c1f914fae18038236b0f983ce48a7",
+    "kind": "issue_form",
+    "name": "New Issue",
+    "headings": [
+     "Description",
+     "How to reproduce the misbehavior (-> curl call)",
+     "Logs",
+     "Your Environment",
+     "Confirmation"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "dalyIsaac/Whim",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "1e86b579206373a8e9939a5343b67696419ed284"
+   }
+  },
+  "scope": "local",
+  "source_repo": "dalyIsaac/Whim",
+  "source_commit": "1e86b579206373a8e9939a5343b67696419ed284",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yaml": {
+    "file_oid": "d766edef519a78b5553b0f26d0581c0d26f94486",
+    "kind": "issue_form",
+    "name": "🐞 Bug",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Behavior",
+     "C# Config",
+     "YAML Config",
+     "Environment",
+     "Steps To Reproduce",
+     "Anything else?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yaml": {
+    "file_oid": "59e57cb14c89d02ab700a179a88a96c2f822beeb",
+    "kind": "issue_form",
+    "name": "💡 Feature request",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Proposal",
+     "Alternatives",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "davmac314/dinit",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "ac65eef5a918d10e299cde3ea4552db0b2911228"
+   }
+  },
+  "scope": "local",
+  "source_repo": "davmac314/dinit",
+  "source_commit": "ac65eef5a918d10e299cde3ea4552db0b2911228",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "42e94782a9156598fd851d9728d1149b9ea750b0",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "d62aef0c609d64970be10050d56ff36821dda80c",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "decentraland/unity-explorer",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "dev",
+   "target": {
+    "oid": "5845b1918963630f9ef975310f6ea079b4ecc89f"
+   }
+  },
+  "scope": "local",
+  "source_repo": "decentraland/unity-explorer",
+  "source_commit": "5845b1918963630f9ef975310f6ea079b4ecc89f",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "52b368c9aa929ae8da6bfdc2608a04c6f3300a95",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "🛠️ **Build version:**",
+     "📔 **Issue Description:**",
+     "👣 **STR:**",
+     "✔️ **Expected Result:**",
+     "❌ **Actual Result with evidence:**",
+     "➗ **Reproduction:**",
+     "🔁 Always - (note)",
+     "⚠️ Intermittent - (note)",
+     "❓ Unknown - (note)",
+     "🖥️ **Operative system and additional Notes:**"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "eda42fa7d50f5f126e26a1069fbcdb2f4e0350cb",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/tech-debt.md": {
+    "file_oid": "447a45e406261a9c4a7671bbb29789cd617b410d",
+    "kind": "markdown",
+    "name": "Performance Issue",
+    "headings": [
+     "📊 **Version & Environment**",
+     "📊 **Impact Level:**",
+     "📋 **Affected metrics:**",
+     "📍 **Component/Feature:**",
+     "📝 **Description:**",
+     "Affected Users/Scenarios:",
+     "🔍 **Profiling Data:**",
+     "Evidence:",
+     "👣 **Reproduction Steps:**",
+     "🔗 **Related Issues:**",
+     "📋 **Investigation Checklist:**",
+     "🖥️ **Additional Notes:**"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/technical_debt.md": {
+    "file_oid": "0d8f9ce5b85881c4d0ac15e62dbab079df524dc1",
+    "kind": "markdown",
+    "name": "Technical Debt",
+    "headings": [
+     "📊 **Priority Level:**",
+     "📍 **Area/Component:**",
+     "📝 **Description:**",
+     "🔍 **Current State:**",
+     "💡 **Proposed Solution:**",
+     "⚖️ **Impact Assessment:**",
+     "Performance Impact:",
+     "Maintainability Impact:",
+     "Risk of Refactoring:",
+     "📈 **Effort Estimate:**",
+     "🔗 **Dependencies:**",
+     "🖥️ **Additional Notes:**"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "denoland/deno",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "ed6ff86f71d8550799259dd5e781f833181780c9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "denoland/deno",
+  "source_commit": "ed6ff86f71d8550799259dd5e781f833181780c9",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "883291acf8e122c29f48090ddfa9e64045044d45",
+    "kind": "markdown",
+    "name": "🐛 Bug Report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "8666a71e9989dbbd148d714b8c5b16a584c635b9",
+    "kind": "markdown",
+    "name": "💡 Feature Request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "dependabot/dependabot-core",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "ac36263fae302d45a0c9060824563931242817bc"
+   }
+  },
+  "scope": "local",
+  "source_repo": "dependabot/dependabot-core",
+  "source_commit": "ac36263fae302d45a0c9060824563931242817bc",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "file_oid": "c26f5ac6cecd83625ae3874949205ab96f5d3735",
+    "kind": "issue_form",
+    "name": "🐛 Bug report",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Package ecosystem",
+     "Package manager version",
+     "Language version",
+     "Manifest location and content before the Dependabot update",
+     "dependabot.yml content",
+     "Updated dependency",
+     "What you expected to see, versus what you actually saw",
+     "Native package manager behavior",
+     "Images of the diff or a link to the PR, issue, or logs",
+     "Smallest manifest that reproduces the issue"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.yml": {
+    "file_oid": "c6962f8e6dbc76e7e4096f5907871d6452b9cd43",
+    "kind": "issue_form",
+    "name": "🚀 Feature request",
+    "headings": [
+     "Is there an existing issue for this?",
+     "Feature description"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/tech-debt.yml": {
+    "file_oid": "051b42b31082aa73192d6387fb9095f4c3052d49",
+    "kind": "issue_form",
+    "name": "⚙ Tech Debt",
+    "headings": [
+     "Code improvement description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "digitalfabrik/integreat-app",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5b41cebecfe7fc1051851732da0e7a9ab9d0aeec"
+   }
+  },
+  "scope": "local",
+  "source_repo": "digitalfabrik/integreat-app",
+  "source_commit": "5b41cebecfe7fc1051851732da0e7a9ab9d0aeec",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "15e99aff69b1047a78bf16f6db618d069bf34556",
+    "kind": "markdown",
+    "name": "Bug Report 🐛",
+    "headings": [
+     "Describe the Bug",
+     "Steps to Reproduce",
+     "Expected Behavior",
+     "Environment",
+     "Additional Information"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/meta.md": {
+    "file_oid": "a9cfde20410d914080fbe3dd79f3b9c55057357a",
+    "kind": "markdown",
+    "name": "Meta 📦",
+    "headings": [
+     "Goal",
+     "Background & Motivation",
+     "Additional Context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/research.md": {
+    "file_oid": "aefac27fa30dfc52966bafc6a0a0871d6faa74db",
+    "kind": "markdown",
+    "name": "Research 🔎",
+    "headings": [
+     "Research Question(s)",
+     "Background & Motivation",
+     "Time Box",
+     "Results",
+     "Additional Context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/story.md": {
+    "file_oid": "289dfd7ef90250b8110151d7bd62473c75eb3f82",
+    "kind": "markdown",
+    "name": "Story 📖",
+    "headings": [
+     "User Story",
+     "Problem Description",
+     "Acceptance Criteria",
+     "Technical Notes",
+     "Additional Context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/task.md": {
+    "file_oid": "6074db7b00f8d0f8f4bfbff334ec9db4639fe48e",
+    "kind": "markdown",
+    "name": "Task 🔧",
+    "headings": [
+     "Describe the Problem",
+     "Describe Your Preferred Solution",
+     "Describe Possible Alternatives",
+     "Additional Information"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "doen1el/calibre-web-companion",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "4613944b5675b37d12f14d1a809c94e0e9e3bd4e"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "dotenvx/dotenvx",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "4a836754a98355fcfaf54cb0cd470f916c90466d"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "dotnet/extensions",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "c209c80ca2acafdb8dfa417c3e1e55b902d32986"
+   }
+  },
+  "scope": "local",
+  "source_repo": "dotnet/extensions",
+  "source_commit": "c209c80ca2acafdb8dfa417c3e1e55b902d32986",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01_bug_report.yml": {
+    "file_oid": "0ce6ed4275f7b87e41e27fea11dcdd2102b8ddeb",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Description",
+     "Reproduction Steps",
+     "Expected behavior",
+     "Actual behavior",
+     "Regression?",
+     "Known Workarounds",
+     "Configuration",
+     "Other information"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02_api_proposal.yml": {
+    "file_oid": "fdb27a4ece4ba3c2438ec72f0221ea5c1483a896",
+    "kind": "issue_form",
+    "name": "API Suggestion",
+    "headings": [
+     "Background and motivation",
+     "API Proposal",
+     "API Usage",
+     "Alternative Designs",
+     "Risks"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03_blank_issue.md": {
+    "file_oid": "c19f5839eb88f90d7c497e0dd29dccb7f798b31b",
+    "kind": "markdown",
+    "name": "Blank issue",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "dotnet/macios",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "2a26428e048c8a3551e977c049f68688a8b6a576"
+   }
+  },
+  "scope": "local",
+  "source_repo": "dotnet/macios",
+  "source_commit": "2a26428e048c8a3551e977c049f68688a8b6a576",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01-building-an-application.yml": {
+    "file_oid": "36dd50f1c6aeb2a3ac3bf88483cf6ccf85e11ba5",
+    "kind": "issue_form",
+    "name": "🛠 Building an Application",
+    "headings": [
+     "Apple platform",
+     "Framework version",
+     "Affected platform version",
+     "Description",
+     "Steps to Reproduce",
+     "Did you find any workaround?",
+     "Build logs"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02-running-an-application.yml": {
+    "file_oid": "c05e6828cb07e7a7f10f3355f85cf82700ca2f3d",
+    "kind": "issue_form",
+    "name": "🏃‍♀️ Running an Application",
+    "headings": [
+     "Apple platform",
+     "Framework version",
+     "Affected platform version",
+     "Description",
+     "Steps to Reproduce",
+     "Did you find any workaround?",
+     "Relevant logs"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03-api.yml": {
+    "file_oid": "652766e4d306fc4bd7d11f056ccb217bdbc050bf",
+    "kind": "issue_form",
+    "name": "🤖 Apple APIs",
+    "headings": [
+     "Apple platform",
+     "Framework version",
+     "Affected platform version",
+     "Description",
+     "Steps to Reproduce",
+     "Did you find any workaround?",
+     "Relevant log output"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04-bindings.yml": {
+    "file_oid": "e721957791b95d8eb138791a82dbdb668b20ab2a",
+    "kind": "issue_form",
+    "name": "☕ Binding an Apple library or framework",
+    "headings": [
+     "Apple platform",
+     "Framework version",
+     "Affected platform version",
+     "Description",
+     "Steps to Reproduce",
+     "Did you find any workaround?",
+     "Build logs"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/05-other.yml": {
+    "file_oid": "1637ce4aea8f3863538fabd63d78931bf8e3a2c7",
+    "kind": "issue_form",
+    "name": "🐛 Other",
+    "headings": [
+     "Apple platform",
+     "Framework version",
+     "Affected platform version",
+     "Description",
+     "Steps to Reproduce",
+     "Did you find any workaround?",
+     "Relevant log output"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "duckdb/duckdb-postgres",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "8886eda54d8eba5bff860e2ed149372e82435194"
+   }
+  },
+  "scope": "local",
+  "source_repo": "duckdb/duckdb-postgres",
+  "source_commit": "8886eda54d8eba5bff860e2ed149372e82435194",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "cf67d2fd97692027e00db9793e0a0ba0365cc78e",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "What happens?",
+     "To Reproduce",
+     "OS:",
+     "PostgreSQL Version:",
+     "DuckDB Version:",
+     "DuckDB Client:",
+     "Full Name:",
+     "Affiliation:",
+     "Have you tried this on the latest `main` branch?",
+     "Have you tried the steps to reproduce? Do they include all relevant data and configuration? Does the issue you report still appear there?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "eProsima/Fast-DDS",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "5fffb06c38252082b6ea49cdee7be64842850c7b"
+   }
+  },
+  "scope": "local",
+  "source_repo": "eProsima/Fast-DDS",
+  "source_commit": "5fffb06c38252082b6ea49cdee7be64842850c7b",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "7160bf5c5f99347d58cd150da34cfdff97cddba8",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Is there an already existing issue for this?",
+     "Expected behavior",
+     "Current behavior",
+     "Steps to reproduce",
+     "Fast DDS version/commit",
+     "Platform/Architecture",
+     "Transport layer",
+     "Additional context",
+     "XML configuration file",
+     "Relevant log output",
+     "Network traffic capture"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "eclipse-jdt/eclipse.jdt.core",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "48fbe44bb0f9a893d646f5bd650ee430159fa4b6"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "emmett-framework/granian",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "0aa7202723ba9bd0cf91c38b355019ee6fb121bf"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "emoacht/Monitorian",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "59ae0b12ae89e8950cd60bcc19224fb601ccd769"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "equinor/flotilla",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "0f4e891f08ac03d91b4e4d52677ec2e94aee0bb3"
+   }
+  },
+  "scope": "local",
+  "source_repo": "equinor/flotilla",
+  "source_commit": "0f4e891f08ac03d91b4e4d52677ec2e94aee0bb3",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "e4efbfe02aec42a56c5359e0ac28e9e4ed256099",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature.md": {
+    "file_oid": "e5c28a022ec7743478b22763176c64c73d86b2bc",
+    "kind": "markdown",
+    "name": "Feature",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/improvement.md": {
+    "file_oid": "8420288e752ae1e1ce9f17ddba212af1da5661e2",
+    "kind": "markdown",
+    "name": "Improvement",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "equinor/fmu-sumo-sim2sumo",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "613f957000be9ef550d711a76ce117287a1ae642"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "exequtic/apdatifier",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "b0adb86956ab437b42a22a629f284ee0af34e36d"
+   }
+  },
+  "scope": "local",
+  "source_repo": "exequtic/apdatifier",
+  "source_commit": "b0adb86956ab437b42a22a629f284ee0af34e36d",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "a23d84bd220ed67bdb9a23ef5f87cc7285681d4c",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Version or commit",
+     "Problem summary",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Actual behavior",
+     "plasmashell logs / screenshots (optional)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "5fb3b98eea9c7dcad8f55e3122877fbf02507464",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Feature summary",
+     "Problem / use case",
+     "Proposed solution",
+     "Alternatives considered"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "firstcontributions/first-contributions",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "264416a81ec0d69ad33c831870c50af086a8f2c1"
+   }
+  },
+  "scope": "local",
+  "source_repo": "firstcontributions/first-contributions",
+  "source_commit": "264416a81ec0d69ad33c831870c50af086a8f2c1",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/issue-template.md": {
+    "file_oid": "edaaf5b6e5f9d1343c5fe56e488e9e0c254b67d6",
+    "kind": "markdown",
+    "name": "Suggest changes",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "foundryvtt/dnd5e",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "6.2.x",
+   "target": {
+    "oid": "cdde3143fc973e0694413382e9d5b7ba82a54dac"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "freeipa/freeipa-webui",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "de29c92f8df6f7d30108935309b245e66e66d531"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "frequency-chain/gateway",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "d165522d1eb5a4b51eab36b29014e84fb10e5f66"
+   }
+  },
+  "scope": "local",
+  "source_repo": "frequency-chain/gateway",
+  "source_commit": "d165522d1eb5a4b51eab36b29014e84fb10e5f66",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "1ac3810515bcc744fda6d06a33076afb0ccdd5f8",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/documentation-issue.md": {
+    "file_oid": "3b69e471964b3ef138ee4185fee0fb116686f16d",
+    "kind": "markdown",
+    "name": "Documentation Issue",
+    "headings": [
+     "Where is the Issue?",
+     "What is wrong with it?",
+     "Optional: Suggested change",
+     "[PM/Eng] Acceptance Criteria"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "f0ad7da2350a7e21d1fa3cc58a7cd2372e432bbe",
+    "kind": "markdown",
+    "name": "Enhancement Request",
+    "headings": [
+     "Context",
+     "Outline or additional Details",
+     "[PM/Eng]: Acceptance criteria"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "fwupd/fwupd",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "1c212bc1164afced97eec03acdb881044dbd34a9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "fwupd/fwupd",
+  "source_commit": "1c212bc1164afced97eec03acdb881044dbd34a9",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report-general.yml": {
+    "file_oid": "e942b3fbf2519ed428576f5139b9643bce867198",
+    "kind": "issue_form",
+    "name": "Bug report (General)",
+    "headings": [
+     "Human confirmation",
+     "Describe the bug",
+     "Steps to Reproduce",
+     "Expected behavior",
+     "fwupd version information",
+     "Installation method",
+     "fwupd device information",
+     "Operating system and version",
+     "Have you tried rebooting?",
+     "Is this a regression?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug-report-uefi.yml": {
+    "file_oid": "caab2a0f1f61f74f9e55ada30ad47a4c930f2120",
+    "kind": "issue_form",
+    "name": "Bug report (UEFI Updates)",
+    "headings": [
+     "Human confirmation",
+     "Describe the bug",
+     "Steps to Reproduce",
+     "Expected behavior",
+     "fwupd version information",
+     "Installation method",
+     "fwupd device information",
+     "Output of efibootmgr",
+     "Output of efivar",
+     "Contents of /boot",
+     "Operating system and version",
+     "Have you tried rebooting?",
+     "Is this a regression?",
+     "Are you using an NVMe disk?",
+     "Is secure boot enabled?",
+     "Is this a Lenovo system with 'Boot Order Lock' turned on in the BIOS?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug-report-wd19.yml": {
+    "file_oid": "2208ebd23a61898aed2119e042c77a1740c9dadf",
+    "kind": "issue_form",
+    "name": "Bug report (Dell WD19)",
+    "headings": [
+     "Human confirmation",
+     "Describe the bug",
+     "Steps to Reproduce",
+     "Expected behavior",
+     "fwupd version information",
+     "Installation method",
+     "fwupd device information",
+     "Dock SKU",
+     "Peripherals connected to the dock",
+     "Verbose daemon logs",
+     "Operating system and version",
+     "Have you tried unplugging the dock or any peripherals from your machine?",
+     "Have you tried to power cycle the dock from the AC adapter?",
+     "Is this a regression?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "2e243bf1082cc987d61dd2fdf3557ac2fc4990bc",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Human confirmation",
+     "Is your feature request related to a problem? Please describe.",
+     "Describe the solution you'd like",
+     "Describe alternatives you've considered",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "5df59a08db78dc2ad1e1c9e9fd1b27ea549980b5",
+    "kind": "issue_form",
+    "name": "Question",
+    "headings": [
+     "Human confirmation",
+     "Describe the question",
+     "fwupd version information"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "g-plane/markup_fmt",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "c93e8e23fd0672eacc087b715498de1bc9f692a6"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "george8188625/Create-Diesel-Generators",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "1.21.1",
+   "target": {
+    "oid": "150ff6ea6b809e6c7ce7138df5c7be9fbf807c15"
+   }
+  },
+  "scope": "local",
+  "source_repo": "george8188625/Create-Diesel-Generators",
+  "source_commit": "150ff6ea6b809e6c7ce7138df5c7be9fbf807c15",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "cc70104b0c83edb4669971b3141c8b93eba84c18",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/crash-report.md": {
+    "file_oid": "4b66aa4e9b86d3bf492e9fc10ae4c4ac226b467d",
+    "kind": "markdown",
+    "name": "Crash report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "e2dbbfb3cb43202c0c9eecd1167ca894dc4def8a",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "08dc1cea9e96f2f6fab5ba0dcb29d5f2b802090d"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ggml-org/llama.cpp",
+  "source_commit": "08dc1cea9e96f2f6fab5ba0dcb29d5f2b802090d",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/010-bug-compilation.yml": {
+    "file_oid": "51ef87a590688b82d6f84b0b474a79062de7af73",
+    "kind": "issue_form",
+    "name": "Bug (compilation)",
+    "headings": [
+     "Git commit",
+     "Operating systems",
+     "GGML backends",
+     "Problem description & steps to reproduce",
+     "First Bad Commit",
+     "Compile command",
+     "Relevant log output"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/011-bug-results.yml": {
+    "file_oid": "23150d0b619d61c81ce2014cb61edd61bcad8e75",
+    "kind": "issue_form",
+    "name": "Bug (model use)",
+    "headings": [
+     "Name and Version",
+     "Operating systems",
+     "GGML backends",
+     "Hardware",
+     "Models",
+     "Problem description & steps to reproduce",
+     "First Bad Commit",
+     "Relevant log output"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/019-bug-misc.yml": {
+    "file_oid": "041a7cdb2eeb2dab075e2679a4b6c4857e617bc0",
+    "kind": "issue_form",
+    "name": "Bug (misc.)",
+    "headings": [
+     "Name and Version",
+     "Operating systems",
+     "Which llama.cpp modules do you know to be affected?",
+     "Command line",
+     "Problem description & steps to reproduce",
+     "First Bad Commit",
+     "Relevant log output"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/020-enhancement.yml": {
+    "file_oid": "fdca622ae9db575be38ac8e0c76faee6be093303",
+    "kind": "issue_form",
+    "name": "Enhancement",
+    "headings": [
+     "Prerequisites",
+     "Feature Description",
+     "Motivation",
+     "Possible Implementation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/030-research.yml": {
+    "file_oid": "172edc1326a459a6549d052db4f4805a9f521645",
+    "kind": "issue_form",
+    "name": "Research",
+    "headings": [
+     "Research Stage",
+     "Previous existing literature and research",
+     "Hypothesis",
+     "Implementation",
+     "Analysis",
+     "Relevant log output"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/040-refactor.yml": {
+    "file_oid": "efd10d79d99ae86d12095afc59429b0961f23c21",
+    "kind": "issue_form",
+    "name": "Refactor (Maintainers)",
+    "headings": [
+     "Background Description",
+     "Possible Refactor Approaches"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "google/flatbuffers",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "5eb190f00005b8dd1aa4f7ab2db9f01a39e3c76d"
+   }
+  },
+  "scope": "local",
+  "source_repo": "google/flatbuffers",
+  "source_commit": "5eb190f00005b8dd1aa4f7ab2db9f01a39e3c76d",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/404-doc.md": {
+    "file_oid": "c394d38454154bc1f6d6eea8c4a508ee0bfe1229",
+    "kind": "markdown",
+    "name": "404 Doc",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "google/xls",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "f77a9b32ec1d4b1f0f164d3c2d485e5537151c66"
+   }
+  },
+  "scope": "local",
+  "source_repo": "google/xls",
+  "source_commit": "f77a9b32ec1d4b1f0f164d3c2d485e5537151c66",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "d462fb0f3b054b94485cc9d288fd9e685579eac1",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/enhancement-proposal.yml": {
+    "file_oid": "315b888ff680dddf9303bce2914780f1e04b689e",
+    "kind": "issue_form",
+    "name": "Enhancement Proposal",
+    "headings": [
+     "What's hard to do? (limit 100 words)",
+     "Current best alternative workaround (limit 100 words)",
+     "Your view of the \"best case XLS enhancement\" (limit 100 words)"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "google-gemini/gemini-cli",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "e98c23e8a77afc4fea24b014a37a8d38d4483169"
+   }
+  },
+  "scope": "local",
+  "source_repo": "google-gemini/gemini-cli",
+  "source_commit": "e98c23e8a77afc4fea24b014a37a8d38d4483169",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "9dfbe5b1607424d60801212f6c0e7f0bee85b864",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "What happened?",
+     "What did you expect to happen?",
+     "Client information",
+     "Login information",
+     "Anything else we need to know?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "fe29c794ffd0a998366a1988a6f227cef047151e",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "What would you like to be added?",
+     "Why is this needed?",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/website_issue.yml": {
+    "file_oid": "d9b30e1127ca70c1fc093d33bc6cb32417a632e4",
+    "kind": "issue_form",
+    "name": "Website issue",
+    "headings": [
+     "URL of the page with the issue",
+     "What is the problem?",
+     "What did you expect to happen?",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "googlemaps/android-maps-compose",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5a054726d016593f371cdef18f7080b61d6b827a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "googlemaps/android-maps-compose",
+  "source_commit": "5a054726d016593f371cdef18f7080b61d6b827a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "d72a8478b21192938bb3783ff05c6d449c53b27b",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Environment details",
+     "Steps to reproduce",
+     "Code example",
+     "Stack trace"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "39c3c5abe12f136bf7ab83f614a17afb4a0c3b0b",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/support_request.md": {
+    "file_oid": "495a5c99b58382f1d593d8d068f0dcfa876a0aac",
+    "kind": "markdown",
+    "name": "Support request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "grblHAL/core",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "7adc8cfb9113e08245b4879f70462385eab4a318"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "hathach/tinyusb",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "9adcc9304f92321432676690a86f895f832700e4"
+   }
+  },
+  "scope": "local",
+  "source_repo": "hathach/tinyusb",
+  "source_commit": "9adcc9304f92321432676690a86f895f832700e4",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "34e17798400d972c9ee4f95c86d70f5399239aa2",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Operating System",
+     "Commit SHA",
+     "Board",
+     "Firmware",
+     "What happened ?",
+     "How to reproduce ?",
+     "Debug Log as txt file (LOG/CFG_TUSB_DEBUG=2)",
+     "Screenshots",
+     "I have checked existing issues, discussion and documentation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "19f403246e5520da0337ac31e12ccd8798801a0b",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Related area",
+     "Hardware specification",
+     "Is your feature request related to a problem?",
+     "Describe the solution you'd like",
+     "I have checked existing issues, dicussion and documentation"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "hneemann/Digital",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "d4f2825320af7c72bb6aa87a0949c2dad9875702"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "huandu/go-sqlbuilder",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "75425033451c349bda898d0f1918e47805c82991"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "huggingface/lighteval",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "b97a6533bec22c4184b88526366fdf5d73d502c9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "huggingface/lighteval",
+  "source_commit": "b97a6533bec22c4184b88526366fdf5d73d502c9",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "1a8c26cfdd2bea05d8b575a18ecad565eab0d296",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Describe the bug",
+     "To Reproduce",
+     "Expected behavior",
+     "Version info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/evaluation-task-request.md": {
+    "file_oid": "4b890858f00691eedd77244850075d652992a1e7",
+    "kind": "markdown",
+    "name": "Evaluation/task request",
+    "headings": [
+     "Evaluation short description",
+     "Evaluation metadata"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.md": {
+    "file_oid": "de215e72bc3baa938a8d361f9a480b4195be3e5e",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": [
+     "Issue encountered",
+     "Solution/Feature",
+     "Possible alternatives"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "hyperion-project/hyperion.ng",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "a671812904b5a20e83030ba5f95655a0ff7d5dc9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "hyperion-project/hyperion.ng",
+  "source_commit": "a671812904b5a20e83030ba5f95655a0ff7d5dc9",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "9888ec925b62d3c612b43376fdbaceaa0d218cc6",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Bug report",
+     "Steps to reproduce",
+     "What is expected?",
+     "What is actually happening?",
+     "System"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "c26565e02cfe69ffea0334c7f0e90fe88de8b7e9",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": [
+     "Feature request",
+     "What problem does this feature solve?",
+     "What does the proposed API look like?",
+     "How should this be implemented in your opinion?",
+     "Are you willing to work on this yourself?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "ihmily/DouyinLiveRecorder",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "add187f8d8c7ff7d231fcbee45cbb4f1ed247d3a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ihmily/DouyinLiveRecorder",
+  "source_commit": "add187f8d8c7ff7d231fcbee45cbb4f1ed247d3a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "781dd117915206c491afc4983947a1761370d68d",
+    "kind": "issue_form",
+    "name": "🐛 Bug report",
+    "headings": [
+     "⚠️ 确认是否已存在类似问题",
+     "🔧 运行方式",
+     "🐍 如果是使用源代码运行，请选择你的Python环境版本",
+     "💻 请选择你的系统环境",
+     "⚠️ 确认是否已经重试多次",
+     "🕹 复现步骤",
+     "😯 问题描述",
+     "📜 错误信息"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug_en.yml": {
+    "file_oid": "36887b08fa8ee5ea5fe1f414942a0a928204fb50",
+    "kind": "issue_form",
+    "name": "🐛 (English)Bug report",
+    "headings": [
+     "⚠️ Confirm if similar issues exist",
+     "🔧 How did you run the program?",
+     "🐍 If running with source code, please select your Python environment version",
+     "💻 Please select your system environment",
+     "⚠️ Confirm if you have retried multiple times",
+     "🕹 Reproduction steps",
+     "😯 Problem description",
+     "📜 Error information"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.yml": {
+    "file_oid": "07b7612f07a41f5becadda3ee10758fac7b16c65",
+    "kind": "issue_form",
+    "name": "🚀 Feature request",
+    "headings": [
+     "⚠️ 搜索是否存在类似issue",
+     "📜 功能描述",
+     "🌐 举例(可选)",
+     "💡 动机"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_en.yml": {
+    "file_oid": "42b11833de00cd1256fafeead8dd293d2d2e7e91",
+    "kind": "issue_form",
+    "name": "🚀 (English)Feature request",
+    "headings": [
+     "⚠️ Search for similar issues",
+     "📜 Feature description",
+     "🌐 Example (Optional)",
+     "💡 Motivation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "68492d19c36c6e920f9d63b662af2e23f6dfb2ed",
+    "kind": "issue_form",
+    "name": "❓ Question",
+    "headings": [
+     "⚠️ 搜索是否存在类似问题",
+     "🔧 运行方式",
+     "🐍 如果是使用源代码运行，请选择你的Python环境版本",
+     "💻 请选择你的系统环境",
+     "🤔 问题详情"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question_en.yml": {
+    "file_oid": "d63d7b9b415a763130ad78a56eb7cb4e35141e15",
+    "kind": "issue_form",
+    "name": "❓ (English)Question",
+    "headings": [
+     "⚠️ Search for similar issues",
+     "🔧 How did you run the program?",
+     "🐍 If running with source code, please select your Python environment version",
+     "💻 Please select your system environment",
+     "🤔 Question details"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "insightsengineering/teal.modules.clinical",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "9b70c114254049fe19f909e5efafc8ce8db4cc67"
+   }
+  },
+  "scope": "local",
+  "source_repo": "insightsengineering/teal.modules.clinical",
+  "source_commit": "9b70c114254049fe19f909e5efafc8ce8db4cc67",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "d9aefa113e0260ae6330fe83a115064ba3cf0964",
+    "kind": "issue_form",
+    "name": "🐞 Bug Report",
+    "headings": [
+     "What happened?",
+     "sessionInfo()",
+     "Relevant log output",
+     "Code of Conduct",
+     "Contribution Guidelines",
+     "Security Policy"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/cran-release.yml": {
+    "file_oid": "b91449034958aa892023b8d6b93a4e5e0c3baa62",
+    "kind": "issue_form",
+    "name": "🎉 CRAN Release",
+    "headings": [
+     "Blocked by",
+     "Pre-release",
+     "Release",
+     "Post-release",
+     "Decision tree"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.yml": {
+    "file_oid": "a714593d7880c01ed741c9d4fec3a0bbe1d5ea45",
+    "kind": "issue_form",
+    "name": "✨ Feature Request",
+    "headings": [
+     "Feature description",
+     "Code of Conduct",
+     "Contribution Guidelines",
+     "Security Policy"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "b06318c529acf74475640be701122b2d450f0ca4",
+    "kind": "issue_form",
+    "name": "❓ Question",
+    "headings": [
+     "What is your question?",
+     "Code of Conduct",
+     "Contribution Guidelines",
+     "Security Policy"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/release.yml": {
+    "file_oid": "665688e410fc26c9a4a6ff2d41a4d501c5f5c5fc",
+    "kind": "issue_form",
+    "name": "🚀 Release",
+    "headings": [
+     "Blocked by",
+     "Pre-release",
+     "Release",
+     "Post-release",
+     "Decision tree"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "juicedata/juicefs",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "a0279a029be2139d7fab259ed18c3c24a268c1d7"
+   }
+  },
+  "scope": "local",
+  "source_repo": "juicedata/juicefs",
+  "source_commit": "a0279a029be2139d7fab259ed18c3c24a268c1d7",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.md": {
+    "file_oid": "da82eaf67143ebc921ad679bd13103c0fbdea4f6",
+    "kind": "markdown",
+    "name": "Bug Report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/enhancement.md": {
+    "file_oid": "954892ab0666680bd3c4c04454a78ff783e19fc0",
+    "kind": "markdown",
+    "name": "Enhancement Request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/support.md": {
+    "file_oid": "9096306433d6b1fc6624671ffc51fbf6ab0966bb",
+    "kind": "markdown",
+    "name": "Support Request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "k2-fsa/icefall",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "380850824ac01049cedcc6cd667fdbc6fd372496"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "karpenter-gcp/karpenter-provider-gcp",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "fe1e16fb084f8410d4c896aeef66244a20c418c8"
+   }
+  },
+  "scope": "local",
+  "source_repo": "karpenter-gcp/karpenter-provider-gcp",
+  "source_commit": "fe1e16fb084f8410d4c896aeef66244a20c418c8",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/BUG_REPORT.md": {
+    "file_oid": "1be72450dbfbc32d6a146418231188a9f28b8e1b",
+    "kind": "markdown",
+    "name": "Bug Report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/CLEANUP.md": {
+    "file_oid": "10d5afff94043ba32ea037409de748a08f494a66",
+    "kind": "markdown",
+    "name": "Clean Up Request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/ENHANCEMENT.md": {
+    "file_oid": "03b3d9fed570c9e027e889d3ca31ae56ed784bea",
+    "kind": "markdown",
+    "name": "Enhancement Request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/SUPPORT.md": {
+    "file_oid": "77be15a73d00db7dab36a4ed2ed91981bfd65621",
+    "kind": "markdown",
+    "name": "Support Request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "kestra-io/kestra",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "develop",
+   "target": {
+    "oid": "b176d0a9999f5ded90a73f3ecaa596fda0c6eb0f"
+   }
+  },
+  "scope": "local",
+  "source_repo": "kestra-io/kestra",
+  "source_commit": "b176d0a9999f5ded90a73f3ecaa596fda0c6eb0f",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "6cef633a1e1882167158f50ece2cb3e20b07da19",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Describe the issue",
+     "Environment"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.yml": {
+    "file_oid": "effda750d6983499d7c6ff663d4733c163efc3bc",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Feature description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "klikli-dev/modonomicon",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "version/26.1.2",
+   "target": {
+    "oid": "ad3350947b6ab1d6b2e5b6b54e8e5e998d739815"
+   }
+  },
+  "scope": "local",
+  "source_repo": "klikli-dev/modonomicon",
+  "source_commit": "ad3350947b6ab1d6b2e5b6b54e8e5e998d739815",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "9fc2c10a5626412e92f60119ff1a86216114ae52",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "32e6bf7656f9c4bd09b49e5e2e2a60ee67d11aa9",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/modpack-help.md": {
+    "file_oid": "bb5d8f9b64327c5ed4d0b605462a7de80df51ff7",
+    "kind": "markdown",
+    "name": "Modpack help",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "kyma-project/kyma-environment-broker",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "3ff60f997699b810b5ef3df42b7eb5e0441ec620"
+   }
+  },
+  "scope": "local",
+  "source_repo": "kyma-project/kyma-environment-broker",
+  "source_commit": "3ff60f997699b810b5ef3df42b7eb5e0441ec620",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.md": {
+    "file_oid": "5360ddf1ab1e6765355979844fe853a302ff1c9c",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/decision-record.md": {
+    "file_oid": "bb997a1fe5fea24c07f1ae795f564ef2f720b7e8",
+    "kind": "markdown",
+    "name": "Decision record",
+    "headings": [
+     "Decision log",
+     "Context",
+     "Decision",
+     "Consequences"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation-improvement.md": {
+    "file_oid": "9fbb8a2bee3348ca418f5d63da39a5f007a0605f",
+    "kind": "markdown",
+    "name": "Documentation improvement",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.md": {
+    "file_oid": "8040e5584327d889457a0ddce3d9a2a5a636594f",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/new-sig-or-wg-proposal.md": {
+    "file_oid": "9c62616ab4625ce8d59b55b0b725bdd853c432da",
+    "kind": "markdown",
+    "name": "SIG or WG proposal",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/security-vulnerability.md": {
+    "file_oid": "b3d422e7b74148b0d0bb3fdabf948f436a6ecc58",
+    "kind": "markdown",
+    "name": "Security vulnerability",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "langbot-app/LangBot",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "d755162942e7374b841a9a3fbb81bd9c65fcd8f2"
+   }
+  },
+  "scope": "local",
+  "source_repo": "langbot-app/LangBot",
+  "source_commit": "d755162942e7374b841a9a3fbb81bd9c65fcd8f2",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "file_oid": "bd0a9c6748b290bbc2f0a54ac74c87da73f23e12",
+    "kind": "issue_form",
+    "name": "漏洞反馈",
+    "headings": [
+     "运行环境",
+     "部署版本",
+     "异常情况",
+     "复现步骤",
+     "启用的插件"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/bug-report_en.yml": {
+    "file_oid": "7edaaefa7a0127a38dfb3aff01cea020f7e0de84",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Runtime environment",
+     "Deployment version",
+     "Exception",
+     "Reproduction steps",
+     "Enabled plugins"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request.yml": {
+    "file_oid": "5aa8ca5aa1e2dfeab0442bd0489fb2ce5cafc6d6",
+    "kind": "issue_form",
+    "name": "需求建议",
+    "headings": [
+     "这是一个？",
+     "详细描述"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request_en.yml": {
+    "file_oid": "5590162d6f556af89276d1dd8f2b0973ad7e607e",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "This is a?",
+     "Detailed description"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/plugin-request.yml": {
+    "file_oid": "7a0dba5f2004f0fe2ca643088cb018db6380ed05",
+    "kind": "issue_form",
+    "name": "Plugin Request / 插件请求",
+    "headings": [
+     "Plugin Name / 插件名称",
+     "Detailed description / 详细描述"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/submit-plugin.yml": {
+    "file_oid": "bd7529f5dca9238eac6f4cda8d9b3e2fc9c21bf9",
+    "kind": "issue_form",
+    "name": "提交新插件",
+    "headings": [
+     "插件名称",
+     "插件代码库地址",
+     "插件简介"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/submit-plugin_en.yml": {
+    "file_oid": "51b9b613be1fbd3cc773be51ce1d2164f6139b09",
+    "kind": "issue_form",
+    "name": "Submit a new plugin",
+    "headings": [
+     "Plugin name",
+     "Plugin code repository address",
+     "Plugin description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "lejianwen/rustdesk-api",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "c5687e150615bfb00d9d105f0883a2802750a8ad"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "llvm/circt",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "ac25a19f1ba3f19bbd4f450f1693077dfd7a9285"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "loof2736/scyfin",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "9012ea8c867a480e0dc1151b57d555ad4e34bee1"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "magiksoft/aider-desk",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "6a449b69b5a3b2576047fb469674e9eb925bb54a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "magiksoft/aider-desk",
+  "source_commit": "6a449b69b5a3b2576047fb469674e9eb925bb54a",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "3c9c8e3ffeefec503d0406bb239e723dacde35fa",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Describe the bug",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Operating System",
+     "Version",
+     "Screenshots",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "7099d4e52d67e38ff33a4930094eab8a300efa32",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "What is the motivation behind this feature?",
+     "Describe the solution you'd like",
+     "Describe alternatives you've considered",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "malmeloo/FindMy.py",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "22e4879426f97c9b0a1a33b22dac34ef0cf3d02f"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "marcoslucianops/DeepStream-Yolo",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "2894babce8e75c49115dbe0c7b516289ed853565"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "marian-m12l/studio",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "aaf1e81f5af2440c828d27bcf0bd6592f434e7f5"
+   }
+  },
+  "scope": "local",
+  "source_repo": "marian-m12l/studio",
+  "source_commit": "aaf1e81f5af2440c828d27bcf0bd6592f434e7f5",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report_en.md": {
+    "file_oid": "e1f39eee226d8b0a9ff29472dbda7d4d2bc46aa7",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/bug_report_fr.md": {
+    "file_oid": "a5dc683fc19b326f33d5d5c71dd732962a53eda7",
+    "kind": "markdown",
+    "name": "Rapport d'anomalie",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "markusfisch/BinaryEye",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "dc68cf024d33c3e4875fc44455a3a865f0a516bb"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "masesgroup/KNet",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "3e8f9d4fa1f400ae1db6665db82175d3fe5a3e93"
+   }
+  },
+  "scope": "local",
+  "source_repo": "masesgroup/KNet",
+  "source_commit": "3e8f9d4fa1f400ae1db6665db82175d3fe5a3e93",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "4c9d223dc74fee5509cc9dbf6fabd4b120bd675d",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "bbcbbe7d61558adde3cbfd0c7a63a67c27ed6d30",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "mdn/rari",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "2e6b90ba4cd974f3874e0b18d4088743e6324341"
+   }
+  },
+  "scope": "local",
+  "source_repo": "mdn/rari",
+  "source_commit": "2e6b90ba4cd974f3874e0b18d4088743e6324341",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yml": {
+    "file_oid": "ddb55c65612702c4310e9811b7a7e7efed5da12c",
+    "kind": "issue_form",
+    "name": "Issue report",
+    "headings": [
+     "What information was incorrect, unhelpful, or incomplete?",
+     "What did you expect to see?",
+     "Do you have any supporting links, references, or citations?",
+     "Do you have anything more you want to share?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "microsoft/azure-devops-mcp",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "c20a169de143d496d6b6ca94f06f99316998890e"
+   }
+  },
+  "scope": "local",
+  "source_repo": "microsoft/azure-devops-mcp",
+  "source_commit": "c20a169de143d496d6b6ca94f06f99316998890e",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/JitAccess.yml": {
+    "file_oid": "4a070f71f30c41776a9fc2d568cdafa7c04fd610",
+    "kind": "issue_form",
+    "name": "Temporary administrator access request",
+    "headings": [
+     "Justification",
+     "Duration (hours)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/NewTool.md": {
+    "file_oid": "1ae0361cde23d97d8a846082474470719ffa9aba",
+    "kind": "markdown",
+    "name": "Add new tool(s)",
+    "headings": [
+     "Replace the content with your actual issue making sure to keep similar style so that GitHub Copilot can generate this change for you!",
+     "Summary",
+     "Tools",
+     "`search_wiki`: Search Azure DevOps Wikis for relevant content.",
+     "`search_code`: Search Azure DevOps Repos for relevant code results.",
+     "Rules",
+     "Special treat"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/remote-mcp-server-issue.md": {
+    "file_oid": "21ff91b0ceb24f6c13bb69e44393cee2f3b9c11b",
+    "kind": "markdown",
+    "name": "Remote MCP Server Issue",
+    "headings": [
+     "Issue Type",
+     "Tool(s)",
+     "Description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "microsoft/openvmm",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "d2584dd6563bb6e4100e0cf4bc1f6bab7e7abbc7"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "microsoft/site-admin",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5db63810ceb5c155ab1453d902091664ff8345ff"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "microsoft/typescript-go",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "89d5d5b2849a0db0957065889ca58536fa6d2e4a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "microsoft/typescript-go",
+  "source_commit": "89d5d5b2849a0db0957065889ca58536fa6d2e4a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01-crash.md": {
+    "file_oid": "88e4bed4088534a89eaf5c869bffcff39f613582",
+    "kind": "markdown",
+    "name": "Crash",
+    "headings": [
+     "Stack trace",
+     "Steps to reproduce"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02-behavior-difference.md": {
+    "file_oid": "492e57135fc29a7297468687b3c272fa68ecd03d",
+    "kind": "markdown",
+    "name": "Behavior Difference",
+    "headings": [
+     "Steps to reproduce",
+     "Behavior with `typescript@6.0`",
+     "Behavior with `tsgo`"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03-vscode-editor-issue.yml": {
+    "file_oid": "ada68785204b726c725f5a297496cc32727e9ee4",
+    "kind": "issue_form",
+    "name": "VS Code Editor Issue",
+    "headings": [
+     "Extension Version",
+     "VS Code Version",
+     "Operating system Version",
+     "Steps to reproduce",
+     "Issue"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04-other.md": {
+    "file_oid": "4f3fd72db76ff1efe0f0ae9a2aa80facc3d3517b",
+    "kind": "markdown",
+    "name": "Other",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/05-copilot-pr-porting.md": {
+    "file_oid": "2bc497d2fc9d8b27bab366c3fc20961253ecc5a9",
+    "kind": "markdown",
+    "name": "[TypeScript Team Use] Copilot PR porting",
+    "headings": [
+     "PR to port",
+     "Instructions"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "microsoft/vscode",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "1f46d7a297998efe291126e885548aac2b0566c8"
+   }
+  },
+  "scope": "local",
+  "source_repo": "microsoft/vscode",
+  "source_commit": "1f46d7a297998efe291126e885548aac2b0566c8",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "ad1f2b23812363e9523c9c0fa9fc9bfdcff39eb0",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/copilot_bug_report.md": {
+    "file_oid": "03fb55a99752bdceebea11516ba7bdf874d414d2",
+    "kind": "markdown",
+    "name": "Copilot Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "4e2639b9c6f6b6eb49b96abd2df1933809bcb05a",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "microsoft/winget-cli",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "f311fc21e6dd90a7d5eea6c8ad73a9823d834f1c"
+   }
+  },
+  "scope": "local",
+  "source_repo": "microsoft/winget-cli",
+  "source_commit": "f311fc21e6dd90a7d5eea6c8ad73a9823d834f1c",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/Bug_Report.yml": {
+    "file_oid": "662bfa03e36c6904bfdf75a165fa934dc1c0fbd4",
+    "kind": "issue_form",
+    "name": "🐛 Bug Report",
+    "headings": [
+     "Relevant area(s)",
+     "Relevant command(s)",
+     "Brief description of your issue",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Actual behavior",
+     "Environment"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Documentation_Issue.yml": {
+    "file_oid": "6983420e66658238569765f8de67319204dc2087",
+    "kind": "issue_form",
+    "name": "📚 Documentation Issue",
+    "headings": [
+     "Brief description of your issue"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Feature_Request.yml": {
+    "file_oid": "4c7ab72cbdb36ae6bc3d283c09e4215f85edb932",
+    "kind": "issue_form",
+    "name": "🚀 Feature Request / Idea",
+    "headings": [
+     "Relevant area(s)",
+     "Description of the new feature / enhancement",
+     "Proposed technical implementation details"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Localization_Issue.yml": {
+    "file_oid": "fac0185ecfdcea71a06048ba0b905cb80b191b85",
+    "kind": "issue_form",
+    "name": "🌐 Localization Issue",
+    "headings": [
+     "Brief description of your issue"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "nextcloud/all-in-one",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "16a93a9a1fb077fbe9b86605a8c919bb484e6565"
+   }
+  },
+  "scope": "local",
+  "source_repo": "nextcloud/all-in-one",
+  "source_commit": "16a93a9a1fb077fbe9b86605a8c919bb484e6565",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/Bug_report.md": {
+    "file_oid": "aca2e7183417066b662c3958607e72052cff09ec",
+    "kind": "markdown",
+    "name": "🐛 Bug report - no questions and no support!",
+    "headings": [
+     "Steps to reproduce",
+     "Expected behavior",
+     "Actual behavior",
+     "Other information",
+     "Host OS",
+     "Output of `sudo docker info`",
+     "Docker run command or docker-compose file that you used",
+     "Output of `sudo docker logs nextcloud-aio-mastercontainer`",
+     "Output of `sudo docker inspect nextcloud-aio-mastercontainer`",
+     "Output of `sudo docker ps -a`",
+     "Other valuable info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/Feature_request.md": {
+    "file_oid": "2cc54fb4a93aea0c2e183db446d4e665960e996d",
+    "kind": "markdown",
+    "name": "📖 Existing feature/documentation enhancement",
+    "headings": [
+     "Is your feature request related to a problem? Please describe.",
+     "Describe the solution you'd like",
+     "Describe alternatives you've considered",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "nextflow-io/language-server",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "126aaafbdf3cccb00c965e51495dad63f9930c23"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "nhsuk/nhsuk-frontend",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "3a902221e038a462c940071d63e0b0e48d6e1128"
+   }
+  },
+  "scope": "local",
+  "source_repo": "nhsuk/nhsuk-frontend",
+  "source_commit": "3a902221e038a462c940071d63e0b0e48d6e1128",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/BUG_REPORT.md": {
+    "file_oid": "b577e8a265840648453a41eefd619a558bc6d7fd",
+    "kind": "markdown",
+    "name": "🐛 Report a bug or issue",
+    "headings": [
+     "Bug Report",
+     "What is the issue?",
+     "What steps are required to reproduce the issue?",
+     "What was the environment where this issue occurred?",
+     "Is there anything else you think would be useful in recreating the issue?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "nicolargo/glances",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "develop",
+   "target": {
+    "oid": "9c8548e8f14c91d928784b2c1897e11c6ff47cf5"
+   }
+  },
+  "scope": "local",
+  "source_repo": "nicolargo/glances",
+  "source_commit": "9c8548e8f14c91d928784b2c1897e11c6ff47cf5",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "95522c53f1cc4a09c52670e3f04262084389ee65",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "bbcbbe7d61558adde3cbfd0c7a63a67c27ed6d30",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "openchoreo/openchoreo",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "9e7346469c53f99380b394fb8f95dbff82561ae3"
+   }
+  },
+  "scope": "owner_default",
+  "source_repo": "openchoreo/.github",
+  "source_commit": "04186b4debf0583334eeb0c15f80e7ddd154f121",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01_bug_template.yml": {
+    "file_oid": "15269481e8c11087ba259ff641ef4c67ffcbaf61",
+    "kind": "issue_form",
+    "name": "🐞 Report a Bug",
+    "headings": [
+     "Description",
+     "Steps to Reproduce",
+     "Version",
+     "Environment Details (with versions)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02_improvement_template.yml": {
+    "file_oid": "c8084ec742319d7d5a0b0d22d9faa3d62af6bb04",
+    "kind": "issue_form",
+    "name": "🚀 Improvement Request",
+    "headings": [
+     "Current Limitation",
+     "Suggested Improvement",
+     "Version"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03_feature_template.yml": {
+    "file_oid": "afcb6c7fea7455871c70107d71f01b4280db6619",
+    "kind": "issue_form",
+    "name": "💡 New Feature Request",
+    "headings": [
+     "Problem",
+     "Proposed Solution",
+     "Alternatives",
+     "Version"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04_epic_template.yml": {
+    "file_oid": "6e3ea17acca9d3f0f8ce7b13153f29e14ff51b9f",
+    "kind": "issue_form",
+    "name": "📝 Create an Epic",
+    "headings": [
+     "Please select the area issue is related to",
+     "Description",
+     "Feature Request Issue",
+     "Feature Proposal Discussion",
+     "Sub Tasks"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/05_task_template.yml": {
+    "file_oid": "ad589bf7b1e9a1a2065d1169529cdc9874537069",
+    "kind": "issue_form",
+    "name": "✍️ Create a Task",
+    "headings": [
+     "Description",
+     "Version",
+     "Related Issue"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/06_release_template.md": {
+    "file_oid": "c1f09ee27b211a3214f8aec1c395b74e4920ff05",
+    "kind": "markdown",
+    "name": "Release",
+    "headings": [
+     "Prerequisites",
+     "Major/Minor Release",
+     "Patch Release",
+     "Prerelease (e.g., v1.1.0-rc.1)",
+     "Post-Release"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "openci-org/openci",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "develop",
+   "target": {
+    "oid": "08036eb6eb59e3f037e69911800601ab3461f7fd"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "pi-hole/pi-hole",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "f7c0220e63e753c664a1ec08d42d6b647b86005d"
+   }
+  },
+  "scope": "owner_default",
+  "source_repo": "pi-hole/.github",
+  "source_commit": "6da6d635d5b4cfa20bb1e23c60cb637546f0aa2b",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "325cc9f3b4c9fd6762d1b3f58713ddee20bcb111",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Versions",
+     "Platform",
+     "Expected behavior",
+     "Actual behavior / bug",
+     "Steps to reproduce",
+     "Debug Token",
+     "Screenshots",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/custom.md": {
+    "file_oid": "61cfbe78774fb1ada53e1641730d1d8093c355f5",
+    "kind": "markdown",
+    "name": "custom.md",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "cd49c9787fb5986a0ef3134a56f0567867908505",
+    "kind": "markdown",
+    "name": "feature_request.md",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "pre-commit/pre-commit",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "ba5c4209a6d561b0dff5db24620778d2133d068e"
+   }
+  },
+  "scope": "local",
+  "source_repo": "pre-commit/pre-commit",
+  "source_commit": "ba5c4209a6d561b0dff5db24620778d2133d068e",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/00_bug.yaml": {
+    "file_oid": "980f7afee9530d987ff11cf1dbcaca6e24a143bc",
+    "kind": "issue_form",
+    "name": "bug report",
+    "headings": [
+     "search you tried in the issue tracker",
+     "describe your issue",
+     "pre-commit --version",
+     ".pre-commit-config.yaml",
+     "~/.cache/pre-commit/pre-commit.log (if present)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/01_feature.yaml": {
+    "file_oid": "c7ddc84cd4ef4bb768076336c97ed2352b40f396",
+    "kind": "issue_form",
+    "name": "feature request",
+    "headings": [
+     "search you tried in the issue tracker",
+     "describe your actual problem",
+     "pre-commit --version"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "prefix-dev/pixi",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5222ecf540aefad9362c4aabd2028f6bd154d315"
+   }
+  },
+  "scope": "local",
+  "source_repo": "prefix-dev/pixi",
+  "source_commit": "5222ecf540aefad9362c4aabd2028f6bd154d315",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "a4656ca7644a847a203aa070fb59e0aa8402c530",
+    "kind": "issue_form",
+    "name": "🪲 Bug Report",
+    "headings": [
+     "Checks",
+     "Reproducible example",
+     "Issue description",
+     "Expected behavior"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "0180290d67a7198f3736170ce55b78d6e5bd0069",
+    "kind": "issue_form",
+    "name": "✨ Feature request",
+    "headings": [
+     "Problem description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "pygame-community/pygame-ce",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "58ea8496d51563f2b98a72e16bf13e8c0b080058"
+   }
+  },
+  "scope": "local",
+  "source_repo": "pygame-community/pygame-ce",
+  "source_commit": "58ea8496d51563f2b98a72e16bf13e8c0b080058",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/blank_issue.md": {
+    "file_oid": "02205dc2694e239aad66805bce6a1cf89735d27f",
+    "kind": "markdown",
+    "name": "🗎 Blank Issue",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "a5739e2be14f7f5ea911b9a58cad8044d5668b25",
+    "kind": "markdown",
+    "name": "🐛 Guided bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/enhancement.md": {
+    "file_oid": "8166019d92edf4524077542a745f81e0c3c60434",
+    "kind": "markdown",
+    "name": "💡 Enhancement",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "pygments/pygments",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "156d85fdd18d34427fe893527e71da91dcfb0eb5"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "python-jsonschema/check-jsonschema",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "5cd68003238a7d47422b94d96a5fa492667cc92c"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "raycast/extensions",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "1415d9d06b6a9073f84d11f85680b4321b315e01"
+   }
+  },
+  "scope": "local",
+  "source_repo": "raycast/extensions",
+  "source_commit": "1415d9d06b6a9073f84d11f85680b4321b315e01",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/api_bug_report.yml": {
+    "file_oid": "383e80df639197105069ef99f65047cf65526f39",
+    "kind": "issue_form",
+    "name": "🧬 🐞 API Bug Report",
+    "headings": [
+     "Description",
+     "Steps To Reproduce",
+     "Current Behaviour",
+     "Expected Behaviour"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/api_feature_request.yml": {
+    "file_oid": "abfb10100a8b68882d8c02a5918a79ca99853f95",
+    "kind": "issue_form",
+    "name": "🧬 💎 API Feature Request",
+    "headings": [
+     "Description",
+     "Who will benefit from this feature?",
+     "Anything else?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/dev_tools_bug_report.yml": {
+    "file_oid": "9f48f4df33c11564ea99945fe785ebed06c0ee16",
+    "kind": "issue_form",
+    "name": "🛠 🐞 Dev Tools Bug Report",
+    "headings": [
+     "Description",
+     "Steps To Reproduce",
+     "Current Behaviour",
+     "Expected Behaviour"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/dev_tools_feature_request.yml": {
+    "file_oid": "3b47e23743c639ca2fc80d54a0e2fe4cb25a87ce",
+    "kind": "issue_form",
+    "name": "🛠 💎 Dev Tools Feature Request",
+    "headings": [
+     "Description"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation.yml": {
+    "file_oid": "c30655b1b42c492a8a091be1450632408b510d27",
+    "kind": "issue_form",
+    "name": "📚 Documentation Issue",
+    "headings": [
+     "Description"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/extension_bug_report.yml": {
+    "file_oid": "241347150b1a336edb6b6ac983a8a93e1ef87b6e",
+    "kind": "issue_form",
+    "name": "🧩 🐞 Extension Bug Report",
+    "headings": [
+     "Extension",
+     "Raycast Version",
+     "OS Version",
+     "Description",
+     "Steps To Reproduce",
+     "Current Behaviour",
+     "Expected Behaviour"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/extension_feature_request.yml": {
+    "file_oid": "bed89bb1671986c1a9f11d0a83deb10d06bcfcec",
+    "kind": "issue_form",
+    "name": "🧩 💎 Extension Feature Request",
+    "headings": [
+     "Extension",
+     "OS Version",
+     "Description",
+     "Who will benefit from this feature?",
+     "Anything else?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "rclone/rclone-ui",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "820fa71ca73177586aeb61e5b649f41225bed955"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "reactor/reactor-core",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "aa4aa65b9e2e0c18b4efe24cb381c9284fdc773d"
+   }
+  },
+  "scope": "owner_default",
+  "source_repo": "reactor/.github",
+  "source_commit": "d7993e15a07e8cbfc8b5d7e780b7b7359aa55a19",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "f8a8370ddacf3ce615b6a43523f69d08a1d229ea",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Expected Behavior",
+     "Actual Behavior",
+     "Steps to Reproduce",
+     "Possible Solution",
+     "Your Environment"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation_issue.md": {
+    "file_oid": "3a74915055b080b7d6520e5d7763782b247fa52c",
+    "kind": "markdown",
+    "name": "Documentation Issue",
+    "headings": [
+     "Documentation Issue",
+     "Improvement Suggestion",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/enhancement---suggestion.md": {
+    "file_oid": "de51d82a2720ed0eb9d8902ef5c0408bb0df48bf",
+    "kind": "markdown",
+    "name": "Enhancement / Suggestion",
+    "headings": [
+     "Motivation",
+     "Desired solution",
+     "Considered alternatives",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "ryansolid/dom-expressions",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "c80c6289b7945505e98b62bcae0a90414bb0770e"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "saadeghi/daisyui",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "42c76795161d81b723988e5b7848c07697abbce0"
+   }
+  },
+  "scope": "local",
+  "source_repo": "saadeghi/daisyui",
+  "source_commit": "42c76795161d81b723988e5b7848c07697abbce0",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "file_oid": "2b97eee3b2735e951b3b390a9a8b7f9b71e0fe59",
+    "kind": "issue_form",
+    "name": "🐞 Report a new Bug",
+    "headings": [
+     "Reproduction URL (Required)",
+     "What version of daisyUI are you using?",
+     "Which browsers are you seeing the problem on?",
+     "Describe your issue"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation-issue.yml": {
+    "file_oid": "4278973c646f35907b4c93a427737d71bcb9b040",
+    "kind": "issue_form",
+    "name": "📕 Documentation Issue",
+    "headings": [
+     "On which page do you see this issue?",
+     "Describe the issue",
+     "What browsers are you seeing the problem on?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "spf13/viper",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "528f7416c4b56a4948673984b190bf8713f0c3c4"
+   }
+  },
+  "scope": "local",
+  "source_repo": "spf13/viper",
+  "source_commit": "528f7416c4b56a4948673984b190bf8713f0c3c4",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yaml": {
+    "file_oid": "db00ae685ecb6699671df634ad1290f1ab0194a9",
+    "kind": "issue_form",
+    "name": "🐛 Bug report",
+    "headings": [
+     "Preflight Checklist",
+     "Viper Version",
+     "Go Version",
+     "Config Source",
+     "Format",
+     "Repl.it link",
+     "Code reproducing the issue",
+     "Expected Behavior",
+     "Actual Behavior",
+     "Steps To Reproduce",
+     "Additional Information"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yaml": {
+    "file_oid": "c84aeb276445f5739fe33654e7f6459646515244",
+    "kind": "issue_form",
+    "name": "🎉 Feature request",
+    "headings": [
+     "Preflight Checklist",
+     "Problem Description",
+     "Proposed Solution",
+     "Alternatives Considered",
+     "Additional Information"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "spring-attic/spring-authorization-server",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "428397367038618d84181f80255edb5a45de69a9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "spring-attic/spring-authorization-server",
+  "source_commit": "428397367038618d84181f80255edb5a45de69a9",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "18a621842ca091a547d3138b184f67166151ec59",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "43bb5f666ff7e55f7bfa786f7651a8869c3c99ca",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "stacks-sbtc/sbtc",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "bf9fc16c48ae06ffac4937e2351e2fde2040e8a7"
+   }
+  },
+  "scope": "local",
+  "source_repo": "stacks-sbtc/sbtc",
+  "source_commit": "bf9fc16c48ae06ffac4937e2351e2fde2040e8a7",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/chore.md": {
+    "file_oid": "826b20ea77c3ed4d65d91a745d2484746c2b4b7d",
+    "kind": "markdown",
+    "name": "Chore",
+    "headings": [
+     "Chore - [OVERALL_TASK_TO_DO]",
+     "1. Description",
+     "2. Why It's Necessary",
+     "3. Execution Checklist"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/design.md": {
+    "file_oid": "79c49b81516559e40c7eae50650ccce45cffc6b4",
+    "kind": "markdown",
+    "name": "Design",
+    "headings": [
+     "Design - [ASPECT_IN_QUESTION]",
+     "1. Summary",
+     "2. Context & Purpose",
+     "3. Design",
+     "3.1 Proposed Component Design",
+     "3.1.1 Design Diagram",
+     "3.1.2 Considerations & Alternatives",
+     "3.2 Areas of Ambiguity"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.md": {
+    "file_oid": "2cb14b8c2a0719e790f6a07eea7c903976ac82bf",
+    "kind": "markdown",
+    "name": "Feature",
+    "headings": [
+     "Feature - [FEATURE_IN_QUESTION]",
+     "1. Description",
+     "1.1 Context & Purpose",
+     "2. Technical Details",
+     "2.1 Acceptance Criteria",
+     "3. Related Issues and Pull Requests (optional)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/research.md": {
+    "file_oid": "1fcba00cfb90f866631c0cc58c9939f402c9f048",
+    "kind": "markdown",
+    "name": "Research",
+    "headings": [
+     "Research - [TOPIC_IN_QUESTION]",
+     "1. Summary",
+     "2. Context & Relevance",
+     "3. Research",
+     "3.1 Proposed Research Conclusions",
+     "3.2 External Resources",
+     "3.3 Areas of Ambiguity"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/tech-debt.md": {
+    "file_oid": "4e051b918ec062d8eac08f527c8d9801edc64bfe",
+    "kind": "markdown",
+    "name": "Tech Debt",
+    "headings": [
+     "Description"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "stark81/VutronMusic",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "67bd1f4dc3de7bf3fd9760dad0dd32f17a98cee9"
+   }
+  },
+  "scope": "local",
+  "source_repo": "stark81/VutronMusic",
+  "source_commit": "67bd1f4dc3de7bf3fd9760dad0dd32f17a98cee9",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "db706740ac3eb2e598d0a81a5fd26f7f7ff794ce",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "swyddfa/esbonio",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "develop",
+   "target": {
+    "oid": "85cfd59ca9244deb07343aef71ea50cb6efc4c9f"
+   }
+  },
+  "scope": "local",
+  "source_repo": "swyddfa/esbonio",
+  "source_commit": "85cfd59ca9244deb07343aef71ea50cb6efc4c9f",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "1a630a709fb0d6ed71061234ac599fc8e6a0e788",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Expected behavior",
+     "Actual behavior",
+     "Log output",
+     "(Optional) Settings from conf.py"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "2c6980fea81a0d9baf736ad5a4da19b8b47d4516",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "What would you like to see"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "tallstackui/tallstackui",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "4.x",
+   "target": {
+    "oid": "6a96adaab7bd6a5d68acc77c37a438a412b1c890"
+   }
+  },
+  "scope": "local",
+  "source_repo": "tallstackui/tallstackui",
+  "source_commit": "6a96adaab7bd6a5d68acc77c37a438a412b1c890",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "aff211b2d985bad008859dbbe0fa7ef16584f89c",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "What Happened",
+     "Component",
+     "How to Reproduce",
+     "Public Repository",
+     "Laravel Version",
+     "Livewire Version",
+     "TallStackUI Version",
+     "PHP Version",
+     "Operation System",
+     "Notes"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "384533283e00d7e769c7fa9bd3126016bda87a6a",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Suggestion Theme",
+     "Main Benefits",
+     "Source of the Suggestion",
+     "Notes"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "the-via/app",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "75a7275fd4e13b20f6d646583c5b6cbac8a9e92d"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "thomaspoignant/go-feature-flag",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "a5b9b98c0a3aae6a8cb1cb86da0aad87f6d87a8a"
+   }
+  },
+  "scope": "local",
+  "source_repo": "thomaspoignant/go-feature-flag",
+  "source_commit": "a5b9b98c0a3aae6a8cb1cb86da0aad87f6d87a8a",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug.yaml": {
+    "file_oid": "ad15dcf2a9c2fe7bc5d29aab39af59a7a12100fe",
+    "kind": "issue_form",
+    "name": "🐞 Bug Report",
+    "headings": [
+     "Observed behaviour",
+     "Expected Behavior",
+     "Steps to reproduce"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/change.yaml": {
+    "file_oid": "bc086f20458776cad6f0c336f0a5becfbfdbc3d0",
+    "kind": "issue_form",
+    "name": "↩ Change",
+    "headings": [
+     "Motivation",
+     "Requirements"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation.yaml": {
+    "file_oid": "466403e66815557de8fb21853ee083465191447d",
+    "kind": "issue_form",
+    "name": "📚 Documentation",
+    "headings": [
+     "Change in the documentation"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature.yaml": {
+    "file_oid": "ad90aa26289d6847614b9d9399e50b180e4543af",
+    "kind": "issue_form",
+    "name": "⚙️ Feature",
+    "headings": [
+     "Requirements"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "019d2d99f3e7f0210ed97d99959b7f805759d8c7",
+    "kind": "issue_form",
+    "name": "🤔 Question",
+    "headings": [
+     "Your question"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "tilt-dev/tilt",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "b523da873ac17181d4a581988345ef98371ae4ad"
+   }
+  },
+  "scope": "local",
+  "source_repo": "tilt-dev/tilt",
+  "source_commit": "b523da873ac17181d4a581988345ef98371ae4ad",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "b85dc852fcc744fe248318a55517bb23074d0b69",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Expected Behavior",
+     "Current Behavior",
+     "Steps to Reproduce",
+     "Context",
+     "`tilt doctor` Output",
+     "About Your Use Case"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "6f1516d9a88c6945535a3151803aeb55fa10dede",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": [
+     "Describe the Feature You Want",
+     "Current Behavior",
+     "Why Do You Want This?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "tradingview/lightweight-charts",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "cd3aba9b3dcb84782398eb9a8aa12bd07f414022"
+   }
+  },
+  "scope": "local",
+  "source_repo": "tradingview/lightweight-charts",
+  "source_commit": "cd3aba9b3dcb84782398eb9a8aa12bd07f414022",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "338bc78708da27ad0dcea9bb76e3f9a1914e69e3",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "e4c325903e2453e7f047473efddcd708138fff55",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/other.md": {
+    "file_oid": "156462a4f6d2d9367b093aca0f9cdb53faf7e303",
+    "kind": "markdown",
+    "name": "Other",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "traggo/server",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "master",
+   "target": {
+    "oid": "71b2fe07f1970abbdc39461e1d2d350cfce17e98"
+   }
+  },
+  "scope": "local",
+  "source_repo": "traggo/server",
+  "source_commit": "71b2fe07f1970abbdc39461e1d2d350cfce17e98",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "97bc07e3c7045b70f3e4beb11d9a591108827d63",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "file_oid": "a6e817a4efe24e57c0023250009ff9ee2a45cc8f",
+    "kind": "markdown",
+    "name": "Feature request",
+    "headings": []
+   },
+   ".github/ISSUE_TEMPLATE/questions.md": {
+    "file_oid": "2a6548475b5a55d458a29a55f32664bb48ff14e1",
+    "kind": "markdown",
+    "name": "Questions",
+    "headings": []
+   }
+  }
+ },
+ {
+  "repo": "typescript-eslint/typescript-eslint",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "904973196321a8b480ae4da7414c7dfbd2dbc9ac"
+   }
+  },
+  "scope": "local",
+  "source_repo": "typescript-eslint/typescript-eslint",
+  "source_commit": "904973196321a8b480ae4da7414c7dfbd2dbc9ac",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/01-bug-report-plugin.yaml": {
+    "file_oid": "769f50bd8c4ab928b3ef15127158a87ec30bd4a8",
+    "kind": "issue_form",
+    "name": "🐛 Rule Bug",
+    "headings": [
+     "Before You File a Bug Report Please Confirm You Have Done The Following...",
+     "Playground Link",
+     "Repro Code",
+     "ESLint Config",
+     "tsconfig",
+     "Expected Result",
+     "Actual Result",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/02-enhancement-rule-option.yaml": {
+    "file_oid": "9afc6b41466c867dda9de9d1dd5ab18b98dbbf59",
+    "kind": "issue_form",
+    "name": "✨ New Rule Option or Additional Check",
+    "headings": [
+     "Before You File a Proposal Please Confirm You Have Done The Following...",
+     "My proposal is suitable for this project",
+     "Link to the rule's documentation",
+     "Description",
+     "Fail",
+     "Pass",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/03-enhancement-new-rule.yaml": {
+    "file_oid": "35049e5a43b148effe68e7347d8675439fc600e4",
+    "kind": "issue_form",
+    "name": "✨ New Rule",
+    "headings": [
+     "Before You File a Proposal Please Confirm You Have Done The Following...",
+     "My proposal is suitable for this project",
+     "Description",
+     "Fail Cases",
+     "Pass Cases",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/04-enhancement-new-base-rule-extension.yaml": {
+    "file_oid": "b1e999227d7388b0cffee6128d0926832dbd6d99",
+    "kind": "issue_form",
+    "name": "✨ New Base Rule Extension",
+    "headings": [
+     "Before You File a Proposal Please Confirm You Have Done The Following...",
+     "My proposal is suitable for this project",
+     "Link to the base rule",
+     "Description",
+     "Fail",
+     "Pass",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/05-documentation-request.yml": {
+    "file_oid": "75e7218e7e8fd2a28a4bb332e92069805f555706",
+    "kind": "issue_form",
+    "name": "📝 Documentation",
+    "headings": [
+     "Before You File a Documentation Request Please Confirm You Have Done The Following...",
+     "Suggested Changes",
+     "Affected URL(s)",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/06-bug-report-other.yaml": {
+    "file_oid": "47b983104be13c10e7806bc1a903dbba9a42cb1b",
+    "kind": "issue_form",
+    "name": "🐛 Bug With Another Package",
+    "headings": [
+     "Before You File a Bug Report Please Confirm You Have Done The Following...",
+     "Relevant Package",
+     "Playground Link",
+     "Repro Code",
+     "ESLint Config",
+     "tsconfig",
+     "Expected Result",
+     "Actual Result",
+     "Additional Info",
+     "Versions"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/07-enhancement-other.yaml": {
+    "file_oid": "52c0d2b3b940dd80e7431ea7852420fc2f00214f",
+    "kind": "issue_form",
+    "name": "✨ Enhance Another Package",
+    "headings": [
+     "Before You File a Proposal Please Confirm You Have Done The Following...",
+     "Relevant Package",
+     "My proposal is suitable for this project",
+     "Description",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/08-bug-report-complex.yaml": {
+    "file_oid": "55eb482b1408e0b34b0f61d57877d615a7ea0708",
+    "kind": "issue_form",
+    "name": "🐛 Complex Bug With a Reproduction",
+    "headings": [
+     "Before You File a Bug Report Please Confirm You Have Done The Following...",
+     "Issue Description",
+     "Reproduction Repository Link",
+     "Repro Steps",
+     "Versions"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/09-config-change.yaml": {
+    "file_oid": "0dd0344064db5c8eb8c1b5acfdacc2ccd59cdf58",
+    "kind": "issue_form",
+    "name": "♻ Preset Configurations Change",
+    "headings": [
+     "Before You File a Proposal Please Confirm You Have Done The Following...",
+     "Description",
+     "Impacted Configurations",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/10-repo-maintenance.yaml": {
+    "file_oid": "392bca9212a1376e0336ba8eeb5026934fa0c95f",
+    "kind": "issue_form",
+    "name": "🏗 Improve Repository Maintenance",
+    "headings": [
+     "AI Assistance",
+     "Suggestion",
+     "Additional Info"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/README.md": {
+    "file_oid": "f9aec69763ab9868f3c0b62d05bc32c4aa2e20c6",
+    "kind": "markdown",
+    "name": "README.md",
+    "headings": [
+     "Issue Templates",
+     "Documentation",
+     "Template Chooser Sorting"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "ublue-os/bazzite",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "768cb43b6479bff5cbdf6d03933543d8f6acf1f6"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ublue-os/bazzite",
+  "source_commit": "768cb43b6479bff5cbdf6d03933543d8f6acf1f6",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "file_oid": "c46726aca93a152db84df84cd5a6a9c7d17f944c",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Describe the bug",
+     "What did you expect to happen?",
+     "Session Logs",
+     "Hardware",
+     "Extra information or context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "36e05a497f999a3ef4f30d3bd549592c10382567",
+    "kind": "issue_form",
+    "name": "Request a Package",
+    "headings": [
+     "Describe the package",
+     "Image"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "usetrmnl/larapaper",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "80d8ec4dee3212f75b0ba4b66592483847de6fef"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "vantage6/vantage6",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "a97cc2316423d784624f299962512b427502b9be"
+   }
+  },
+  "scope": "owner_default",
+  "source_repo": "vantage6/.github",
+  "source_commit": "c7dbc168c05ebe601c83d375eb7cfb9d61548e74",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "702edb79211c1abdbdc963e0a6ec595e133ee174",
+    "kind": "issue_form",
+    "name": "Bug report",
+    "headings": [
+     "Component",
+     "What happened?",
+     "Steps to reproduce",
+     "Expected behavior",
+     "Version",
+     "Environment",
+     "Logs",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/change_request.yml": {
+    "file_oid": "ff18cf83a81557e0dbb180436a71c8a0bd7a945c",
+    "kind": "issue_form",
+    "name": "Change request",
+    "headings": [
+     "Component",
+     "Description",
+     "Motivation",
+     "Scope"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/documentation.yml": {
+    "file_oid": "1fe36558f757c555a4475e4bf28d7e78923ac3a2",
+    "kind": "issue_form",
+    "name": "Documentation",
+    "headings": [
+     "Kind of issue",
+     "Page or section",
+     "Description",
+     "Suggested improvement"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/epic.md": {
+    "file_oid": "f7727b56da4a4bc26cfda8f82b1c8c3a20137087",
+    "kind": "markdown",
+    "name": "Epic",
+    "headings": [
+     "Goal",
+     "Background",
+     "Requirements",
+     "Scope",
+     "In scope",
+     "Out of scope",
+     "Stories",
+     "Dependencies"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "2ee967371864c790d864eb16853af0a660ae161f",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Component",
+     "Problem",
+     "Desired solution",
+     "Alternatives considered",
+     "Additional context"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "vitessio/vitess",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "f21801fe4bbb302a012fec8e5c939d4e051f6acf"
+   }
+  },
+  "scope": "local",
+  "source_repo": "vitessio/vitess",
+  "source_commit": "f21801fe4bbb302a012fec8e5c939d4e051f6acf",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.yml": {
+    "file_oid": "fdbe6c697f942e043569497ba727e6e9889fe949",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Overview of the Issue",
+     "Reproduction Steps",
+     "Binary Version",
+     "Operating System and Environment details",
+     "Log Fragments"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature_request.yml": {
+    "file_oid": "ba089ea1b4fc6527fa9ebfd4a8953d2909cfe60f",
+    "kind": "issue_form",
+    "name": "Feature Request",
+    "headings": [
+     "Feature Description",
+     "Use Case(s)"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/question.yml": {
+    "file_oid": "b43471bb49fe05b141e0444b083cdab9fae56c71",
+    "kind": "issue_form",
+    "name": "Question",
+    "headings": [
+     "Question"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "ydb-platform/ydb",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "db25f56fa6e2ab84cb9911adfe0296e4212cdd8e"
+   }
+  },
+  "scope": "none",
+  "source_repo": null,
+  "source_commit": null,
+  "config_files": [],
+  "templates": {}
+ },
+ {
+  "repo": "ytmdesktop/ytmdesktop",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "development",
+   "target": {
+    "oid": "76c2f49e5a0f6784f6535ee41ad35864763b7dbb"
+   }
+  },
+  "scope": "local",
+  "source_repo": "ytmdesktop/ytmdesktop",
+  "source_commit": "76c2f49e5a0f6784f6535ee41ad35864763b7dbb",
+  "config_files": [
+   ".github/ISSUE_TEMPLATE/config.yml"
+  ],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/BUG-REPORT.yml": {
+    "file_oid": "0f5007c9b923de1fb3e7f2cb3198dcacbd19fbf0",
+    "kind": "issue_form",
+    "name": "Bug Report",
+    "headings": [
+     "Consent",
+     "Current Behavior",
+     "Expected Behavior",
+     "Steps To Reproduce",
+     "YTMDesktop",
+     "OS",
+     "OS Version",
+     "Arch",
+     "Installation way",
+     "Anything else?"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/FEATURE-REQUEST.yml": {
+    "file_oid": "6b510088f2722dac5c1fd0bfa1a2b3c9409863fe",
+    "kind": "issue_form",
+    "name": "Feature request",
+    "headings": [
+     "Consent",
+     "Feature",
+     "Solution",
+     "Alternatives",
+     "Anything else?"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "zooniverse/front-end-monorepo",
+  "collected_at": "2026-12-02T01:25:18.713434+00:00",
+  "current_snapshot_only": true,
+  "repo_branch": {
+   "name": "main",
+   "target": {
+    "oid": "952dcd9211fc414af15f395eff44cb03b7ec6339"
+   }
+  },
+  "scope": "local",
+  "source_repo": "zooniverse/front-end-monorepo",
+  "source_commit": "952dcd9211fc414af15f395eff44cb03b7ec6339",
+  "config_files": [],
+  "templates": {
+   ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "file_oid": "d9f375fe7d3533038b7cff27669c5e6ced46e009",
+    "kind": "markdown",
+    "name": "Bug report",
+    "headings": [
+     "Package",
+     "Describe the bug",
+     "To Reproduce",
+     "Screenshots",
+     "Expected behavior",
+     "Device information",
+     "Desktop (please complete the following information):",
+     "Smartphone (please complete the following information):",
+     "Additional context"
+    ]
+   },
+   ".github/ISSUE_TEMPLATE/feature-request--ux--ui--accessibility--design--etc.md": {
+    "file_oid": "9da977c20350ebff9232ba935a29b11d51ad7833",
+    "kind": "markdown",
+    "name": "Feature request: UX, UI, accessibility, design, etc",
+    "headings": [
+     "Package",
+     "Is your feature request related to a problem? Please describe.",
+     "Describe the solution you'd like",
+     "Additional context"
+    ]
+   }
+  }
+ }
+]

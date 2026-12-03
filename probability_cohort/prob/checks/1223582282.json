@@ -1,0 +1,71 @@
+{
+ "repo": "Kifranei/Halcyon",
+ "repo_id": 1223582282,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 6,
+  "2026Q3": 8
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Kifranei/Halcyon",
+  "databaseId": 1223582282,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A MIUI / HyperOS-style Android music player with local playback, remote sources, online sources, word-by-word lyrics, floating lyrics, and FFmpeg decoding.",
+  "createdAt": "2026-04-28T13:09:48Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 734
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "miuix"
+     }
+    },
+    {
+     "topic": {
+      "name": "music-player"
+     }
+    },
+    {
+     "topic": {
+      "name": "kotlin"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8aaca37f30a114ef13c001e1230207b5d8fb90c9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1223582282/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 666
+}

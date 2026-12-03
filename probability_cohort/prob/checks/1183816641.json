@@ -1,0 +1,48 @@
+{
+ "repo": "marknutter/coomander",
+ "repo_id": 1183816641,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "marknutter/coomander",
+  "databaseId": 1183816641,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Coomander — AI operations manager for content creators (Next.js on Cloudflare Workers)",
+  "createdAt": "2026-03-17T01:22:25Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 149
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1b4f741c2d0e0ddeae7787f41f4bda7fcdf55703"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1183816641/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

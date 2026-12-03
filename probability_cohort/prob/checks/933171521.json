@@ -1,0 +1,48 @@
+{
+ "repo": "Vdor01/orarendtervezo",
+ "repo_id": 933171521,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Vdor01/orarendtervezo",
+  "databaseId": 933171521,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A weboldal célja, hogy a felhasználó egyszerre láthassa az összes lehetséges óráját és így dönthessen azok felvételéről.",
+  "createdAt": "2025-02-15T10:21:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 32
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1c79eb0fe90a153aa24fe70416774888a0da4e04"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/933171521/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

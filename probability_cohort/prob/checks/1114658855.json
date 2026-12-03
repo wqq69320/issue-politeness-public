@@ -1,0 +1,50 @@
+{
+ "repo": "ninhhaidang/shopeestatx",
+ "repo_id": 1114658855,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ninhhaidang/shopeestatx",
+  "databaseId": 1114658855,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Thống kê đơn hàng Shopee",
+  "createdAt": "2025-12-11T17:35:09Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 38
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "588c98d6bd9922e857553dab4bee6e28e459c583"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1114658855/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 38
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "taoyu051818-sys/lian-mobile-web",
+ "repo_id": 1223064981,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "taoyu051818-sys/lian-mobile-web",
+  "databaseId": 1223064981,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-28T01:22:11Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 395
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5cce129cecd427746eb294f0a8cb2d1edb861756"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1223064981/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 395
+}

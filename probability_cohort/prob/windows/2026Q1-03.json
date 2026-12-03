@@ -1,0 +1,308 @@
+{
+ "window": {
+  "window_id": "2026Q1-03",
+  "stratum": "2026Q1",
+  "offset_minute": 54074,
+  "start": "2026-02-07T13:14:00Z",
+  "end_exclusive": "2026-02-07T13:15:00Z"
+ },
+ "rows": [
+  {
+   "repo": "5234errt/-25-28-",
+   "number": 3,
+   "issue_id": 3910259677,
+   "created_at": "2026-02-07T13:14:01Z"
+  },
+  {
+   "repo": "made-in-common/eslint-config-flat-gitignore",
+   "number": 21,
+   "issue_id": 3910259712,
+   "created_at": "2026-02-07T13:14:02Z"
+  },
+  {
+   "repo": "Xyber-Labs/EchoBot",
+   "number": 107,
+   "issue_id": 3910259740,
+   "created_at": "2026-02-07T13:14:03Z"
+  },
+  {
+   "repo": "Tariolle/opportunistic-target-selection",
+   "number": 7,
+   "issue_id": 3910259754,
+   "created_at": "2026-02-07T13:14:04Z"
+  },
+  {
+   "repo": "Pflipper55/Spooltracking",
+   "number": 93,
+   "issue_id": 3910259926,
+   "created_at": "2026-02-07T13:14:05Z"
+  },
+  {
+   "repo": "RohanExploit/VishwaGuru",
+   "number": 352,
+   "issue_id": 3910259938,
+   "created_at": "2026-02-07T13:14:06Z"
+  },
+  {
+   "repo": "mattgwagner/tac",
+   "number": 13,
+   "issue_id": 3910259958,
+   "created_at": "2026-02-07T13:14:07Z"
+  },
+  {
+   "repo": "Sidopolis/Pelepat",
+   "number": 115,
+   "issue_id": 3910260001,
+   "created_at": "2026-02-07T13:14:10Z"
+  },
+  {
+   "repo": "Wikijito7/ECIBotKt",
+   "number": 102,
+   "issue_id": 3910260095,
+   "created_at": "2026-02-07T13:14:16Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 24229,
+   "issue_id": 3910260103,
+   "created_at": "2026-02-07T13:14:16Z"
+  },
+  {
+   "repo": "techtaurant/fe",
+   "number": 38,
+   "issue_id": 3910260146,
+   "created_at": "2026-02-07T13:14:18Z"
+  },
+  {
+   "repo": "dovedalerailway/dovedale-map",
+   "number": 31,
+   "issue_id": 3910260142,
+   "created_at": "2026-02-07T13:14:18Z"
+  },
+  {
+   "repo": "synapt-dev/grip",
+   "number": 238,
+   "issue_id": 3910260167,
+   "created_at": "2026-02-07T13:14:19Z"
+  },
+  {
+   "repo": "vereinfacht/vereinfacht",
+   "number": 162,
+   "issue_id": 3910260189,
+   "created_at": "2026-02-07T13:14:20Z"
+  },
+  {
+   "repo": "Pr-month/SkillSwap_35",
+   "number": 107,
+   "issue_id": 3910260204,
+   "created_at": "2026-02-07T13:14:21Z"
+  },
+  {
+   "repo": "tpse-81/okr",
+   "number": 94,
+   "issue_id": 3910260195,
+   "created_at": "2026-02-07T13:14:21Z"
+  },
+  {
+   "repo": "Tariolle/opportunistic-target-selection",
+   "number": 8,
+   "issue_id": 3910260274,
+   "created_at": "2026-02-07T13:14:25Z"
+  },
+  {
+   "repo": "victor-olamide/victor-olamide-Web3-Content-Monetization",
+   "number": 63,
+   "issue_id": 3910260284,
+   "created_at": "2026-02-07T13:14:26Z"
+  },
+  {
+   "repo": "victor-olamide/victor-olamide-Web3-Content-Monetization",
+   "number": 64,
+   "issue_id": 3910260318,
+   "created_at": "2026-02-07T13:14:28Z"
+  },
+  {
+   "repo": "Vinsmoke-Tech/dailyupdate",
+   "number": 8839,
+   "issue_id": 3910260396,
+   "created_at": "2026-02-07T13:14:29Z"
+  },
+  {
+   "repo": "victor-olamide/victor-olamide-Web3-Content-Monetization",
+   "number": 65,
+   "issue_id": 3910260502,
+   "created_at": "2026-02-07T13:14:29Z"
+  },
+  {
+   "repo": "victor-olamide/victor-olamide-Web3-Content-Monetization",
+   "number": 66,
+   "issue_id": 3910260544,
+   "created_at": "2026-02-07T13:14:31Z"
+  },
+  {
+   "repo": "Binse-Park/Parser-android-s-dumpstate",
+   "number": 1146,
+   "issue_id": 3910260552,
+   "created_at": "2026-02-07T13:14:32Z"
+  },
+  {
+   "repo": "Supergiovane/node-red-contrib-knx-ultimate",
+   "number": 491,
+   "issue_id": 3910260572,
+   "created_at": "2026-02-07T13:14:33Z"
+  },
+  {
+   "repo": "victor-olamide/victor-olamide-Web3-Content-Monetization",
+   "number": 67,
+   "issue_id": 3910260575,
+   "created_at": "2026-02-07T13:14:33Z"
+  },
+  {
+   "repo": "Solana-Hackaton/mobile-app",
+   "number": 8,
+   "issue_id": 3910260571,
+   "created_at": "2026-02-07T13:14:33Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 1,
+   "issue_id": 3910260598,
+   "created_at": "2026-02-07T13:14:34Z"
+  },
+  {
+   "repo": "GauravKarakoti/FinovatePay",
+   "number": 93,
+   "issue_id": 3910260609,
+   "created_at": "2026-02-07T13:14:34Z"
+  },
+  {
+   "repo": "EpiTrello-Organisation/EpiTrello",
+   "number": 51,
+   "issue_id": 3910260629,
+   "created_at": "2026-02-07T13:14:35Z"
+  },
+  {
+   "repo": "firstcontributions/first-contributions",
+   "number": 111413,
+   "issue_id": 3910260690,
+   "created_at": "2026-02-07T13:14:38Z"
+  },
+  {
+   "repo": "Gratheon/telemetry-api",
+   "number": 19,
+   "issue_id": 3910260695,
+   "created_at": "2026-02-07T13:14:39Z"
+  },
+  {
+   "repo": "Gratheon/telemetry-api",
+   "number": 20,
+   "issue_id": 3910260708,
+   "created_at": "2026-02-07T13:14:40Z"
+  },
+  {
+   "repo": "meshrheinland/website",
+   "number": 43,
+   "issue_id": 3910260740,
+   "created_at": "2026-02-07T13:14:42Z"
+  },
+  {
+   "repo": "5234errt/-25-28-",
+   "number": 4,
+   "issue_id": 3910260770,
+   "created_at": "2026-02-07T13:14:43Z"
+  },
+  {
+   "repo": "Maria-Olaya/Rallye-proyect",
+   "number": 15,
+   "issue_id": 3910260795,
+   "created_at": "2026-02-07T13:14:44Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 2,
+   "issue_id": 3910260822,
+   "created_at": "2026-02-07T13:14:46Z"
+  },
+  {
+   "repo": "xenodium/agent-shell",
+   "number": 265,
+   "issue_id": 3910260820,
+   "created_at": "2026-02-07T13:14:46Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 4,
+   "issue_id": 3910260857,
+   "created_at": "2026-02-07T13:14:47Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 3,
+   "issue_id": 3910260842,
+   "created_at": "2026-02-07T13:14:47Z"
+  },
+  {
+   "repo": "TinkerHost/upptime-free-hosting-servers",
+   "number": 47406,
+   "issue_id": 3910260866,
+   "created_at": "2026-02-07T13:14:48Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 5,
+   "issue_id": 3910260873,
+   "created_at": "2026-02-07T13:14:48Z"
+  },
+  {
+   "repo": "alanmaizon/siamese",
+   "number": 6,
+   "issue_id": 3910260889,
+   "created_at": "2026-02-07T13:14:49Z"
+  },
+  {
+   "repo": "wadpac/GGIR",
+   "number": 1460,
+   "issue_id": 3910260916,
+   "created_at": "2026-02-07T13:14:50Z"
+  },
+  {
+   "repo": "nicolargo/glances",
+   "number": 3423,
+   "issue_id": 3910260913,
+   "created_at": "2026-02-07T13:14:50Z"
+  },
+  {
+   "repo": "SpikeHD/Dorion",
+   "number": 438,
+   "issue_id": 3910260966,
+   "created_at": "2026-02-07T13:14:53Z"
+  },
+  {
+   "repo": "jMonkeyEngine/jme-initializer",
+   "number": 11,
+   "issue_id": 3910261162,
+   "created_at": "2026-02-07T13:14:56Z"
+  },
+  {
+   "repo": "lingdojo/kana-dojo",
+   "number": 4093,
+   "issue_id": 3910261195,
+   "created_at": "2026-02-07T13:14:57Z"
+  },
+  {
+   "repo": "magiksoft/aider-desk",
+   "number": 656,
+   "issue_id": 3910261202,
+   "created_at": "2026-02-07T13:14:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-02-07T13:14:00Z",
+   "end_exclusive": "2026-02-07T13:15:00Z",
+   "total_count": 48,
+   "incomplete_results": false,
+   "enumerated": 48
+  }
+ ]
+}

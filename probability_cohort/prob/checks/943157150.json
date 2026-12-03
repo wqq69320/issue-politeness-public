@@ -1,0 +1,50 @@
+{
+ "repo": "baiqwerdvd/torappu-excel",
+ "repo_id": 943157150,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "baiqwerdvd/torappu-excel",
+  "databaseId": 943157150,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-03-05T09:02:42Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 125
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "751d89aaeb72cf6f43173beede3caa719ff96770"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/943157150/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 93
+}

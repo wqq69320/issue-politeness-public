@@ -1,0 +1,48 @@
+{
+ "repo": "ejclark/skynet-capital",
+ "repo_id": 1310541204,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ejclark/skynet-capital",
+  "databaseId": 1310541204,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "NYSE - Man vs Machine",
+  "createdAt": "2026-07-24T02:14:00Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2369
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2a68eba6750f7a6216632c7864ec55d58b1bebe9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1310541204/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1842
+}

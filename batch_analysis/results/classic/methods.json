@@ -1,0 +1,34 @@
+{
+  "primary": "7-day first non-author, non-bot response. ever secondary, with observation time varying by issue.",
+  "speed": "OLS log10(first human reply hours + 1/60) among replies in indicated observation horizon.",
+  "scale": "1 SD of each score in the full deduplicated combined input; Q4 vs Q1 cuts recomputed within each cohort and repository.",
+  "regression": "Unweighted issue-level logistic models. Pooled includes repository fixed effects. Conventional MLE/OLS intervals condition on sampled issues and covariates; no survey-design or cluster correction here.",
+  "numeric": "Constant/aliased controls removed. Rows in pure nuisance-factor levels removed identified iteratively (limiting zero score-slope information); input and retained n recorded. Nonfinite/separated/unconverged slopes not reported.",
+  "controls": [
+    "uses_template",
+    "kind",
+    "log_words",
+    "has_code",
+    "has_log",
+    "env_filled",
+    "n_images",
+    "n_links",
+    "self_structured",
+    "is_contributor",
+    "weekend",
+    "month"
+  ],
+  "sparse": "Per-project month-adjusted models can have few informative rows. Per-project meta-analysis describes only estimable project coefficients; cohorts overlap.",
+  "meta": "DerSimonian-Laird inverse-variance random effects, modified Hartung–Knapp t intervals using max(1,residual dispersion); exploratory Q and I-squared.",
+  "duplicates": "Collection excluded duplicate-closed issues before sampling. Their population cannot be reconstructed by toggling the post-analysis flag.",
+  "multiplicity": "Raw p values are exploratory. Per-project models also report Benjamini-Hochberg q for each cohort/term/model/outcome family of estimable projects. Rates have Wilson intervals; Q4-Q1 rate differences have Newcombe intervals.",
+  "same_issue": "Where source cohorts overlap, response metadata from probability sample take precedence. Membership remains in both.",
+  "score_models": {
+    "strat_tfidf_mean": "B2 strategies + TF-IDF",
+    "tfidf_reg_mean": "TF-IDF ridge",
+    "strat_cls_mean": "strategies classifier",
+    "tfidf_cls_mean": "TF-IDF classifier",
+    "top_quartile": "B2 Q4 versus Q1",
+    "vader_neg": "VADER negativity"
+  }
+}

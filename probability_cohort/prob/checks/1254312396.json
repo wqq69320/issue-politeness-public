@@ -1,0 +1,48 @@
+{
+ "repo": "Colorful-glassblock/Dont-Be-Stupid-Leaker",
+ "repo_id": 1254312396,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 11,
+  "2026Q3": 15
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Colorful-glassblock/Dont-Be-Stupid-Leaker",
+  "databaseId": 1254312396,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Dont-Be-Stupid-Leaker",
+  "createdAt": "2026-05-30T12:10:59Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 448
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "794f2ed55a04aee49b541d035c2b07c194d71b54"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1254312396/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 447
+}

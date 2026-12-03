@@ -1,0 +1,48 @@
+{
+ "repo": "Klas96/echoes-of-elysium",
+ "repo_id": 1400776982,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Klas96/echoes-of-elysium",
+  "databaseId": 1400776982,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Echoes of Elysium - top-down 2D cyberpunk space RPG built with Flutter + Bonfire",
+  "createdAt": "2026-10-01T22:20:04Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 28
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8008a19f9a0fc02a524f0fb83c949ea1893aeb57"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1400776982/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 28
+}

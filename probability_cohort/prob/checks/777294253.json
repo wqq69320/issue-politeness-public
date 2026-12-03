@@ -1,0 +1,452 @@
+{
+ "repo": "stacks-sbtc/sbtc",
+ "repo_id": 777294253,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 374,
+ "quarter_counts": {
+  "2025Q1": 157,
+  "2025Q2": 60,
+  "2025Q3": 20,
+  "2025Q4": 17,
+  "2026Q1": 46,
+  "2026Q2": 42,
+  "2026Q3": 23
+ },
+ "pi_issue_given_repo": 0.26737967914438504,
+ "selected": [
+  {
+   "number": 1493,
+   "created_at": "2025-03-10T13:03:35Z"
+  },
+  {
+   "number": 1764,
+   "created_at": "2025-06-26T11:35:22Z"
+  },
+  {
+   "number": 1422,
+   "created_at": "2025-02-23T22:17:44Z"
+  },
+  {
+   "number": 1426,
+   "created_at": "2025-02-24T05:27:31Z"
+  },
+  {
+   "number": 1883,
+   "created_at": "2026-01-05T16:59:48Z"
+  },
+  {
+   "number": 2070,
+   "created_at": "2026-05-28T17:48:51Z"
+  },
+  {
+   "number": 2134,
+   "created_at": "2026-09-28T05:27:53Z"
+  },
+  {
+   "number": 1295,
+   "created_at": "2025-01-31T19:18:11Z"
+  },
+  {
+   "number": 1308,
+   "created_at": "2025-02-06T07:05:06Z"
+  },
+  {
+   "number": 1992,
+   "created_at": "2026-03-30T13:30:05Z"
+  },
+  {
+   "number": 1751,
+   "created_at": "2025-06-18T19:53:27Z"
+  },
+  {
+   "number": 1327,
+   "created_at": "2025-02-10T05:45:15Z"
+  },
+  {
+   "number": 1828,
+   "created_at": "2025-09-24T14:48:55Z"
+  },
+  {
+   "number": 1544,
+   "created_at": "2025-03-25T18:51:43Z"
+  },
+  {
+   "number": 1700,
+   "created_at": "2025-06-02T14:31:57Z"
+  },
+  {
+   "number": 1914,
+   "created_at": "2026-02-06T08:43:32Z"
+  },
+  {
+   "number": 1490,
+   "created_at": "2025-03-08T15:31:19Z"
+  },
+  {
+   "number": 1182,
+   "created_at": "2025-01-03T10:38:20Z"
+  },
+  {
+   "number": 1314,
+   "created_at": "2025-02-06T15:33:16Z"
+  },
+  {
+   "number": 1855,
+   "created_at": "2025-11-10T15:56:15Z"
+  },
+  {
+   "number": 1694,
+   "created_at": "2025-05-28T14:38:40Z"
+  },
+  {
+   "number": 1304,
+   "created_at": "2025-02-04T21:01:27Z"
+  },
+  {
+   "number": 1412,
+   "created_at": "2025-02-22T10:24:01Z"
+  },
+  {
+   "number": 1303,
+   "created_at": "2025-02-04T20:38:20Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2025-02-18T05:25:05Z"
+  },
+  {
+   "number": 2082,
+   "created_at": "2026-06-26T00:14:36Z"
+  },
+  {
+   "number": 1676,
+   "created_at": "2025-05-14T13:46:52Z"
+  },
+  {
+   "number": 1998,
+   "created_at": "2026-04-07T18:44:41Z"
+  },
+  {
+   "number": 1696,
+   "created_at": "2025-05-29T14:03:53Z"
+  },
+  {
+   "number": 1948,
+   "created_at": "2026-03-05T16:32:05Z"
+  },
+  {
+   "number": 1861,
+   "created_at": "2025-11-13T21:25:04Z"
+  },
+  {
+   "number": 2020,
+   "created_at": "2026-04-22T14:33:33Z"
+  },
+  {
+   "number": 1245,
+   "created_at": "2025-01-20T15:24:41Z"
+  },
+  {
+   "number": 1620,
+   "created_at": "2025-04-22T15:14:11Z"
+  },
+  {
+   "number": 2009,
+   "created_at": "2026-04-14T19:22:48Z"
+  },
+  {
+   "number": 1498,
+   "created_at": "2025-03-11T13:38:11Z"
+  },
+  {
+   "number": 1589,
+   "created_at": "2025-04-09T04:40:24Z"
+  },
+  {
+   "number": 1827,
+   "created_at": "2025-09-24T14:12:42Z"
+  },
+  {
+   "number": 1884,
+   "created_at": "2026-01-05T17:10:33Z"
+  },
+  {
+   "number": 2110,
+   "created_at": "2026-09-07T02:27:53Z"
+  },
+  {
+   "number": 1616,
+   "created_at": "2025-04-17T17:04:01Z"
+  },
+  {
+   "number": 1491,
+   "created_at": "2025-03-09T19:37:59Z"
+  },
+  {
+   "number": 1613,
+   "created_at": "2025-04-17T09:21:58Z"
+  },
+  {
+   "number": 2147,
+   "created_at": "2026-10-12T16:34:00Z"
+  },
+  {
+   "number": 2098,
+   "created_at": "2026-08-06T17:15:02Z"
+  },
+  {
+   "number": 2050,
+   "created_at": "2026-05-08T13:23:34Z"
+  },
+  {
+   "number": 1659,
+   "created_at": "2025-05-07T18:02:22Z"
+  },
+  {
+   "number": 1405,
+   "created_at": "2025-02-20T15:02:29Z"
+  },
+  {
+   "number": 1553,
+   "created_at": "2025-03-27T12:17:35Z"
+  },
+  {
+   "number": 1334,
+   "created_at": "2025-02-10T19:16:07Z"
+  },
+  {
+   "number": 1588,
+   "created_at": "2025-04-09T04:38:46Z"
+  },
+  {
+   "number": 1863,
+   "created_at": "2025-11-19T14:48:17Z"
+  },
+  {
+   "number": 2046,
+   "created_at": "2026-05-05T19:52:37Z"
+  },
+  {
+   "number": 1355,
+   "created_at": "2025-02-13T15:12:20Z"
+  },
+  {
+   "number": 1593,
+   "created_at": "2025-04-11T04:27:28Z"
+  },
+  {
+   "number": 1591,
+   "created_at": "2025-04-10T11:45:00Z"
+  },
+  {
+   "number": 1266,
+   "created_at": "2025-01-24T16:02:17Z"
+  },
+  {
+   "number": 2116,
+   "created_at": "2026-09-10T17:15:58Z"
+  },
+  {
+   "number": 1661,
+   "created_at": "2025-05-08T04:27:14Z"
+  },
+  {
+   "number": 1801,
+   "created_at": "2025-07-31T16:21:41Z"
+  },
+  {
+   "number": 1452,
+   "created_at": "2025-03-03T06:35:44Z"
+  },
+  {
+   "number": 2145,
+   "created_at": "2026-10-10T10:11:58Z"
+  },
+  {
+   "number": 1207,
+   "created_at": "2025-01-13T12:21:52Z"
+  },
+  {
+   "number": 1443,
+   "created_at": "2025-02-27T14:38:02Z"
+  },
+  {
+   "number": 1750,
+   "created_at": "2025-06-18T14:44:32Z"
+  },
+  {
+   "number": 1263,
+   "created_at": "2025-01-24T10:25:46Z"
+  },
+  {
+   "number": 1656,
+   "created_at": "2025-05-07T16:07:49Z"
+  },
+  {
+   "number": 1328,
+   "created_at": "2025-02-10T05:46:14Z"
+  },
+  {
+   "number": 2103,
+   "created_at": "2026-08-26T19:02:21Z"
+  },
+  {
+   "number": 1961,
+   "created_at": "2026-03-11T18:56:29Z"
+  },
+  {
+   "number": 2041,
+   "created_at": "2026-05-05T19:26:10Z"
+  },
+  {
+   "number": 1908,
+   "created_at": "2026-02-02T04:53:00Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2026-04-01T13:59:27Z"
+  },
+  {
+   "number": 2083,
+   "created_at": "2026-06-26T00:20:17Z"
+  },
+  {
+   "number": 1706,
+   "created_at": "2025-06-04T18:24:39Z"
+  },
+  {
+   "number": 1825,
+   "created_at": "2025-09-08T16:14:47Z"
+  },
+  {
+   "number": 1934,
+   "created_at": "2026-02-26T18:50:29Z"
+  },
+  {
+   "number": 1329,
+   "created_at": "2025-02-10T05:53:31Z"
+  },
+  {
+   "number": 2144,
+   "created_at": "2026-10-09T20:15:13Z"
+  },
+  {
+   "number": 1950,
+   "created_at": "2026-03-06T14:51:59Z"
+  },
+  {
+   "number": 1434,
+   "created_at": "2025-02-25T14:42:37Z"
+  },
+  {
+   "number": 1348,
+   "created_at": "2025-02-12T16:23:20Z"
+  },
+  {
+   "number": 1911,
+   "created_at": "2026-02-03T16:56:50Z"
+  },
+  {
+   "number": 1331,
+   "created_at": "2025-02-10T06:16:36Z"
+  },
+  {
+   "number": 1483,
+   "created_at": "2025-03-05T18:32:44Z"
+  },
+  {
+   "number": 1519,
+   "created_at": "2025-03-17T12:58:25Z"
+  },
+  {
+   "number": 1393,
+   "created_at": "2025-02-19T16:32:39Z"
+  },
+  {
+   "number": 2128,
+   "created_at": "2026-09-23T18:29:02Z"
+  },
+  {
+   "number": 1432,
+   "created_at": "2025-02-24T13:34:55Z"
+  },
+  {
+   "number": 1690,
+   "created_at": "2025-05-27T09:09:27Z"
+  },
+  {
+   "number": 1191,
+   "created_at": "2025-01-09T08:43:29Z"
+  },
+  {
+   "number": 1384,
+   "created_at": "2025-02-18T18:34:11Z"
+  },
+  {
+   "number": 2010,
+   "created_at": "2026-04-15T05:21:07Z"
+  },
+  {
+   "number": 1683,
+   "created_at": "2025-05-22T16:27:14Z"
+  },
+  {
+   "number": 1545,
+   "created_at": "2025-03-25T21:59:53Z"
+  },
+  {
+   "number": 1193,
+   "created_at": "2025-01-09T17:42:34Z"
+  },
+  {
+   "number": 1457,
+   "created_at": "2025-03-03T18:27:16Z"
+  },
+  {
+   "number": 1969,
+   "created_at": "2026-03-13T15:49:13Z"
+  },
+  {
+   "number": 1278,
+   "created_at": "2025-01-28T06:28:50Z"
+  },
+  {
+   "number": 1338,
+   "created_at": "2025-02-11T08:02:29Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 777294253,
+  "nameWithOwner": "stacks-sbtc/sbtc",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-25T15:22:49Z",
+  "description": "sBTC is a 1:1 Bitcoin-backed asset, enabling users to put their BTC to work in DeFi, dApps, and other applications.",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bf9fc16c48ae06ffac4937e2351e2fde2040e8a7"
+   }
+  },
+  "recent": {
+   "totalCount": 573
+  }
+ },
+ "frame_path": "screen-cache-v1/777294253/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 418,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

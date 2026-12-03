@@ -1,0 +1,81 @@
+{
+ "repo": "Senzme/NFile",
+ "repo_id": 1238646111,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 76,
+  "2026Q3": 22
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Senzme/NFile",
+  "databaseId": 1238646111,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Beautiful File Manager",
+  "createdAt": "2026-05-14T10:10:01Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 109
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "android-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "beautiful-ui"
+     }
+    },
+    {
+     "topic": {
+      "name": "file"
+     }
+    },
+    {
+     "topic": {
+      "name": "file-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "filemanager"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "00dcc955bbb0af0c0b0d963f644e6980d1ed67e5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1238646111/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109
+}

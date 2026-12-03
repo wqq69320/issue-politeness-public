@@ -1,0 +1,91 @@
+{
+ "repo": "SATYAM-PRATIBHAN/arcmindAI",
+ "repo_id": 1084460079,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 64,
+  "2026Q3": 25
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SATYAM-PRATIBHAN/arcmindAI",
+  "databaseId": 1084460079,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "arcmindAI turns product ideas into complete system architectures using AI from diagrams to technical blueprints.",
+  "createdAt": "2025-10-27T17:54:52Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 148
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "architecture"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "system-design"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest-accepted"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d5cdabaadb77c0aeee824615d0b84dc5a9101174"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1084460079/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 148
+}

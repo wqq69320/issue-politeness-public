@@ -1,0 +1,71 @@
+{
+ "repo": "Zhoues/RoboRefer",
+ "repo_id": 995955094,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 4,
+  "2025Q3": 7,
+  "2025Q4": 6,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Zhoues/RoboRefer",
+  "databaseId": 995955094,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "[NeurIPS 2025] Official implementation of \"RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics\"",
+  "createdAt": "2025-06-04T08:45:23Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 21
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "vision-language-model"
+     }
+    },
+    {
+     "topic": {
+      "name": "spatial-referring"
+     }
+    },
+    {
+     "topic": {
+      "name": "robotics"
+     }
+    },
+    {
+     "topic": {
+      "name": "spatial-reasoning"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d97a995ad28376720a4c8beb64915c58ed16c844"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/995955094/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 21
+}

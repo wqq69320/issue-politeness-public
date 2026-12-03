@@ -1,0 +1,50 @@
+{
+ "repo": "asergio-marques/f1_league_racing_bot",
+ "repo_id": 1171934250,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "asergio-marques/f1_league_racing_bot",
+  "databaseId": 1171934250,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Discord meant to aid in the administration of an F1 game racing league server.",
+  "createdAt": "2026-03-03T19:15:38Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 426
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "10ba3788caa24978ee07a10b91bf0c46dbf75d78"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1171934250/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 265
+}

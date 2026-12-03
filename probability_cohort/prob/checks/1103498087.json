@@ -1,0 +1,50 @@
+{
+ "repo": "shimz-robotics/mapoi",
+ "repo_id": 1103498087,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 12,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "shimz-robotics/mapoi",
+  "databaseId": 1103498087,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ROS 2のNav2のためにMapとPOIを配信するパッケージ",
+  "createdAt": "2025-11-25T00:29:02Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 212
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0f4eaded8633cae3dabf1ad3bb2d491a153ffc1d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1103498087/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 212
+}

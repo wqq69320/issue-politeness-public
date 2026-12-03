@@ -1,0 +1,48 @@
+{
+ "repo": "PipFoweraker/pdoom1-website",
+ "repo_id": 1053239694,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 4,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "PipFoweraker/pdoom1-website",
+  "databaseId": 1053239694,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-09T07:14:42Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 186
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7a9eb2b7fc88ba20c80eec33140bd3682d8997ff"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1053239694/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 185
+}

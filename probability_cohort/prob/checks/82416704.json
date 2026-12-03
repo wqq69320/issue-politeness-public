@@ -1,0 +1,56 @@
+{
+ "repo": "uc-cdis/data-portal",
+ "repo_id": 82416704,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "uc-cdis/data-portal",
+  "databaseId": 82416704,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Windmill: data portal for metadata submission and query",
+  "createdAt": "2017-02-18T21:18:25Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 177
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "gen3"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8a95218d10b6d25b868a9cd169294419bf778837"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/82416704/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3
+}

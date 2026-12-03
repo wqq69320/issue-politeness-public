@@ -1,0 +1,18 @@
+{
+ "previously_cached": 0,
+ "rows_fetched": 13733,
+ "elapsed_seconds": 351.2718273330247,
+ "rows_per_minute": 2345.704767319192,
+ "initial": {
+  "previously_cached": 0,
+  "rows_fetched": 6265,
+  "elapsed_seconds": 98.16504870797507,
+  "rows_per_minute": 3829.265150351434
+ },
+ "extended": {
+  "rows": 7468,
+  "seconds": 253.10677862504963,
+  "previously_cached": 6265
+ },
+ "note": "Total of two active collection intervals, excludes screening, archiving and time between intervals."
+}

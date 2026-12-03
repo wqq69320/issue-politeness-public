@@ -1,0 +1,81 @@
+{
+ "repo": "CERN-QTI/quantum-gates",
+ "repo_id": 590551590,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CERN-QTI/quantum-gates",
+  "databaseId": 590551590,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Noisy Quantum Gates model for simulating the noise of quantum devices.",
+  "createdAt": "2023-01-18T17:13:39Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 35
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "quantum"
+     }
+    },
+    {
+     "topic": {
+      "name": "noise"
+     }
+    },
+    {
+     "topic": {
+      "name": "simulation"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "quantum-computing"
+     }
+    },
+    {
+     "topic": {
+      "name": "simulator"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "917dc85840f9fa0f1d0cea2bfd39bb8243f65bb3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/590551590/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 15
+}

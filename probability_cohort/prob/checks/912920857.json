@@ -1,0 +1,48 @@
+{
+ "repo": "HelixTechGroup/HTG-System-Core",
+ "repo_id": 912920857,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 912920857,
+  "nameWithOwner": "HelixTechGroup/HTG-System-Core",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-06T17:02:02Z",
+  "description": "This is the Core mod used by all HelixTechGroup projects. Its a set of tools common to all modules in the Regenesys Project and can be utilized by all modders",
+  "primaryLanguage": {
+   "name": "Papyrus"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d861159dcce020b2cebe35a801f5be879e4daea3"
+   }
+  },
+  "recent": {
+   "totalCount": 110
+  }
+ },
+ "frame_path": "screen-cache-v1/912920857/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "lambertf917/flower-ordering-app-firebase",
+ "repo_id": 1053375865,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 44,
+  "2025Q4": 91,
+  "2026Q1": 40,
+  "2026Q2": 70,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lambertf917/flower-ordering-app-firebase",
+  "databaseId": 1053375865,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Flower Ordering App Firebase is a fully realized and customizable flower delivery application that is an all-in-one solution for managing orders and deliveries. Check out our product page for more information. ",
+  "createdAt": "2025-09-09T11:11:50Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 245
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "enatega"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-delivery-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering"
+     }
+    },
+    {
+     "topic": {
+      "name": "food-ordering-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "foodpanda-clone"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace"
+     }
+    },
+    {
+     "topic": {
+      "name": "marketplace-solution"
+     }
+    },
+    {
+     "topic": {
+      "name": "multi-vendor"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4b92514ade99c33c91037ec74908ef5acd5009b5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1053375865/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 245
+}

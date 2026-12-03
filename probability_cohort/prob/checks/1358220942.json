@@ -1,0 +1,50 @@
+{
+ "repo": "no-trbl-2-u/martial-havoc",
+ "repo_id": 1358220942,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "no-trbl-2-u/martial-havoc",
+  "databaseId": 1358220942,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Martial Havoc mobile implementation",
+  "createdAt": "2026-09-05T13:29:20Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 23
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0e9d89a967f239f74063ec6f986c6bdd22fe0c84"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1358220942/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

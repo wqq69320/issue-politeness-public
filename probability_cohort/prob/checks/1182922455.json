@@ -1,0 +1,91 @@
+{
+ "repo": "christianescamilla15-cell/MindScrolling",
+ "repo_id": 1182922455,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "christianescamilla15-cell/MindScrolling",
+  "databaseId": 1182922455,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "MindScrolling — A philosophical anti-doom-scrolling mobile app powered by Flutter, Fastify and Supabase.",
+  "createdAt": "2026-03-16T04:59:58Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2278
+  },
+  "primaryLanguage": {
+   "name": "PLpgSQL"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-mobile"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-product"
+     }
+    },
+    {
+     "topic": {
+      "name": "behavioral-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "flutter"
+     }
+    },
+    {
+     "topic": {
+      "name": "google-play"
+     }
+    },
+    {
+     "topic": {
+      "name": "pgvector"
+     }
+    },
+    {
+     "topic": {
+      "name": "recommendation-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "supabase"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2524a7f732e9a64281bf45796d13b9e363b75940"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1182922455/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 2000
+}

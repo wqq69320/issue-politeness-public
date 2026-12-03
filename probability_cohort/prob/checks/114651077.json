@@ -1,0 +1,50 @@
+{
+ "repo": "canada-ca/ore-ero",
+ "repo_id": 114651077,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 6,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "canada-ca/ore-ero",
+  "databaseId": 114651077,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open Resource Exchange - Échange de ressources ouvert",
+  "createdAt": "2017-12-18T14:33:28Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 200
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "79f8b23672b0a1ac0d3e362daf91b374a1f19b71"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/114651077/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 11
+}

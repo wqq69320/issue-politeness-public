@@ -1,0 +1,101 @@
+{
+ "repo": "receptron/mulmoclaude",
+ "repo_id": 1194947244,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 20,
+  "2026Q3": 28
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "receptron/mulmoclaude",
+  "databaseId": 1194947244,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Nurture your own AI assistant on your own computer. Local-first and MIT: memories, data and apps stay as plain files in your workspace. Chat summons the right GUI — wiki, spreadsheet, chart, form, 3D. Build small apps for an audience of one, no programming required.",
+  "createdAt": "2026-03-29T02:37:30Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 900
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-assistant"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-native"
+     }
+    },
+    {
+     "topic": {
+      "name": "chat-ui"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "no-code"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a82522c82ad40a022c5a0c2efbd52863c6ef3856"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1194947244/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 871
+}

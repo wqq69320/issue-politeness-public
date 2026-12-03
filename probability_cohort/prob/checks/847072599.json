@@ -1,0 +1,48 @@
+{
+ "repo": "Moulinette-Craft/moulinette-foundryvtt-module",
+ "repo_id": 847072599,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 5,
+  "2025Q3": 14,
+  "2025Q4": 11,
+  "2026Q1": 4,
+  "2026Q2": 3,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 847072599,
+  "nameWithOwner": "Moulinette-Craft/moulinette-foundryvtt-module",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-08-24T19:09:23Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4d491081d4eba94295c356fef9da805df7ac569c"
+   }
+  },
+  "recent": {
+   "totalCount": 47
+  }
+ },
+ "frame_path": "screen-cache-v1/847072599/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

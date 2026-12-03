@@ -1,0 +1,48 @@
+{
+ "repo": "ptidejteam/ptidej-Ptidej",
+ "repo_id": 667548626,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 85,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 3,
+  "2026Q2": 5,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 667548626,
+  "nameWithOwner": "ptidejteam/ptidej-Ptidej",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-07-17T19:00:18Z",
+  "description": "The Ptidej tool suite to evaluate and enhance the quality of object-oriented programs, promoting the use of patterns, at the language-, design-, or architectural-levels",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b5dc2871b3874fc6ec638f1c5bfae2466b78ec82"
+   }
+  },
+  "recent": {
+   "totalCount": 420
+  }
+ },
+ "frame_path": "screen-cache-v1/667548626/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

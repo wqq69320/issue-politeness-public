@@ -1,0 +1,50 @@
+{
+ "repo": "treangenlab/somatem",
+ "repo_id": 992264247,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "treangenlab/somatem",
+  "databaseId": 992264247,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "LLM accessible long-read metagenomics pipeline with best practices",
+  "createdAt": "2025-05-28T21:59:29Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 76
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a3c5bf9f46cffa11d9b9b669655e5e8339cf4f6c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/992264247/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 76
+}

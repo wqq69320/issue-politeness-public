@@ -1,0 +1,46 @@
+{
+ "repo": "navertalk/chatbot-api",
+ "repo_id": 97601307,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "navertalk/chatbot-api",
+  "databaseId": 97601307,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "네이버톡톡 챗봇API V1",
+  "createdAt": "2017-07-18T13:26:27Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 317
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "08cf367bc68bfe333c6d90b9920f5d7b55f260c4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/97601307/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

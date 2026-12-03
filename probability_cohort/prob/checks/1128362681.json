@@ -1,0 +1,50 @@
+{
+ "repo": "mirceaman56/sim-companies-helper",
+ "repo_id": 1128362681,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 4,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mirceaman56/sim-companies-helper",
+  "databaseId": 1128362681,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Sim companies extension",
+  "createdAt": "2026-01-05T14:25:32Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 90
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9699c07526744bfaa019b5107d7efd5637e53439"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1128362681/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 89
+}

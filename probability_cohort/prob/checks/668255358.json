@@ -1,0 +1,18 @@
+{
+ "repo": "AlmaLinux/updates",
+ "repo_id": 668255358,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "AlmaLinux/updates",
+  "exclude": true,
+  "reason": "Release-ticket feed containing repeated package/version advisory records.",
+  "url": "https://github.com/AlmaLinux/updates",
+  "evidence_urls": [
+   "https://github.com/AlmaLinux/updates/issues/1008",
+   "https://github.com/AlmaLinux/updates/issues/4559",
+   "https://github.com/AlmaLinux/updates/issues/4558"
+  ]
+ },
+ "frame_path": "screen-cache-v1/668255358/inventory.json"
+}

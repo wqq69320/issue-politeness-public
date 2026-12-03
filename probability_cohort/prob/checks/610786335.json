@@ -1,0 +1,101 @@
+{
+ "repo": "Eppie-io/Eppie-App",
+ "repo_id": 610786335,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 4,
+  "2025Q3": 3,
+  "2025Q4": 12,
+  "2026Q1": 19,
+  "2026Q2": 2,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Eppie-io/Eppie-App",
+  "databaseId": 610786335,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Eppie — open protocol encrypted p2p email",
+  "createdAt": "2023-03-07T13:35:00Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 145
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cryptography"
+     }
+    },
+    {
+     "topic": {
+      "name": "csharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "decentralization"
+     }
+    },
+    {
+     "topic": {
+      "name": "email"
+     }
+    },
+    {
+     "topic": {
+      "name": "emailclient"
+     }
+    },
+    {
+     "topic": {
+      "name": "encryption"
+     }
+    },
+    {
+     "topic": {
+      "name": "end-to-end-encryption"
+     }
+    },
+    {
+     "topic": {
+      "name": "gmail"
+     }
+    },
+    {
+     "topic": {
+      "name": "imap-client"
+     }
+    },
+    {
+     "topic": {
+      "name": "outlook"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e8eef8aa53849f0d21ddf1eeddb6ce1b213f787d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/610786335/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 90
+}

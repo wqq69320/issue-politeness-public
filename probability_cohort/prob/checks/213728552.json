@@ -1,0 +1,289 @@
+{
+ "repo": "Rello/analytics",
+ "repo_id": 213728552,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "AGPL-3.0",
+ "N_eligible": 51,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 8,
+  "2025Q3": 6,
+  "2025Q4": 4,
+  "2026Q1": 6,
+  "2026Q2": 2,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 555,
+   "created_at": "2025-10-24T10:43:55Z"
+  },
+  {
+   "number": 438,
+   "created_at": "2025-04-22T09:56:13Z"
+  },
+  {
+   "number": 570,
+   "created_at": "2026-02-08T11:32:06Z"
+  },
+  {
+   "number": 476,
+   "created_at": "2025-05-29T10:18:37Z"
+  },
+  {
+   "number": 586,
+   "created_at": "2026-08-27T07:43:47Z"
+  },
+  {
+   "number": 588,
+   "created_at": "2026-08-31T01:20:03Z"
+  },
+  {
+   "number": 565,
+   "created_at": "2026-01-14T16:39:10Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2025-05-07T08:54:13Z"
+  },
+  {
+   "number": 434,
+   "created_at": "2025-01-30T18:25:21Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2025-06-18T13:06:31Z"
+  },
+  {
+   "number": 573,
+   "created_at": "2026-05-31T03:39:02Z"
+  },
+  {
+   "number": 443,
+   "created_at": "2025-05-17T19:15:51Z"
+  },
+  {
+   "number": 428,
+   "created_at": "2025-01-15T10:27:27Z"
+  },
+  {
+   "number": 514,
+   "created_at": "2025-07-14T15:43:59Z"
+  },
+  {
+   "number": 581,
+   "created_at": "2026-08-12T06:50:29Z"
+  },
+  {
+   "number": 526,
+   "created_at": "2025-07-24T06:16:13Z"
+  },
+  {
+   "number": 568,
+   "created_at": "2026-02-04T10:07:05Z"
+  },
+  {
+   "number": 571,
+   "created_at": "2026-03-20T16:25:28Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2026-09-01T11:52:05Z"
+  },
+  {
+   "number": 557,
+   "created_at": "2025-11-08T06:14:25Z"
+  },
+  {
+   "number": 569,
+   "created_at": "2026-02-05T16:21:12Z"
+  },
+  {
+   "number": 544,
+   "created_at": "2025-09-02T03:58:58Z"
+  },
+  {
+   "number": 593,
+   "created_at": "2026-09-05T17:33:38Z"
+  },
+  {
+   "number": 536,
+   "created_at": "2025-08-14T21:15:19Z"
+  },
+  {
+   "number": 592,
+   "created_at": "2026-09-05T08:15:32Z"
+  },
+  {
+   "number": 489,
+   "created_at": "2025-06-12T00:54:15Z"
+  },
+  {
+   "number": 433,
+   "created_at": "2025-01-21T18:49:53Z"
+  },
+  {
+   "number": 513,
+   "created_at": "2025-07-14T02:08:31Z"
+  },
+  {
+   "number": 426,
+   "created_at": "2025-01-07T09:01:00Z"
+  },
+  {
+   "number": 574,
+   "created_at": "2026-07-01T06:11:14Z"
+  },
+  {
+   "number": 492,
+   "created_at": "2025-06-19T03:22:01Z"
+  },
+  {
+   "number": 437,
+   "created_at": "2025-03-06T09:46:39Z"
+  },
+  {
+   "number": 432,
+   "created_at": "2025-01-16T09:32:20Z"
+  },
+  {
+   "number": 551,
+   "created_at": "2025-09-20T05:05:57Z"
+  },
+  {
+   "number": 595,
+   "created_at": "2026-09-13T08:23:01Z"
+  },
+  {
+   "number": 575,
+   "created_at": "2026-07-06T19:52:21Z"
+  },
+  {
+   "number": 583,
+   "created_at": "2026-08-14T04:57:27Z"
+  },
+  {
+   "number": 564,
+   "created_at": "2026-01-14T16:37:32Z"
+  },
+  {
+   "number": 572,
+   "created_at": "2026-05-26T16:11:15Z"
+  },
+  {
+   "number": 612,
+   "created_at": "2026-10-20T08:17:54Z"
+  },
+  {
+   "number": 587,
+   "created_at": "2026-08-30T21:36:38Z"
+  },
+  {
+   "number": 578,
+   "created_at": "2026-07-15T11:03:09Z"
+  },
+  {
+   "number": 436,
+   "created_at": "2025-02-08T21:24:42Z"
+  },
+  {
+   "number": 560,
+   "created_at": "2025-12-16T14:54:13Z"
+  },
+  {
+   "number": 558,
+   "created_at": "2025-11-16T17:27:52Z"
+  },
+  {
+   "number": 431,
+   "created_at": "2025-01-16T09:19:27Z"
+  },
+  {
+   "number": 590,
+   "created_at": "2026-09-03T12:04:57Z"
+  },
+  {
+   "number": 579,
+   "created_at": "2026-08-01T19:26:38Z"
+  },
+  {
+   "number": 577,
+   "created_at": "2026-07-11T12:16:43Z"
+  },
+  {
+   "number": 576,
+   "created_at": "2026-07-07T00:57:30Z"
+  },
+  {
+   "number": 440,
+   "created_at": "2025-04-25T11:46:38Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Rello/analytics",
+  "databaseId": 213728552,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Analytics - Open source data warehouse and reporting for Nextcloud",
+  "createdAt": "2019-10-08T19:01:42Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 433
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextcloud"
+     }
+    },
+    {
+     "topic": {
+      "name": "analytics"
+     }
+    },
+    {
+     "topic": {
+      "name": "visualization"
+     }
+    },
+    {
+     "topic": {
+      "name": "data"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-warehouse"
+     }
+    },
+    {
+     "topic": {
+      "name": "datasources"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "86f3347c8e577651c4c78ad37ed861d25ff00a97"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/213728552/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 71,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

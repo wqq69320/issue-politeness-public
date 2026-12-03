@@ -1,0 +1,46 @@
+{
+ "repo": "ristovljupcho/vibe_guide",
+ "repo_id": 901573852,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 901573852,
+  "nameWithOwner": "ristovljupcho/vibe_guide",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-12-10T23:07:33Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "35ab62553af2b154324248bde5d0d7c7c33fab6d"
+   }
+  },
+  "recent": {
+   "totalCount": 77
+  }
+ },
+ "frame_path": "screen-cache-v1/901573852/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 76
+}

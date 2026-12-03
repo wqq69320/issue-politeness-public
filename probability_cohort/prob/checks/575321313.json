@@ -1,0 +1,452 @@
+{
+ "repo": "langbot-app/LangBot",
+ "repo_id": 575321313,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 194,
+ "quarter_counts": {
+  "2025Q1": 41,
+  "2025Q2": 39,
+  "2025Q3": 19,
+  "2025Q4": 27,
+  "2026Q1": 26,
+  "2026Q2": 18,
+  "2026Q3": 19
+ },
+ "pi_issue_given_repo": 0.5154639175257731,
+ "selected": [
+  {
+   "number": 1936,
+   "created_at": "2026-01-27T03:57:14Z"
+  },
+  {
+   "number": 1546,
+   "created_at": "2025-06-23T10:03:09Z"
+  },
+  {
+   "number": 2124,
+   "created_at": "2026-04-12T16:52:14Z"
+  },
+  {
+   "number": 1971,
+   "created_at": "2026-02-10T08:17:52Z"
+  },
+  {
+   "number": 1744,
+   "created_at": "2025-11-04T09:30:05Z"
+  },
+  {
+   "number": 1221,
+   "created_at": "2025-03-20T06:49:26Z"
+  },
+  {
+   "number": 1453,
+   "created_at": "2025-05-19T07:43:52Z"
+  },
+  {
+   "number": 2290,
+   "created_at": "2026-06-27T06:59:42Z"
+  },
+  {
+   "number": 993,
+   "created_at": "2025-01-30T07:51:39Z"
+  },
+  {
+   "number": 1625,
+   "created_at": "2025-08-23T08:27:28Z"
+  },
+  {
+   "number": 2356,
+   "created_at": "2026-07-26T04:14:32Z"
+  },
+  {
+   "number": 1508,
+   "created_at": "2025-06-06T13:31:03Z"
+  },
+  {
+   "number": 1412,
+   "created_at": "2025-05-13T15:00:04Z"
+  },
+  {
+   "number": 1509,
+   "created_at": "2025-06-07T07:28:52Z"
+  },
+  {
+   "number": 2012,
+   "created_at": "2026-02-27T02:43:25Z"
+  },
+  {
+   "number": 1601,
+   "created_at": "2025-08-07T14:04:54Z"
+  },
+  {
+   "number": 1205,
+   "created_at": "2025-03-18T07:40:32Z"
+  },
+  {
+   "number": 1910,
+   "created_at": "2026-01-07T09:32:05Z"
+  },
+  {
+   "number": 1672,
+   "created_at": "2025-09-17T10:06:19Z"
+  },
+  {
+   "number": 1715,
+   "created_at": "2025-10-09T10:22:45Z"
+  },
+  {
+   "number": 2357,
+   "created_at": "2026-07-26T04:21:11Z"
+  },
+  {
+   "number": 2095,
+   "created_at": "2026-03-31T08:09:33Z"
+  },
+  {
+   "number": 2022,
+   "created_at": "2026-03-04T08:23:10Z"
+  },
+  {
+   "number": 1771,
+   "created_at": "2025-11-11T08:21:21Z"
+  },
+  {
+   "number": 1513,
+   "created_at": "2025-06-09T05:36:17Z"
+  },
+  {
+   "number": 984,
+   "created_at": "2025-01-23T06:54:02Z"
+  },
+  {
+   "number": 1594,
+   "created_at": "2025-07-29T01:38:07Z"
+  },
+  {
+   "number": 1536,
+   "created_at": "2025-06-16T09:04:20Z"
+  },
+  {
+   "number": 1439,
+   "created_at": "2025-05-16T16:23:51Z"
+  },
+  {
+   "number": 1419,
+   "created_at": "2025-05-14T09:31:47Z"
+  },
+  {
+   "number": 2166,
+   "created_at": "2026-05-10T07:49:21Z"
+  },
+  {
+   "number": 1749,
+   "created_at": "2025-11-05T13:39:13Z"
+  },
+  {
+   "number": 2486,
+   "created_at": "2026-08-31T12:25:24Z"
+  },
+  {
+   "number": 1160,
+   "created_at": "2025-03-04T12:18:07Z"
+  },
+  {
+   "number": 1907,
+   "created_at": "2026-01-07T04:13:45Z"
+  },
+  {
+   "number": 1051,
+   "created_at": "2025-02-10T09:55:26Z"
+  },
+  {
+   "number": 1377,
+   "created_at": "2025-05-10T09:26:49Z"
+  },
+  {
+   "number": 1926,
+   "created_at": "2026-01-21T06:18:41Z"
+  },
+  {
+   "number": 2223,
+   "created_at": "2026-05-27T16:09:08Z"
+  },
+  {
+   "number": 1178,
+   "created_at": "2025-03-10T02:24:26Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2025-10-29T06:27:56Z"
+  },
+  {
+   "number": 2514,
+   "created_at": "2026-09-06T08:12:54Z"
+  },
+  {
+   "number": 2457,
+   "created_at": "2026-08-23T01:48:37Z"
+  },
+  {
+   "number": 1964,
+   "created_at": "2026-02-06T14:42:01Z"
+  },
+  {
+   "number": 2493,
+   "created_at": "2026-09-01T10:38:43Z"
+  },
+  {
+   "number": 1228,
+   "created_at": "2025-03-24T01:28:54Z"
+  },
+  {
+   "number": 1028,
+   "created_at": "2025-02-07T15:50:49Z"
+  },
+  {
+   "number": 1242,
+   "created_at": "2025-03-28T15:34:05Z"
+  },
+  {
+   "number": 1687,
+   "created_at": "2025-09-25T02:18:56Z"
+  },
+  {
+   "number": 1726,
+   "created_at": "2025-10-24T13:28:47Z"
+  },
+  {
+   "number": 1470,
+   "created_at": "2025-05-22T09:48:33Z"
+  },
+  {
+   "number": 2241,
+   "created_at": "2026-06-12T19:31:33Z"
+  },
+  {
+   "number": 1675,
+   "created_at": "2025-09-19T08:57:55Z"
+  },
+  {
+   "number": 1396,
+   "created_at": "2025-05-13T03:58:12Z"
+  },
+  {
+   "number": 1149,
+   "created_at": "2025-02-28T18:36:27Z"
+  },
+  {
+   "number": 1005,
+   "created_at": "2025-02-02T10:28:53Z"
+  },
+  {
+   "number": 1803,
+   "created_at": "2025-11-24T17:48:45Z"
+  },
+  {
+   "number": 1638,
+   "created_at": "2025-08-29T03:02:02Z"
+  },
+  {
+   "number": 2582,
+   "created_at": "2026-09-26T02:29:11Z"
+  },
+  {
+   "number": 2436,
+   "created_at": "2026-08-15T13:27:26Z"
+  },
+  {
+   "number": 1518,
+   "created_at": "2025-06-10T02:02:58Z"
+  },
+  {
+   "number": 2348,
+   "created_at": "2026-07-23T00:52:18Z"
+  },
+  {
+   "number": 1288,
+   "created_at": "2025-04-11T07:20:09Z"
+  },
+  {
+   "number": 1520,
+   "created_at": "2025-06-10T08:34:27Z"
+  },
+  {
+   "number": 1125,
+   "created_at": "2025-02-24T17:03:08Z"
+  },
+  {
+   "number": 1080,
+   "created_at": "2025-02-13T13:45:14Z"
+  },
+  {
+   "number": 1829,
+   "created_at": "2025-12-01T12:57:09Z"
+  },
+  {
+   "number": 1682,
+   "created_at": "2025-09-23T01:21:20Z"
+  },
+  {
+   "number": 1642,
+   "created_at": "2025-08-31T04:12:03Z"
+  },
+  {
+   "number": 1535,
+   "created_at": "2025-06-15T12:25:36Z"
+  },
+  {
+   "number": 2802,
+   "created_at": "2026-10-22T07:36:23Z"
+  },
+  {
+   "number": 1614,
+   "created_at": "2025-08-19T06:33:54Z"
+  },
+  {
+   "number": 1983,
+   "created_at": "2026-02-16T19:33:58Z"
+  },
+  {
+   "number": 1333,
+   "created_at": "2025-04-24T10:49:48Z"
+  },
+  {
+   "number": 2240,
+   "created_at": "2026-06-12T19:31:06Z"
+  },
+  {
+   "number": 2214,
+   "created_at": "2026-05-22T06:24:48Z"
+  },
+  {
+   "number": 2019,
+   "created_at": "2026-03-02T07:49:12Z"
+  },
+  {
+   "number": 1888,
+   "created_at": "2025-12-25T06:03:52Z"
+  },
+  {
+   "number": 1277,
+   "created_at": "2025-04-06T07:02:31Z"
+  },
+  {
+   "number": 2112,
+   "created_at": "2026-04-07T07:40:43Z"
+  },
+  {
+   "number": 1435,
+   "created_at": "2025-05-15T17:15:11Z"
+  },
+  {
+   "number": 1197,
+   "created_at": "2025-03-15T09:39:37Z"
+  },
+  {
+   "number": 2148,
+   "created_at": "2026-04-24T01:40:19Z"
+  },
+  {
+   "number": 1318,
+   "created_at": "2025-04-19T17:07:25Z"
+  },
+  {
+   "number": 1101,
+   "created_at": "2025-02-19T06:51:03Z"
+  },
+  {
+   "number": 1062,
+   "created_at": "2025-02-11T04:51:51Z"
+  },
+  {
+   "number": 1458,
+   "created_at": "2025-05-20T06:52:42Z"
+  },
+  {
+   "number": 2291,
+   "created_at": "2026-06-27T07:20:36Z"
+  },
+  {
+   "number": 2035,
+   "created_at": "2026-03-07T07:51:52Z"
+  },
+  {
+   "number": 1403,
+   "created_at": "2025-05-13T08:18:56Z"
+  },
+  {
+   "number": 1081,
+   "created_at": "2025-02-13T13:45:46Z"
+  },
+  {
+   "number": 1467,
+   "created_at": "2025-05-22T02:39:00Z"
+  },
+  {
+   "number": 1475,
+   "created_at": "2025-05-25T08:55:06Z"
+  },
+  {
+   "number": 1433,
+   "created_at": "2025-05-15T13:06:59Z"
+  },
+  {
+   "number": 1067,
+   "created_at": "2025-02-11T10:58:05Z"
+  },
+  {
+   "number": 1044,
+   "created_at": "2025-02-09T15:00:44Z"
+  },
+  {
+   "number": 1844,
+   "created_at": "2025-12-05T08:12:36Z"
+  },
+  {
+   "number": 1489,
+   "created_at": "2025-05-30T08:20:16Z"
+  },
+  {
+   "number": 1112,
+   "created_at": "2025-02-22T04:49:18Z"
+  },
+  {
+   "number": 1599,
+   "created_at": "2025-08-06T10:01:33Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 575321313,
+  "nameWithOwner": "langbot-app/LangBot",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-12-07T08:48:02Z",
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e3d93189e53e0af0f407ca3776f645a276425edf"
+   }
+  },
+  "recent": {
+   "totalCount": 926
+  }
+ },
+ "frame_path": "screen-cache-v1/575321313/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 801,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

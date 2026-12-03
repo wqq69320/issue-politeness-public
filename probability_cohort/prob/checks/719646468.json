@@ -1,0 +1,505 @@
+{
+ "repo": "CrossPaste/crosspaste-desktop",
+ "repo_id": 719646468,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "AGPL-3.0",
+ "N_eligible": 103,
+ "quarter_counts": {
+  "2025Q1": 10,
+  "2025Q2": 6,
+  "2025Q3": 5,
+  "2025Q4": 13,
+  "2026Q1": 22,
+  "2026Q2": 22,
+  "2026Q3": 20
+ },
+ "pi_issue_given_repo": 0.970873786407767,
+ "selected": [
+  {
+   "number": 5013,
+   "created_at": "2026-09-16T13:58:31Z"
+  },
+  {
+   "number": 4691,
+   "created_at": "2026-07-30T05:10:28Z"
+  },
+  {
+   "number": 4058,
+   "created_at": "2026-03-18T03:32:57Z"
+  },
+  {
+   "number": 4091,
+   "created_at": "2026-03-25T10:49:47Z"
+  },
+  {
+   "number": 2393,
+   "created_at": "2025-01-20T02:32:33Z"
+  },
+  {
+   "number": 5005,
+   "created_at": "2026-09-16T02:23:01Z"
+  },
+  {
+   "number": 5208,
+   "created_at": "2026-10-14T04:36:31Z"
+  },
+  {
+   "number": 4025,
+   "created_at": "2026-03-11T00:03:45Z"
+  },
+  {
+   "number": 4398,
+   "created_at": "2026-05-12T15:17:55Z"
+  },
+  {
+   "number": 2394,
+   "created_at": "2025-01-20T02:33:46Z"
+  },
+  {
+   "number": 5287,
+   "created_at": "2026-10-27T07:43:43Z"
+  },
+  {
+   "number": 4619,
+   "created_at": "2026-07-05T09:21:01Z"
+  },
+  {
+   "number": 4664,
+   "created_at": "2026-07-24T14:50:44Z"
+  },
+  {
+   "number": 3387,
+   "created_at": "2025-12-01T06:51:49Z"
+  },
+  {
+   "number": 3684,
+   "created_at": "2026-01-22T01:42:41Z"
+  },
+  {
+   "number": 2937,
+   "created_at": "2025-07-07T14:57:48Z"
+  },
+  {
+   "number": 2467,
+   "created_at": "2025-03-08T16:34:45Z"
+  },
+  {
+   "number": 4079,
+   "created_at": "2026-03-24T01:14:55Z"
+  },
+  {
+   "number": 3382,
+   "created_at": "2025-11-30T05:47:22Z"
+  },
+  {
+   "number": 4105,
+   "created_at": "2026-03-28T19:26:40Z"
+  },
+  {
+   "number": 4878,
+   "created_at": "2026-08-24T10:11:58Z"
+  },
+  {
+   "number": 2632,
+   "created_at": "2025-04-18T04:01:37Z"
+  },
+  {
+   "number": 3100,
+   "created_at": "2025-08-11T11:11:49Z"
+  },
+  {
+   "number": 4672,
+   "created_at": "2026-07-28T11:52:41Z"
+  },
+  {
+   "number": 4396,
+   "created_at": "2026-05-12T09:32:42Z"
+  },
+  {
+   "number": 4106,
+   "created_at": "2026-03-28T21:55:56Z"
+  },
+  {
+   "number": 2418,
+   "created_at": "2025-02-11T04:17:40Z"
+  },
+  {
+   "number": 5167,
+   "created_at": "2026-10-07T20:26:49Z"
+  },
+  {
+   "number": 2562,
+   "created_at": "2025-03-29T23:05:38Z"
+  },
+  {
+   "number": 4048,
+   "created_at": "2026-03-14T11:35:02Z"
+  },
+  {
+   "number": 4189,
+   "created_at": "2026-04-15T09:36:10Z"
+  },
+  {
+   "number": 5225,
+   "created_at": "2026-10-16T07:42:03Z"
+  },
+  {
+   "number": 4036,
+   "created_at": "2026-03-11T17:28:50Z"
+  },
+  {
+   "number": 3157,
+   "created_at": "2025-08-29T06:31:58Z"
+  },
+  {
+   "number": 4046,
+   "created_at": "2026-03-14T07:21:09Z"
+  },
+  {
+   "number": 4084,
+   "created_at": "2026-03-24T12:59:53Z"
+  },
+  {
+   "number": 3388,
+   "created_at": "2025-12-02T07:11:59Z"
+  },
+  {
+   "number": 4737,
+   "created_at": "2026-08-04T08:53:54Z"
+  },
+  {
+   "number": 4483,
+   "created_at": "2026-05-26T15:48:57Z"
+  },
+  {
+   "number": 3653,
+   "created_at": "2026-01-18T17:20:04Z"
+  },
+  {
+   "number": 3272,
+   "created_at": "2025-10-18T02:48:34Z"
+  },
+  {
+   "number": 4092,
+   "created_at": "2026-03-25T12:00:01Z"
+  },
+  {
+   "number": 3591,
+   "created_at": "2026-01-07T14:26:52Z"
+  },
+  {
+   "number": 3504,
+   "created_at": "2025-12-19T00:49:47Z"
+  },
+  {
+   "number": 3377,
+   "created_at": "2025-11-28T03:39:04Z"
+  },
+  {
+   "number": 2834,
+   "created_at": "2025-06-07T03:38:19Z"
+  },
+  {
+   "number": 4375,
+   "created_at": "2026-05-10T11:16:45Z"
+  },
+  {
+   "number": 4050,
+   "created_at": "2026-03-15T09:30:26Z"
+  },
+  {
+   "number": 4996,
+   "created_at": "2026-09-15T09:16:36Z"
+  },
+  {
+   "number": 4581,
+   "created_at": "2026-06-20T01:58:58Z"
+  },
+  {
+   "number": 4397,
+   "created_at": "2026-05-12T15:15:16Z"
+  },
+  {
+   "number": 5037,
+   "created_at": "2026-09-19T10:16:00Z"
+  },
+  {
+   "number": 4743,
+   "created_at": "2026-08-07T13:03:40Z"
+  },
+  {
+   "number": 4490,
+   "created_at": "2026-05-30T07:03:08Z"
+  },
+  {
+   "number": 2377,
+   "created_at": "2025-01-13T01:01:10Z"
+  },
+  {
+   "number": 2392,
+   "created_at": "2025-01-20T02:25:46Z"
+  },
+  {
+   "number": 2365,
+   "created_at": "2025-01-08T02:38:38Z"
+  },
+  {
+   "number": 3271,
+   "created_at": "2025-10-17T09:21:18Z"
+  },
+  {
+   "number": 4879,
+   "created_at": "2026-08-24T10:16:10Z"
+  },
+  {
+   "number": 4908,
+   "created_at": "2026-09-02T20:06:58Z"
+  },
+  {
+   "number": 5255,
+   "created_at": "2026-10-21T22:31:41Z"
+  },
+  {
+   "number": 5041,
+   "created_at": "2026-09-20T15:30:13Z"
+  },
+  {
+   "number": 3379,
+   "created_at": "2025-11-28T18:45:36Z"
+  },
+  {
+   "number": 4594,
+   "created_at": "2026-06-24T06:05:52Z"
+  },
+  {
+   "number": 3590,
+   "created_at": "2026-01-07T14:15:45Z"
+  },
+  {
+   "number": 2620,
+   "created_at": "2025-04-14T02:23:05Z"
+  },
+  {
+   "number": 5040,
+   "created_at": "2026-09-20T11:18:19Z"
+  },
+  {
+   "number": 3652,
+   "created_at": "2026-01-17T17:03:12Z"
+  },
+  {
+   "number": 4883,
+   "created_at": "2026-08-25T09:42:46Z"
+  },
+  {
+   "number": 4125,
+   "created_at": "2026-04-05T05:58:03Z"
+  },
+  {
+   "number": 4603,
+   "created_at": "2026-06-26T18:04:22Z"
+  },
+  {
+   "number": 4571,
+   "created_at": "2026-06-17T09:44:08Z"
+  },
+  {
+   "number": 4595,
+   "created_at": "2026-06-24T09:06:07Z"
+  },
+  {
+   "number": 2652,
+   "created_at": "2025-04-25T02:47:17Z"
+  },
+  {
+   "number": 4759,
+   "created_at": "2026-08-10T10:13:30Z"
+  },
+  {
+   "number": 4374,
+   "created_at": "2026-05-10T10:09:32Z"
+  },
+  {
+   "number": 3503,
+   "created_at": "2025-12-19T00:45:16Z"
+  },
+  {
+   "number": 4037,
+   "created_at": "2026-03-12T03:00:29Z"
+  },
+  {
+   "number": 4131,
+   "created_at": "2026-04-06T07:40:24Z"
+  },
+  {
+   "number": 4420,
+   "created_at": "2026-05-16T15:31:35Z"
+  },
+  {
+   "number": 4330,
+   "created_at": "2026-05-05T10:16:35Z"
+  },
+  {
+   "number": 3592,
+   "created_at": "2026-01-07T19:15:13Z"
+  },
+  {
+   "number": 3981,
+   "created_at": "2026-03-04T07:28:19Z"
+  },
+  {
+   "number": 3134,
+   "created_at": "2025-08-21T02:09:17Z"
+  },
+  {
+   "number": 3660,
+   "created_at": "2026-01-19T03:55:30Z"
+  },
+  {
+   "number": 4882,
+   "created_at": "2026-08-25T07:12:21Z"
+  },
+  {
+   "number": 3300,
+   "created_at": "2025-11-03T21:15:23Z"
+  },
+  {
+   "number": 4500,
+   "created_at": "2026-06-02T09:48:49Z"
+  },
+  {
+   "number": 4679,
+   "created_at": "2026-07-28T17:09:54Z"
+  },
+  {
+   "number": 2408,
+   "created_at": "2025-02-03T21:00:01Z"
+  },
+  {
+   "number": 3374,
+   "created_at": "2025-11-26T00:58:51Z"
+  },
+  {
+   "number": 4345,
+   "created_at": "2026-05-08T03:04:16Z"
+  },
+  {
+   "number": 4471,
+   "created_at": "2026-05-24T10:48:01Z"
+  },
+  {
+   "number": 4995,
+   "created_at": "2026-09-14T07:46:03Z"
+  },
+  {
+   "number": 2446,
+   "created_at": "2025-02-27T18:35:28Z"
+  },
+  {
+   "number": 4551,
+   "created_at": "2026-06-11T00:24:39Z"
+  },
+  {
+   "number": 2786,
+   "created_at": "2025-05-26T09:35:13Z"
+  },
+  {
+   "number": 3090,
+   "created_at": "2025-08-09T23:19:07Z"
+  },
+  {
+   "number": 4007,
+   "created_at": "2026-03-09T01:03:22Z"
+  },
+  {
+   "number": 4151,
+   "created_at": "2026-04-11T08:14:42Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "CrossPaste/crosspaste-desktop",
+  "databaseId": 719646468,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
+  "createdAt": "2023-11-16T15:55:19Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 2403
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "clipboard"
+     }
+    },
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "desktop-application"
+     }
+    },
+    {
+     "topic": {
+      "name": "compose-desktop"
+     }
+    },
+    {
+     "topic": {
+      "name": "pasteboard"
+     }
+    },
+    {
+     "topic": {
+      "name": "sync"
+     }
+    },
+    {
+     "topic": {
+      "name": "clipboard-history"
+     }
+    },
+    {
+     "topic": {
+      "name": "clipboard-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "clips"
+     }
+    },
+    {
+     "topic": {
+      "name": "copy-paste"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5fcfa6b1767157165df82e23064b4b27e1f257ed"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/719646468/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1274,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "Vivien60/Formation_OC_Symfony_P13_ecommerce-And-API",
+ "repo_id": 1203925090,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Vivien60/Formation_OC_Symfony_P13_ecommerce-And-API",
+  "databaseId": 1203925090,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-07T14:16:18Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 61
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d097cee7200c557e880e6b9dc010255cbee22082"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1203925090/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 61
+}

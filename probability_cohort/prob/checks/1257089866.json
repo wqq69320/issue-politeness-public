@@ -1,0 +1,101 @@
+{
+ "repo": "dkedar7/langstage-hermes",
+ "repo_id": 1257089866,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dkedar7/langstage-hermes",
+  "databaseId": 1257089866,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A self-improving reflection / skill-creation agent on LangGraph — the LangStage reference agent",
+  "createdAt": "2026-06-02T11:01:12Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 127
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "deepagents"
+     }
+    },
+    {
+     "topic": {
+      "name": "hermes"
+     }
+    },
+    {
+     "topic": {
+      "name": "langchain"
+     }
+    },
+    {
+     "topic": {
+      "name": "langgraph"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "reflection"
+     }
+    },
+    {
+     "topic": {
+      "name": "self-improving"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0f9e55deb6d52d6008f8907f42b7d3cbd0110dbb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1257089866/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 103
+}

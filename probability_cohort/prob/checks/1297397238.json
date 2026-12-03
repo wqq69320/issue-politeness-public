@@ -1,0 +1,50 @@
+{
+ "repo": "feel-flow/ff-dev-toolkit",
+ "repo_id": 1297397238,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "feel-flow/ff-dev-toolkit",
+  "databaseId": 1297397238,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI仕様駆動開発（AI-SDD）の公式実装 Claude Code プラグイン",
+  "createdAt": "2026-07-11T11:48:44Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 113
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a5bd05a6e9565ef1d253fe0565048f534e1ea495"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1297397238/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 107
+}

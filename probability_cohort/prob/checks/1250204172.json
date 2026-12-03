@@ -1,0 +1,66 @@
+{
+ "repo": "langfuse/claude-observability-plugin",
+ "repo_id": 1250204172,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 26
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "langfuse/claude-observability-plugin",
+  "databaseId": 1250204172,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Trace Claude Code AI coding assistant conversations, user inputs, and tool usage with Langfuse for comprehensive observability.",
+  "createdAt": "2026-05-26T12:03:30Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 34
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "langfuse"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b1619f994240ad49de4a97caa01d7d7853944fc0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1250204172/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

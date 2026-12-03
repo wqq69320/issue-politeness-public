@@ -1,0 +1,475 @@
+{
+ "repo": "RimSort/RimSort",
+ "repo_id": 598401026,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 434,
+ "quarter_counts": {
+  "2025Q1": 13,
+  "2025Q2": 46,
+  "2025Q3": 136,
+  "2025Q4": 40,
+  "2026Q1": 49,
+  "2026Q2": 56,
+  "2026Q3": 62
+ },
+ "pi_issue_given_repo": 0.2304147465437788,
+ "selected": [
+  {
+   "number": 1085,
+   "created_at": "2025-07-29T00:29:19Z"
+  },
+  {
+   "number": 2450,
+   "created_at": "2026-09-17T13:44:13Z"
+  },
+  {
+   "number": 2420,
+   "created_at": "2026-09-08T12:23:41Z"
+  },
+  {
+   "number": 2475,
+   "created_at": "2026-09-23T21:40:58Z"
+  },
+  {
+   "number": 2188,
+   "created_at": "2026-06-16T23:47:22Z"
+  },
+  {
+   "number": 2074,
+   "created_at": "2026-06-02T16:52:26Z"
+  },
+  {
+   "number": 2395,
+   "created_at": "2026-08-29T01:28:48Z"
+  },
+  {
+   "number": 1158,
+   "created_at": "2025-08-07T21:05:09Z"
+  },
+  {
+   "number": 749,
+   "created_at": "2025-01-19T13:27:20Z"
+  },
+  {
+   "number": 1051,
+   "created_at": "2025-07-20T06:57:48Z"
+  },
+  {
+   "number": 1122,
+   "created_at": "2025-08-01T18:03:07Z"
+  },
+  {
+   "number": 2341,
+   "created_at": "2026-07-28T15:53:03Z"
+  },
+  {
+   "number": 2417,
+   "created_at": "2026-09-07T17:18:18Z"
+  },
+  {
+   "number": 2553,
+   "created_at": "2026-10-19T20:15:26Z"
+  },
+  {
+   "number": 1139,
+   "created_at": "2025-08-03T22:00:27Z"
+  },
+  {
+   "number": 1441,
+   "created_at": "2025-10-30T18:20:36Z"
+  },
+  {
+   "number": 1029,
+   "created_at": "2025-07-16T14:29:24Z"
+  },
+  {
+   "number": 1541,
+   "created_at": "2025-12-03T11:49:21Z"
+  },
+  {
+   "number": 980,
+   "created_at": "2025-07-02T21:48:19Z"
+  },
+  {
+   "number": 1674,
+   "created_at": "2026-01-02T09:51:14Z"
+  },
+  {
+   "number": 1741,
+   "created_at": "2026-01-26T11:02:30Z"
+  },
+  {
+   "number": 2174,
+   "created_at": "2026-06-15T02:46:01Z"
+  },
+  {
+   "number": 1047,
+   "created_at": "2025-07-19T21:12:52Z"
+  },
+  {
+   "number": 2492,
+   "created_at": "2026-10-01T00:06:53Z"
+  },
+  {
+   "number": 2059,
+   "created_at": "2026-05-31T22:57:57Z"
+  },
+  {
+   "number": 2452,
+   "created_at": "2026-09-17T20:48:28Z"
+  },
+  {
+   "number": 1043,
+   "created_at": "2025-07-19T16:41:22Z"
+  },
+  {
+   "number": 1150,
+   "created_at": "2025-08-06T17:55:56Z"
+  },
+  {
+   "number": 1757,
+   "created_at": "2026-02-08T07:33:15Z"
+  },
+  {
+   "number": 1699,
+   "created_at": "2026-01-12T01:22:29Z"
+  },
+  {
+   "number": 1268,
+   "created_at": "2025-08-30T10:27:27Z"
+  },
+  {
+   "number": 1339,
+   "created_at": "2025-09-18T02:33:45Z"
+  },
+  {
+   "number": 1328,
+   "created_at": "2025-09-15T23:22:17Z"
+  },
+  {
+   "number": 1061,
+   "created_at": "2025-07-21T12:16:54Z"
+  },
+  {
+   "number": 1095,
+   "created_at": "2025-07-29T19:08:33Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2025-02-26T15:57:24Z"
+  },
+  {
+   "number": 2325,
+   "created_at": "2026-07-20T03:00:01Z"
+  },
+  {
+   "number": 2584,
+   "created_at": "2026-10-26T21:03:37Z"
+  },
+  {
+   "number": 2266,
+   "created_at": "2026-06-26T21:12:04Z"
+  },
+  {
+   "number": 1882,
+   "created_at": "2026-04-03T14:40:15Z"
+  },
+  {
+   "number": 1676,
+   "created_at": "2026-01-03T07:00:41Z"
+  },
+  {
+   "number": 1229,
+   "created_at": "2025-08-19T00:39:25Z"
+  },
+  {
+   "number": 1027,
+   "created_at": "2025-07-16T10:51:40Z"
+  },
+  {
+   "number": 1261,
+   "created_at": "2025-08-29T00:11:54Z"
+  },
+  {
+   "number": 2305,
+   "created_at": "2026-07-11T03:14:23Z"
+  },
+  {
+   "number": 1145,
+   "created_at": "2025-08-05T18:13:50Z"
+  },
+  {
+   "number": 2496,
+   "created_at": "2026-10-02T01:50:25Z"
+  },
+  {
+   "number": 1640,
+   "created_at": "2025-12-28T03:12:41Z"
+  },
+  {
+   "number": 2313,
+   "created_at": "2026-07-14T20:08:15Z"
+  },
+  {
+   "number": 2458,
+   "created_at": "2026-09-21T05:29:01Z"
+  },
+  {
+   "number": 2130,
+   "created_at": "2026-06-10T17:38:03Z"
+  },
+  {
+   "number": 1091,
+   "created_at": "2025-07-29T17:20:41Z"
+  },
+  {
+   "number": 1013,
+   "created_at": "2025-07-14T15:33:33Z"
+  },
+  {
+   "number": 1632,
+   "created_at": "2025-12-25T20:26:15Z"
+  },
+  {
+   "number": 1587,
+   "created_at": "2025-12-11T22:28:52Z"
+  },
+  {
+   "number": 954,
+   "created_at": "2025-06-25T09:40:20Z"
+  },
+  {
+   "number": 2308,
+   "created_at": "2026-07-13T05:28:50Z"
+  },
+  {
+   "number": 2372,
+   "created_at": "2026-08-19T22:27:28Z"
+  },
+  {
+   "number": 814,
+   "created_at": "2025-03-30T17:21:14Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2026-05-23T17:40:10Z"
+  },
+  {
+   "number": 1784,
+   "created_at": "2026-02-18T02:12:03Z"
+  },
+  {
+   "number": 1932,
+   "created_at": "2026-05-03T09:59:19Z"
+  },
+  {
+   "number": 1170,
+   "created_at": "2025-08-09T09:09:38Z"
+  },
+  {
+   "number": 1010,
+   "created_at": "2025-07-14T00:39:43Z"
+  },
+  {
+   "number": 992,
+   "created_at": "2025-07-10T11:17:38Z"
+  },
+  {
+   "number": 1023,
+   "created_at": "2025-07-15T15:46:32Z"
+  },
+  {
+   "number": 1216,
+   "created_at": "2025-08-16T00:10:53Z"
+  },
+  {
+   "number": 867,
+   "created_at": "2025-05-15T16:34:27Z"
+  },
+  {
+   "number": 1082,
+   "created_at": "2025-07-28T10:33:34Z"
+  },
+  {
+   "number": 2323,
+   "created_at": "2026-07-19T06:47:49Z"
+  },
+  {
+   "number": 909,
+   "created_at": "2025-06-13T06:09:50Z"
+  },
+  {
+   "number": 2504,
+   "created_at": "2026-10-04T13:31:48Z"
+  },
+  {
+   "number": 1276,
+   "created_at": "2025-09-02T20:59:54Z"
+  },
+  {
+   "number": 1697,
+   "created_at": "2026-01-11T09:44:20Z"
+  },
+  {
+   "number": 1152,
+   "created_at": "2025-08-07T00:55:19Z"
+  },
+  {
+   "number": 2484,
+   "created_at": "2026-09-29T01:02:43Z"
+  },
+  {
+   "number": 1423,
+   "created_at": "2025-10-25T19:35:57Z"
+  },
+  {
+   "number": 940,
+   "created_at": "2025-06-20T00:55:17Z"
+  },
+  {
+   "number": 1121,
+   "created_at": "2025-08-01T16:07:49Z"
+  },
+  {
+   "number": 1253,
+   "created_at": "2025-08-27T04:46:21Z"
+  },
+  {
+   "number": 2245,
+   "created_at": "2026-06-24T21:10:02Z"
+  },
+  {
+   "number": 1531,
+   "created_at": "2025-12-01T11:19:20Z"
+  },
+  {
+   "number": 2169,
+   "created_at": "2026-06-14T08:30:58Z"
+  },
+  {
+   "number": 2343,
+   "created_at": "2026-07-29T14:23:26Z"
+  },
+  {
+   "number": 1977,
+   "created_at": "2026-05-21T15:29:34Z"
+  },
+  {
+   "number": 2153,
+   "created_at": "2026-06-11T19:57:09Z"
+  },
+  {
+   "number": 1644,
+   "created_at": "2025-12-28T16:28:36Z"
+  },
+  {
+   "number": 1698,
+   "created_at": "2026-01-11T11:25:43Z"
+  },
+  {
+   "number": 1688,
+   "created_at": "2026-01-06T14:02:36Z"
+  },
+  {
+   "number": 1086,
+   "created_at": "2025-07-29T15:39:07Z"
+  },
+  {
+   "number": 1296,
+   "created_at": "2025-09-06T15:43:27Z"
+  },
+  {
+   "number": 1201,
+   "created_at": "2025-08-12T04:11:16Z"
+  },
+  {
+   "number": 2353,
+   "created_at": "2026-08-08T11:02:39Z"
+  },
+  {
+   "number": 1243,
+   "created_at": "2025-08-24T16:27:40Z"
+  },
+  {
+   "number": 931,
+   "created_at": "2025-06-18T12:27:51Z"
+  },
+  {
+   "number": 1034,
+   "created_at": "2025-07-18T12:38:05Z"
+  },
+  {
+   "number": 1037,
+   "created_at": "2025-07-19T04:50:49Z"
+  },
+  {
+   "number": 1794,
+   "created_at": "2026-02-23T23:00:34Z"
+  },
+  {
+   "number": 2578,
+   "created_at": "2026-10-24T23:39:16Z"
+  },
+  {
+   "number": 1200,
+   "created_at": "2025-08-11T16:26:25Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "RimSort/RimSort",
+  "databaseId": 598401026,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "RimSort is an open source mod manager for the video game RimWorld. There is support for Linux, Mac, and Windows, built from the ground up to be a reliable, community-managed alternative to RimPy Mod Manager.",
+  "createdAt": "2023-02-07T02:53:43Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 818
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "mod-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "mods"
+     }
+    },
+    {
+     "topic": {
+      "name": "rimworld"
+     }
+    },
+    {
+     "topic": {
+      "name": "sorting"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a5e5eec1d5c394cde949f0fd157c876aa1911578"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/598401026/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 491,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

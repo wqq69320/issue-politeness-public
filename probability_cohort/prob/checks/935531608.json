@@ -1,0 +1,46 @@
+{
+ "repo": "best-collaborators/minishell",
+ "repo_id": 935531608,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 935531608,
+  "nameWithOwner": "best-collaborators/minishell",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-19T15:44:31Z",
+  "description": "minsh",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8c8b0d83835915c6d2ad73d6ea7dbb889b30423"
+   }
+  },
+  "recent": {
+   "totalCount": 32
+  }
+ },
+ "frame_path": "screen-cache-v1/935531608/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32
+}

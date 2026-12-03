@@ -1,0 +1,50 @@
+{
+ "repo": "craftlinks/Notebook",
+ "repo_id": 1001042219,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "craftlinks/Notebook",
+  "databaseId": 1001042219,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Knowledgebase, Projects, Notes",
+  "createdAt": "2025-06-12T18:10:13Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 488
+  },
+  "primaryLanguage": {
+   "name": "LLVM"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c8161a40c2c76382834550670b4a3af5e689ba10"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1001042219/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 181
+}

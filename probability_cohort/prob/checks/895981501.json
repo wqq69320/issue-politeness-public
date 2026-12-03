@@ -1,0 +1,17 @@
+{
+ "repo": "hovanhoa/upptime",
+ "repo_id": 895981501,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "hovanhoa/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/hovanhoa/upptime",
+  "evidence_urls": [
+   "https://github.com/hovanhoa/upptime/issues/54",
+   "https://github.com/hovanhoa/upptime/issues/163",
+   "https://github.com/hovanhoa/upptime/issues/162"
+  ]
+ }
+}

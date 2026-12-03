@@ -1,0 +1,37 @@
+{
+ "repo": "kosmikus/lhs2tex",
+ "repo_id": 1056525,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1056525,
+  "nameWithOwner": "kosmikus/lhs2tex",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2010-11-06T10:57:20Z",
+  "description": "Preprocessor for typesetting Haskell sources with LaTeX ",
+  "primaryLanguage": {
+   "name": "Haskell"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "031efb894d4ded0151438b24faaa45c1d6dccd1e"
+   }
+  },
+  "recent": {
+   "totalCount": 11
+  }
+ }
+}

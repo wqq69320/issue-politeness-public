@@ -1,0 +1,452 @@
+{
+ "repo": "ihmily/DouyinLiveRecorder",
+ "repo_id": 667354736,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 119,
+ "quarter_counts": {
+  "2025Q1": 33,
+  "2025Q2": 24,
+  "2025Q3": 17,
+  "2025Q4": 26,
+  "2026Q1": 7,
+  "2026Q2": 5,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 0.8403361344537815,
+ "selected": [
+  {
+   "number": 1416,
+   "created_at": "2026-04-28T12:51:43Z"
+  },
+  {
+   "number": 1339,
+   "created_at": "2025-12-20T12:03:02Z"
+  },
+  {
+   "number": 1411,
+   "created_at": "2026-04-22T02:55:37Z"
+  },
+  {
+   "number": 1287,
+   "created_at": "2025-11-08T11:42:22Z"
+  },
+  {
+   "number": 1078,
+   "created_at": "2025-05-26T06:45:40Z"
+  },
+  {
+   "number": 1112,
+   "created_at": "2025-06-22T19:06:35Z"
+  },
+  {
+   "number": 1090,
+   "created_at": "2025-06-05T07:54:01Z"
+  },
+  {
+   "number": 1206,
+   "created_at": "2025-09-11T08:11:20Z"
+  },
+  {
+   "number": 1461,
+   "created_at": "2026-09-12T15:26:55Z"
+  },
+  {
+   "number": 1215,
+   "created_at": "2025-09-25T04:40:02Z"
+  },
+  {
+   "number": 1320,
+   "created_at": "2025-11-29T19:34:18Z"
+  },
+  {
+   "number": 1363,
+   "created_at": "2026-01-17T13:52:18Z"
+  },
+  {
+   "number": 1074,
+   "created_at": "2025-05-21T10:03:37Z"
+  },
+  {
+   "number": 1026,
+   "created_at": "2025-04-02T15:14:54Z"
+  },
+  {
+   "number": 1088,
+   "created_at": "2025-06-02T05:17:58Z"
+  },
+  {
+   "number": 1394,
+   "created_at": "2026-03-16T11:57:44Z"
+  },
+  {
+   "number": 1258,
+   "created_at": "2025-10-26T14:19:41Z"
+  },
+  {
+   "number": 1450,
+   "created_at": "2026-07-26T17:08:45Z"
+  },
+  {
+   "number": 1108,
+   "created_at": "2025-06-20T01:22:10Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2025-03-14T17:10:16Z"
+  },
+  {
+   "number": 1135,
+   "created_at": "2025-07-12T09:08:40Z"
+  },
+  {
+   "number": 1000,
+   "created_at": "2025-03-18T01:24:53Z"
+  },
+  {
+   "number": 990,
+   "created_at": "2025-03-14T12:13:34Z"
+  },
+  {
+   "number": 1101,
+   "created_at": "2025-06-11T16:58:58Z"
+  },
+  {
+   "number": 1142,
+   "created_at": "2025-07-17T02:39:03Z"
+  },
+  {
+   "number": 1085,
+   "created_at": "2025-05-31T22:59:19Z"
+  },
+  {
+   "number": 1297,
+   "created_at": "2025-11-21T08:59:34Z"
+  },
+  {
+   "number": 1197,
+   "created_at": "2025-08-31T09:58:01Z"
+  },
+  {
+   "number": 881,
+   "created_at": "2025-01-18T16:43:55Z"
+  },
+  {
+   "number": 953,
+   "created_at": "2025-02-27T10:10:43Z"
+  },
+  {
+   "number": 1302,
+   "created_at": "2025-11-26T14:22:05Z"
+  },
+  {
+   "number": 1025,
+   "created_at": "2025-04-01T17:25:51Z"
+  },
+  {
+   "number": 1261,
+   "created_at": "2025-10-27T10:35:31Z"
+  },
+  {
+   "number": 1065,
+   "created_at": "2025-05-14T06:39:31Z"
+  },
+  {
+   "number": 1453,
+   "created_at": "2026-08-03T15:31:26Z"
+  },
+  {
+   "number": 1144,
+   "created_at": "2025-07-18T06:30:32Z"
+  },
+  {
+   "number": 1150,
+   "created_at": "2025-07-22T06:42:09Z"
+  },
+  {
+   "number": 924,
+   "created_at": "2025-02-11T19:12:38Z"
+  },
+  {
+   "number": 1250,
+   "created_at": "2025-10-21T16:01:47Z"
+  },
+  {
+   "number": 936,
+   "created_at": "2025-02-19T13:49:06Z"
+  },
+  {
+   "number": 945,
+   "created_at": "2025-02-22T01:54:22Z"
+  },
+  {
+   "number": 1279,
+   "created_at": "2025-11-05T12:31:14Z"
+  },
+  {
+   "number": 1342,
+   "created_at": "2025-12-21T15:29:58Z"
+  },
+  {
+   "number": 1451,
+   "created_at": "2026-07-31T04:12:12Z"
+  },
+  {
+   "number": 1474,
+   "created_at": "2026-10-17T11:35:06Z"
+  },
+  {
+   "number": 1048,
+   "created_at": "2025-04-30T03:51:48Z"
+  },
+  {
+   "number": 1272,
+   "created_at": "2025-11-02T11:49:23Z"
+  },
+  {
+   "number": 973,
+   "created_at": "2025-03-07T05:21:51Z"
+  },
+  {
+   "number": 885,
+   "created_at": "2025-01-21T10:35:39Z"
+  },
+  {
+   "number": 922,
+   "created_at": "2025-02-11T05:12:25Z"
+  },
+  {
+   "number": 1313,
+   "created_at": "2025-11-27T10:16:12Z"
+  },
+  {
+   "number": 1244,
+   "created_at": "2025-10-14T19:21:56Z"
+  },
+  {
+   "number": 1446,
+   "created_at": "2026-07-10T06:04:10Z"
+  },
+  {
+   "number": 1294,
+   "created_at": "2025-11-13T11:22:52Z"
+  },
+  {
+   "number": 971,
+   "created_at": "2025-03-07T02:50:24Z"
+  },
+  {
+   "number": 1046,
+   "created_at": "2025-04-23T06:33:25Z"
+  },
+  {
+   "number": 1111,
+   "created_at": "2025-06-22T06:45:54Z"
+  },
+  {
+   "number": 1432,
+   "created_at": "2026-05-20T23:18:28Z"
+  },
+  {
+   "number": 870,
+   "created_at": "2025-01-05T05:59:04Z"
+  },
+  {
+   "number": 1368,
+   "created_at": "2026-01-23T12:04:00Z"
+  },
+  {
+   "number": 989,
+   "created_at": "2025-03-14T08:21:54Z"
+  },
+  {
+   "number": 935,
+   "created_at": "2025-02-19T00:09:39Z"
+  },
+  {
+   "number": 1119,
+   "created_at": "2025-06-28T14:50:59Z"
+  },
+  {
+   "number": 1075,
+   "created_at": "2025-05-22T14:20:48Z"
+  },
+  {
+   "number": 1358,
+   "created_at": "2026-01-09T04:44:19Z"
+  },
+  {
+   "number": 880,
+   "created_at": "2025-01-15T09:32:34Z"
+  },
+  {
+   "number": 1109,
+   "created_at": "2025-06-20T15:28:08Z"
+  },
+  {
+   "number": 956,
+   "created_at": "2025-03-01T03:11:14Z"
+  },
+  {
+   "number": 1038,
+   "created_at": "2025-04-15T10:36:34Z"
+  },
+  {
+   "number": 1442,
+   "created_at": "2026-06-16T12:25:46Z"
+  },
+  {
+   "number": 954,
+   "created_at": "2025-02-27T11:58:04Z"
+  },
+  {
+   "number": 1387,
+   "created_at": "2026-03-03T15:43:29Z"
+  },
+  {
+   "number": 1221,
+   "created_at": "2025-09-28T11:26:40Z"
+  },
+  {
+   "number": 1031,
+   "created_at": "2025-04-12T12:45:26Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2025-02-07T11:26:58Z"
+  },
+  {
+   "number": 1020,
+   "created_at": "2025-03-28T04:57:22Z"
+  },
+  {
+   "number": 1004,
+   "created_at": "2025-03-19T06:00:56Z"
+  },
+  {
+   "number": 1168,
+   "created_at": "2025-08-06T07:34:39Z"
+  },
+  {
+   "number": 1203,
+   "created_at": "2025-09-05T14:55:59Z"
+  },
+  {
+   "number": 1362,
+   "created_at": "2026-01-14T16:56:46Z"
+  },
+  {
+   "number": 1349,
+   "created_at": "2025-12-26T14:48:44Z"
+  },
+  {
+   "number": 1251,
+   "created_at": "2025-10-22T14:15:39Z"
+  },
+  {
+   "number": 1032,
+   "created_at": "2025-04-13T07:22:29Z"
+  },
+  {
+   "number": 1270,
+   "created_at": "2025-11-01T12:55:42Z"
+  },
+  {
+   "number": 1159,
+   "created_at": "2025-07-29T13:49:40Z"
+  },
+  {
+   "number": 1226,
+   "created_at": "2025-10-04T15:23:27Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2025-02-25T15:57:18Z"
+  },
+  {
+   "number": 1218,
+   "created_at": "2025-09-26T16:18:00Z"
+  },
+  {
+   "number": 1205,
+   "created_at": "2025-09-11T06:04:49Z"
+  },
+  {
+   "number": 866,
+   "created_at": "2025-01-02T18:40:16Z"
+  },
+  {
+   "number": 1143,
+   "created_at": "2025-07-17T04:08:00Z"
+  },
+  {
+   "number": 1153,
+   "created_at": "2025-07-24T12:40:34Z"
+  },
+  {
+   "number": 1326,
+   "created_at": "2025-12-08T17:06:18Z"
+  },
+  {
+   "number": 1276,
+   "created_at": "2025-11-04T07:03:16Z"
+  },
+  {
+   "number": 998,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "number": 1053,
+   "created_at": "2025-05-06T12:33:51Z"
+  },
+  {
+   "number": 1439,
+   "created_at": "2026-06-12T10:30:37Z"
+  },
+  {
+   "number": 1336,
+   "created_at": "2025-12-17T12:44:47Z"
+  },
+  {
+   "number": 1236,
+   "created_at": "2025-10-13T02:02:37Z"
+  },
+  {
+   "number": 1047,
+   "created_at": "2025-04-24T22:06:36Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 667354736,
+  "nameWithOwner": "ihmily/DouyinLiveRecorder",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-07-17T10:11:12Z",
+  "description": "可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "add187f8d8c7ff7d231fcbee45cbb4f1ed247d3a"
+   }
+  },
+  "recent": {
+   "totalCount": 660
+  }
+ },
+ "frame_path": "screen-cache-v1/667354736/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 510,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

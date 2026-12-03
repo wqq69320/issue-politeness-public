@@ -1,0 +1,48 @@
+{
+ "repo": "Qubinode/qubinode_kvmhost_setup_collection",
+ "repo_id": 603518931,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 603518931,
+  "nameWithOwner": "Qubinode/qubinode_kvmhost_setup_collection",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-02-18T18:56:52Z",
+  "description": "This Ansible Collection for Virtual Machines Setup provides a set of roles for configuring and managing KVM hosts in baremetal servers using RHEL-based Linux operating systems.",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "00687d0a4997993363afb55706600c1667f4e8a0"
+   }
+  },
+  "recent": {
+   "totalCount": 64
+  }
+ },
+ "frame_path": "screen-cache-v1/603518931/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 64
+}

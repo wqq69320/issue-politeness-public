@@ -1,0 +1,91 @@
+{
+ "repo": "RohanExploit/VishwaGuru",
+ "repo_id": 1118915162,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 61,
+  "2026Q2": 0,
+  "2026Q3": 10
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "RohanExploit/VishwaGuru",
+  "databaseId": 1118915162,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "VishwaGuru is an open source platform empowering India's youth to engage with democracy. It uses AI to simplify contacting representatives, filing grievances, and organizing community action. Built for India's languages and governance, it turns selfies and videos into real civic impact..",
+  "createdAt": "2025-12-18T13:17:32Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 109
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "civic-tech"
+     }
+    },
+    {
+     "topic": {
+      "name": "india"
+     }
+    },
+    {
+     "topic": {
+      "name": "public-service"
+     }
+    },
+    {
+     "topic": {
+      "name": "social-impact"
+     }
+    },
+    {
+     "topic": {
+      "name": "ecsoc26"
+     }
+    },
+    {
+     "topic": {
+      "name": "edulinkup"
+     }
+    },
+    {
+     "topic": {
+      "name": "elusoc"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3647285de56f2dbe2bd0eefeeed15499d151aea8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1118915162/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109
+}

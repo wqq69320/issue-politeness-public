@@ -1,0 +1,48 @@
+{
+ "repo": "VitruvianOS/Vitruvian",
+ "repo_id": 136705971,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 5,
+  "2026Q2": 5,
+  "2026Q3": 23
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 136705971,
+  "nameWithOwner": "VitruvianOS/Vitruvian",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-06-09T08:40:19Z",
+  "description": "Vitruvian is the human-centric Operating System.",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b541f661d836db91ff4e2fea55def7c4ab718ec0"
+   }
+  },
+  "recent": {
+   "totalCount": 217
+  }
+ },
+ "frame_path": "screen-cache-v1/136705971/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 174
+}

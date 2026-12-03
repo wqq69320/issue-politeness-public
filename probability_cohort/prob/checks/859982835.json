@@ -1,0 +1,48 @@
+{
+ "repo": "pixlie/PixlieAI",
+ "repo_id": 859982835,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 14,
+  "2025Q2": 17,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 859982835,
+  "nameWithOwner": "pixlie/PixlieAI",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-19T15:59:13Z",
+  "description": "Please check our new project with similar targets: https://github.com/pixlie/Pixlie",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d8027e20f68fc951429a88353c07e42c377b4c52"
+   }
+  },
+  "recent": {
+   "totalCount": 94
+  }
+ },
+ "frame_path": "screen-cache-v1/859982835/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 73
+}

@@ -1,0 +1,446 @@
+{
+ "window": {
+  "window_id": "2025Q4-04",
+  "stratum": "2025Q4",
+  "offset_minute": 91338,
+  "start": "2025-12-03T10:18:00Z",
+  "end_exclusive": "2025-12-03T10:19:00Z"
+ },
+ "rows": [
+  {
+   "repo": "apgyorfi/szkkk-monitor",
+   "number": 1484,
+   "issue_id": 3689522010,
+   "created_at": "2025-12-03T10:18:00Z"
+  },
+  {
+   "repo": "elysiajs/opentelemetry",
+   "number": 62,
+   "issue_id": 3689522016,
+   "created_at": "2025-12-03T10:18:00Z"
+  },
+  {
+   "repo": "mtrojnar/osslsigncode",
+   "number": 472,
+   "issue_id": 3689522042,
+   "created_at": "2025-12-03T10:18:00Z"
+  },
+  {
+   "repo": "Umer-ATU/Iac-For-DevOps-Pipeline---CloundFormation-Lab-Work-1",
+   "number": 3,
+   "issue_id": 3689522120,
+   "created_at": "2025-12-03T10:18:01Z"
+  },
+  {
+   "repo": "SoftwareFactoryDev/CodeGenExtensionBackend",
+   "number": 25,
+   "issue_id": 3689522134,
+   "created_at": "2025-12-03T10:18:01Z"
+  },
+  {
+   "repo": "vereis/blog-2",
+   "number": 4,
+   "issue_id": 3689522168,
+   "created_at": "2025-12-03T10:18:02Z"
+  },
+  {
+   "repo": "RWB0104/RWB0104.github.io",
+   "number": 9249,
+   "issue_id": 3689522327,
+   "created_at": "2025-12-03T10:18:05Z"
+  },
+  {
+   "repo": "Steinbeck-Lab/coconut",
+   "number": 714,
+   "issue_id": 3689522303,
+   "created_at": "2025-12-03T10:18:05Z"
+  },
+  {
+   "repo": "2ndalpha/gasmask",
+   "number": 224,
+   "issue_id": 3689522331,
+   "created_at": "2025-12-03T10:18:05Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 12534,
+   "issue_id": 3689522324,
+   "created_at": "2025-12-03T10:18:05Z"
+  },
+  {
+   "repo": "asciidoctor/asciidoctor-maven-plugin",
+   "number": 1081,
+   "issue_id": 3689522370,
+   "created_at": "2025-12-03T10:18:06Z"
+  },
+  {
+   "repo": "microsoft/winget-cli",
+   "number": 5907,
+   "issue_id": 3689522396,
+   "created_at": "2025-12-03T10:18:06Z"
+  },
+  {
+   "repo": "Shuudy/seenit",
+   "number": 43,
+   "issue_id": 3689522407,
+   "created_at": "2025-12-03T10:18:06Z"
+  },
+  {
+   "repo": "k-foo/furima-29074",
+   "number": 25,
+   "issue_id": 3689522447,
+   "created_at": "2025-12-03T10:18:07Z"
+  },
+  {
+   "repo": "apecloud/kubeblocks-addons",
+   "number": 2296,
+   "issue_id": 3693098509,
+   "created_at": "2025-12-03T10:18:08Z"
+  },
+  {
+   "repo": "olibrian/obrian_uptime",
+   "number": 1169,
+   "issue_id": 3689522593,
+   "created_at": "2025-12-03T10:18:09Z"
+  },
+  {
+   "repo": "open-telemetry/opentelemetry-dotnet-contrib",
+   "number": 3584,
+   "issue_id": 3689522591,
+   "created_at": "2025-12-03T10:18:09Z"
+  },
+  {
+   "repo": "qualcomm-linux/kernel",
+   "number": 117,
+   "issue_id": 3689522831,
+   "created_at": "2025-12-03T10:18:10Z"
+  },
+  {
+   "repo": "NBISweden/psc-atlas",
+   "number": 64,
+   "issue_id": 3689522751,
+   "created_at": "2025-12-03T10:18:10Z"
+  },
+  {
+   "repo": "vllm-project/llm-compressor",
+   "number": 2090,
+   "issue_id": 3689523178,
+   "created_at": "2025-12-03T10:18:13Z"
+  },
+  {
+   "repo": "polkadot-api/delegit-xyz",
+   "number": 286,
+   "issue_id": 3689523238,
+   "created_at": "2025-12-03T10:18:14Z"
+  },
+  {
+   "repo": "stefanpejcic/OpenPanel",
+   "number": 799,
+   "issue_id": 3689523241,
+   "created_at": "2025-12-03T10:18:15Z"
+  },
+  {
+   "repo": "webcompat/web-bugs",
+   "number": 192963,
+   "issue_id": 3689523318,
+   "created_at": "2025-12-03T10:18:16Z"
+  },
+  {
+   "repo": "virtual-labs/bugs-virtual-labs",
+   "number": 12599,
+   "issue_id": 3689523303,
+   "created_at": "2025-12-03T10:18:16Z"
+  },
+  {
+   "repo": "nicolas-hegerle/P02_Plan_your_trip",
+   "number": 1,
+   "issue_id": 3689523349,
+   "created_at": "2025-12-03T10:18:16Z"
+  },
+  {
+   "repo": "terraform-aws-modules/terraform-aws-route53",
+   "number": 130,
+   "issue_id": 3689523386,
+   "created_at": "2025-12-03T10:18:17Z"
+  },
+  {
+   "repo": "alibaba/ROLL",
+   "number": 274,
+   "issue_id": 3689523420,
+   "created_at": "2025-12-03T10:18:18Z"
+  },
+  {
+   "repo": "ASETML/gitjournal-commit",
+   "number": 7,
+   "issue_id": 3689523508,
+   "created_at": "2025-12-03T10:18:20Z"
+  },
+  {
+   "repo": "PapLabros/AtomWorks",
+   "number": 138,
+   "issue_id": 3689523609,
+   "created_at": "2025-12-03T10:18:21Z"
+  },
+  {
+   "repo": "snowflakedb/ArcticInference",
+   "number": 227,
+   "issue_id": 3689523566,
+   "created_at": "2025-12-03T10:18:21Z"
+  },
+  {
+   "repo": "peereeeet/BACKEND-PROYECTO-EA",
+   "number": 36,
+   "issue_id": 3689523686,
+   "created_at": "2025-12-03T10:18:23Z"
+  },
+  {
+   "repo": "ohmysmtp/status",
+   "number": 1189,
+   "issue_id": 3689524143,
+   "created_at": "2025-12-03T10:18:26Z"
+  },
+  {
+   "repo": "deerwalkrnd/status",
+   "number": 2800,
+   "issue_id": 3689524164,
+   "created_at": "2025-12-03T10:18:26Z"
+  },
+  {
+   "repo": "edubart/webcm",
+   "number": 17,
+   "issue_id": 3689524128,
+   "created_at": "2025-12-03T10:18:26Z"
+  },
+  {
+   "repo": "Sinotrade/Shioaji",
+   "number": 182,
+   "issue_id": 3689524178,
+   "created_at": "2025-12-03T10:18:27Z"
+  },
+  {
+   "repo": "Ladydaid/image-enhancement",
+   "number": 13,
+   "issue_id": 3689524528,
+   "created_at": "2025-12-03T10:18:28Z"
+  },
+  {
+   "repo": "nthirukachi/skills-expand-your-team-with-copilot",
+   "number": 1,
+   "issue_id": 3689524650,
+   "created_at": "2025-12-03T10:18:30Z"
+  },
+  {
+   "repo": "daddybannk/uptime",
+   "number": 918,
+   "issue_id": 3689524736,
+   "created_at": "2025-12-03T10:18:31Z"
+  },
+  {
+   "repo": "vywwh46q45-alt/discussion",
+   "number": 1,
+   "issue_id": 3689524696,
+   "created_at": "2025-12-03T10:18:31Z"
+  },
+  {
+   "repo": "Anais-RV/atmos",
+   "number": 38,
+   "issue_id": 3689524688,
+   "created_at": "2025-12-03T10:18:31Z"
+  },
+  {
+   "repo": "dependabot/dependabot-core",
+   "number": 13697,
+   "issue_id": 3689524832,
+   "created_at": "2025-12-03T10:18:33Z"
+  },
+  {
+   "repo": "razorpay/razorpay-flutter",
+   "number": 468,
+   "issue_id": 3689524891,
+   "created_at": "2025-12-03T10:18:34Z"
+  },
+  {
+   "repo": "kirodotdev/Kiro",
+   "number": 4171,
+   "issue_id": 3689524913,
+   "created_at": "2025-12-03T10:18:35Z"
+  },
+  {
+   "repo": "prasad-vittalapura/reposync-vscode-usage",
+   "number": 2,
+   "issue_id": 3689525016,
+   "created_at": "2025-12-03T10:18:36Z"
+  },
+  {
+   "repo": "DSWGlobal/dsw-test",
+   "number": 8600,
+   "issue_id": 3689524970,
+   "created_at": "2025-12-03T10:18:36Z"
+  },
+  {
+   "repo": "MetteMunch/can-i-borrow",
+   "number": 3,
+   "issue_id": 3689525050,
+   "created_at": "2025-12-03T10:18:37Z"
+  },
+  {
+   "repo": "phoenix7750/iptv",
+   "number": 1,
+   "issue_id": 3689525079,
+   "created_at": "2025-12-03T10:18:38Z"
+  },
+  {
+   "repo": "cx4711/compile",
+   "number": 14,
+   "issue_id": 3689525201,
+   "created_at": "2025-12-03T10:18:39Z"
+  },
+  {
+   "repo": "lh3/minimap2",
+   "number": 1337,
+   "issue_id": 3689525183,
+   "created_at": "2025-12-03T10:18:39Z"
+  },
+  {
+   "repo": "worldbank/GeoE3",
+   "number": 172,
+   "issue_id": 3689525268,
+   "created_at": "2025-12-03T10:18:41Z"
+  },
+  {
+   "repo": "TingluoHuang/proxy-test",
+   "number": 156106,
+   "issue_id": 3689525481,
+   "created_at": "2025-12-03T10:18:43Z"
+  },
+  {
+   "repo": "christianbakke/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 3689525472,
+   "created_at": "2025-12-03T10:18:43Z"
+  },
+  {
+   "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+   "number": 20633,
+   "issue_id": 3689525500,
+   "created_at": "2025-12-03T10:18:43Z"
+  },
+  {
+   "repo": "mrvinceo/ocaUptime",
+   "number": 1432,
+   "issue_id": 3689525609,
+   "created_at": "2025-12-03T10:18:45Z"
+  },
+  {
+   "repo": "aybelatchane/mcp-server-terminal",
+   "number": 77,
+   "issue_id": 3689525695,
+   "created_at": "2025-12-03T10:18:46Z"
+  },
+  {
+   "repo": "Crazy-Marvin/upptime",
+   "number": 12298,
+   "issue_id": 3689525751,
+   "created_at": "2025-12-03T10:18:47Z"
+  },
+  {
+   "repo": "fwupd/fwupd",
+   "number": 9618,
+   "issue_id": 3689526126,
+   "created_at": "2025-12-03T10:18:49Z"
+  },
+  {
+   "repo": "freeipa/freeipa-webui",
+   "number": 1028,
+   "issue_id": 3689526103,
+   "created_at": "2025-12-03T10:18:49Z"
+  },
+  {
+   "repo": "racpast/SNIBypassGUI",
+   "number": 43,
+   "issue_id": 3689526100,
+   "created_at": "2025-12-03T10:18:49Z"
+  },
+  {
+   "repo": "peereeeet/BACKEND-PROYECTO-EA",
+   "number": 37,
+   "issue_id": 3689526182,
+   "created_at": "2025-12-03T10:18:50Z"
+  },
+  {
+   "repo": "qgis/QGIS",
+   "number": 64162,
+   "issue_id": 3689526189,
+   "created_at": "2025-12-03T10:18:50Z"
+  },
+  {
+   "repo": "NVIDIA-NeMo/Speech",
+   "number": 15140,
+   "issue_id": 3689526204,
+   "created_at": "2025-12-03T10:18:50Z"
+  },
+  {
+   "repo": "oxc-project/oxc",
+   "number": 16434,
+   "issue_id": 3689526242,
+   "created_at": "2025-12-03T10:18:51Z"
+  },
+  {
+   "repo": "yanaiela/papers-feed",
+   "number": 865,
+   "issue_id": 3689526227,
+   "created_at": "2025-12-03T10:18:51Z"
+  },
+  {
+   "repo": "yanaiela/papers-feed",
+   "number": 867,
+   "issue_id": 3689526230,
+   "created_at": "2025-12-03T10:18:51Z"
+  },
+  {
+   "repo": "yanaiela/papers-feed",
+   "number": 866,
+   "issue_id": 3689526228,
+   "created_at": "2025-12-03T10:18:51Z"
+  },
+  {
+   "repo": "opatiny/fawami",
+   "number": 45,
+   "issue_id": 3689526359,
+   "created_at": "2025-12-03T10:18:53Z"
+  },
+  {
+   "repo": "trsdn/learning-platform",
+   "number": 109,
+   "issue_id": 3689526348,
+   "created_at": "2025-12-03T10:18:53Z"
+  },
+  {
+   "repo": "elastic/kibana",
+   "number": 245047,
+   "issue_id": 3689526388,
+   "created_at": "2025-12-03T10:18:54Z"
+  },
+  {
+   "repo": "ethereum-optimism/docs",
+   "number": 1898,
+   "issue_id": 3689526543,
+   "created_at": "2025-12-03T10:18:56Z"
+  },
+  {
+   "repo": "MetteMunch/can-i-borrow",
+   "number": 4,
+   "issue_id": 3689526641,
+   "created_at": "2025-12-03T10:18:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-12-03T10:18:00Z",
+   "end_exclusive": "2025-12-03T10:19:00Z",
+   "total_count": 71,
+   "incomplete_results": false,
+   "enumerated": 71
+  }
+ ]
+}

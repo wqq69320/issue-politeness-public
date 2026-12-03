@@ -1,0 +1,48 @@
+{
+ "repo": "heymishy/skills-repo",
+ "repo_id": 1179647233,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "heymishy/skills-repo",
+  "databaseId": 1179647233,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-03-12T08:33:38Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 162
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0ee98bb63a8beb44a8ceb32d890fece70268d04e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1179647233/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 146
+}

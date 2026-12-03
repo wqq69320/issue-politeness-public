@@ -1,0 +1,188 @@
+{
+ "repo": "archcraft-os/archcraft",
+ "repo_id": 278865472,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 34,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 5,
+  "2025Q3": 1,
+  "2025Q4": 3,
+  "2026Q1": 8,
+  "2026Q2": 9,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 451,
+   "created_at": "2026-05-15T13:35:16Z"
+  },
+  {
+   "number": 430,
+   "created_at": "2025-06-23T08:20:14Z"
+  },
+  {
+   "number": 422,
+   "created_at": "2025-03-10T17:37:27Z"
+  },
+  {
+   "number": 444,
+   "created_at": "2026-01-26T12:50:38Z"
+  },
+  {
+   "number": 448,
+   "created_at": "2026-04-19T03:02:23Z"
+  },
+  {
+   "number": 436,
+   "created_at": "2025-12-15T21:42:59Z"
+  },
+  {
+   "number": 441,
+   "created_at": "2026-01-26T12:16:31Z"
+  },
+  {
+   "number": 454,
+   "created_at": "2026-06-07T08:21:28Z"
+  },
+  {
+   "number": 447,
+   "created_at": "2026-04-05T17:12:05Z"
+  },
+  {
+   "number": 445,
+   "created_at": "2026-02-04T15:01:16Z"
+  },
+  {
+   "number": 432,
+   "created_at": "2025-09-09T20:42:33Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2026-07-23T08:10:31Z"
+  },
+  {
+   "number": 429,
+   "created_at": "2025-06-05T23:15:21Z"
+  },
+  {
+   "number": 457,
+   "created_at": "2026-07-12T14:17:54Z"
+  },
+  {
+   "number": 421,
+   "created_at": "2025-02-14T21:51:03Z"
+  },
+  {
+   "number": 452,
+   "created_at": "2026-05-22T08:11:44Z"
+  },
+  {
+   "number": 428,
+   "created_at": "2025-05-16T16:44:45Z"
+  },
+  {
+   "number": 443,
+   "created_at": "2026-01-26T12:34:25Z"
+  },
+  {
+   "number": 420,
+   "created_at": "2025-01-19T20:27:50Z"
+  },
+  {
+   "number": 459,
+   "created_at": "2026-08-03T07:45:19Z"
+  },
+  {
+   "number": 435,
+   "created_at": "2025-11-27T23:17:44Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2026-01-26T12:32:24Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2026-04-05T17:10:28Z"
+  },
+  {
+   "number": 424,
+   "created_at": "2025-04-20T12:07:40Z"
+  },
+  {
+   "number": 434,
+   "created_at": "2025-11-09T06:36:46Z"
+  },
+  {
+   "number": 438,
+   "created_at": "2026-01-07T04:37:22Z"
+  },
+  {
+   "number": 455,
+   "created_at": "2026-06-14T21:40:31Z"
+  },
+  {
+   "number": 427,
+   "created_at": "2025-05-15T00:05:10Z"
+  },
+  {
+   "number": 453,
+   "created_at": "2026-06-06T16:53:09Z"
+  },
+  {
+   "number": 449,
+   "created_at": "2026-04-27T00:24:57Z"
+  },
+  {
+   "number": 439,
+   "created_at": "2026-01-26T11:56:00Z"
+  },
+  {
+   "number": 423,
+   "created_at": "2025-03-18T10:10:14Z"
+  },
+  {
+   "number": 440,
+   "created_at": "2026-01-26T12:08:38Z"
+  },
+  {
+   "number": 460,
+   "created_at": "2026-08-09T09:57:02Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 278865472,
+  "nameWithOwner": "archcraft-os/archcraft",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-07-11T13:19:01Z",
+  "description": "// Source : ISO",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "310a3cb83f20a70569c6ad0621e6d200f08fd6f3"
+   }
+  },
+  "recent": {
+   "totalCount": 45
+  }
+ },
+ "frame_path": "screen-cache-v1/278865472/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

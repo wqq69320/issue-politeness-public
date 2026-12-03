@@ -1,0 +1,17 @@
+{
+ "repo": "aie-python-26/enroll",
+ "repo_id": 1367588476,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "aie-python-26/enroll",
+  "exclude": true,
+  "reason": "Course enrollment desk; README instructs learners to open an issue to enroll.",
+  "url": "https://github.com/aie-python-26/enroll",
+  "evidence_urls": [
+   "https://github.com/aie-python-26/enroll/issues/312",
+   "https://github.com/aie-python-26/enroll/issues/323",
+   "https://github.com/aie-python-26/enroll/issues/322"
+  ]
+ }
+}

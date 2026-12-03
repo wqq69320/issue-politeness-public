@@ -1,0 +1,101 @@
+{
+ "repo": "owainlewis/awesome-artificial-intelligence",
+ "repo_id": 29906842,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 6,
+  "2026Q2": 5,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "owainlewis/awesome-artificial-intelligence",
+  "databaseId": 29906842,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.",
+  "createdAt": "2015-01-27T09:27:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "machine-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "machine-intelligence"
+     }
+    },
+    {
+     "topic": {
+      "name": "artificial-intelligence"
+     }
+    },
+    {
+     "topic": {
+      "name": "reinforcement-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "intelligent-systems"
+     }
+    },
+    {
+     "topic": {
+      "name": "deep-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "intelligent-machines"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "statistical-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "unsupervised-learning"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ab1c3cceef8ab906586505a7a7a293f434280862"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/29906842/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 17
+}

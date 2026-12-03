@@ -1,0 +1,50 @@
+{
+ "repo": "AndyMik90/Aperant",
+ "repo_id": 1110222585,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 157,
+  "2026Q1": 431,
+  "2026Q2": 9,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "AndyMik90/Aperant",
+  "databaseId": 1110222585,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Autonomous multi-session AI coding",
+  "createdAt": "2025-12-04T22:10:37Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 700
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "20250db069a849ab001ac6ab9e3e9779886ab9e2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1110222585/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 699
+}

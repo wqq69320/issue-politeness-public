@@ -1,0 +1,48 @@
+{
+ "repo": "augustas2/eldes",
+ "repo_id": 380330823,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 7,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 380330823,
+  "nameWithOwner": "augustas2/eldes",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-06-25T19:01:04Z",
+  "description": "Home Assistant custom component for Eldes Alarm system",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b3d715c78b65a9402aafb4ac016d6a67efe355a8"
+   }
+  },
+  "recent": {
+   "totalCount": 20
+  }
+ },
+ "frame_path": "screen-cache-v1/380330823/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 12
+}

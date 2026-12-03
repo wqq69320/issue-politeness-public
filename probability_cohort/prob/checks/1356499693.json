@@ -1,0 +1,46 @@
+{
+ "repo": "runhli/routine-vnet-e2e-spaincentral",
+ "repo_id": 1356499693,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "runhli/routine-vnet-e2e-spaincentral",
+  "databaseId": 1356499693,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Dedicated GitHub issue-event target for Routine VNet E2E tests in spaincentral.",
+  "createdAt": "2026-09-03T22:53:59Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1972
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a6e6989e3a4f7e0cc79a699067b2b791d78c548d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1356499693/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1186
+}

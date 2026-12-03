@@ -1,0 +1,457 @@
+{
+ "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+ "repo_id": 648877444,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 263,
+ "quarter_counts": {
+  "2025Q1": 11,
+  "2025Q2": 2,
+  "2025Q3": 22,
+  "2025Q4": 3,
+  "2026Q1": 151,
+  "2026Q2": 52,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": 0.38022813688212925,
+ "selected": [
+  {
+   "number": 693,
+   "created_at": "2026-03-23T13:08:09Z"
+  },
+  {
+   "number": 675,
+   "created_at": "2026-03-13T11:35:55Z"
+  },
+  {
+   "number": 452,
+   "created_at": "2025-08-05T11:07:15Z"
+  },
+  {
+   "number": 618,
+   "created_at": "2026-03-05T07:29:16Z"
+  },
+  {
+   "number": 506,
+   "created_at": "2026-02-12T15:35:16Z"
+  },
+  {
+   "number": 638,
+   "created_at": "2026-03-07T15:26:46Z"
+  },
+  {
+   "number": 765,
+   "created_at": "2026-03-29T17:57:44Z"
+  },
+  {
+   "number": 780,
+   "created_at": "2026-03-31T08:58:35Z"
+  },
+  {
+   "number": 714,
+   "created_at": "2026-03-24T08:57:33Z"
+  },
+  {
+   "number": 600,
+   "created_at": "2026-03-02T07:28:58Z"
+  },
+  {
+   "number": 630,
+   "created_at": "2026-03-05T07:31:19Z"
+  },
+  {
+   "number": 864,
+   "created_at": "2026-04-25T14:11:44Z"
+  },
+  {
+   "number": 338,
+   "created_at": "2025-04-26T07:08:53Z"
+  },
+  {
+   "number": 1093,
+   "created_at": "2026-10-25T19:41:03Z"
+  },
+  {
+   "number": 905,
+   "created_at": "2026-05-11T08:37:05Z"
+  },
+  {
+   "number": 574,
+   "created_at": "2026-02-27T14:19:15Z"
+  },
+  {
+   "number": 985,
+   "created_at": "2026-06-24T10:11:08Z"
+  },
+  {
+   "number": 801,
+   "created_at": "2026-04-06T08:29:06Z"
+  },
+  {
+   "number": 702,
+   "created_at": "2026-03-23T20:37:01Z"
+  },
+  {
+   "number": 788,
+   "created_at": "2026-04-03T11:45:31Z"
+  },
+  {
+   "number": 711,
+   "created_at": "2026-03-24T06:24:04Z"
+  },
+  {
+   "number": 889,
+   "created_at": "2026-04-30T09:18:27Z"
+  },
+  {
+   "number": 666,
+   "created_at": "2026-03-12T14:47:04Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2025-08-05T11:44:27Z"
+  },
+  {
+   "number": 700,
+   "created_at": "2026-03-23T20:30:19Z"
+  },
+  {
+   "number": 649,
+   "created_at": "2026-03-09T07:54:54Z"
+  },
+  {
+   "number": 572,
+   "created_at": "2026-02-27T14:13:04Z"
+  },
+  {
+   "number": 462,
+   "created_at": "2025-08-05T11:51:45Z"
+  },
+  {
+   "number": 885,
+   "created_at": "2026-04-29T16:27:49Z"
+  },
+  {
+   "number": 884,
+   "created_at": "2026-04-29T14:50:36Z"
+  },
+  {
+   "number": 807,
+   "created_at": "2026-04-07T10:31:38Z"
+  },
+  {
+   "number": 758,
+   "created_at": "2026-03-28T11:13:08Z"
+  },
+  {
+   "number": 701,
+   "created_at": "2026-03-23T20:34:01Z"
+  },
+  {
+   "number": 1016,
+   "created_at": "2026-08-08T14:59:48Z"
+  },
+  {
+   "number": 959,
+   "created_at": "2026-06-16T12:50:03Z"
+  },
+  {
+   "number": 723,
+   "created_at": "2026-03-24T11:56:46Z"
+  },
+  {
+   "number": 558,
+   "created_at": "2026-02-27T13:25:15Z"
+  },
+  {
+   "number": 450,
+   "created_at": "2025-08-05T09:59:49Z"
+  },
+  {
+   "number": 912,
+   "created_at": "2026-05-11T09:31:44Z"
+  },
+  {
+   "number": 914,
+   "created_at": "2026-05-11T11:05:57Z"
+  },
+  {
+   "number": 639,
+   "created_at": "2026-03-08T11:07:13Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2026-02-27T14:52:29Z"
+  },
+  {
+   "number": 751,
+   "created_at": "2026-03-27T08:54:28Z"
+  },
+  {
+   "number": 623,
+   "created_at": "2026-03-05T07:30:57Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2026-03-13T10:58:59Z"
+  },
+  {
+   "number": 731,
+   "created_at": "2026-03-25T08:24:08Z"
+  },
+  {
+   "number": 598,
+   "created_at": "2026-03-01T12:17:27Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-05-11T08:54:12Z"
+  },
+  {
+   "number": 599,
+   "created_at": "2026-03-02T07:17:57Z"
+  },
+  {
+   "number": 704,
+   "created_at": "2026-03-23T20:46:09Z"
+  },
+  {
+   "number": 539,
+   "created_at": "2026-02-17T08:18:17Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2025-02-12T12:50:23Z"
+  },
+  {
+   "number": 632,
+   "created_at": "2026-03-05T07:31:25Z"
+  },
+  {
+   "number": 706,
+   "created_at": "2026-03-24T05:30:45Z"
+  },
+  {
+   "number": 883,
+   "created_at": "2026-04-29T14:48:34Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2025-08-05T09:35:42Z"
+  },
+  {
+   "number": 468,
+   "created_at": "2025-08-05T11:59:17Z"
+  },
+  {
+   "number": 1038,
+   "created_at": "2026-09-08T10:11:03Z"
+  },
+  {
+   "number": 644,
+   "created_at": "2026-03-08T12:27:23Z"
+  },
+  {
+   "number": 646,
+   "created_at": "2026-03-08T13:47:59Z"
+  },
+  {
+   "number": 510,
+   "created_at": "2026-02-13T07:08:14Z"
+  },
+  {
+   "number": 641,
+   "created_at": "2026-03-08T11:41:36Z"
+  },
+  {
+   "number": 538,
+   "created_at": "2026-02-17T07:37:05Z"
+  },
+  {
+   "number": 1094,
+   "created_at": "2026-10-25T19:49:45Z"
+  },
+  {
+   "number": 802,
+   "created_at": "2026-04-06T09:32:37Z"
+  },
+  {
+   "number": 478,
+   "created_at": "2025-08-05T12:17:02Z"
+  },
+  {
+   "number": 656,
+   "created_at": "2026-03-12T07:36:34Z"
+  },
+  {
+   "number": 448,
+   "created_at": "2025-08-05T09:46:08Z"
+  },
+  {
+   "number": 563,
+   "created_at": "2026-02-27T13:53:10Z"
+  },
+  {
+   "number": 481,
+   "created_at": "2025-09-16T09:32:00Z"
+  },
+  {
+   "number": 697,
+   "created_at": "2026-03-23T20:13:55Z"
+  },
+  {
+   "number": 665,
+   "created_at": "2026-03-12T14:35:44Z"
+  },
+  {
+   "number": 627,
+   "created_at": "2026-03-05T07:31:09Z"
+  },
+  {
+   "number": 631,
+   "created_at": "2026-03-05T07:31:22Z"
+  },
+  {
+   "number": 734,
+   "created_at": "2026-03-25T10:22:03Z"
+  },
+  {
+   "number": 594,
+   "created_at": "2026-03-01T11:30:40Z"
+  },
+  {
+   "number": 804,
+   "created_at": "2026-04-06T14:39:45Z"
+  },
+  {
+   "number": 730,
+   "created_at": "2026-03-25T07:02:45Z"
+  },
+  {
+   "number": 606,
+   "created_at": "2026-03-02T09:39:42Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2025-02-20T13:28:55Z"
+  },
+  {
+   "number": 559,
+   "created_at": "2026-02-27T13:28:06Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-02-20T13:31:26Z"
+  },
+  {
+   "number": 562,
+   "created_at": "2026-02-27T13:45:52Z"
+  },
+  {
+   "number": 721,
+   "created_at": "2026-03-24T11:50:21Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2026-03-25T07:01:50Z"
+  },
+  {
+   "number": 710,
+   "created_at": "2026-03-24T06:07:08Z"
+  },
+  {
+   "number": 718,
+   "created_at": "2026-03-24T09:44:49Z"
+  },
+  {
+   "number": 474,
+   "created_at": "2025-08-05T12:09:28Z"
+  },
+  {
+   "number": 523,
+   "created_at": "2026-02-19T05:50:57Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2026-03-13T10:14:39Z"
+  },
+  {
+   "number": 797,
+   "created_at": "2026-04-04T13:37:19Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2026-02-27T15:13:09Z"
+  },
+  {
+   "number": 664,
+   "created_at": "2026-03-12T13:43:58Z"
+  },
+  {
+   "number": 779,
+   "created_at": "2026-03-31T08:57:14Z"
+  },
+  {
+   "number": 712,
+   "created_at": "2026-03-24T07:24:07Z"
+  },
+  {
+   "number": 1020,
+   "created_at": "2026-08-08T15:18:30Z"
+  },
+  {
+   "number": 629,
+   "created_at": "2026-03-05T07:31:16Z"
+  },
+  {
+   "number": 867,
+   "created_at": "2026-04-25T15:12:03Z"
+  },
+  {
+   "number": 624,
+   "created_at": "2026-03-05T07:31:00Z"
+  },
+  {
+   "number": 643,
+   "created_at": "2026-03-08T12:22:05Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 648877444,
+  "nameWithOwner": "Digital-Square-Tanzania/opensrp-client-chw",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-06-03T04:25:13Z",
+  "description": "Reference OpenSRP application for Community Health Workers (CHWs)",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "37cc46130aaf75985fd88079172890a40cba2e51"
+   }
+  },
+  "recent": {
+   "totalCount": 694
+  }
+ },
+ "frame_path": "screen-cache-v1/648877444/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 609,
+ "license_evidence": {
+  "spdx_id": "Apache-2.0",
+  "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+  "note": "Root project grant and README both specify Apache License, version 2.0.",
+  "source": "Manually inspected project grant",
+  "git_oid": "febcf5016416bfaa48ff3ad3022649e5ad75a8fa",
+  "evidence": "https://github.com/Digital-Square-Tanzania/opensrp-client-chw/blob/37cc46130aaf75985fd88079172890a40cba2e51/LICENSE"
+ }
+}

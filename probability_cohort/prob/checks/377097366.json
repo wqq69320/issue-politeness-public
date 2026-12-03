@@ -1,0 +1,101 @@
+{
+ "repo": "joinframework/join",
+ "repo_id": 377097366,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "joinframework/join",
+  "databaseId": 377097366,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A modular C++ network runtime framework for Linux.",
+  "createdAt": "2021-06-15T08:51:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 57
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "networking"
+     }
+    },
+    {
+     "topic": {
+      "name": "fabric"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "cpp"
+     }
+    },
+    {
+     "topic": {
+      "name": "netlink"
+     }
+    },
+    {
+     "topic": {
+      "name": "epoll"
+     }
+    },
+    {
+     "topic": {
+      "name": "multithreading"
+     }
+    },
+    {
+     "topic": {
+      "name": "reactor-pattern"
+     }
+    },
+    {
+     "topic": {
+      "name": "event-driven"
+     }
+    },
+    {
+     "topic": {
+      "name": "systems-programming"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "478cdafaa9a8a629d75ec2772874e99c1d561893"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/377097366/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 57
+}

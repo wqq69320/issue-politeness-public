@@ -1,0 +1,50 @@
+{
+ "repo": "CultureBotAI/HabitatMech",
+ "repo_id": 1332423493,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 366
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CultureBotAI/HabitatMech",
+  "databaseId": 1332423493,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Microbial habitat and environment knowledge base — GOLD, BacDive and PREGO harmonized onto ENVO/UBERON/FOODON-grounded records",
+  "createdAt": "2026-08-12T20:32:40Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1217
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "61edb3d0ae912e8f041378e669928051fbbd509e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1332423493/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1180
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "ToffelsKater/X4_VR",
+ "repo_id": 1388326895,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ToffelsKater/X4_VR",
+  "databaseId": 1388326895,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A mod that adds true stereoscopic VR with 6DOF head tracking to X4: Foundations, on any SteamVR (OpenVR) headset",
+  "createdAt": "2026-09-26T00:39:37Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 36
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7c3f9691797e03c858448e2e500aa654c6e2d8dd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1388326895/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

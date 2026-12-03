@@ -1,0 +1,50 @@
+{
+ "repo": "openSenseMap/openSenseMap",
+ "repo_id": 595609115,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 18,
+  "2026Q2": 7,
+  "2026Q3": 10
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "openSenseMap/openSenseMap",
+  "databaseId": 595609115,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The next version of openSenseMap",
+  "createdAt": "2023-01-31T12:49:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 280
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e35b5a55a9605b18632bfc4c365d26e010fd09a8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/595609115/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 182
+}

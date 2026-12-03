@@ -1,0 +1,48 @@
+{
+ "repo": "Teunozz/currere-web",
+ "repo_id": 1164894709,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Teunozz/currere-web",
+  "databaseId": 1164894709,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Running diary dashboard",
+  "createdAt": "2026-02-23T15:50:14Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 34
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5c934cbab2093d1f39ea35bc2313df39bc45ce37"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1164894709/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

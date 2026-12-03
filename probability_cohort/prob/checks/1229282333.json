@@ -1,0 +1,101 @@
+{
+ "repo": "scoutme/milk",
+ "repo_id": 1229282333,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "scoutme/milk",
+  "databaseId": 1229282333,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Switch models, not context. Terminal agent host that routes each prompt between a cheap primary and a deep escalation agent (local, Bedrock, Claude Code, aider, …) with full context handoff — plus tools, MCP, multi-agent workflows, persistent memory, loop detection, and milk eval.",
+  "createdAt": "2026-05-04T22:15:20Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 144
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent-evaluation"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "bubbletea"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "escalation"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "llama-cpp"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "719697fa0cc0e61498cdcbf59cec17a77d6dd309"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1229282333/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 108
+}

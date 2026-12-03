@@ -1,0 +1,101 @@
+{
+ "repo": "BlackRoad-Archive/security-audits",
+ "repo_id": 1122019020,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BlackRoad-Archive/security-audits",
+  "databaseId": 1122019020,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "security audits — Part of the BlackRoad OS ecosystem. Sovereign computing, edge AI, mesh networking. blackroad.io",
+  "createdAt": "2025-12-24T01:00:29Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1309
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "blackroad"
+     }
+    },
+    {
+     "topic": {
+      "name": "blackroad-security"
+     }
+    },
+    {
+     "topic": {
+      "name": "black-road"
+     }
+    },
+    {
+     "topic": {
+      "name": "cybersecurity"
+     }
+    },
+    {
+     "topic": {
+      "name": "infosec"
+     }
+    },
+    {
+     "topic": {
+      "name": "penetration-testing"
+     }
+    },
+    {
+     "topic": {
+      "name": "security-audit"
+     }
+    },
+    {
+     "topic": {
+      "name": "compliance"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    },
+    {
+     "topic": {
+      "name": "governance"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "adacf57c917755835e62881fab200fc253008bfa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1122019020/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

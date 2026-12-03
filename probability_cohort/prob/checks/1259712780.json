@@ -1,0 +1,81 @@
+{
+ "repo": "shadcn-labs/ogimagecn",
+ "repo_id": 1259712780,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 141
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "shadcn-labs/ogimagecn",
+  "databaseId": 1259712780,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Beautiful Open Graph image components, built on Satori. 100% Free, Zero config, one command setup.",
+  "createdAt": "2026-06-04T19:31:04Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 145
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "satori"
+     }
+    },
+    {
+     "topic": {
+      "name": "shadcn"
+     }
+    },
+    {
+     "topic": {
+      "name": "ogimage"
+     }
+    },
+    {
+     "topic": {
+      "name": "nextjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "17e3063be5f856ac5f5e2074e94f0a30ecc76905"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1259712780/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 143
+}

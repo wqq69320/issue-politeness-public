@@ -1,0 +1,48 @@
+{
+ "repo": "Abdel667/transition",
+ "repo_id": 916409296,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 916409296,
+  "nameWithOwner": "Abdel667/transition",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-14T03:14:05Z",
+  "description": "Transition is a modern new approach to transit planning. It's a web application to model, simulate and plan public transit and alternative transportation.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ff788c08f8a44a7b200b302a27b328c7480ede5e"
+   }
+  },
+  "recent": {
+   "totalCount": 47
+  }
+ },
+ "frame_path": "screen-cache-v1/916409296/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

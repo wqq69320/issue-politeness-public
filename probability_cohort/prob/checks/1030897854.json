@@ -1,0 +1,86 @@
+{
+ "repo": "aelassas/servy",
+ "repo_id": 1030897854,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 10,
+  "2025Q4": 14,
+  "2026Q1": 13,
+  "2026Q2": 16,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "aelassas/servy",
+  "databaseId": 1030897854,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Enterprise-Grade Windows Service Wrapper",
+  "createdAt": "2025-08-02T15:09:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 8247
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "servy"
+     }
+    },
+    {
+     "topic": {
+      "name": "service-wrapper"
+     }
+    },
+    {
+     "topic": {
+      "name": "service-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "watchdog"
+     }
+    },
+    {
+     "topic": {
+      "name": "nssm"
+     }
+    },
+    {
+     "topic": {
+      "name": "winsw"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows-service"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9764d1c815389073b208bdc0b3bc5347547cacad"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1030897854/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 7631
+}

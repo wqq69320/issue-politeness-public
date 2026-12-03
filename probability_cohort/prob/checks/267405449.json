@@ -1,0 +1,37 @@
+{
+ "repo": "binSaed/flutter_cached_pdfview",
+ "repo_id": 267405449,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 267405449,
+  "nameWithOwner": "binSaed/flutter_cached_pdfview",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-05-27T19:13:12Z",
+  "description": "Enhanced PDF view for Flutter.",
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4b5b58d20a2c251111e5b8614365e4b02c485da0"
+   }
+  },
+  "recent": {
+   "totalCount": 9
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "completed_minutes": 58,
+ "archive_rows": 1706,
+ "matches_by_name_number": 830,
+ "archive_only": 876,
+ "resolution": {
+  "issue_creation_outside_sampled_minutes": 46,
+  "repo_unavailable": 711,
+  "canonical_name_matches": 66,
+  "issue_unavailable": 53
+ },
+ "verified_omissions": []
+}

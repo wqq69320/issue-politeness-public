@@ -1,0 +1,51 @@
+{
+ "repo": "linuxdeepin/developer-center",
+ "repo_id": 33298620,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 49,
+  "2025Q2": 96,
+  "2025Q3": 104,
+  "2025Q4": 93,
+  "2026Q1": 112,
+  "2026Q2": 108,
+  "2026Q3": 121
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 33298620,
+  "nameWithOwner": "linuxdeepin/developer-center",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2015-04-02T08:40:32Z",
+  "description": "Deepin developer center, provide developer wiki and community forum.",
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1905d9f9c5006b773d6464b2bcfd37e3f603b58a"
+   }
+  },
+  "recent": {
+   "totalCount": 3248
+  }
+ },
+ "frame_path": "screen-cache-v1/33298620/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2996,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "1905d9f9c5006b773d6464b2bcfd37e3f603b58a",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

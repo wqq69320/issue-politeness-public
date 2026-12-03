@@ -1,0 +1,108 @@
+{
+ "repo": "mondoohq/cnspec",
+ "repo_id": 539385775,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 10,
+  "2025Q3": 4,
+  "2025Q4": 3,
+  "2026Q1": 7,
+  "2026Q2": 8,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mondoohq/cnspec",
+  "databaseId": 539385775,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An open source, cloud-native security to protect everything from build to runtime",
+  "createdAt": "2022-09-21T08:34:41Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 669
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cloud-native"
+     }
+    },
+    {
+     "topic": {
+      "name": "compliance"
+     }
+    },
+    {
+     "topic": {
+      "name": "opensource"
+     }
+    },
+    {
+     "topic": {
+      "name": "policy-as-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    },
+    {
+     "topic": {
+      "name": "security-as-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "declarative"
+     }
+    },
+    {
+     "topic": {
+      "name": "policy"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "27cedd8d48c235c4956f13beeb3a0a09e8e8ca37"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/539385775/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 381,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "27cedd8d48c235c4956f13beeb3a0a09e8e8ca37",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "cb931282ab0ae74dd4a96a96e81737c9ae51f0ab",
+    "spdx_id": null
+   }
+  }
+ }
+}

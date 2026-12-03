@@ -1,0 +1,365 @@
+{
+ "repo": "masesgroup/KNet",
+ "repo_id": 421467137,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 65,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 10,
+  "2025Q4": 4,
+  "2026Q1": 25,
+  "2026Q2": 18,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1057,
+   "created_at": "2025-08-06T22:04:00Z"
+  },
+  {
+   "number": 1292,
+   "created_at": "2026-01-18T04:29:33Z"
+  },
+  {
+   "number": 1139,
+   "created_at": "2025-09-14T20:36:37Z"
+  },
+  {
+   "number": 1784,
+   "created_at": "2026-05-25T23:50:19Z"
+  },
+  {
+   "number": 1297,
+   "created_at": "2026-01-23T19:56:59Z"
+  },
+  {
+   "number": 1469,
+   "created_at": "2026-03-23T16:21:51Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2025-04-11T18:40:13Z"
+  },
+  {
+   "number": 1903,
+   "created_at": "2026-06-26T20:11:40Z"
+  },
+  {
+   "number": 1243,
+   "created_at": "2025-11-28T20:37:23Z"
+  },
+  {
+   "number": 1091,
+   "created_at": "2025-08-23T18:04:35Z"
+  },
+  {
+   "number": 1400,
+   "created_at": "2026-02-24T14:06:26Z"
+  },
+  {
+   "number": 1304,
+   "created_at": "2026-01-29T01:21:08Z"
+  },
+  {
+   "number": 1321,
+   "created_at": "2026-02-05T10:52:14Z"
+  },
+  {
+   "number": 1040,
+   "created_at": "2025-07-20T18:31:24Z"
+  },
+  {
+   "number": 1460,
+   "created_at": "2026-03-20T15:35:35Z"
+  },
+  {
+   "number": 1282,
+   "created_at": "2026-01-16T14:02:36Z"
+  },
+  {
+   "number": 1428,
+   "created_at": "2026-03-11T16:18:54Z"
+  },
+  {
+   "number": 965,
+   "created_at": "2025-04-16T22:23:22Z"
+  },
+  {
+   "number": 1431,
+   "created_at": "2026-03-12T10:56:47Z"
+  },
+  {
+   "number": 1385,
+   "created_at": "2026-02-23T00:17:42Z"
+  },
+  {
+   "number": 1741,
+   "created_at": "2026-05-20T22:51:46Z"
+  },
+  {
+   "number": 1818,
+   "created_at": "2026-06-04T15:03:18Z"
+  },
+  {
+   "number": 1401,
+   "created_at": "2026-02-27T18:48:33Z"
+  },
+  {
+   "number": 1682,
+   "created_at": "2026-05-06T11:17:54Z"
+  },
+  {
+   "number": 1459,
+   "created_at": "2026-03-20T03:24:09Z"
+  },
+  {
+   "number": 881,
+   "created_at": "2025-02-25T13:33:55Z"
+  },
+  {
+   "number": 1807,
+   "created_at": "2026-06-03T14:32:21Z"
+  },
+  {
+   "number": 1402,
+   "created_at": "2026-02-27T19:06:43Z"
+  },
+  {
+   "number": 1434,
+   "created_at": "2026-03-12T16:12:56Z"
+  },
+  {
+   "number": 1058,
+   "created_at": "2025-08-07T14:11:38Z"
+  },
+  {
+   "number": 1844,
+   "created_at": "2026-06-07T17:39:35Z"
+  },
+  {
+   "number": 1360,
+   "created_at": "2026-02-16T16:20:50Z"
+  },
+  {
+   "number": 1907,
+   "created_at": "2026-06-29T09:41:41Z"
+  },
+  {
+   "number": 1300,
+   "created_at": "2026-01-28T17:38:13Z"
+  },
+  {
+   "number": 971,
+   "created_at": "2025-04-15T16:59:08Z"
+  },
+  {
+   "number": 1334,
+   "created_at": "2026-02-09T18:37:32Z"
+  },
+  {
+   "number": 1322,
+   "created_at": "2026-02-05T12:13:40Z"
+  },
+  {
+   "number": 1847,
+   "created_at": "2026-06-07T18:26:56Z"
+  },
+  {
+   "number": 1441,
+   "created_at": "2026-03-15T16:37:35Z"
+  },
+  {
+   "number": 1439,
+   "created_at": "2026-03-15T02:37:24Z"
+  },
+  {
+   "number": 1181,
+   "created_at": "2025-09-23T11:35:09Z"
+  },
+  {
+   "number": 847,
+   "created_at": "2025-02-01T21:46:16Z"
+  },
+  {
+   "number": 1247,
+   "created_at": "2025-11-28T21:42:09Z"
+  },
+  {
+   "number": 1766,
+   "created_at": "2026-05-24T23:16:56Z"
+  },
+  {
+   "number": 1140,
+   "created_at": "2025-09-14T22:21:38Z"
+  },
+  {
+   "number": 1806,
+   "created_at": "2026-06-02T16:52:03Z"
+  },
+  {
+   "number": 962,
+   "created_at": "2025-04-15T17:12:12Z"
+  },
+  {
+   "number": 1684,
+   "created_at": "2026-05-07T14:28:49Z"
+  },
+  {
+   "number": 1554,
+   "created_at": "2026-04-20T13:56:44Z"
+  },
+  {
+   "number": 1062,
+   "created_at": "2025-08-11T07:52:18Z"
+  },
+  {
+   "number": 1281,
+   "created_at": "2026-01-16T13:53:16Z"
+  },
+  {
+   "number": 1285,
+   "created_at": "2026-01-16T19:37:09Z"
+  },
+  {
+   "number": 861,
+   "created_at": "2025-02-04T17:44:49Z"
+  },
+  {
+   "number": 1103,
+   "created_at": "2025-08-26T00:00:28Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2026-02-22T09:49:25Z"
+  },
+  {
+   "number": 1359,
+   "created_at": "2026-02-16T04:15:44Z"
+  },
+  {
+   "number": 1797,
+   "created_at": "2026-05-29T16:21:17Z"
+  },
+  {
+   "number": 1824,
+   "created_at": "2026-06-04T20:20:14Z"
+  },
+  {
+   "number": 1820,
+   "created_at": "2026-06-04T17:50:23Z"
+  },
+  {
+   "number": 1936,
+   "created_at": "2026-08-07T00:38:19Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2026-05-20T11:44:32Z"
+  },
+  {
+   "number": 1238,
+   "created_at": "2025-11-28T14:28:45Z"
+  },
+  {
+   "number": 1138,
+   "created_at": "2025-09-14T20:36:12Z"
+  },
+  {
+   "number": 1261,
+   "created_at": "2025-12-08T20:48:01Z"
+  },
+  {
+   "number": 1879,
+   "created_at": "2026-06-15T15:41:28Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "masesgroup/KNet",
+  "databaseId": 421467137,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ".NET Suite for Apache Kafka™: full Apache Kafka™ API access from .NET — Producer, Consumer, Admin, Streams, Connect, KRaft. Compatible with any Kafka™ wire-protocol broker (Redpanda, MSK, Confluent, and others).",
+  "createdAt": "2021-10-26T14:51:16Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 202
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "kafka"
+     }
+    },
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-connect"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-streams"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-producer"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-consumer"
+     }
+    },
+    {
+     "topic": {
+      "name": "dotnet"
+     }
+    },
+    {
+     "topic": {
+      "name": "apache-kafka"
+     }
+    },
+    {
+     "topic": {
+      "name": "scala"
+     }
+    },
+    {
+     "topic": {
+      "name": "kafka-client"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3e8f9d4fa1f400ae1db6665db82175d3fe5a3e93"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/421467137/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

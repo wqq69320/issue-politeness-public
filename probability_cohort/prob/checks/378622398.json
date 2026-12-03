@@ -1,0 +1,101 @@
+{
+ "repo": "nanotaboada/java.samples.spring.boot",
+ "repo_id": 378622398,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nanotaboada/java.samples.spring.boot",
+  "databaseId": 378622398,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🧪 Proof of Concept for a RESTful Web Service built with Java / JDK 25 (LTS) and Spring Boot 4",
+  "createdAt": "2021-06-20T10:55:40Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 51
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "proof-of-concept"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "spring-boot"
+     }
+    },
+    {
+     "topic": {
+      "name": "integration-testing"
+     }
+    },
+    {
+     "topic": {
+      "name": "conventional-commits"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker-compose"
+     }
+    },
+    {
+     "topic": {
+      "name": "github-actions"
+     }
+    },
+    {
+     "topic": {
+      "name": "spring-boot-4"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2cbc59f0d968951a5f80b6624ec1fd27c93363ed"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/378622398/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 33
+}

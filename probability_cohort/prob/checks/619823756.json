@@ -1,0 +1,48 @@
+{
+ "repo": "WebAV-Tech/WebAV",
+ "repo_id": 619823756,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 3,
+  "2025Q3": 13,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 619823756,
+  "nameWithOwner": "WebAV-Tech/WebAV",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-03-27T13:53:54Z",
+  "description": "A web-based Video Editing SDK built on WebCodecs. 基于 WebCodecs 构建的网页视频编辑 SDK。",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42dd6fd65ccbda39c729265c14aab56ac4d28235"
+   }
+  },
+  "recent": {
+   "totalCount": 89
+  }
+ },
+ "frame_path": "screen-cache-v1/619823756/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 72
+}

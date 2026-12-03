@@ -1,0 +1,50 @@
+{
+ "repo": "WICG/PEPC",
+ "repo_id": 645685716,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 6,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WICG/PEPC",
+  "databaseId": 645685716,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Explainer for the PEPC feature",
+  "createdAt": "2023-05-26T07:53:56Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 32
+  },
+  "primaryLanguage": {
+   "name": "Bikeshed"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "775d2666e600d0b16176adca5665f37db8fe1f68"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/645685716/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "CrabCityCollective/geestverwantschap",
+ "repo_id": 1314126927,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CrabCityCollective/geestverwantschap",
+  "databaseId": 1314126927,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-07-27T17:51:13Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 134
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "94112a573417c1e84df56010ead726ec99a8ab07"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1314126927/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 134
+}

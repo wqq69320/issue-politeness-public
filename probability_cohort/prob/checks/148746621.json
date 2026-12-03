@@ -1,0 +1,101 @@
+{
+ "repo": "exceedone/exment",
+ "repo_id": 148746621,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "exceedone/exment",
+  "databaseId": 148746621,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open-source no-code web database for business apps: tables, forms, workflow, kanban and Gantt views, REST API and MCP. Self-hosted PHP/Laravel.",
+  "createdAt": "2018-09-14T06:40:38Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 935
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "gantt-chart"
+     }
+    },
+    {
+     "topic": {
+      "name": "kanban"
+     }
+    },
+    {
+     "topic": {
+      "name": "laravel"
+     }
+    },
+    {
+     "topic": {
+      "name": "low-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "no-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "php"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "web-database"
+     }
+    },
+    {
+     "topic": {
+      "name": "workflow"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "88da1aaaf172a13d8b047ab48322618fb163ed40"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/148746621/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 49
+}

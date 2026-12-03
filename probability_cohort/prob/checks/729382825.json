@@ -1,0 +1,53 @@
+{
+ "repo": "softwareconstruction240/autograder",
+ "repo_id": 729382825,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 26,
+  "2025Q2": 5,
+  "2025Q3": 3,
+  "2025Q4": 3,
+  "2026Q1": 3,
+  "2026Q2": 13,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 729382825,
+  "nameWithOwner": "softwareconstruction240/autograder",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-12-09T04:04:26Z",
+  "description": "Autograder for BYU's CS 240 Chess project",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ef1910bf7960de637c6f65373f21c29af4ebf35b"
+   }
+  },
+  "recent": {
+   "totalCount": 94
+  }
+ },
+ "frame_path": "screen-cache-v1/729382825/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 63,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "ef1910bf7960de637c6f65373f21c29af4ebf35b",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

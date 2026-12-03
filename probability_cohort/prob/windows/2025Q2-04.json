@@ -1,0 +1,272 @@
+{
+ "window": {
+  "window_id": "2025Q2-04",
+  "stratum": "2025Q2",
+  "offset_minute": 54114,
+  "start": "2025-05-08T13:54:00Z",
+  "end_exclusive": "2025-05-08T13:55:00Z"
+ },
+ "rows": [
+  {
+   "repo": "statevde/statev_v5_issues",
+   "number": 4512,
+   "issue_id": 3049084851,
+   "created_at": "2025-05-08T13:54:01Z"
+  },
+  {
+   "repo": "mjgvs-dft/ITS-minihack",
+   "number": 1,
+   "issue_id": 3049085046,
+   "created_at": "2025-05-08T13:54:05Z"
+  },
+  {
+   "repo": "jOOQ/jOOQ",
+   "number": 18437,
+   "issue_id": 3049085040,
+   "created_at": "2025-05-08T13:54:05Z"
+  },
+  {
+   "repo": "FaolanBig/DB-Matcher-v5",
+   "number": 83,
+   "issue_id": 3049085058,
+   "created_at": "2025-05-08T13:54:05Z"
+  },
+  {
+   "repo": "myguidingstar-zz/vie-hts",
+   "number": 3,
+   "issue_id": 3049085071,
+   "created_at": "2025-05-08T13:54:06Z"
+  },
+  {
+   "repo": "primefaces/primeicons",
+   "number": 1327,
+   "issue_id": 3049085227,
+   "created_at": "2025-05-08T13:54:09Z"
+  },
+  {
+   "repo": "weaviate/spark-connector",
+   "number": 124,
+   "issue_id": 3049085304,
+   "created_at": "2025-05-08T13:54:11Z"
+  },
+  {
+   "repo": "pot-app/pot-desktop",
+   "number": 1101,
+   "issue_id": 3049085301,
+   "created_at": "2025-05-08T13:54:11Z"
+  },
+  {
+   "repo": "HGustavs/LenaSYS",
+   "number": 17369,
+   "issue_id": 3049085358,
+   "created_at": "2025-05-08T13:54:12Z"
+  },
+  {
+   "repo": "conda-forge/miniforge",
+   "number": 785,
+   "issue_id": 3049085406,
+   "created_at": "2025-05-08T13:54:13Z"
+  },
+  {
+   "repo": "microsoft/vscode-copilot-release",
+   "number": 9231,
+   "issue_id": 3049085631,
+   "created_at": "2025-05-08T13:54:18Z"
+  },
+  {
+   "repo": "QL-Win/QuickLook",
+   "number": 1617,
+   "issue_id": 3049085817,
+   "created_at": "2025-05-08T13:54:22Z"
+  },
+  {
+   "repo": "10up/jobber-wp",
+   "number": 42,
+   "issue_id": 3049085875,
+   "created_at": "2025-05-08T13:54:23Z"
+  },
+  {
+   "repo": "tOjalehto-cpu/Taskmaster-Kuustuhatta",
+   "number": 5,
+   "issue_id": 3049085841,
+   "created_at": "2025-05-08T13:54:23Z"
+  },
+  {
+   "repo": "leukim/hise",
+   "number": 2,
+   "issue_id": 3049086183,
+   "created_at": "2025-05-08T13:54:30Z"
+  },
+  {
+   "repo": "krakenlake/vmon",
+   "number": 73,
+   "issue_id": 3049086274,
+   "created_at": "2025-05-08T13:54:32Z"
+  },
+  {
+   "repo": "ROCm/vllm",
+   "number": 542,
+   "issue_id": 3049086277,
+   "created_at": "2025-05-08T13:54:33Z"
+  },
+  {
+   "repo": "holoviz/panel",
+   "number": 7899,
+   "issue_id": 3049086353,
+   "created_at": "2025-05-08T13:54:34Z"
+  },
+  {
+   "repo": "chigwell/npm-langchain-llm7",
+   "number": 4,
+   "issue_id": 3049086346,
+   "created_at": "2025-05-08T13:54:34Z"
+  },
+  {
+   "repo": "FP-Studio/framepack-studio",
+   "number": 87,
+   "issue_id": 3049086403,
+   "created_at": "2025-05-08T13:54:35Z"
+  },
+  {
+   "repo": "Riccardalina/Abonax-Website",
+   "number": 211,
+   "issue_id": 3049086524,
+   "created_at": "2025-05-08T13:54:38Z"
+  },
+  {
+   "repo": "dotnet/ai-samples",
+   "number": 122,
+   "issue_id": 3049086595,
+   "created_at": "2025-05-08T13:54:40Z"
+  },
+  {
+   "repo": "timapers/esp-uantwerpen-old",
+   "number": 7,
+   "issue_id": 3049086611,
+   "created_at": "2025-05-08T13:54:40Z"
+  },
+  {
+   "repo": "aAleNNx/BLACKJACK_NPG",
+   "number": 3,
+   "issue_id": 3049086655,
+   "created_at": "2025-05-08T13:54:41Z"
+  },
+  {
+   "repo": "lammona/mem-bites",
+   "number": 34,
+   "issue_id": 3049086693,
+   "created_at": "2025-05-08T13:54:42Z"
+  },
+  {
+   "repo": "MashiroSaber03/Saber-Translator",
+   "number": 26,
+   "issue_id": 3049086681,
+   "created_at": "2025-05-08T13:54:42Z"
+  },
+  {
+   "repo": "scylladb/scylladb",
+   "number": 24066,
+   "issue_id": 3049086763,
+   "created_at": "2025-05-08T13:54:44Z"
+  },
+  {
+   "repo": "tOjalehto-cpu/Taskmaster-Kuustuhatta",
+   "number": 6,
+   "issue_id": 3049086822,
+   "created_at": "2025-05-08T13:54:45Z"
+  },
+  {
+   "repo": "Themitr/Fivem-Grabber",
+   "number": 5,
+   "issue_id": 3049086823,
+   "created_at": "2025-05-08T13:54:45Z"
+  },
+  {
+   "repo": "ZCW-Spring2025-Delta/ZipTube",
+   "number": 33,
+   "issue_id": 3049086833,
+   "created_at": "2025-05-08T13:54:46Z"
+  },
+  {
+   "repo": "noear/liquor",
+   "number": 6,
+   "issue_id": 3049086933,
+   "created_at": "2025-05-08T13:54:48Z"
+  },
+  {
+   "repo": "leukim/hise",
+   "number": 3,
+   "issue_id": 3049087014,
+   "created_at": "2025-05-08T13:54:50Z"
+  },
+  {
+   "repo": "ctlearn-project/ctlearn",
+   "number": 253,
+   "issue_id": 3049087078,
+   "created_at": "2025-05-08T13:54:51Z"
+  },
+  {
+   "repo": "cisagov/manage.get.gov",
+   "number": 3778,
+   "issue_id": 3049087084,
+   "created_at": "2025-05-08T13:54:51Z"
+  },
+  {
+   "repo": "anajuliafiorotto/learn-github",
+   "number": 1,
+   "issue_id": 3049087076,
+   "created_at": "2025-05-08T13:54:51Z"
+  },
+  {
+   "repo": "FAIRDataTeam/FAIRDataPoint",
+   "number": 686,
+   "issue_id": 3049087092,
+   "created_at": "2025-05-08T13:54:52Z"
+  },
+  {
+   "repo": "reema-dass26/REPO",
+   "number": 16,
+   "issue_id": 3049087114,
+   "created_at": "2025-05-08T13:54:52Z"
+  },
+  {
+   "repo": "jingfei120/skills-introduction-to-github",
+   "number": 1,
+   "issue_id": 3049087186,
+   "created_at": "2025-05-08T13:54:54Z"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "number": 61408,
+   "issue_id": 3049087156,
+   "created_at": "2025-05-08T13:54:54Z"
+  },
+  {
+   "repo": "aboutcode-org/scancode-toolkit",
+   "number": 4313,
+   "issue_id": 3049087241,
+   "created_at": "2025-05-08T13:54:55Z"
+  },
+  {
+   "repo": "CGI-FR/posimap",
+   "number": 17,
+   "issue_id": 3049087306,
+   "created_at": "2025-05-08T13:54:57Z"
+  },
+  {
+   "repo": "blockscout/frontend",
+   "number": 2711,
+   "issue_id": 3049087385,
+   "created_at": "2025-05-08T13:54:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-05-08T13:54:00Z",
+   "end_exclusive": "2025-05-08T13:55:00Z",
+   "total_count": 42,
+   "incomplete_results": false,
+   "enumerated": 42
+  }
+ ]
+}

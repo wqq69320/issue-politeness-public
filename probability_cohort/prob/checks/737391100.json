@@ -1,0 +1,320 @@
+{
+ "repo": "malmeloo/FindMy.py",
+ "repo_id": 737391100,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 67,
+ "quarter_counts": {
+  "2025Q1": 14,
+  "2025Q2": 5,
+  "2025Q3": 15,
+  "2025Q4": 8,
+  "2026Q1": 9,
+  "2026Q2": 6,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 154,
+   "created_at": "2025-07-22T03:50:37Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2026-06-01T13:45:52Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-07-25T11:53:01Z"
+  },
+  {
+   "number": 169,
+   "created_at": "2025-09-06T09:52:57Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2026-04-22T04:58:23Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-02-14T06:59:37Z"
+  },
+  {
+   "number": 159,
+   "created_at": "2025-08-06T20:17:50Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2026-10-14T04:22:56Z"
+  },
+  {
+   "number": 166,
+   "created_at": "2025-08-23T07:05:04Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2026-02-14T08:59:40Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2025-09-26T07:35:16Z"
+  },
+  {
+   "number": 165,
+   "created_at": "2025-08-17T14:13:33Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-02-02T11:55:06Z"
+  },
+  {
+   "number": 167,
+   "created_at": "2025-09-01T03:59:50Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2026-10-22T07:13:53Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2026-01-28T02:39:03Z"
+  },
+  {
+   "number": 272,
+   "created_at": "2026-09-13T18:36:41Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-02-13T06:00:43Z"
+  },
+  {
+   "number": 168,
+   "created_at": "2025-09-05T18:27:01Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2026-03-09T11:11:02Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2025-01-09T21:48:21Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2026-01-23T03:34:46Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2026-02-25T13:08:26Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2026-03-13T02:37:17Z"
+  },
+  {
+   "number": 138,
+   "created_at": "2025-06-24T12:56:48Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2025-01-16T17:57:22Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2026-08-25T22:55:24Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2025-11-14T14:42:48Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-06-23T16:17:37Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-10-22T07:01:20Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2026-09-11T06:02:42Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-03-19T19:05:09Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2026-08-27T00:54:17Z"
+  },
+  {
+   "number": 120,
+   "created_at": "2025-03-21T22:49:12Z"
+  },
+  {
+   "number": 102,
+   "created_at": "2025-01-17T14:15:27Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2025-05-23T17:53:41Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-11-05T23:02:10Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-03-27T14:55:38Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2025-07-07T13:07:21Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2025-06-12T12:26:30Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2025-09-11T22:02:36Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-10-19T10:51:27Z"
+  },
+  {
+   "number": 121,
+   "created_at": "2025-03-28T06:56:33Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2026-10-11T05:22:09Z"
+  },
+  {
+   "number": 246,
+   "created_at": "2026-05-01T19:29:54Z"
+  },
+  {
+   "number": 142,
+   "created_at": "2025-07-03T02:05:16Z"
+  },
+  {
+   "number": 273,
+   "created_at": "2026-10-02T07:40:41Z"
+  },
+  {
+   "number": 162,
+   "created_at": "2025-08-16T09:48:29Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2026-01-11T02:38:39Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2025-10-19T15:15:17Z"
+  },
+  {
+   "number": 103,
+   "created_at": "2025-01-22T17:46:40Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2026-07-22T13:24:09Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2025-12-09T09:12:17Z"
+  },
+  {
+   "number": 99,
+   "created_at": "2025-01-13T09:48:59Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2025-09-16T14:34:56Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2025-01-16T17:52:14Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2025-11-05T22:19:40Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2026-04-29T14:02:39Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2026-06-02T12:22:58Z"
+  },
+  {
+   "number": 200,
+   "created_at": "2025-11-04T14:19:54Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-01-10T07:52:01Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2025-06-24T14:01:58Z"
+  },
+  {
+   "number": 161,
+   "created_at": "2025-08-14T04:19:10Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2026-02-10T08:49:36Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-07-25T09:24:52Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-02-03T16:20:18Z"
+  },
+  {
+   "number": 237,
+   "created_at": "2026-04-02T02:38:15Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 737391100,
+  "nameWithOwner": "malmeloo/FindMy.py",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-12-30T21:29:05Z",
+  "description": "🍏 + 🎯 + 🐍 = Query Apple's FindMy Network with Python!",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "22e4879426f97c9b0a1a33b22dac34ef0cf3d02f"
+   }
+  },
+  "recent": {
+   "totalCount": 89
+  }
+ },
+ "frame_path": "screen-cache-v1/737391100/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 77,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

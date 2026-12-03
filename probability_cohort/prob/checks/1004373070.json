@@ -1,0 +1,50 @@
+{
+ "repo": "thekangaroofactory/communication-between-shiny-modules",
+ "repo_id": 1004373070,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "thekangaroofactory/communication-between-shiny-modules",
+  "databaseId": 1004373070,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Mastering Communication Between Shiny Modules",
+  "createdAt": "2025-06-18T14:21:17Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 31
+  },
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2f990785935629c0ad64de63c45e7854fa42edb9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1004373070/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

@@ -1,0 +1,475 @@
+{
+ "repo": "huggingface/lighteval",
+ "repo_id": 748650671,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 266,
+ "quarter_counts": {
+  "2025Q1": 65,
+  "2025Q2": 55,
+  "2025Q3": 46,
+  "2025Q4": 28,
+  "2026Q1": 29,
+  "2026Q2": 8,
+  "2026Q3": 26
+ },
+ "pi_issue_given_repo": 0.37593984962406013,
+ "selected": [
+  {
+   "number": 523,
+   "created_at": "2025-01-28T22:39:53Z"
+  },
+  {
+   "number": 805,
+   "created_at": "2025-06-10T01:30:59Z"
+  },
+  {
+   "number": 568,
+   "created_at": "2025-02-16T10:51:10Z"
+  },
+  {
+   "number": 1047,
+   "created_at": "2025-11-11T03:00:13Z"
+  },
+  {
+   "number": 750,
+   "created_at": "2025-05-20T01:08:57Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2025-01-31T07:12:13Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2025-09-24T07:25:40Z"
+  },
+  {
+   "number": 489,
+   "created_at": "2025-01-07T14:29:25Z"
+  },
+  {
+   "number": 1318,
+   "created_at": "2026-07-29T04:25:20Z"
+  },
+  {
+   "number": 545,
+   "created_at": "2025-02-08T07:26:28Z"
+  },
+  {
+   "number": 1108,
+   "created_at": "2025-12-16T11:10:26Z"
+  },
+  {
+   "number": 1293,
+   "created_at": "2026-07-11T11:32:29Z"
+  },
+  {
+   "number": 1004,
+   "created_at": "2025-10-03T07:51:08Z"
+  },
+  {
+   "number": 962,
+   "created_at": "2025-09-15T10:14:46Z"
+  },
+  {
+   "number": 1102,
+   "created_at": "2025-12-10T22:30:31Z"
+  },
+  {
+   "number": 1306,
+   "created_at": "2026-07-20T09:43:59Z"
+  },
+  {
+   "number": 1115,
+   "created_at": "2026-01-09T04:37:02Z"
+  },
+  {
+   "number": 1152,
+   "created_at": "2026-01-22T19:40:35Z"
+  },
+  {
+   "number": 955,
+   "created_at": "2025-09-11T17:18:31Z"
+  },
+  {
+   "number": 949,
+   "created_at": "2025-09-08T23:12:54Z"
+  },
+  {
+   "number": 653,
+   "created_at": "2025-04-01T08:12:00Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2025-04-14T22:18:35Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2025-08-22T07:36:35Z"
+  },
+  {
+   "number": 918,
+   "created_at": "2025-08-12T13:49:52Z"
+  },
+  {
+   "number": 749,
+   "created_at": "2025-05-20T00:43:14Z"
+  },
+  {
+   "number": 808,
+   "created_at": "2025-06-11T08:39:59Z"
+  },
+  {
+   "number": 761,
+   "created_at": "2025-05-21T04:38:18Z"
+  },
+  {
+   "number": 601,
+   "created_at": "2025-03-04T04:08:24Z"
+  },
+  {
+   "number": 1198,
+   "created_at": "2026-03-23T13:48:54Z"
+  },
+  {
+   "number": 1160,
+   "created_at": "2026-01-22T19:41:05Z"
+  },
+  {
+   "number": 1093,
+   "created_at": "2025-12-02T15:53:33Z"
+  },
+  {
+   "number": 584,
+   "created_at": "2025-02-24T10:11:16Z"
+  },
+  {
+   "number": 751,
+   "created_at": "2025-05-20T12:12:22Z"
+  },
+  {
+   "number": 494,
+   "created_at": "2025-01-10T05:09:58Z"
+  },
+  {
+   "number": 996,
+   "created_at": "2025-09-28T02:13:10Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2025-06-04T08:18:35Z"
+  },
+  {
+   "number": 720,
+   "created_at": "2025-05-15T06:57:25Z"
+  },
+  {
+   "number": 803,
+   "created_at": "2025-06-09T16:46:07Z"
+  },
+  {
+   "number": 1113,
+   "created_at": "2026-01-08T05:09:13Z"
+  },
+  {
+   "number": 1453,
+   "created_at": "2026-10-27T19:19:12Z"
+  },
+  {
+   "number": 1168,
+   "created_at": "2026-02-17T17:58:40Z"
+  },
+  {
+   "number": 806,
+   "created_at": "2025-06-10T02:18:05Z"
+  },
+  {
+   "number": 628,
+   "created_at": "2025-03-19T21:57:53Z"
+  },
+  {
+   "number": 1278,
+   "created_at": "2026-07-02T02:40:23Z"
+  },
+  {
+   "number": 582,
+   "created_at": "2025-02-23T17:03:33Z"
+  },
+  {
+   "number": 631,
+   "created_at": "2025-03-20T14:53:33Z"
+  },
+  {
+   "number": 562,
+   "created_at": "2025-02-14T07:09:47Z"
+  },
+  {
+   "number": 1364,
+   "created_at": "2026-08-29T05:55:28Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2025-04-07T21:17:54Z"
+  },
+  {
+   "number": 1089,
+   "created_at": "2025-11-28T11:02:56Z"
+  },
+  {
+   "number": 968,
+   "created_at": "2025-09-16T12:41:07Z"
+  },
+  {
+   "number": 1009,
+   "created_at": "2025-10-06T09:06:53Z"
+  },
+  {
+   "number": 1440,
+   "created_at": "2026-10-20T13:55:25Z"
+  },
+  {
+   "number": 650,
+   "created_at": "2025-03-27T17:47:41Z"
+  },
+  {
+   "number": 946,
+   "created_at": "2025-09-03T17:23:22Z"
+  },
+  {
+   "number": 1204,
+   "created_at": "2026-04-06T19:51:21Z"
+  },
+  {
+   "number": 649,
+   "created_at": "2025-03-27T15:23:16Z"
+  },
+  {
+   "number": 592,
+   "created_at": "2025-02-28T07:14:10Z"
+  },
+  {
+   "number": 1400,
+   "created_at": "2026-09-27T01:39:48Z"
+  },
+  {
+   "number": 707,
+   "created_at": "2025-05-06T20:33:39Z"
+  },
+  {
+   "number": 1167,
+   "created_at": "2026-02-13T04:18:10Z"
+  },
+  {
+   "number": 856,
+   "created_at": "2025-07-10T05:46:57Z"
+  },
+  {
+   "number": 1110,
+   "created_at": "2025-12-17T11:29:45Z"
+  },
+  {
+   "number": 596,
+   "created_at": "2025-03-03T12:34:47Z"
+  },
+  {
+   "number": 1023,
+   "created_at": "2025-10-21T08:50:28Z"
+  },
+  {
+   "number": 857,
+   "created_at": "2025-07-10T08:54:49Z"
+  },
+  {
+   "number": 1395,
+   "created_at": "2026-09-23T17:08:49Z"
+  },
+  {
+   "number": 618,
+   "created_at": "2025-03-17T19:46:44Z"
+  },
+  {
+   "number": 848,
+   "created_at": "2025-06-30T08:30:30Z"
+  },
+  {
+   "number": 1330,
+   "created_at": "2026-08-13T14:13:04Z"
+  },
+  {
+   "number": 509,
+   "created_at": "2025-01-23T06:41:51Z"
+  },
+  {
+   "number": 957,
+   "created_at": "2025-09-12T15:03:00Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2025-04-09T12:07:54Z"
+  },
+  {
+   "number": 640,
+   "created_at": "2025-03-25T03:10:45Z"
+  },
+  {
+   "number": 1266,
+   "created_at": "2026-06-18T10:01:47Z"
+  },
+  {
+   "number": 897,
+   "created_at": "2025-08-05T01:35:22Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2025-06-07T01:39:40Z"
+  },
+  {
+   "number": 532,
+   "created_at": "2025-02-04T00:33:24Z"
+  },
+  {
+   "number": 762,
+   "created_at": "2025-05-21T04:50:38Z"
+  },
+  {
+   "number": 997,
+   "created_at": "2025-09-29T13:24:59Z"
+  },
+  {
+   "number": 700,
+   "created_at": "2025-05-06T05:25:02Z"
+  },
+  {
+   "number": 1150,
+   "created_at": "2026-01-22T19:40:27Z"
+  },
+  {
+   "number": 895,
+   "created_at": "2025-08-05T01:24:44Z"
+  },
+  {
+   "number": 546,
+   "created_at": "2025-02-08T20:49:08Z"
+  },
+  {
+   "number": 1406,
+   "created_at": "2026-09-28T17:18:02Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2025-01-31T01:56:30Z"
+  },
+  {
+   "number": 1327,
+   "created_at": "2026-08-11T10:38:17Z"
+  },
+  {
+   "number": 1346,
+   "created_at": "2026-08-18T19:36:52Z"
+  },
+  {
+   "number": 1375,
+   "created_at": "2026-09-02T01:56:36Z"
+  },
+  {
+   "number": 798,
+   "created_at": "2025-06-07T00:53:13Z"
+  },
+  {
+   "number": 809,
+   "created_at": "2025-06-11T14:29:41Z"
+  },
+  {
+   "number": 748,
+   "created_at": "2025-05-20T00:41:27Z"
+  },
+  {
+   "number": 576,
+   "created_at": "2025-02-19T13:52:06Z"
+  },
+  {
+   "number": 868,
+   "created_at": "2025-07-24T07:27:05Z"
+  },
+  {
+   "number": 793,
+   "created_at": "2025-06-05T09:41:08Z"
+  },
+  {
+   "number": 1270,
+   "created_at": "2026-06-22T13:41:54Z"
+  },
+  {
+   "number": 1134,
+   "created_at": "2026-01-22T19:39:26Z"
+  },
+  {
+   "number": 1055,
+   "created_at": "2025-11-13T07:39:45Z"
+  },
+  {
+   "number": 966,
+   "created_at": "2025-09-16T11:52:15Z"
+  },
+  {
+   "number": 629,
+   "created_at": "2025-03-20T03:28:54Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "huggingface/lighteval",
+  "databaseId": 748650671,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Lighteval is your all-in-one toolkit for evaluating LLMs across multiple backends",
+  "createdAt": "2024-01-26T13:15:39Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 541
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "evaluation"
+     }
+    },
+    {
+     "topic": {
+      "name": "evaluation-framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "evaluation-metrics"
+     }
+    },
+    {
+     "topic": {
+      "name": "huggingface"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b97a6533bec22c4184b88526366fdf5d73d502c9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/748650671/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 342,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

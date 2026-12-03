@@ -1,0 +1,452 @@
+{
+ "repo": "hathach/tinyusb",
+ "repo_id": 6860771,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 196,
+ "quarter_counts": {
+  "2025Q1": 38,
+  "2025Q2": 22,
+  "2025Q3": 23,
+  "2025Q4": 30,
+  "2026Q1": 20,
+  "2026Q2": 18,
+  "2026Q3": 32
+ },
+ "pi_issue_given_repo": 0.5102040816326531,
+ "selected": [
+  {
+   "number": 3629,
+   "created_at": "2026-04-30T09:04:36Z"
+  },
+  {
+   "number": 3177,
+   "created_at": "2025-07-17T09:28:31Z"
+  },
+  {
+   "number": 3447,
+   "created_at": "2026-01-06T09:55:32Z"
+  },
+  {
+   "number": 3456,
+   "created_at": "2026-01-12T19:17:16Z"
+  },
+  {
+   "number": 3134,
+   "created_at": "2025-05-25T21:38:09Z"
+  },
+  {
+   "number": 2928,
+   "created_at": "2025-01-02T09:26:53Z"
+  },
+  {
+   "number": 3516,
+   "created_at": "2026-02-28T06:22:50Z"
+  },
+  {
+   "number": 3036,
+   "created_at": "2025-03-16T20:35:22Z"
+  },
+  {
+   "number": 3752,
+   "created_at": "2026-07-03T21:04:48Z"
+  },
+  {
+   "number": 3495,
+   "created_at": "2026-02-11T21:51:37Z"
+  },
+  {
+   "number": 3507,
+   "created_at": "2026-02-22T04:20:40Z"
+  },
+  {
+   "number": 3445,
+   "created_at": "2026-01-05T09:16:33Z"
+  },
+  {
+   "number": 3192,
+   "created_at": "2025-07-31T00:59:30Z"
+  },
+  {
+   "number": 3154,
+   "created_at": "2025-06-25T23:51:33Z"
+  },
+  {
+   "number": 3307,
+   "created_at": "2025-10-16T07:32:45Z"
+  },
+  {
+   "number": 4264,
+   "created_at": "2026-10-20T20:27:35Z"
+  },
+  {
+   "number": 3876,
+   "created_at": "2026-09-01T21:24:30Z"
+  },
+  {
+   "number": 3054,
+   "created_at": "2025-03-28T23:42:16Z"
+  },
+  {
+   "number": 3607,
+   "created_at": "2026-04-21T19:43:31Z"
+  },
+  {
+   "number": 3793,
+   "created_at": "2026-07-28T13:32:27Z"
+  },
+  {
+   "number": 3026,
+   "created_at": "2025-03-12T23:50:34Z"
+  },
+  {
+   "number": 3013,
+   "created_at": "2025-03-07T06:13:00Z"
+  },
+  {
+   "number": 3365,
+   "created_at": "2025-11-25T03:07:32Z"
+  },
+  {
+   "number": 3315,
+   "created_at": "2025-10-22T15:31:25Z"
+  },
+  {
+   "number": 3463,
+   "created_at": "2026-01-15T21:24:51Z"
+  },
+  {
+   "number": 3188,
+   "created_at": "2025-07-26T08:51:24Z"
+  },
+  {
+   "number": 3825,
+   "created_at": "2026-08-15T19:27:16Z"
+  },
+  {
+   "number": 3434,
+   "created_at": "2025-12-27T09:17:05Z"
+  },
+  {
+   "number": 3647,
+   "created_at": "2026-05-24T00:40:13Z"
+  },
+  {
+   "number": 3475,
+   "created_at": "2026-01-29T17:43:14Z"
+  },
+  {
+   "number": 4172,
+   "created_at": "2026-10-08T12:35:39Z"
+  },
+  {
+   "number": 3931,
+   "created_at": "2026-09-17T18:41:00Z"
+  },
+  {
+   "number": 3544,
+   "created_at": "2026-03-10T06:01:29Z"
+  },
+  {
+   "number": 3286,
+   "created_at": "2025-10-08T15:40:17Z"
+  },
+  {
+   "number": 3108,
+   "created_at": "2025-05-01T10:35:39Z"
+  },
+  {
+   "number": 3912,
+   "created_at": "2026-09-10T12:39:24Z"
+  },
+  {
+   "number": 3243,
+   "created_at": "2025-09-10T13:55:09Z"
+  },
+  {
+   "number": 3098,
+   "created_at": "2025-04-24T16:29:31Z"
+  },
+  {
+   "number": 3199,
+   "created_at": "2025-08-04T12:08:41Z"
+  },
+  {
+   "number": 3874,
+   "created_at": "2026-09-01T21:24:28Z"
+  },
+  {
+   "number": 2965,
+   "created_at": "2025-01-28T14:12:00Z"
+  },
+  {
+   "number": 3732,
+   "created_at": "2026-06-25T15:48:04Z"
+  },
+  {
+   "number": 3798,
+   "created_at": "2026-07-29T18:44:07Z"
+  },
+  {
+   "number": 3033,
+   "created_at": "2025-03-15T18:47:02Z"
+  },
+  {
+   "number": 3102,
+   "created_at": "2025-04-27T11:05:32Z"
+  },
+  {
+   "number": 3047,
+   "created_at": "2025-03-23T19:40:44Z"
+  },
+  {
+   "number": 3679,
+   "created_at": "2026-06-05T14:08:45Z"
+  },
+  {
+   "number": 3435,
+   "created_at": "2025-12-27T19:51:29Z"
+  },
+  {
+   "number": 3037,
+   "created_at": "2025-03-16T22:11:54Z"
+  },
+  {
+   "number": 3208,
+   "created_at": "2025-08-08T19:58:01Z"
+  },
+  {
+   "number": 3171,
+   "created_at": "2025-07-11T05:16:08Z"
+  },
+  {
+   "number": 4346,
+   "created_at": "2026-10-27T11:38:21Z"
+  },
+  {
+   "number": 2929,
+   "created_at": "2025-01-04T01:45:38Z"
+  },
+  {
+   "number": 3099,
+   "created_at": "2025-04-25T07:36:56Z"
+  },
+  {
+   "number": 3010,
+   "created_at": "2025-03-06T15:02:02Z"
+  },
+  {
+   "number": 4103,
+   "created_at": "2026-10-05T13:36:35Z"
+  },
+  {
+   "number": 2943,
+   "created_at": "2025-01-13T23:44:27Z"
+  },
+  {
+   "number": 3218,
+   "created_at": "2025-08-16T10:30:05Z"
+  },
+  {
+   "number": 4112,
+   "created_at": "2026-10-06T05:59:39Z"
+  },
+  {
+   "number": 3453,
+   "created_at": "2026-01-11T07:11:44Z"
+  },
+  {
+   "number": 3613,
+   "created_at": "2026-04-22T22:29:32Z"
+  },
+  {
+   "number": 3117,
+   "created_at": "2025-05-08T04:47:26Z"
+  },
+  {
+   "number": 3071,
+   "created_at": "2025-04-09T15:21:07Z"
+  },
+  {
+   "number": 3309,
+   "created_at": "2025-10-18T09:51:57Z"
+  },
+  {
+   "number": 2971,
+   "created_at": "2025-02-03T04:15:47Z"
+  },
+  {
+   "number": 4111,
+   "created_at": "2026-10-06T05:57:10Z"
+  },
+  {
+   "number": 3041,
+   "created_at": "2025-03-18T04:49:19Z"
+  },
+  {
+   "number": 3273,
+   "created_at": "2025-10-01T20:08:26Z"
+  },
+  {
+   "number": 2942,
+   "created_at": "2025-01-12T18:19:53Z"
+  },
+  {
+   "number": 3260,
+   "created_at": "2025-09-22T16:21:02Z"
+  },
+  {
+   "number": 3508,
+   "created_at": "2026-02-22T22:40:50Z"
+  },
+  {
+   "number": 3112,
+   "created_at": "2025-05-05T19:48:05Z"
+  },
+  {
+   "number": 3324,
+   "created_at": "2025-10-30T13:29:01Z"
+  },
+  {
+   "number": 3547,
+   "created_at": "2026-03-11T02:20:53Z"
+  },
+  {
+   "number": 3854,
+   "created_at": "2026-08-26T13:58:51Z"
+  },
+  {
+   "number": 3689,
+   "created_at": "2026-06-09T15:40:26Z"
+  },
+  {
+   "number": 2986,
+   "created_at": "2025-02-10T02:35:08Z"
+  },
+  {
+   "number": 3426,
+   "created_at": "2025-12-24T11:40:34Z"
+  },
+  {
+   "number": 3844,
+   "created_at": "2026-08-23T15:56:11Z"
+  },
+  {
+   "number": 3499,
+   "created_at": "2026-02-13T14:23:42Z"
+  },
+  {
+   "number": 3004,
+   "created_at": "2025-02-28T04:52:22Z"
+  },
+  {
+   "number": 3847,
+   "created_at": "2026-08-26T05:00:51Z"
+  },
+  {
+   "number": 3646,
+   "created_at": "2026-05-19T11:27:51Z"
+  },
+  {
+   "number": 2934,
+   "created_at": "2025-01-08T14:24:42Z"
+  },
+  {
+   "number": 3415,
+   "created_at": "2025-12-16T14:35:38Z"
+  },
+  {
+   "number": 2931,
+   "created_at": "2025-01-06T19:26:45Z"
+  },
+  {
+   "number": 3372,
+   "created_at": "2025-11-27T03:28:49Z"
+  },
+  {
+   "number": 3287,
+   "created_at": "2025-10-08T15:47:06Z"
+  },
+  {
+   "number": 3060,
+   "created_at": "2025-04-02T17:54:36Z"
+  },
+  {
+   "number": 3132,
+   "created_at": "2025-05-23T19:32:26Z"
+  },
+  {
+   "number": 3209,
+   "created_at": "2025-08-09T08:25:47Z"
+  },
+  {
+   "number": 3159,
+   "created_at": "2025-07-03T15:45:12Z"
+  },
+  {
+   "number": 3267,
+   "created_at": "2025-09-29T11:59:39Z"
+  },
+  {
+   "number": 3527,
+   "created_at": "2026-03-05T14:45:43Z"
+  },
+  {
+   "number": 3525,
+   "created_at": "2026-03-05T09:41:17Z"
+  },
+  {
+   "number": 3346,
+   "created_at": "2025-11-17T11:26:43Z"
+  },
+  {
+   "number": 3198,
+   "created_at": "2025-08-03T18:15:01Z"
+  },
+  {
+   "number": 3688,
+   "created_at": "2026-06-09T03:47:02Z"
+  },
+  {
+   "number": 3298,
+   "created_at": "2025-10-11T22:24:41Z"
+  },
+  {
+   "number": 3031,
+   "created_at": "2025-03-14T20:20:26Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 6860771,
+  "nameWithOwner": "hathach/tinyusb",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2012-11-26T06:24:00Z",
+  "description": "An open source  cross-platform USB stack for embedded system",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9adcc9304f92321432676690a86f895f832700e4"
+   }
+  },
+  "recent": {
+   "totalCount": 654
+  }
+ },
+ "frame_path": "screen-cache-v1/6860771/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 425,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

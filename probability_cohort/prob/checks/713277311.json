@@ -1,0 +1,17 @@
+{
+ "repo": "TransparentLC/status",
+ "repo_id": 713277311,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "TransparentLC/status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/TransparentLC/status",
+  "evidence_urls": [
+   "https://github.com/TransparentLC/status/issues/4702",
+   "https://github.com/TransparentLC/status/issues/5013",
+   "https://github.com/TransparentLC/status/issues/5012"
+  ]
+ }
+}

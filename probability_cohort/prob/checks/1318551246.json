@@ -1,0 +1,50 @@
+{
+ "repo": "rustyeddy/trader",
+ "repo_id": 1318551246,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "rustyeddy/trader",
+  "databaseId": 1318551246,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A backtesting and algo trading platform",
+  "createdAt": "2026-07-31T16:36:06Z",
+  "licenseInfo": {
+   "spdxId": "BSD-2-Clause"
+  },
+  "issues": {
+   "totalCount": 398
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dc7e5af300ada4eb1aa256a5d1d9675c3aa075ec"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1318551246/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 290
+}

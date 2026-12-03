@@ -1,0 +1,46 @@
+{
+ "repo": "ACCESS-NRI/access-esm1.6-configs",
+ "repo_id": 847470844,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 847470844,
+  "nameWithOwner": "ACCESS-NRI/access-esm1.6-configs",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-08-25T22:53:12Z",
+  "description": "Standard ACCESS-ESM1.6 configurations released and supported by ACCESS-NRI. Admins: @Whyborn, @blimlim, @anton-seaice",
+  "primaryLanguage": null,
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2138b71d3cbd124cf3c313343815e7a79e1e177c"
+   }
+  },
+  "recent": {
+   "totalCount": 318
+  }
+ },
+ "frame_path": "screen-cache-v1/847470844/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 192
+}

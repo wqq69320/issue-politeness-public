@@ -1,0 +1,48 @@
+{
+ "repo": "joffrey-bion/krossbow",
+ "repo_id": 190066229,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 190066229,
+  "nameWithOwner": "joffrey-bion/krossbow",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-06-03T19:10:48Z",
+  "description": "A Kotlin multiplatform coroutine-based STOMP client over websockets, with built-in conversions.",
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fd5b8b1d766170978df1b3322e285f5a1ec26a8c"
+   }
+  },
+  "recent": {
+   "totalCount": 23
+  }
+ },
+ "frame_path": "screen-cache-v1/190066229/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 19
+}

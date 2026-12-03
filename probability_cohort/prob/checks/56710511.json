@@ -1,0 +1,495 @@
+{
+ "repo": "dotnet/macios",
+ "repo_id": 56710511,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 345,
+ "quarter_counts": {
+  "2025Q1": 51,
+  "2025Q2": 69,
+  "2025Q3": 56,
+  "2025Q4": 50,
+  "2026Q1": 30,
+  "2026Q2": 39,
+  "2026Q3": 33
+ },
+ "pi_issue_given_repo": 0.2898550724637681,
+ "selected": [
+  {
+   "number": 26218,
+   "created_at": "2026-07-21T17:06:22Z"
+  },
+  {
+   "number": 22485,
+   "created_at": "2025-03-26T23:04:23Z"
+  },
+  {
+   "number": 23925,
+   "created_at": "2025-09-28T08:36:40Z"
+  },
+  {
+   "number": 23674,
+   "created_at": "2025-08-25T14:59:31Z"
+  },
+  {
+   "number": 23301,
+   "created_at": "2025-07-10T15:44:27Z"
+  },
+  {
+   "number": 24328,
+   "created_at": "2025-11-25T15:21:04Z"
+  },
+  {
+   "number": 24166,
+   "created_at": "2025-11-03T12:17:38Z"
+  },
+  {
+   "number": 23491,
+   "created_at": "2025-08-05T14:18:34Z"
+  },
+  {
+   "number": 23794,
+   "created_at": "2025-09-10T20:14:26Z"
+  },
+  {
+   "number": 23450,
+   "created_at": "2025-07-31T21:20:31Z"
+  },
+  {
+   "number": 22591,
+   "created_at": "2025-04-09T11:43:14Z"
+  },
+  {
+   "number": 22681,
+   "created_at": "2025-04-25T14:46:10Z"
+  },
+  {
+   "number": 27066,
+   "created_at": "2026-10-27T10:28:30Z"
+  },
+  {
+   "number": 22271,
+   "created_at": "2025-03-03T03:39:57Z"
+  },
+  {
+   "number": 25821,
+   "created_at": "2026-06-25T14:47:25Z"
+  },
+  {
+   "number": 23238,
+   "created_at": "2025-06-30T11:17:16Z"
+  },
+  {
+   "number": 23239,
+   "created_at": "2025-06-30T12:38:45Z"
+  },
+  {
+   "number": 23848,
+   "created_at": "2025-09-18T19:13:31Z"
+  },
+  {
+   "number": 26422,
+   "created_at": "2026-08-06T22:45:03Z"
+  },
+  {
+   "number": 24098,
+   "created_at": "2025-10-24T19:14:08Z"
+  },
+  {
+   "number": 26446,
+   "created_at": "2026-08-15T18:32:50Z"
+  },
+  {
+   "number": 26867,
+   "created_at": "2026-10-14T09:53:44Z"
+  },
+  {
+   "number": 22147,
+   "created_at": "2025-02-10T22:00:47Z"
+  },
+  {
+   "number": 24471,
+   "created_at": "2025-12-19T06:34:59Z"
+  },
+  {
+   "number": 22604,
+   "created_at": "2025-04-11T16:08:59Z"
+  },
+  {
+   "number": 22243,
+   "created_at": "2025-02-24T23:31:44Z"
+  },
+  {
+   "number": 24440,
+   "created_at": "2025-12-12T18:27:44Z"
+  },
+  {
+   "number": 23764,
+   "created_at": "2025-05-27T18:01:29Z"
+  },
+  {
+   "number": 21929,
+   "created_at": "2025-01-09T00:12:49Z"
+  },
+  {
+   "number": 26386,
+   "created_at": "2026-08-02T02:32:29Z"
+  },
+  {
+   "number": 26969,
+   "created_at": "2026-10-21T21:16:09Z"
+  },
+  {
+   "number": 25042,
+   "created_at": "2026-03-30T12:47:41Z"
+  },
+  {
+   "number": 23822,
+   "created_at": "2025-09-15T23:32:39Z"
+  },
+  {
+   "number": 22945,
+   "created_at": "2025-05-29T20:07:06Z"
+  },
+  {
+   "number": 23386,
+   "created_at": "2025-07-23T19:21:15Z"
+  },
+  {
+   "number": 25497,
+   "created_at": "2026-05-21T18:21:35Z"
+  },
+  {
+   "number": 22238,
+   "created_at": "2025-02-23T16:47:00Z"
+  },
+  {
+   "number": 22064,
+   "created_at": "2025-01-27T23:12:39Z"
+  },
+  {
+   "number": 26183,
+   "created_at": "2026-07-18T07:51:21Z"
+  },
+  {
+   "number": 23435,
+   "created_at": "2025-07-30T03:44:13Z"
+  },
+  {
+   "number": 24869,
+   "created_at": "2026-03-10T16:55:59Z"
+  },
+  {
+   "number": 23217,
+   "created_at": "2025-06-27T00:13:17Z"
+  },
+  {
+   "number": 24111,
+   "created_at": "2025-10-27T16:38:16Z"
+  },
+  {
+   "number": 26700,
+   "created_at": "2026-09-24T08:21:05Z"
+  },
+  {
+   "number": 24739,
+   "created_at": "2026-02-19T08:26:11Z"
+  },
+  {
+   "number": 25461,
+   "created_at": "2026-05-19T05:15:01Z"
+  },
+  {
+   "number": 23084,
+   "created_at": "2025-06-19T09:48:46Z"
+  },
+  {
+   "number": 24032,
+   "created_at": "2025-10-16T20:28:56Z"
+  },
+  {
+   "number": 26169,
+   "created_at": "2026-07-17T15:36:40Z"
+  },
+  {
+   "number": 22234,
+   "created_at": "2025-02-21T22:45:48Z"
+  },
+  {
+   "number": 24132,
+   "created_at": "2025-10-29T18:04:33Z"
+  },
+  {
+   "number": 24698,
+   "created_at": "2026-02-12T11:03:50Z"
+  },
+  {
+   "number": 25373,
+   "created_at": "2026-05-08T06:09:54Z"
+  },
+  {
+   "number": 22524,
+   "created_at": "2025-04-01T18:42:27Z"
+  },
+  {
+   "number": 25427,
+   "created_at": "2026-05-14T09:58:39Z"
+  },
+  {
+   "number": 23039,
+   "created_at": "2025-06-13T12:58:09Z"
+  },
+  {
+   "number": 26847,
+   "created_at": "2026-10-13T07:30:54Z"
+  },
+  {
+   "number": 25283,
+   "created_at": "2026-04-30T13:49:54Z"
+  },
+  {
+   "number": 24254,
+   "created_at": "2025-11-13T13:42:16Z"
+  },
+  {
+   "number": 22750,
+   "created_at": "2025-05-06T23:57:41Z"
+  },
+  {
+   "number": 26837,
+   "created_at": "2026-10-03T03:20:19Z"
+  },
+  {
+   "number": 22108,
+   "created_at": "2025-02-04T13:51:19Z"
+  },
+  {
+   "number": 24037,
+   "created_at": "2025-10-17T09:00:47Z"
+  },
+  {
+   "number": 25900,
+   "created_at": "2026-07-01T15:41:44Z"
+  },
+  {
+   "number": 22081,
+   "created_at": "2025-01-30T21:02:34Z"
+  },
+  {
+   "number": 25036,
+   "created_at": "2026-03-26T13:55:31Z"
+  },
+  {
+   "number": 23432,
+   "created_at": "2025-07-29T18:23:24Z"
+  },
+  {
+   "number": 23248,
+   "created_at": "2025-07-02T18:40:01Z"
+  },
+  {
+   "number": 23813,
+   "created_at": "2025-09-14T23:05:20Z"
+  },
+  {
+   "number": 23267,
+   "created_at": "2025-07-06T20:47:25Z"
+  },
+  {
+   "number": 22867,
+   "created_at": "2025-05-21T13:54:52Z"
+  },
+  {
+   "number": 25247,
+   "created_at": "2026-04-26T08:00:02Z"
+  },
+  {
+   "number": 22256,
+   "created_at": "2025-02-27T17:50:16Z"
+  },
+  {
+   "number": 22235,
+   "created_at": "2025-02-21T22:48:18Z"
+  },
+  {
+   "number": 24334,
+   "created_at": "2025-11-28T15:03:45Z"
+  },
+  {
+   "number": 23059,
+   "created_at": "2025-06-17T10:44:38Z"
+  },
+  {
+   "number": 23923,
+   "created_at": "2025-09-27T00:24:36Z"
+  },
+  {
+   "number": 25462,
+   "created_at": "2026-05-19T07:36:32Z"
+  },
+  {
+   "number": 24236,
+   "created_at": "2025-11-12T13:42:43Z"
+  },
+  {
+   "number": 22598,
+   "created_at": "2025-04-10T08:37:19Z"
+  },
+  {
+   "number": 24225,
+   "created_at": "2025-11-12T03:48:36Z"
+  },
+  {
+   "number": 23070,
+   "created_at": "2025-06-18T12:42:01Z"
+  },
+  {
+   "number": 24677,
+   "created_at": "2026-02-11T13:59:00Z"
+  },
+  {
+   "number": 23334,
+   "created_at": "2025-07-16T05:51:39Z"
+  },
+  {
+   "number": 26455,
+   "created_at": "2026-08-21T13:23:44Z"
+  },
+  {
+   "number": 25663,
+   "created_at": "2026-01-17T07:48:22Z"
+  },
+  {
+   "number": 25170,
+   "created_at": "2026-04-17T04:14:19Z"
+  },
+  {
+   "number": 25671,
+   "created_at": "2026-06-10T22:30:18Z"
+  },
+  {
+   "number": 22528,
+   "created_at": "2025-04-02T09:55:17Z"
+  },
+  {
+   "number": 26876,
+   "created_at": "2026-10-14T23:11:50Z"
+  },
+  {
+   "number": 23178,
+   "created_at": "2025-06-24T20:05:41Z"
+  },
+  {
+   "number": 22837,
+   "created_at": "2025-05-19T19:29:32Z"
+  },
+  {
+   "number": 22838,
+   "created_at": "2025-05-19T20:01:18Z"
+  },
+  {
+   "number": 23121,
+   "created_at": "2025-06-23T07:24:02Z"
+  },
+  {
+   "number": 24323,
+   "created_at": "2025-11-24T16:50:02Z"
+  },
+  {
+   "number": 26840,
+   "created_at": "2026-10-05T18:57:15Z"
+  },
+  {
+   "number": 24652,
+   "created_at": "2025-03-28T20:22:19Z"
+  },
+  {
+   "number": 22352,
+   "created_at": "2025-03-10T19:28:37Z"
+  },
+  {
+   "number": 22278,
+   "created_at": "2025-03-03T18:28:34Z"
+  },
+  {
+   "number": 23338,
+   "created_at": "2025-07-16T15:08:06Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "dotnet/macios",
+  "databaseId": 56710511,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ".NET for iOS, Mac Catalyst, macOS, and tvOS provide open-source bindings of the Apple SDKs for use with .NET managed languages such as C#",
+  "createdAt": "2016-04-20T18:24:26Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 5208
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "xamarin"
+     }
+    },
+    {
+     "topic": {
+      "name": "watchos"
+     }
+    },
+    {
+     "topic": {
+      "name": "tvos"
+     }
+    },
+    {
+     "topic": {
+      "name": "ios"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "csharp"
+     }
+    },
+    {
+     "topic": {
+      "name": "dotnet"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2a26428e048c8a3551e977c049f68688a8b6a576"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/56710511/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 774,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "dotnet/macios",
+  "note": "MIT grant for the Xamarin SDK; root file documents separate third-party components.",
+  "source": "Manually inspected project grant",
+  "git_oid": "b4615cd88746b9c75ca26d57afa2181f370b8449",
+  "evidence": "https://github.com/dotnet/macios/blob/2a26428e048c8a3551e977c049f68688a8b6a576/LICENSE"
+ }
+}

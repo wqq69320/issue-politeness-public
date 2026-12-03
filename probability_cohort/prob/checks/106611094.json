@@ -1,0 +1,370 @@
+{
+ "repo": "OpenIdentityPlatform/OpenDJ",
+ "repo_id": 106611094,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "CDDL-1.1",
+ "N_eligible": 65,
+ "quarter_counts": {
+  "2025Q1": 13,
+  "2025Q2": 3,
+  "2025Q3": 9,
+  "2025Q4": 5,
+  "2026Q1": 3,
+  "2026Q2": 2,
+  "2026Q3": 28
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 573,
+   "created_at": "2025-11-09T10:19:29Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2026-02-03T09:45:31Z"
+  },
+  {
+   "number": 1026,
+   "created_at": "2026-09-11T11:09:43Z"
+  },
+  {
+   "number": 993,
+   "created_at": "2026-09-09T12:38:13Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2025-07-16T00:55:27Z"
+  },
+  {
+   "number": 465,
+   "created_at": "2025-01-22T02:01:54Z"
+  },
+  {
+   "number": 590,
+   "created_at": "2026-02-10T01:52:23Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2025-03-13T09:08:08Z"
+  },
+  {
+   "number": 992,
+   "created_at": "2026-09-09T12:38:11Z"
+  },
+  {
+   "number": 1011,
+   "created_at": "2026-09-10T07:20:13Z"
+  },
+  {
+   "number": 646,
+   "created_at": "2026-05-19T16:43:30Z"
+  },
+  {
+   "number": 534,
+   "created_at": "2025-07-25T04:26:28Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2026-07-03T05:45:14Z"
+  },
+  {
+   "number": 577,
+   "created_at": "2025-11-20T13:00:55Z"
+  },
+  {
+   "number": 530,
+   "created_at": "2025-07-16T17:35:18Z"
+  },
+  {
+   "number": 601,
+   "created_at": "2026-03-30T05:30:19Z"
+  },
+  {
+   "number": 525,
+   "created_at": "2025-07-03T04:47:36Z"
+  },
+  {
+   "number": 549,
+   "created_at": "2025-09-01T10:14:09Z"
+  },
+  {
+   "number": 460,
+   "created_at": "2025-01-13T13:12:01Z"
+  },
+  {
+   "number": 463,
+   "created_at": "2025-01-20T10:26:55Z"
+  },
+  {
+   "number": 708,
+   "created_at": "2026-07-05T16:04:13Z"
+  },
+  {
+   "number": 648,
+   "created_at": "2026-06-09T21:50:10Z"
+  },
+  {
+   "number": 962,
+   "created_at": "2026-09-08T11:17:42Z"
+  },
+  {
+   "number": 921,
+   "created_at": "2026-09-04T06:55:12Z"
+  },
+  {
+   "number": 544,
+   "created_at": "2025-08-20T15:01:09Z"
+  },
+  {
+   "number": 478,
+   "created_at": "2025-02-06T01:50:12Z"
+  },
+  {
+   "number": 990,
+   "created_at": "2026-09-09T12:37:38Z"
+  },
+  {
+   "number": 517,
+   "created_at": "2025-05-06T11:09:13Z"
+  },
+  {
+   "number": 1025,
+   "created_at": "2026-09-11T11:09:41Z"
+  },
+  {
+   "number": 466,
+   "created_at": "2025-01-22T23:35:35Z"
+  },
+  {
+   "number": 496,
+   "created_at": "2025-03-18T08:41:31Z"
+  },
+  {
+   "number": 497,
+   "created_at": "2025-03-18T13:40:06Z"
+  },
+  {
+   "number": 712,
+   "created_at": "2026-07-06T06:09:01Z"
+  },
+  {
+   "number": 903,
+   "created_at": "2026-08-28T04:10:20Z"
+  },
+  {
+   "number": 1017,
+   "created_at": "2026-09-10T08:34:09Z"
+  },
+  {
+   "number": 484,
+   "created_at": "2025-02-28T12:08:54Z"
+  },
+  {
+   "number": 995,
+   "created_at": "2026-09-09T13:01:42Z"
+  },
+  {
+   "number": 575,
+   "created_at": "2025-11-18T06:36:40Z"
+  },
+  {
+   "number": 905,
+   "created_at": "2026-08-31T05:00:50Z"
+  },
+  {
+   "number": 1021,
+   "created_at": "2026-09-10T12:10:41Z"
+  },
+  {
+   "number": 1012,
+   "created_at": "2026-09-10T07:20:15Z"
+  },
+  {
+   "number": 719,
+   "created_at": "2026-07-09T05:39:26Z"
+  },
+  {
+   "number": 471,
+   "created_at": "2025-01-31T11:22:13Z"
+  },
+  {
+   "number": 1161,
+   "created_at": "2026-10-02T11:42:12Z"
+  },
+  {
+   "number": 665,
+   "created_at": "2026-07-02T08:32:47Z"
+  },
+  {
+   "number": 498,
+   "created_at": "2025-03-19T08:43:54Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2026-09-09T12:38:08Z"
+  },
+  {
+   "number": 1014,
+   "created_at": "2026-09-10T08:07:59Z"
+  },
+  {
+   "number": 726,
+   "created_at": "2026-07-10T14:54:01Z"
+  },
+  {
+   "number": 1050,
+   "created_at": "2026-09-15T17:22:02Z"
+  },
+  {
+   "number": 519,
+   "created_at": "2025-06-03T23:50:26Z"
+  },
+  {
+   "number": 1196,
+   "created_at": "2026-10-15T07:46:23Z"
+  },
+  {
+   "number": 535,
+   "created_at": "2025-07-25T10:40:04Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-09-01T08:08:55Z"
+  },
+  {
+   "number": 915,
+   "created_at": "2026-09-03T06:25:34Z"
+  },
+  {
+   "number": 492,
+   "created_at": "2025-03-13T21:40:42Z"
+  },
+  {
+   "number": 566,
+   "created_at": "2025-10-07T16:29:55Z"
+  },
+  {
+   "number": 562,
+   "created_at": "2025-09-26T05:37:41Z"
+  },
+  {
+   "number": 851,
+   "created_at": "2026-08-05T07:56:30Z"
+  },
+  {
+   "number": 545,
+   "created_at": "2025-08-20T23:58:54Z"
+  },
+  {
+   "number": 579,
+   "created_at": "2025-11-28T08:01:55Z"
+  },
+  {
+   "number": 477,
+   "created_at": "2025-02-06T00:37:40Z"
+  },
+  {
+   "number": 1013,
+   "created_at": "2026-09-10T07:27:58Z"
+  },
+  {
+   "number": 746,
+   "created_at": "2026-07-17T19:50:14Z"
+  },
+  {
+   "number": 515,
+   "created_at": "2025-04-23T09:57:58Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "OpenIdentityPlatform/OpenDJ",
+  "databaseId": 106611094,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 standard, replication, REST APIs, and high-performance",
+  "createdAt": "2017-10-11T21:23:25Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 497
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ldap-server"
+     }
+    },
+    {
+     "topic": {
+      "name": "ldap"
+     }
+    },
+    {
+     "topic": {
+      "name": "opendj"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest2ldap"
+     }
+    },
+    {
+     "topic": {
+      "name": "opends"
+     }
+    },
+    {
+     "topic": {
+      "name": "ldap-client"
+     }
+    },
+    {
+     "topic": {
+      "name": "ldap-service"
+     }
+    },
+    {
+     "topic": {
+      "name": "replication"
+     }
+    },
+    {
+     "topic": {
+      "name": "rest-api"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3a13fe291b53c7e6c784169ac77d5f3ea26ea577"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/106611094/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 276,
+ "license_evidence": {
+  "spdx_id": "CDDL-1.1",
+  "repo": "OpenIdentityPlatform/OpenDJ",
+  "note": "The project publishes the Common Development and Distribution License, version 1.1. OSI approved identifier verified on its canonical CDDL-1.1 page and SPDX 3.29.",
+  "source": "Manually inspected project grant",
+  "git_oid": "74b071e67734a86d92747001b21af2b2b1c413a0",
+  "evidence": "https://github.com/OpenIdentityPlatform/OpenDJ/blob/3a13fe291b53c7e6c784169ac77d5f3ea26ea577/LICENSE.md"
+ }
+}

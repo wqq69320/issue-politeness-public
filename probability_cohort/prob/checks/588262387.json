@@ -1,0 +1,81 @@
+{
+ "repo": "nf-core/pathogensurveillance",
+ "repo_id": 588262387,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 17,
+  "2025Q2": 9,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 3,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nf-core/pathogensurveillance",
+  "databaseId": 588262387,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Surveillance of pathogens using population genomics and sequencing",
+  "createdAt": "2023-01-12T17:57:12Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 171
+  },
+  "primaryLanguage": {
+   "name": "Nextflow"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "nf-core"
+     }
+    },
+    {
+     "topic": {
+      "name": "pipeline"
+     }
+    },
+    {
+     "topic": {
+      "name": "workflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "biosurveillance"
+     }
+    },
+    {
+     "topic": {
+      "name": "pathogen-identification"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "220cba1551ab675f83c07d6994ae539234747315"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/588262387/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

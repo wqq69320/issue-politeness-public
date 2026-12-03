@@ -1,0 +1,48 @@
+{
+ "repo": "BPMspaceUG/bpm-pizza-simcontainer",
+ "repo_id": 1313403793,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 20
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BPMspaceUG/bpm-pizza-simcontainer",
+  "databaseId": 1313403793,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-07-27T04:11:29Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "071982b55acb78396522ba075b88dbf4e66ec701"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1313403793/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

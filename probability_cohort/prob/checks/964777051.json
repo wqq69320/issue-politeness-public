@@ -1,0 +1,91 @@
+{
+ "repo": "abhimehro/personal-config",
+ "repo_id": 964777051,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "abhimehro/personal-config",
+  "databaseId": 964777051,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Personal system configurations, scripts, and documentation for MacOS setup.",
+  "createdAt": "2025-04-11T19:11:10Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 818
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "documentation"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos-setup"
+     }
+    },
+    {
+     "topic": {
+      "name": "personal-project"
+     }
+    },
+    {
+     "topic": {
+      "name": "scripts-collection"
+     }
+    },
+    {
+     "topic": {
+      "name": "system-configuration"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "security-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "shell"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c586be874a58e2e59da8833d3d5c9e9404bcb263"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/964777051/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 603
+}

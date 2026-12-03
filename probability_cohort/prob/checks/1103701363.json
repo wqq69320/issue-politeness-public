@@ -1,0 +1,48 @@
+{
+ "repo": "WouterOnGithub/Waystone",
+ "repo_id": 1103701363,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WouterOnGithub/Waystone",
+  "databaseId": 1103701363,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-11-25T08:13:20Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 159
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f665050c9975ea2a97f830f2978f2d5770927c09"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1103701363/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,99 @@
+{
+ "repo": "cumbucadev/gitcaos",
+ "repo_id": 724096648,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "cumbucadev/gitcaos",
+  "databaseId": 724096648,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Git + GitHub Playground. Um repositório para você aprender Git e GitHub testando e errando.",
+  "createdAt": "2023-11-27T11:46:12Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 192
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "git"
+     }
+    },
+    {
+     "topic": {
+      "name": "github"
+     }
+    },
+    {
+     "topic": {
+      "name": "learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "practice"
+     }
+    },
+    {
+     "topic": {
+      "name": "cumbucadev"
+     }
+    },
+    {
+     "topic": {
+      "name": "playground"
+     }
+    },
+    {
+     "topic": {
+      "name": "pratica"
+     }
+    },
+    {
+     "topic": {
+      "name": "ensino"
+     }
+    },
+    {
+     "topic": {
+      "name": "educacional"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "601c539f490942d2164f5e87dcaf6120ab44764c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/724096648/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

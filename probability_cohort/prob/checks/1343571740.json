@@ -1,0 +1,81 @@
+{
+ "repo": "alatyr-programming-language/compiler",
+ "repo_id": 1343571740,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 456
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "alatyr-programming-language/compiler",
+  "databaseId": 1343571740,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The reference Alatyr compiler, written in Alatyr. Compiles itself to a byte-for-byte reproducible binary.",
+  "createdAt": "2026-08-23T09:06:20Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1160
+  },
+  "primaryLanguage": {
+   "name": "Perl"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "compiler"
+     }
+    },
+    {
+     "topic": {
+      "name": "programming-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-builds"
+     }
+    },
+    {
+     "topic": {
+      "name": "self-hosting"
+     }
+    },
+    {
+     "topic": {
+      "name": "systems-programming"
+     }
+    },
+    {
+     "topic": {
+      "name": "alatyr"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edb4570ad4f6a7119bcbe9593a9207535ce676eb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1343571740/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 575
+}

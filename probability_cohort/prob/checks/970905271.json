@@ -1,0 +1,46 @@
+{
+ "repo": "brecert/ProtoFluxContextualActions",
+ "repo_id": 970905271,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 9,
+  "2025Q4": 3,
+  "2026Q1": 3,
+  "2026Q2": 1,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 970905271,
+  "nameWithOwner": "brecert/ProtoFluxContextualActions",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-22T18:00:14Z",
+  "description": "A Resonite mod to add additional contextual actions to ProtoFlux.",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "93dd692f53b3404f92dd6bce13b6ed39fc6afa83"
+   }
+  },
+  "recent": {
+   "totalCount": 101
+  }
+ },
+ "frame_path": "screen-cache-v1/970905271/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 100
+}

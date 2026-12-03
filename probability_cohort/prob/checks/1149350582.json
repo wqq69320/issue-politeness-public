@@ -1,0 +1,50 @@
+{
+ "repo": "Zach-Maestas/aws-security-ops-pipeline",
+ "repo_id": 1149350582,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Zach-Maestas/aws-security-ops-pipeline",
+  "databaseId": 1149350582,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AWS security findings pipeline — automated detection, triage, and remediation via GuardDuty/Security Hub. Terraform IaC, ECS Fargate, CI/CD. 🛡️",
+  "createdAt": "2026-02-04T02:31:36Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 33
+  },
+  "primaryLanguage": {
+   "name": "HCL"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7e75d95ae683b3a43156b9662c7e49384022d4ba"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1149350582/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 29
+}

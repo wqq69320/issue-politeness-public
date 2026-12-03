@@ -1,0 +1,113 @@
+{
+ "repo": "bitwarden/clients",
+ "repo_id": 53538899,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 299,
+  "2025Q2": 229,
+  "2025Q3": 238,
+  "2025Q4": 279,
+  "2026Q1": 254,
+  "2026Q2": 313,
+  "2026Q3": 292
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "bitwarden/clients",
+  "databaseId": 53538899,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+  "createdAt": "2016-03-09T23:14:01Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 7046
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "webextension"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "bitwarden"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "safari"
+     }
+    },
+    {
+     "topic": {
+      "name": "chrome"
+     }
+    },
+    {
+     "topic": {
+      "name": "firefox"
+     }
+    },
+    {
+     "topic": {
+      "name": "angular"
+     }
+    },
+    {
+     "topic": {
+      "name": "browser-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f0b06c3debf26bc4781301de58a5d9b77b25ffe0"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/53538899/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2513,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "f0b06c3debf26bc4781301de58a5d9b77b25ffe0",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.txt": {
+    "oid": "8ad59f788b3687397bbabc374591e8f7d12ae091",
+    "spdx_id": null
+   }
+  }
+ }
+}

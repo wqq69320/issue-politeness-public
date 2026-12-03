@@ -1,0 +1,48 @@
+{
+ "repo": "comedy-portal/frontend",
+ "repo_id": 933729692,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 5,
+  "2025Q3": 0,
+  "2025Q4": 7,
+  "2026Q1": 9,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "comedy-portal/frontend",
+  "databaseId": 933729692,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-02-16T15:08:13Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 31
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c2fea5406aadfc928dbd5e4fe5e50ba6008efafa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/933729692/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 31
+}

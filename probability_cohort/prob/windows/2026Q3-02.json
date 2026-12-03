@@ -1,0 +1,648 @@
+{
+ "window": {
+  "window_id": "2026Q3-02",
+  "stratum": "2026Q3",
+  "offset_minute": 66726,
+  "start": "2026-08-16T08:06:00Z",
+  "end_exclusive": "2026-08-16T08:07:00Z"
+ },
+ "rows": [
+  {
+   "repo": "abhijit786/skills-expand-your-team-with-copilot",
+   "number": 1,
+   "issue_id": 5163372705,
+   "created_at": "2026-08-16T08:06:00Z"
+  },
+  {
+   "repo": "JoseTomanan/money-sheet-monorepo",
+   "number": 142,
+   "issue_id": 5163372694,
+   "created_at": "2026-08-16T08:06:00Z"
+  },
+  {
+   "repo": "song1248/cgv-yongsan-alert",
+   "number": 33,
+   "issue_id": 5163372697,
+   "created_at": "2026-08-16T08:06:00Z"
+  },
+  {
+   "repo": "qkfang/ghc-demo-mcp-skill",
+   "number": 169,
+   "issue_id": 5163372768,
+   "created_at": "2026-08-16T08:06:01Z"
+  },
+  {
+   "repo": "alice-e-still/boldlight-upptime-test",
+   "number": 2618,
+   "issue_id": 5163372789,
+   "created_at": "2026-08-16T08:06:02Z"
+  },
+  {
+   "repo": "RETSTXDRGERYS/upptime",
+   "number": 343,
+   "issue_id": 5163372861,
+   "created_at": "2026-08-16T08:06:03Z"
+  },
+  {
+   "repo": "Likelion-at-SMWU-14th/ParkSuBin",
+   "number": 37,
+   "issue_id": 5163372883,
+   "created_at": "2026-08-16T08:06:03Z"
+  },
+  {
+   "repo": "StaroverovVV/reels-auto",
+   "number": 37,
+   "issue_id": 5163372931,
+   "created_at": "2026-08-16T08:06:04Z"
+  },
+  {
+   "repo": "ka-autumn/project-revolution-online",
+   "number": 104,
+   "issue_id": 5163372936,
+   "created_at": "2026-08-16T08:06:04Z"
+  },
+  {
+   "repo": "JoseTomanan/money-sheet-monorepo",
+   "number": 143,
+   "issue_id": 5163372998,
+   "created_at": "2026-08-16T08:06:05Z"
+  },
+  {
+   "repo": "endazon/microservices-platform",
+   "number": 802,
+   "issue_id": 5163372973,
+   "created_at": "2026-08-16T08:06:05Z"
+  },
+  {
+   "repo": "vitessio/vitess",
+   "number": 20843,
+   "issue_id": 5163373077,
+   "created_at": "2026-08-16T08:06:07Z"
+  },
+  {
+   "repo": "swcstudiospace/ai-agency",
+   "number": 127,
+   "issue_id": 5163373068,
+   "created_at": "2026-08-16T08:06:07Z"
+  },
+  {
+   "repo": "tv-winsen-luhe/meisterschaften",
+   "number": 273,
+   "issue_id": 5163373186,
+   "created_at": "2026-08-16T08:06:09Z"
+  },
+  {
+   "repo": "daydreamsai/lucid-agents",
+   "number": 1708,
+   "issue_id": 5163373190,
+   "created_at": "2026-08-16T08:06:09Z"
+  },
+  {
+   "repo": "hagezi/dns-blocklists",
+   "number": 11152,
+   "issue_id": 5163373232,
+   "created_at": "2026-08-16T08:06:10Z"
+  },
+  {
+   "repo": "stokaro/ptah",
+   "number": 1565,
+   "issue_id": 5163373293,
+   "created_at": "2026-08-16T08:06:11Z"
+  },
+  {
+   "repo": "max-sixty/tend",
+   "number": 998,
+   "issue_id": 5163373367,
+   "created_at": "2026-08-16T08:06:12Z"
+  },
+  {
+   "repo": "JoseTomanan/money-sheet-monorepo",
+   "number": 144,
+   "issue_id": 5163373489,
+   "created_at": "2026-08-16T08:06:14Z"
+  },
+  {
+   "repo": "cwuom/NeriPlayer",
+   "number": 360,
+   "issue_id": 5163373547,
+   "created_at": "2026-08-16T08:06:15Z"
+  },
+  {
+   "repo": "OpenCentauri/OpenCentauri",
+   "number": 115,
+   "issue_id": 5163373608,
+   "created_at": "2026-08-16T08:06:16Z"
+  },
+  {
+   "repo": "JoseTomanan/money-sheet-monorepo",
+   "number": 145,
+   "issue_id": 5163373613,
+   "created_at": "2026-08-16T08:06:16Z"
+  },
+  {
+   "repo": "sipyourdrink-ltd/bernstein",
+   "number": 3951,
+   "issue_id": 5163373621,
+   "created_at": "2026-08-16T08:06:16Z"
+  },
+  {
+   "repo": "dkedar7/langstage-hermes",
+   "number": 122,
+   "issue_id": 5163373689,
+   "created_at": "2026-08-16T08:06:17Z"
+  },
+  {
+   "repo": "sipyourdrink-ltd/bernstein",
+   "number": 3952,
+   "issue_id": 5163373738,
+   "created_at": "2026-08-16T08:06:18Z"
+  },
+  {
+   "repo": "ponponforever/status",
+   "number": 14286,
+   "issue_id": 5163373787,
+   "created_at": "2026-08-16T08:06:19Z"
+  },
+  {
+   "repo": "JoseTomanan/money-sheet-monorepo",
+   "number": 146,
+   "issue_id": 5163373823,
+   "created_at": "2026-08-16T08:06:19Z"
+  },
+  {
+   "repo": "sipyourdrink-ltd/bernstein",
+   "number": 3953,
+   "issue_id": 5163373845,
+   "created_at": "2026-08-16T08:06:20Z"
+  },
+  {
+   "repo": "sipyourdrink-ltd/bernstein",
+   "number": 3954,
+   "issue_id": 5163373980,
+   "created_at": "2026-08-16T08:06:22Z"
+  },
+  {
+   "repo": "relmer/Casso",
+   "number": 117,
+   "issue_id": 5163374242,
+   "created_at": "2026-08-16T08:06:24Z"
+  },
+  {
+   "repo": "jwildfire/obot.roadmap",
+   "number": 209,
+   "issue_id": 5163374251,
+   "created_at": "2026-08-16T08:06:24Z"
+  },
+  {
+   "repo": "EC-Nordbund/uptime",
+   "number": 231,
+   "issue_id": 5163374290,
+   "created_at": "2026-08-16T08:06:25Z"
+  },
+  {
+   "repo": "dominiklawetzky/status-page",
+   "number": 2257,
+   "issue_id": 5163374346,
+   "created_at": "2026-08-16T08:06:26Z"
+  },
+  {
+   "repo": "dotnet/perf-autofiling-issues",
+   "number": 77954,
+   "issue_id": 5163374527,
+   "created_at": "2026-08-16T08:06:27Z"
+  },
+  {
+   "repo": "redJoshh/primelock-ai",
+   "number": 4,
+   "issue_id": 5163374511,
+   "created_at": "2026-08-16T08:06:27Z"
+  },
+  {
+   "repo": "IM0001GT/omarchy-hw-tooltip",
+   "number": 1,
+   "issue_id": 5163374537,
+   "created_at": "2026-08-16T08:06:28Z"
+  },
+  {
+   "repo": "bimsaram997/Gamana-Muttopalvelu-Frontend",
+   "number": 27,
+   "issue_id": 5163374580,
+   "created_at": "2026-08-16T08:06:29Z"
+  },
+  {
+   "repo": "progbagger/cringe-pics-telebot",
+   "number": 39,
+   "issue_id": 5163374577,
+   "created_at": "2026-08-16T08:06:29Z"
+  },
+  {
+   "repo": "compilando/norte",
+   "number": 222,
+   "issue_id": 5163374665,
+   "created_at": "2026-08-16T08:06:30Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 950,
+   "issue_id": 5163374729,
+   "created_at": "2026-08-16T08:06:31Z"
+  },
+  {
+   "repo": "IM0001GT/omarchy-hw-tooltip",
+   "number": 2,
+   "issue_id": 5163374723,
+   "created_at": "2026-08-16T08:06:31Z"
+  },
+  {
+   "repo": "motoki-kentaro/Pergamum-IDE",
+   "number": 126,
+   "issue_id": 5163374697,
+   "created_at": "2026-08-16T08:06:31Z"
+  },
+  {
+   "repo": "fporcari/claude-code-lunario",
+   "number": 13,
+   "issue_id": 5163374749,
+   "created_at": "2026-08-16T08:06:32Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 951,
+   "issue_id": 5163374776,
+   "created_at": "2026-08-16T08:06:33Z"
+  },
+  {
+   "repo": "larspohlmann/simple-feed-reader",
+   "number": 433,
+   "issue_id": 5163374779,
+   "created_at": "2026-08-16T08:06:33Z"
+  },
+  {
+   "repo": "iteathen/uci-arena-installer",
+   "number": 113,
+   "issue_id": 5163374782,
+   "created_at": "2026-08-16T08:06:33Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 952,
+   "issue_id": 5163374866,
+   "created_at": "2026-08-16T08:06:34Z"
+  },
+  {
+   "repo": "hazuki3417/memoria-web",
+   "number": 8,
+   "issue_id": 5163374857,
+   "created_at": "2026-08-16T08:06:34Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 953,
+   "issue_id": 5163374932,
+   "created_at": "2026-08-16T08:06:36Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 954,
+   "issue_id": 5163375005,
+   "created_at": "2026-08-16T08:06:37Z"
+  },
+  {
+   "repo": "JoeShi/devops-agent-demo-tickets",
+   "number": 1724,
+   "issue_id": 5163375009,
+   "created_at": "2026-08-16T08:06:37Z"
+  },
+  {
+   "repo": "jwilleke/ngdpbase",
+   "number": 1052,
+   "issue_id": 5163375023,
+   "created_at": "2026-08-16T08:06:37Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 955,
+   "issue_id": 5163375075,
+   "created_at": "2026-08-16T08:06:38Z"
+  },
+  {
+   "repo": "Sangmyung-Yaho/backend",
+   "number": 43,
+   "issue_id": 5163375058,
+   "created_at": "2026-08-16T08:06:38Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 956,
+   "issue_id": 5163375139,
+   "created_at": "2026-08-16T08:06:39Z"
+  },
+  {
+   "repo": "hazuki3417/memoria-design",
+   "number": 31,
+   "issue_id": 5163375190,
+   "created_at": "2026-08-16T08:06:40Z"
+  },
+  {
+   "repo": "lidge-jun/opencodex",
+   "number": 1824,
+   "issue_id": 5163375155,
+   "created_at": "2026-08-16T08:06:40Z"
+  },
+  {
+   "repo": "endazon/microservices-platform",
+   "number": 803,
+   "issue_id": 5163375171,
+   "created_at": "2026-08-16T08:06:40Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 957,
+   "issue_id": 5163375208,
+   "created_at": "2026-08-16T08:06:41Z"
+  },
+  {
+   "repo": "squne121/loop-protocol",
+   "number": 2209,
+   "issue_id": 5163375260,
+   "created_at": "2026-08-16T08:06:41Z"
+  },
+  {
+   "repo": "uzumaki258/status",
+   "number": 5231,
+   "issue_id": 5163375298,
+   "created_at": "2026-08-16T08:06:42Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 958,
+   "issue_id": 5163375281,
+   "created_at": "2026-08-16T08:06:42Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 959,
+   "issue_id": 5163375345,
+   "created_at": "2026-08-16T08:06:43Z"
+  },
+  {
+   "repo": "hazuki3417/memoria-web",
+   "number": 9,
+   "issue_id": 5163375353,
+   "created_at": "2026-08-16T08:06:43Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 960,
+   "issue_id": 5163375423,
+   "created_at": "2026-08-16T08:06:45Z"
+  },
+  {
+   "repo": "wcpos/translations",
+   "number": 256,
+   "issue_id": 5163375438,
+   "created_at": "2026-08-16T08:06:45Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 961,
+   "issue_id": 5163375489,
+   "created_at": "2026-08-16T08:06:46Z"
+  },
+  {
+   "repo": "upshawam/BFC",
+   "number": 131,
+   "issue_id": 5163375579,
+   "created_at": "2026-08-16T08:06:47Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 962,
+   "issue_id": 5163375563,
+   "created_at": "2026-08-16T08:06:47Z"
+  },
+  {
+   "repo": "toctionyan/fristTest",
+   "number": 1419,
+   "issue_id": 5163375585,
+   "created_at": "2026-08-16T08:06:47Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 963,
+   "issue_id": 5163375635,
+   "created_at": "2026-08-16T08:06:48Z"
+  },
+  {
+   "repo": "VDV001/kb-engine",
+   "number": 219,
+   "issue_id": 5163375693,
+   "created_at": "2026-08-16T08:06:49Z"
+  },
+  {
+   "repo": "dotnet/perf-autofiling-issues",
+   "number": 77955,
+   "issue_id": 5163375694,
+   "created_at": "2026-08-16T08:06:49Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 964,
+   "issue_id": 5163375728,
+   "created_at": "2026-08-16T08:06:50Z"
+  },
+  {
+   "repo": "Richman-Tan/DementiaGuideAI",
+   "number": 57,
+   "issue_id": 5163375741,
+   "created_at": "2026-08-16T08:06:50Z"
+  },
+  {
+   "repo": "jwildfire/obot.roadmap",
+   "number": 210,
+   "issue_id": 5163375844,
+   "created_at": "2026-08-16T08:06:51Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 965,
+   "issue_id": 5163375814,
+   "created_at": "2026-08-16T08:06:51Z"
+  },
+  {
+   "repo": "investblog/spintax-js",
+   "number": 64,
+   "issue_id": 5163375836,
+   "created_at": "2026-08-16T08:06:51Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 966,
+   "issue_id": 5163375909,
+   "created_at": "2026-08-16T08:06:52Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 967,
+   "issue_id": 5163375971,
+   "created_at": "2026-08-16T08:06:53Z"
+  },
+  {
+   "repo": "su-chiachang/ios-stts",
+   "number": 68,
+   "issue_id": 5163376106,
+   "created_at": "2026-08-16T08:06:55Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 968,
+   "issue_id": 5163376058,
+   "created_at": "2026-08-16T08:06:55Z"
+  },
+  {
+   "repo": "wavenumber-eng/altium_monkey",
+   "number": 40,
+   "issue_id": 5163376067,
+   "created_at": "2026-08-16T08:06:55Z"
+  },
+  {
+   "repo": "honua-io/honua-sdk-js",
+   "number": 1325,
+   "issue_id": 5163376073,
+   "created_at": "2026-08-16T08:06:55Z"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "number": 87531,
+   "issue_id": 5163376094,
+   "created_at": "2026-08-16T08:06:55Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 969,
+   "issue_id": 5163376126,
+   "created_at": "2026-08-16T08:06:56Z"
+  },
+  {
+   "repo": "yuros-learncamp/framework-riset",
+   "number": 17,
+   "issue_id": 5163376145,
+   "created_at": "2026-08-16T08:06:56Z"
+  },
+  {
+   "repo": "hashbranch/tera-docs",
+   "number": 83,
+   "issue_id": 5163376140,
+   "created_at": "2026-08-16T08:06:56Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 970,
+   "issue_id": 5163376175,
+   "created_at": "2026-08-16T08:06:57Z"
+  },
+  {
+   "repo": "CrossPaste/crosspaste-desktop",
+   "number": 4785,
+   "issue_id": 5163376212,
+   "created_at": "2026-08-16T08:06:57Z"
+  },
+  {
+   "repo": "toctionyan/fristTest",
+   "number": 1420,
+   "issue_id": 5163376194,
+   "created_at": "2026-08-16T08:06:57Z"
+  },
+  {
+   "repo": "Sheng-wei-Tsai/gradland",
+   "number": 471,
+   "issue_id": 5163376223,
+   "created_at": "2026-08-16T08:06:58Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 971,
+   "issue_id": 5163376235,
+   "created_at": "2026-08-16T08:06:58Z"
+  },
+  {
+   "repo": "DisplayXR/displayxr-runtime",
+   "number": 972,
+   "issue_id": 5163376291,
+   "created_at": "2026-08-16T08:06:59Z"
+  },
+  {
+   "repo": "Metal-Pipe-Org/Metal-Planner",
+   "number": 24,
+   "issue_id": 5163376303,
+   "created_at": "2026-08-16T08:06:59Z"
+  },
+  {
+   "repo": "LargeModGames/spotatui",
+   "number": 470,
+   "issue_id": 5163376284,
+   "created_at": "2026-08-16T08:06:59Z"
+  },
+  {
+   "repo": "idy/ai-server-shell",
+   "number": 1,
+   "issue_id": 5163376264,
+   "created_at": "2026-08-16T08:06:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-08-16T08:06:00Z",
+   "end_exclusive": "2026-08-16T08:06:30Z",
+   "total_count": 38,
+   "incomplete_results": false,
+   "enumerated": 38
+  },
+  {
+   "start": "2026-08-16T08:06:30Z",
+   "end_exclusive": "2026-08-16T08:06:37Z",
+   "total_count": 11,
+   "incomplete_results": false,
+   "enumerated": 11
+  },
+  {
+   "start": "2026-08-16T08:06:37Z",
+   "end_exclusive": "2026-08-16T08:06:39Z",
+   "total_count": 5,
+   "incomplete_results": false,
+   "enumerated": 5
+  },
+  {
+   "start": "2026-08-16T08:06:39Z",
+   "end_exclusive": "2026-08-16T08:06:40Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 1,
+   "graphql_issue_count": 2,
+   "graphql_visible_count": 1,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2026-08-16T08:06:40Z",
+   "end_exclusive": "2026-08-16T08:06:41Z",
+   "total_count": 3,
+   "incomplete_results": false,
+   "enumerated": 3
+  },
+  {
+   "start": "2026-08-16T08:06:41Z",
+   "end_exclusive": "2026-08-16T08:06:45Z",
+   "total_count": 6,
+   "incomplete_results": false,
+   "enumerated": 6
+  },
+  {
+   "start": "2026-08-16T08:06:45Z",
+   "end_exclusive": "2026-08-16T08:07:00Z",
+   "total_count": 33,
+   "incomplete_results": false,
+   "enumerated": 33
+  }
+ ]
+}

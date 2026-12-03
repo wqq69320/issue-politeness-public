@@ -1,0 +1,44 @@
+{
+ "repo": "Binus-Design-Competition/Freyja",
+ "repo_id": 942632300,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 942632300,
+  "nameWithOwner": "Binus-Design-Competition/Freyja",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-04T12:18:20Z",
+  "description": null,
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "28530bb0c4ca366aa302e16b2ad14b7b99c5315c"
+   }
+  },
+  "recent": {
+   "totalCount": 34
+  }
+ },
+ "frame_path": "screen-cache-v1/942632300/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 34
+}

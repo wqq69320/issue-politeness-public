@@ -1,0 +1,56 @@
+{
+ "repo": "TheScubaDiver/camera-gallery-card",
+ "repo_id": 1167785487,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 15,
+  "2026Q2": 47,
+  "2026Q3": 14
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TheScubaDiver/camera-gallery-card",
+  "databaseId": 1167785487,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Camera Gallery Card is a fast and interactive media gallery card for Home Assistant. Browse doorbell snapshots and recordings in a clean timeline view, filter by day, scrub through events, preview media instantly, and manage files with built-in download and delete controls — all directly from the card.",
+  "createdAt": "2026-02-26T17:21:29Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 100
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "home-assistant-lovelace-hacs-plugin"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5708440988cfae3e6742d60d9b5b01e10d0830fd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1167785487/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 81
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "Ben-Whetstone/SEMCode",
+ "repo_id": 1371292239,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Ben-Whetstone/SEMCode",
+  "databaseId": 1371292239,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-09-15T10:47:24Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 54
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1da57c157d080c9b32442518be89c7bb12a5ec16"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1371292239/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 51
+}

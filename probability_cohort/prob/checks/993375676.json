@@ -1,0 +1,48 @@
+{
+ "repo": "Incrementis/IE-AutoSpriter-",
+ "repo_id": 993375676,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 993375676,
+  "nameWithOwner": "Incrementis/IE-AutoSpriter-",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-30T17:22:28Z",
+  "description": "Infinity Engine AutoSpriter is a Blender add-on that automates sprite creation from creature animations for IE games.",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c0d4f9c176bc5e319ec73d8fb4724b204d36dc5"
+   }
+  },
+  "recent": {
+   "totalCount": 131
+  }
+ },
+ "frame_path": "screen-cache-v1/993375676/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 96
+}

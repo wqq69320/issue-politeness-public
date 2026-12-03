@@ -1,0 +1,86 @@
+{
+ "repo": "ResearchObject/ro-crate-py",
+ "repo_id": 216605684,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 8,
+  "2025Q4": 1,
+  "2026Q1": 2,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ResearchObject/ro-crate-py",
+  "databaseId": 216605684,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Python library for RO-Crate",
+  "createdAt": "2019-10-21T15:44:52Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 108
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "metadata"
+     }
+    },
+    {
+     "topic": {
+      "name": "ro-crate"
+     }
+    },
+    {
+     "topic": {
+      "name": "researchobject"
+     }
+    },
+    {
+     "topic": {
+      "name": "galaxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "cwl"
+     }
+    },
+    {
+     "topic": {
+      "name": "biohackcovid20"
+     }
+    },
+    {
+     "topic": {
+      "name": "biohackeu20"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "74de2f114a32a27bc030339a6186861f1119b86f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/216605684/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

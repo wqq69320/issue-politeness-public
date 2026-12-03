@@ -1,0 +1,50 @@
+{
+ "repo": "agile-students-fall2025/4-final-tasklatte",
+ "repo_id": 1067899392,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 32,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "agile-students-fall2025/4-final-tasklatte",
+  "databaseId": 1067899392,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "agile-dev-devops-fall-2025-4-final-generic-mern-stack-project created by GitHub Classroom",
+  "createdAt": "2025-10-01T14:49:40Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 212
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bbc75eca78f9f0d09a982e3f98e6e430d83a7502"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1067899392/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

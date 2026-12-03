@@ -1,0 +1,46 @@
+{
+ "repo": "PaysamiKekW/Jinteia-ticket-system",
+ "repo_id": 1257185673,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 13,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "PaysamiKekW/Jinteia-ticket-system",
+  "databaseId": 1257185673,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Jinteia issue tracker bcs the discord sck a dck",
+  "createdAt": "2026-06-02T12:50:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 80
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "23d138792eb43b6e970dad681c48a513182b7c7a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1257185673/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 80
+}

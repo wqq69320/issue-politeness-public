@@ -1,0 +1,46 @@
+{
+ "repo": "JoinBar-project/joinbar-backend",
+ "repo_id": 992662584,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 8,
+  "2025Q3": 2,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 992662584,
+  "nameWithOwner": "JoinBar-project/joinbar-backend",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-29T14:12:20Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dbf57be23b6f455876c5d6a92dfe843d3e51f8f5"
+   }
+  },
+  "recent": {
+   "totalCount": 77
+  }
+ },
+ "frame_path": "screen-cache-v1/992662584/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 77
+}

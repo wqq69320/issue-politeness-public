@@ -1,0 +1,48 @@
+{
+ "repo": "umiyosh/dcss-0.16-ja",
+ "repo_id": 1310216759,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "umiyosh/dcss-0.16-ja",
+  "databaseId": 1310216759,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-07-23T17:44:31Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 54
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8dc556ff0604d65a5fc34e4902e06566ade19b5f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1310216759/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 54
+}

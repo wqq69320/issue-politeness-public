@@ -1,0 +1,50 @@
+{
+ "repo": "BlasAB/practico2B-is1_2025_eti",
+ "repo_id": 1084568642,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BlasAB/practico2B-is1_2025_eti",
+  "databaseId": 1084568642,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Este repositorio contiene el código base  para el Ejercicio Transversal Integrador de la asignatura IS1 .Aplicación web - arquitectura cliente-servidor:  stack tecnológico que incluye Java, Spark Java para el desarrollo de una API REST, Mustache para las vistas, ActiveJDBC para la interacción con la base de datos y JUnit para las pruebas unitarias.",
+  "createdAt": "2025-10-27T21:22:58Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 29
+  },
+  "primaryLanguage": {
+   "name": "Mustache"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3abccb68031f552090f5c2fa6b05d6bf7e80abed"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1084568642/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 29
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "andrewrabert/jellium-desktop",
+ "repo_id": 1130053320,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 63,
+  "2026Q2": 221,
+  "2026Q3": 70
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "andrewrabert/jellium-desktop",
+  "databaseId": 1130053320,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An unofficial desktop client for Jellyfin",
+  "createdAt": "2026-01-08T00:54:00Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 426
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "194d646bb305de6ec4d47b4965679dc6da763bf5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1130053320/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 411
+}

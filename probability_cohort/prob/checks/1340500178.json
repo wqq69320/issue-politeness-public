@@ -1,0 +1,66 @@
+{
+ "repo": "uberblick-ai/uberblick-2",
+ "repo_id": 1340500178,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 460
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "uberblick-ai/uberblick-2",
+  "databaseId": 1340500178,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-08-20T09:06:21Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1520
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agentic-workflow"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-base"
+     }
+    },
+    {
+     "topic": {
+      "name": "markdown"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4543ffa33734065c5fcd0df5809a28ba2a299446"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1340500178/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1353
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "pierrechevalier83/workstyle",
+ "repo_id": 209188994,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pierrechevalier83/workstyle",
+  "databaseId": 209188994,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Sway workspaces with style",
+  "createdAt": "2019-09-18T01:22:52Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 39
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dae15018c84c4f0feaf498d3676271ca0e3bec44"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/209188994/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "MagnaCapax/PMSS",
+ "repo_id": 590819114,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "MagnaCapax/PMSS",
+  "databaseId": 590819114,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Pulsed Media Seedbox Software",
+  "createdAt": "2023-01-19T09:35:15Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1263
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f4f4a059b3ac9991f99ee866176a35d40bd69839"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/590819114/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1058
+}

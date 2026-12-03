@@ -1,0 +1,46 @@
+{
+ "repo": "prgrms-be-devcourse/NBE5-7-2-Team02",
+ "repo_id": 975347624,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 975347624,
+  "nameWithOwner": "prgrms-be-devcourse/NBE5-7-2-Team02",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-30T07:05:40Z",
+  "description": "프로그래머스 백엔드 데브코스 5기 7회차 2팀 2차 프로젝트입니다.",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "91a8920bb9144a5cd58a88ca5f9aa1bc672ab3b6"
+   }
+  },
+  "recent": {
+   "totalCount": 70
+  }
+ },
+ "frame_path": "screen-cache-v1/975347624/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 70
+}

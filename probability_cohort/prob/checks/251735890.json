@@ -1,0 +1,409 @@
+{
+ "repo": "marcoslucianops/DeepStream-Yolo",
+ "repo_id": 251735890,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 76,
+ "quarter_counts": {
+  "2025Q1": 19,
+  "2025Q2": 15,
+  "2025Q3": 17,
+  "2025Q4": 11,
+  "2026Q1": 6,
+  "2026Q2": 8,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 673,
+   "created_at": "2025-11-07T03:31:09Z"
+  },
+  {
+   "number": 637,
+   "created_at": "2025-04-24T07:05:25Z"
+  },
+  {
+   "number": 672,
+   "created_at": "2025-11-06T07:15:57Z"
+  },
+  {
+   "number": 653,
+   "created_at": "2025-07-21T12:00:35Z"
+  },
+  {
+   "number": 620,
+   "created_at": "2025-02-18T10:05:01Z"
+  },
+  {
+   "number": 610,
+   "created_at": "2025-01-21T04:36:30Z"
+  },
+  {
+   "number": 636,
+   "created_at": "2025-04-23T23:10:39Z"
+  },
+  {
+   "number": 697,
+   "created_at": "2026-04-26T16:50:25Z"
+  },
+  {
+   "number": 671,
+   "created_at": "2025-11-05T01:41:57Z"
+  },
+  {
+   "number": 613,
+   "created_at": "2025-01-23T22:47:47Z"
+  },
+  {
+   "number": 675,
+   "created_at": "2025-11-13T07:26:05Z"
+  },
+  {
+   "number": 638,
+   "created_at": "2025-05-08T19:15:37Z"
+  },
+  {
+   "number": 654,
+   "created_at": "2025-07-23T08:58:40Z"
+  },
+  {
+   "number": 659,
+   "created_at": "2025-08-05T07:37:53Z"
+  },
+  {
+   "number": 611,
+   "created_at": "2025-01-22T01:58:15Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2025-10-21T16:39:01Z"
+  },
+  {
+   "number": 657,
+   "created_at": "2025-08-01T00:12:10Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2025-09-11T12:48:06Z"
+  },
+  {
+   "number": 699,
+   "created_at": "2026-05-26T02:35:11Z"
+  },
+  {
+   "number": 652,
+   "created_at": "2025-07-17T09:38:17Z"
+  },
+  {
+   "number": 633,
+   "created_at": "2025-04-15T06:33:43Z"
+  },
+  {
+   "number": 701,
+   "created_at": "2026-06-16T15:56:10Z"
+  },
+  {
+   "number": 700,
+   "created_at": "2026-06-05T09:26:34Z"
+  },
+  {
+   "number": 608,
+   "created_at": "2025-01-06T07:00:31Z"
+  },
+  {
+   "number": 691,
+   "created_at": "2026-03-19T11:26:39Z"
+  },
+  {
+   "number": 685,
+   "created_at": "2026-01-14T12:17:11Z"
+  },
+  {
+   "number": 621,
+   "created_at": "2025-02-20T03:24:15Z"
+  },
+  {
+   "number": 634,
+   "created_at": "2025-04-21T04:26:30Z"
+  },
+  {
+   "number": 629,
+   "created_at": "2025-03-29T16:12:05Z"
+  },
+  {
+   "number": 667,
+   "created_at": "2025-10-01T02:57:13Z"
+  },
+  {
+   "number": 622,
+   "created_at": "2025-02-24T09:10:44Z"
+  },
+  {
+   "number": 645,
+   "created_at": "2025-06-09T10:43:59Z"
+  },
+  {
+   "number": 665,
+   "created_at": "2025-09-28T18:50:07Z"
+  },
+  {
+   "number": 623,
+   "created_at": "2025-03-04T15:10:07Z"
+  },
+  {
+   "number": 646,
+   "created_at": "2025-06-12T13:22:00Z"
+  },
+  {
+   "number": 655,
+   "created_at": "2025-07-25T06:23:43Z"
+  },
+  {
+   "number": 628,
+   "created_at": "2025-03-27T12:27:08Z"
+  },
+  {
+   "number": 640,
+   "created_at": "2025-05-14T02:18:33Z"
+  },
+  {
+   "number": 627,
+   "created_at": "2025-03-27T12:26:57Z"
+  },
+  {
+   "number": 660,
+   "created_at": "2025-08-18T10:30:14Z"
+  },
+  {
+   "number": 678,
+   "created_at": "2025-11-21T13:04:56Z"
+  },
+  {
+   "number": 664,
+   "created_at": "2025-09-12T17:14:57Z"
+  },
+  {
+   "number": 625,
+   "created_at": "2025-03-25T19:38:31Z"
+  },
+  {
+   "number": 661,
+   "created_at": "2025-08-22T08:13:49Z"
+  },
+  {
+   "number": 692,
+   "created_at": "2026-03-29T11:45:32Z"
+  },
+  {
+   "number": 698,
+   "created_at": "2026-05-06T03:14:18Z"
+  },
+  {
+   "number": 619,
+   "created_at": "2025-02-13T10:48:30Z"
+  },
+  {
+   "number": 650,
+   "created_at": "2025-07-07T06:28:49Z"
+  },
+  {
+   "number": 642,
+   "created_at": "2025-05-29T10:18:20Z"
+  },
+  {
+   "number": 651,
+   "created_at": "2025-07-17T06:50:04Z"
+  },
+  {
+   "number": 680,
+   "created_at": "2025-11-28T04:15:19Z"
+  },
+  {
+   "number": 614,
+   "created_at": "2025-01-30T09:47:23Z"
+  },
+  {
+   "number": 674,
+   "created_at": "2025-11-10T21:03:51Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2025-12-05T22:28:51Z"
+  },
+  {
+   "number": 632,
+   "created_at": "2025-04-14T09:48:39Z"
+  },
+  {
+   "number": 609,
+   "created_at": "2025-01-11T13:26:21Z"
+  },
+  {
+   "number": 679,
+   "created_at": "2025-11-25T08:02:13Z"
+  },
+  {
+   "number": 696,
+   "created_at": "2026-04-24T15:02:46Z"
+  },
+  {
+   "number": 656,
+   "created_at": "2025-07-29T07:17:57Z"
+  },
+  {
+   "number": 688,
+   "created_at": "2026-02-03T14:51:47Z"
+  },
+  {
+   "number": 617,
+   "created_at": "2025-02-06T12:28:38Z"
+  },
+  {
+   "number": 693,
+   "created_at": "2026-04-09T22:00:34Z"
+  },
+  {
+   "number": 649,
+   "created_at": "2025-07-02T05:47:41Z"
+  },
+  {
+   "number": 644,
+   "created_at": "2025-06-02T15:41:29Z"
+  },
+  {
+   "number": 635,
+   "created_at": "2025-04-23T13:22:21Z"
+  },
+  {
+   "number": 612,
+   "created_at": "2025-01-23T02:33:33Z"
+  },
+  {
+   "number": 666,
+   "created_at": "2025-09-30T06:18:27Z"
+  },
+  {
+   "number": 626,
+   "created_at": "2025-03-27T10:22:54Z"
+  },
+  {
+   "number": 641,
+   "created_at": "2025-05-23T01:58:16Z"
+  },
+  {
+   "number": 639,
+   "created_at": "2025-05-13T21:31:43Z"
+  },
+  {
+   "number": 689,
+   "created_at": "2026-02-11T07:52:51Z"
+  },
+  {
+   "number": 624,
+   "created_at": "2025-03-14T09:26:17Z"
+  },
+  {
+   "number": 631,
+   "created_at": "2025-04-14T03:22:00Z"
+  },
+  {
+   "number": 687,
+   "created_at": "2026-02-03T01:43:55Z"
+  },
+  {
+   "number": 662,
+   "created_at": "2025-09-11T08:56:42Z"
+  },
+  {
+   "number": 694,
+   "created_at": "2026-04-21T06:20:06Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "marcoslucianops/DeepStream-Yolo",
+  "databaseId": 251735890,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "NVIDIA DeepStream SDK 8.0 / 7.1 / 7.0 / 6.4 / 6.3 / 6.2 / 6.1.1 / 6.1 / 6.0.1 / 6.0 / 5.1 implementation for YOLO models",
+  "createdAt": "2020-03-31T21:27:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 662
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nvidia-deepstream-sdk"
+     }
+    },
+    {
+     "topic": {
+      "name": "deepstream"
+     }
+    },
+    {
+     "topic": {
+      "name": "object-detection"
+     }
+    },
+    {
+     "topic": {
+      "name": "yolo"
+     }
+    },
+    {
+     "topic": {
+      "name": "darknet"
+     }
+    },
+    {
+     "topic": {
+      "name": "tensorrt"
+     }
+    },
+    {
+     "topic": {
+      "name": "pytorch"
+     }
+    },
+    {
+     "topic": {
+      "name": "nvidia"
+     }
+    },
+    {
+     "topic": {
+      "name": "ultralytics"
+     }
+    },
+    {
+     "topic": {
+      "name": "ppyoloe"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2894babce8e75c49115dbe0c7b516289ed853565"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/251735890/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

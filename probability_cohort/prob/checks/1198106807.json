@@ -1,0 +1,50 @@
+{
+ "repo": "penta2himajin/euhadra",
+ "repo_id": 1198106807,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "penta2himajin/euhadra",
+  "databaseId": 1198106807,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A programmable voice input framework — ASR, LLM refinement, and OS integration as composable adapters",
+  "createdAt": "2026-04-01T06:01:58Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 52
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e3f35ec693cc1ae9d6ffbe1d58416608ec10fc56"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1198106807/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 52
+}

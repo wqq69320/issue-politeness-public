@@ -1,0 +1,84 @@
+{
+ "repo": "zdhxiong/mdui",
+ "repo_id": 63088743,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 9,
+  "2025Q2": 11,
+  "2025Q3": 8,
+  "2025Q4": 4,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "zdhxiong/mdui",
+  "databaseId": 63088743,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Material Design 3(Material You) UI components using Web Components.",
+  "createdAt": "2016-07-11T17:39:02Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 374
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "css"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "material"
+     }
+    },
+    {
+     "topic": {
+      "name": "material-design"
+     }
+    },
+    {
+     "topic": {
+      "name": "material-design-3"
+     }
+    },
+    {
+     "topic": {
+      "name": "material-you"
+     }
+    },
+    {
+     "topic": {
+      "name": "web-components"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "257b817349e17e16363aa5a57c471f7782f8a020"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/63088743/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 45
+}

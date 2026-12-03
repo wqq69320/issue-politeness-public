@@ -1,0 +1,48 @@
+{
+ "repo": "KeaKit/KeaKit",
+ "repo_id": 1150658576,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "KeaKit/KeaKit",
+  "databaseId": 1150658576,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Repositorio principal proyecto KeaKit",
+  "createdAt": "2026-02-05T14:39:49Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 582
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "31e74a4764340a36c3eb7b250d6a9444881fb86d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1150658576/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 300
+}

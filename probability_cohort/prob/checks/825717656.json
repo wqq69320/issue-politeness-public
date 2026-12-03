@@ -1,0 +1,48 @@
+{
+ "repo": "scylladb/cassandra-stress",
+ "repo_id": 825717656,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 825717656,
+  "nameWithOwner": "scylladb/cassandra-stress",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-07-08T11:12:41Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cd9c3e9f890102bb2b7adec8336ba4918cbdfdb0"
+   }
+  },
+  "recent": {
+   "totalCount": 36
+  }
+ },
+ "frame_path": "screen-cache-v1/825717656/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 26
+}

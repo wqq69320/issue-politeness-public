@@ -1,0 +1,81 @@
+{
+ "repo": "zegadb/zega",
+ "repo_id": 1331610303,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "zegadb/zega",
+  "databaseId": 1331610303,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Graph database.",
+  "createdAt": "2026-08-12T04:33:48Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 73
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphdb"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphql"
+     }
+    },
+    {
+     "topic": {
+      "name": "neo4j"
+     }
+    },
+    {
+     "topic": {
+      "name": "zega"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphdatabase"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ebea5c7e14e8d10c53d9dbf93cd8fbbebf282757"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1331610303/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 62
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "NoroffFEU/fed2-js2-ca-Martinekong",
+ "repo_id": 949942732,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 949942732,
+  "nameWithOwner": "NoroffFEU/fed2-js2-ca-Martinekong",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-17T11:39:16Z",
+  "description": "norofffeu-fed2-js2-ca-FED2-JS2-CA-template created by GitHub Classroom",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9bc1e2cd0d84806745292e16b05d2c7d6fd60bea"
+   }
+  },
+  "recent": {
+   "totalCount": 43
+  }
+ },
+ "frame_path": "screen-cache-v1/949942732/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 43
+}

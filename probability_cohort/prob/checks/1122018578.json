@@ -1,0 +1,96 @@
+{
+ "repo": "BlackRoad-Archive/community",
+ "repo_id": 1122018578,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "BlackRoad-Archive/community",
+  "databaseId": 1122018578,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "community — Part of the BlackRoad OS ecosystem. Sovereign computing, edge AI, mesh networking. blackroad.io",
+  "createdAt": "2025-12-24T00:59:00Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1210
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "blackroad-os"
+     }
+    },
+    {
+     "topic": {
+      "name": "blackroad"
+     }
+    },
+    {
+     "topic": {
+      "name": "blackroad-foundation"
+     }
+    },
+    {
+     "topic": {
+      "name": "black-road"
+     }
+    },
+    {
+     "topic": {
+      "name": "community"
+     }
+    },
+    {
+     "topic": {
+      "name": "governance"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "pave-tomorrow"
+     }
+    },
+    {
+     "topic": {
+      "name": "public-good"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8dcd3d42f07156ccc77153d43f5962aae8a651d1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1122018578/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "GauravKarakoti/Colour-Segmentation",
+ "repo_id": 922602963,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 922602963,
+  "nameWithOwner": "GauravKarakoti/Colour-Segmentation",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-01-26T16:42:53Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8425877f787038acd0f63e1ccc6ab5df1083a96"
+   }
+  },
+  "recent": {
+   "totalCount": 76
+  }
+ },
+ "frame_path": "screen-cache-v1/922602963/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 76
+}

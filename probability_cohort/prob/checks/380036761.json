@@ -1,0 +1,50 @@
+{
+ "repo": "zowe/zowe-client-java-sdk",
+ "repo_id": 380036761,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "zowe/zowe-client-java-sdk",
+  "databaseId": 380036761,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Zowe Client Java SDK",
+  "createdAt": "2021-06-24T19:58:16Z",
+  "licenseInfo": {
+   "spdxId": "EPL-2.0"
+  },
+  "issues": {
+   "totalCount": 255
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "138210263bf7c27780abccc54c537a5d69e8b30e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/380036761/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 129
+}

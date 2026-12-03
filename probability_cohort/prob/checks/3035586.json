@@ -1,0 +1,71 @@
+{
+ "repo": "sopel-irc/sopel",
+ "repo_id": 3035586,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 3,
+  "2025Q3": 3,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 4,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sopel-irc/sopel",
+  "databaseId": 3035586,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": ":robot::speech_balloon: An easy-to-use and highly extensible IRC Bot framework. Formerly Willie.",
+  "createdAt": "2011-12-22T17:59:00Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1293
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "irc"
+     }
+    },
+    {
+     "topic": {
+      "name": "irc-bot"
+     }
+    },
+    {
+     "topic": {
+      "name": "irc-bot-framework"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7abe05939ab9b682bd4270ba9a37d9831e2459e9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/3035586/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 36
+}

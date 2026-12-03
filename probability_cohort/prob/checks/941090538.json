@@ -1,0 +1,50 @@
+{
+ "repo": "apos/PiFinder_Stellarmate",
+ "repo_id": 941090538,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "apos/PiFinder_Stellarmate",
+  "databaseId": 941090538,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Install and use PiFinder Software alongside Stellarmate",
+  "createdAt": "2025-03-01T13:15:45Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 268
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c4ff76f4fae5fc86463f468c7553a1f9f0a84d8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/941090538/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 210
+}

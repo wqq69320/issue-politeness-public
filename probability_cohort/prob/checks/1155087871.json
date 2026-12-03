@@ -1,0 +1,48 @@
+{
+ "repo": "phuongphh/TaxAssistant",
+ "repo_id": 1155087871,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "phuongphh/TaxAssistant",
+  "databaseId": 1155087871,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "xây dựng trợ lý ảo target vào các khách hàng là SME, là hộ gia đình, là cá thể kinh doanh. Sản phẩm sẽ hỗ trợ, tư vấn và đưa ra giải pháp cho các xử lý về thuế của khách hàng, tuân theo pháp luật Việt nam. Trợ lý ảo này sẽ được tích hợp vào app chat như Telegram hoặc Whatsaap hoặc Zalo",
+  "createdAt": "2026-02-11T05:28:31Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 19
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5704f2e6e4253dd28c0e1e836796c5cf5f291948"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1155087871/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

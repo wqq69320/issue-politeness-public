@@ -1,0 +1,41 @@
+{
+  "same_design_statsmodels_beta_error": 1.0928757898653885e-16,
+  "sample_n": 19412,
+  "matched_primary_models": [
+    {
+      "model": "+레포",
+      "original_OR": 0.9539493408492158,
+      "current_OR": 0.9539493408492156,
+      "current_se": 0.017855268418201495,
+      "max_abs_interval_diff": 3.3306690738754696e-16,
+      "n": 19412
+    },
+    {
+      "model": "+레포+템플릿",
+      "original_OR": 0.9830733011211876,
+      "current_OR": 0.9830733011211873,
+      "current_se": 0.017980894747581366,
+      "max_abs_interval_diff": 4.440892098500626e-16,
+      "n": 19412
+    },
+    {
+      "model": "+레포+모든 통제",
+      "original_OR": 0.997058940340792,
+      "current_OR": 0.9970589403407919,
+      "current_se": 0.01851348464353367,
+      "max_abs_interval_diff": 2.220446049250313e-16,
+      "n": 19412
+    },
+    {
+      "model": "CMH",
+      "original_OR": 0.9069557680784136,
+      "current_OR": 0.9069557680784135,
+      "max_abs_interval_diff": 0.0,
+      "n": 9708
+    }
+  ],
+  "original_speed_coef": 0.0061731304935172,
+  "current_speed_coef": 0.006173130493524793,
+  "speed_n": 15134,
+  "max_abs_OR_difference": 3.3306690738754696e-16
+}

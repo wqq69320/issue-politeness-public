@@ -1,0 +1,101 @@
+{
+ "repo": "DustinWin/ruleset_geodata",
+ "repo_id": 624368088,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 0,
+  "2026Q1": 3,
+  "2026Q2": 2,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "DustinWin/ruleset_geodata",
+  "databaseId": 624368088,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "定制适合 Clash、mihomo 和 sing-box 内核的 ruleset&geodata 文件",
+  "createdAt": "2023-04-06T10:06:59Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 85
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "clash"
+     }
+    },
+    {
+     "topic": {
+      "name": "geox"
+     }
+    },
+    {
+     "topic": {
+      "name": "v2ray"
+     }
+    },
+    {
+     "topic": {
+      "name": "geoip"
+     }
+    },
+    {
+     "topic": {
+      "name": "geosite"
+     }
+    },
+    {
+     "topic": {
+      "name": "gfwlist"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "clash-meta"
+     }
+    },
+    {
+     "topic": {
+      "name": "sing-box"
+     }
+    },
+    {
+     "topic": {
+      "name": "rule-set"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6a3e68efb651994426f4bd6e60e7180bcd080bb8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/624368088/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 61
+}

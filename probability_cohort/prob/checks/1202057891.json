@@ -1,0 +1,50 @@
+{
+ "repo": "garrytan/gbrain",
+ "repo_id": 1202057891,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 897,
+  "2026Q3": 1361
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "garrytan/gbrain",
+  "databaseId": 1202057891,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+  "createdAt": "2026-04-05T14:40:56Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 4314
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e17a06aa0f86f810f40fd5c6c7dfe0988bd631b6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1202057891/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3289
+}

@@ -1,0 +1,91 @@
+{
+ "repo": "voidauth/voidauth",
+ "repo_id": 968390577,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 10,
+  "2025Q4": 27,
+  "2026Q1": 52,
+  "2026Q2": 37,
+  "2026Q3": 25
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "voidauth/voidauth",
+  "databaseId": 968390577,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Single Sign-On for Your Self-Hosted Universe",
+  "createdAt": "2025-04-18T02:22:16Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 201
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "authentication"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "oidc"
+     }
+    },
+    {
+     "topic": {
+      "name": "oidc-provider"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxy-auth"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    },
+    {
+     "topic": {
+      "name": "sso"
+     }
+    },
+    {
+     "topic": {
+      "name": "selfhosted"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dbf6b351acf6ceae9cced971a24283fccc77f643"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/968390577/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 183
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "S-poony/Animage",
+ "repo_id": 1321689944,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "S-poony/Animage",
+  "databaseId": 1321689944,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A free and opensource animation software",
+  "createdAt": "2026-08-03T11:38:20Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 91
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "2d-animation"
+     }
+    },
+    {
+     "topic": {
+      "name": "animation"
+     }
+    },
+    {
+     "topic": {
+      "name": "animation-software"
+     }
+    },
+    {
+     "topic": {
+      "name": "cel-animation"
+     }
+    },
+    {
+     "topic": {
+      "name": "colorization"
+     }
+    },
+    {
+     "topic": {
+      "name": "cpp20"
+     }
+    },
+    {
+     "topic": {
+      "name": "digital-art"
+     }
+    },
+    {
+     "topic": {
+      "name": "drawing"
+     }
+    },
+    {
+     "topic": {
+      "name": "graph-cut"
+     }
+    },
+    {
+     "topic": {
+      "name": "hand-drawn"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e06c2a0beddb12ccb8cbc144a9c31f847e2b057f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1321689944/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 91
+}

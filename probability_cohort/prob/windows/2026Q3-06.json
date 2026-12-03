@@ -1,0 +1,876 @@
+{
+ "window": {
+  "window_id": "2026Q3-06",
+  "stratum": "2026Q3",
+  "offset_minute": 100667,
+  "start": "2026-09-08T21:47:00Z",
+  "end_exclusive": "2026-09-08T21:48:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Hallmanac/hall9k",
+   "number": 288,
+   "issue_id": 5392246100,
+   "created_at": "2026-09-08T21:47:00Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 96,
+   "issue_id": 5392246011,
+   "created_at": "2026-09-08T21:47:00Z"
+  },
+  {
+   "repo": "Mkdir-arg/Chaco-Back",
+   "number": 418,
+   "issue_id": 5392246174,
+   "created_at": "2026-09-08T21:47:01Z"
+  },
+  {
+   "repo": "marvelousproduction/diamondhm",
+   "number": 1,
+   "issue_id": 5392246208,
+   "created_at": "2026-09-08T21:47:01Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 97,
+   "issue_id": 5392246122,
+   "created_at": "2026-09-08T21:47:01Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 98,
+   "issue_id": 5392246138,
+   "created_at": "2026-09-08T21:47:01Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 99,
+   "issue_id": 5392246196,
+   "created_at": "2026-09-08T21:47:01Z"
+  },
+  {
+   "repo": "agentnameservice/ans-spec",
+   "number": 62,
+   "issue_id": 5392246319,
+   "created_at": "2026-09-08T21:47:02Z"
+  },
+  {
+   "repo": "agrc/planning-queue",
+   "number": 1065,
+   "issue_id": 5392246313,
+   "created_at": "2026-09-08T21:47:02Z"
+  },
+  {
+   "repo": "wolfman456/fuzzy-happiness",
+   "number": 21,
+   "issue_id": 5392246312,
+   "created_at": "2026-09-08T21:47:02Z"
+  },
+  {
+   "repo": "Edulynch/Opencode-ChangeBudget",
+   "number": 22,
+   "issue_id": 5392246306,
+   "created_at": "2026-09-08T21:47:02Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 100,
+   "issue_id": 5392246446,
+   "created_at": "2026-09-08T21:47:03Z"
+  },
+  {
+   "repo": "dotnet/msbuild",
+   "number": 14986,
+   "issue_id": 5392246494,
+   "created_at": "2026-09-08T21:47:03Z"
+  },
+  {
+   "repo": "flipslidersand-labs/dataguard-rail",
+   "number": 101,
+   "issue_id": 5392246501,
+   "created_at": "2026-09-08T21:47:04Z"
+  },
+  {
+   "repo": "jaredbartimus/buffybox-unl0kr-fedora",
+   "number": 8,
+   "issue_id": 5392246704,
+   "created_at": "2026-09-08T21:47:05Z"
+  },
+  {
+   "repo": "fedebovino-alt/CRESCITA-FUNGHI",
+   "number": 1,
+   "issue_id": 5392246822,
+   "created_at": "2026-09-08T21:47:06Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 205,
+   "issue_id": 5392246854,
+   "created_at": "2026-09-08T21:47:06Z"
+  },
+  {
+   "repo": "openjournals/joss-reviews",
+   "number": 11267,
+   "issue_id": 5392246833,
+   "created_at": "2026-09-08T21:47:06Z"
+  },
+  {
+   "repo": "pkgxdev/pantry",
+   "number": 14330,
+   "issue_id": 5392246969,
+   "created_at": "2026-09-08T21:47:07Z"
+  },
+  {
+   "repo": "wolfman456/fuzzy-happiness",
+   "number": 22,
+   "issue_id": 5392247038,
+   "created_at": "2026-09-08T21:47:08Z"
+  },
+  {
+   "repo": "MrJackSpade/SuperMetroidDecomp",
+   "number": 479,
+   "issue_id": 5392247201,
+   "created_at": "2026-09-08T21:47:09Z"
+  },
+  {
+   "repo": "lambmagic/vnbbvb",
+   "number": 138,
+   "issue_id": 5392247231,
+   "created_at": "2026-09-08T21:47:09Z"
+  },
+  {
+   "repo": "natumekazuki/WithMate",
+   "number": 694,
+   "issue_id": 5392247193,
+   "created_at": "2026-09-08T21:47:09Z"
+  },
+  {
+   "repo": "LunchBox951/pokeemerald-rs",
+   "number": 970,
+   "issue_id": 5392247321,
+   "created_at": "2026-09-08T21:47:10Z"
+  },
+  {
+   "repo": "openjournals/joss-reviews",
+   "number": 11268,
+   "issue_id": 5392247367,
+   "created_at": "2026-09-08T21:47:10Z"
+  },
+  {
+   "repo": "JuanGodinezperez18/FleetEase",
+   "number": 4,
+   "issue_id": 5392247300,
+   "created_at": "2026-09-08T21:47:10Z"
+  },
+  {
+   "repo": "iptv-org/iptv",
+   "number": 50892,
+   "issue_id": 5392247403,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 180533,
+   "issue_id": 5392247396,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "kihernandez/cse341-books",
+   "number": 2,
+   "issue_id": 5392247499,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "nowledge-co/hawdb",
+   "number": 370,
+   "issue_id": 5392247408,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "LunchBox951/pokeemerald-rs",
+   "number": 971,
+   "issue_id": 5392247478,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "clioo/drogon",
+   "number": 348,
+   "issue_id": 5392247508,
+   "created_at": "2026-09-08T21:47:11Z"
+  },
+  {
+   "repo": "LunchBox951/pokeemerald-rs",
+   "number": 972,
+   "issue_id": 5392247631,
+   "created_at": "2026-09-08T21:47:12Z"
+  },
+  {
+   "repo": "wolfman456/fuzzy-happiness",
+   "number": 23,
+   "issue_id": 5392247559,
+   "created_at": "2026-09-08T21:47:12Z"
+  },
+  {
+   "repo": "jsopa2/fishin",
+   "number": 4,
+   "issue_id": 5392247779,
+   "created_at": "2026-09-08T21:47:14Z"
+  },
+  {
+   "repo": "embeddings-benchmark/MTEB-gym",
+   "number": 52,
+   "issue_id": 5392247809,
+   "created_at": "2026-09-08T21:47:14Z"
+  },
+  {
+   "repo": "EncoreKaraoke/Encore",
+   "number": 801,
+   "issue_id": 5392247764,
+   "created_at": "2026-09-08T21:47:14Z"
+  },
+  {
+   "repo": "itakura-hidetoshi/4d-mass-gap",
+   "number": 3716,
+   "issue_id": 5392247855,
+   "created_at": "2026-09-08T21:47:14Z"
+  },
+  {
+   "repo": "NO-Group/BookNest",
+   "number": 23,
+   "issue_id": 5392247977,
+   "created_at": "2026-09-08T21:47:15Z"
+  },
+  {
+   "repo": "Mkdir-arg/Chaco-Back",
+   "number": 419,
+   "issue_id": 5392247984,
+   "created_at": "2026-09-08T21:47:15Z"
+  },
+  {
+   "repo": "wolfman456/fuzzy-happiness",
+   "number": 24,
+   "issue_id": 5392247927,
+   "created_at": "2026-09-08T21:47:15Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 206,
+   "issue_id": 5392248070,
+   "created_at": "2026-09-08T21:47:16Z"
+  },
+  {
+   "repo": "raymondjames090/online-ordering-system-for-restaurant-using-mern-stack",
+   "number": 574,
+   "issue_id": 5392248115,
+   "created_at": "2026-09-08T21:47:16Z"
+  },
+  {
+   "repo": "jaredbartimus/buffybox-unl0kr-fedora",
+   "number": 9,
+   "issue_id": 5392248051,
+   "created_at": "2026-09-08T21:47:16Z"
+  },
+  {
+   "repo": "NikolayDA/picture_helper",
+   "number": 1032,
+   "issue_id": 5392248076,
+   "created_at": "2026-09-08T21:47:16Z"
+  },
+  {
+   "repo": "ungive/discord-music-presence",
+   "number": 982,
+   "issue_id": 5392248237,
+   "created_at": "2026-09-08T21:47:17Z"
+  },
+  {
+   "repo": "asportn-temple/him-5212-fall-2026",
+   "number": 3,
+   "issue_id": 5392248273,
+   "created_at": "2026-09-08T21:47:18Z"
+  },
+  {
+   "repo": "julyanrib/cockpit-unificado",
+   "number": 454,
+   "issue_id": 5392248293,
+   "created_at": "2026-09-08T21:47:18Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 340,
+   "issue_id": 5392248445,
+   "created_at": "2026-09-08T21:47:19Z"
+  },
+  {
+   "repo": "lambmagic/vnbbvb",
+   "number": 139,
+   "issue_id": 5392248627,
+   "created_at": "2026-09-08T21:47:20Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 341,
+   "issue_id": 5392248708,
+   "created_at": "2026-09-08T21:47:21Z"
+  },
+  {
+   "repo": "victor-butita/event-pulse-portal",
+   "number": 29,
+   "issue_id": 5392248761,
+   "created_at": "2026-09-08T21:47:21Z"
+  },
+  {
+   "repo": "Colinho22/maestro",
+   "number": 101,
+   "issue_id": 5392248768,
+   "created_at": "2026-09-08T21:47:21Z"
+  },
+  {
+   "repo": "ejclark/skynet-capital",
+   "number": 2198,
+   "issue_id": 5392249021,
+   "created_at": "2026-09-08T21:47:23Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 342,
+   "issue_id": 5392248966,
+   "created_at": "2026-09-08T21:47:23Z"
+  },
+  {
+   "repo": "leixiongkiki/skills-communicate-using-markdown",
+   "number": 1,
+   "issue_id": 5392248970,
+   "created_at": "2026-09-08T21:47:23Z"
+  },
+  {
+   "repo": "alexsosn/Pseudepigrapha-TF",
+   "number": 110,
+   "issue_id": 5392248937,
+   "created_at": "2026-09-08T21:47:23Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 142138,
+   "issue_id": 5392248988,
+   "created_at": "2026-09-08T21:47:23Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 343,
+   "issue_id": 5392249200,
+   "created_at": "2026-09-08T21:47:25Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 207,
+   "issue_id": 5392249318,
+   "created_at": "2026-09-08T21:47:26Z"
+  },
+  {
+   "repo": "deniseribeiro-beep/BioAvanceD-v2",
+   "number": 1127,
+   "issue_id": 5392249406,
+   "created_at": "2026-09-08T21:47:26Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 344,
+   "issue_id": 5392249452,
+   "created_at": "2026-09-08T21:47:27Z"
+  },
+  {
+   "repo": "bo3-bo3-bo3/Personal-Kanban-Board",
+   "number": 6,
+   "issue_id": 5392249526,
+   "created_at": "2026-09-08T21:47:27Z"
+  },
+  {
+   "repo": "omacom/omarchy-plugin-marketplace",
+   "number": 5776,
+   "issue_id": 5392249539,
+   "created_at": "2026-09-08T21:47:28Z"
+  },
+  {
+   "repo": "danwright32/ovation",
+   "number": 147,
+   "issue_id": 5392249682,
+   "created_at": "2026-09-08T21:47:29Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 345,
+   "issue_id": 5392249651,
+   "created_at": "2026-09-08T21:47:29Z"
+  },
+  {
+   "repo": "TheDocGuy/TheDocGuy.github.io",
+   "number": 23,
+   "issue_id": 5392249752,
+   "created_at": "2026-09-08T21:47:30Z"
+  },
+  {
+   "repo": "SlopDotCash/slopdotcash",
+   "number": 413,
+   "issue_id": 5392249773,
+   "created_at": "2026-09-08T21:47:30Z"
+  },
+  {
+   "repo": "nodefony/nodefony-core",
+   "number": 293,
+   "issue_id": 5392249922,
+   "created_at": "2026-09-08T21:47:31Z"
+  },
+  {
+   "repo": "Zach-Maestas/aws-security-ops-pipeline",
+   "number": 57,
+   "issue_id": 5392249941,
+   "created_at": "2026-09-08T21:47:31Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 346,
+   "issue_id": 5392249888,
+   "created_at": "2026-09-08T21:47:31Z"
+  },
+  {
+   "repo": "TheDocGuy/TheDocGuy.github.io",
+   "number": 24,
+   "issue_id": 5392249935,
+   "created_at": "2026-09-08T21:47:31Z"
+  },
+  {
+   "repo": "All-The-Vibes/ecorp",
+   "number": 198,
+   "issue_id": 5392249967,
+   "created_at": "2026-09-08T21:47:31Z"
+  },
+  {
+   "repo": "Mkdir-arg/Chaco-Back",
+   "number": 420,
+   "issue_id": 5392250045,
+   "created_at": "2026-09-08T21:47:32Z"
+  },
+  {
+   "repo": "lambmagic/vnbbvb",
+   "number": 140,
+   "issue_id": 5392249999,
+   "created_at": "2026-09-08T21:47:32Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 347,
+   "issue_id": 5392250074,
+   "created_at": "2026-09-08T21:47:32Z"
+  },
+  {
+   "repo": "evcc-io/evcc",
+   "number": 33595,
+   "issue_id": 5392250210,
+   "created_at": "2026-09-08T21:47:33Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 348,
+   "issue_id": 5392250291,
+   "created_at": "2026-09-08T21:47:34Z"
+  },
+  {
+   "repo": "tianyi-lab/PoLar",
+   "number": 4,
+   "issue_id": 5392250320,
+   "created_at": "2026-09-08T21:47:34Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 208,
+   "issue_id": 5392250417,
+   "created_at": "2026-09-08T21:47:35Z"
+  },
+  {
+   "repo": "Netsura/Sentinel",
+   "number": 1,
+   "issue_id": 5392250390,
+   "created_at": "2026-09-08T21:47:35Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 349,
+   "issue_id": 5392250475,
+   "created_at": "2026-09-08T21:47:36Z"
+  },
+  {
+   "repo": "Pingus/pingus",
+   "number": 212,
+   "issue_id": 5392250687,
+   "created_at": "2026-09-08T21:47:37Z"
+  },
+  {
+   "repo": "energy-modelling-tools/osemosys",
+   "number": 1,
+   "issue_id": 5392250815,
+   "created_at": "2026-09-08T21:47:38Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 350,
+   "issue_id": 5392250727,
+   "created_at": "2026-09-08T21:47:38Z"
+  },
+  {
+   "repo": "cdelmonte-zg/nanoidp",
+   "number": 327,
+   "issue_id": 5392250752,
+   "created_at": "2026-09-08T21:47:38Z"
+  },
+  {
+   "repo": "python-jsonschema/check-jsonschema",
+   "number": 714,
+   "issue_id": 5392250919,
+   "created_at": "2026-09-08T21:47:39Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 351,
+   "issue_id": 5392250941,
+   "created_at": "2026-09-08T21:47:39Z"
+  },
+  {
+   "repo": "openjournals/joss-reviews",
+   "number": 11269,
+   "issue_id": 5392250914,
+   "created_at": "2026-09-08T21:47:39Z"
+  },
+  {
+   "repo": "featherweight-design/the-99",
+   "number": 450,
+   "issue_id": 5392251118,
+   "created_at": "2026-09-08T21:47:41Z"
+  },
+  {
+   "repo": "montesgp/digital-menu",
+   "number": 11,
+   "issue_id": 5392251185,
+   "created_at": "2026-09-08T21:47:41Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 352,
+   "issue_id": 5392251184,
+   "created_at": "2026-09-08T21:47:41Z"
+  },
+  {
+   "repo": "slopworks-org/any_talker",
+   "number": 131,
+   "issue_id": 5392251273,
+   "created_at": "2026-09-08T21:47:42Z"
+  },
+  {
+   "repo": "overcodelions/overcli",
+   "number": 312,
+   "issue_id": 5392251318,
+   "created_at": "2026-09-08T21:47:42Z"
+  },
+  {
+   "repo": "sauso/nightlight",
+   "number": 304,
+   "issue_id": 5392251232,
+   "created_at": "2026-09-08T21:47:42Z"
+  },
+  {
+   "repo": "lambmagic/vnbbvb",
+   "number": 141,
+   "issue_id": 5392251342,
+   "created_at": "2026-09-08T21:47:43Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 353,
+   "issue_id": 5392251456,
+   "created_at": "2026-09-08T21:47:43Z"
+  },
+  {
+   "repo": "natrontech/wattroom",
+   "number": 1255,
+   "issue_id": 5392251422,
+   "created_at": "2026-09-08T21:47:43Z"
+  },
+  {
+   "repo": "Center-for-Archaeology-and-Society/ArchaeodashDesktop",
+   "number": 1,
+   "issue_id": 5392251466,
+   "created_at": "2026-09-08T21:47:43Z"
+  },
+  {
+   "repo": "stablyai/orca",
+   "number": 19640,
+   "issue_id": 5392251577,
+   "created_at": "2026-09-08T21:47:44Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 209,
+   "issue_id": 5392251630,
+   "created_at": "2026-09-08T21:47:45Z"
+  },
+  {
+   "repo": "kihernandez/cse341-books",
+   "number": 3,
+   "issue_id": 5392251632,
+   "created_at": "2026-09-08T21:47:45Z"
+  },
+  {
+   "repo": "NikolayDA/picture_helper",
+   "number": 1033,
+   "issue_id": 5392251627,
+   "created_at": "2026-09-08T21:47:45Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 354,
+   "issue_id": 5392251657,
+   "created_at": "2026-09-08T21:47:45Z"
+  },
+  {
+   "repo": "musaabMD/preventivemedicine",
+   "number": 207,
+   "issue_id": 5392251812,
+   "created_at": "2026-09-08T21:47:46Z"
+  },
+  {
+   "repo": "Mkdir-arg/Chaco-Back",
+   "number": 421,
+   "issue_id": 5392251807,
+   "created_at": "2026-09-08T21:47:46Z"
+  },
+  {
+   "repo": "Bannerlord-Coop-Team/Bannerlord-Coop-Issues",
+   "number": 1699,
+   "issue_id": 5392251748,
+   "created_at": "2026-09-08T21:47:46Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 355,
+   "issue_id": 5392251922,
+   "created_at": "2026-09-08T21:47:47Z"
+  },
+  {
+   "repo": "dimiro1/health",
+   "number": 59,
+   "issue_id": 5392251911,
+   "created_at": "2026-09-08T21:47:47Z"
+  },
+  {
+   "repo": "VATPRChina/vatsys-plugin-issues",
+   "number": 15,
+   "issue_id": 5392252103,
+   "created_at": "2026-09-08T21:47:48Z"
+  },
+  {
+   "repo": "apos/PiFinder_Stellarmate",
+   "number": 323,
+   "issue_id": 5392252200,
+   "created_at": "2026-09-08T21:47:49Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 356,
+   "issue_id": 5392252174,
+   "created_at": "2026-09-08T21:47:49Z"
+  },
+  {
+   "repo": "MehVahdJukaar/amendments",
+   "number": 451,
+   "issue_id": 5392252275,
+   "created_at": "2026-09-08T21:47:50Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 357,
+   "issue_id": 5392252381,
+   "created_at": "2026-09-08T21:47:51Z"
+  },
+  {
+   "repo": "zen-browser/desktop",
+   "number": 15303,
+   "issue_id": 5392252346,
+   "created_at": "2026-09-08T21:47:51Z"
+  },
+  {
+   "repo": "chidionyema/idp",
+   "number": 2648,
+   "issue_id": 5392252414,
+   "created_at": "2026-09-08T21:47:51Z"
+  },
+  {
+   "repo": "HurleyUS/www.yourzaxbys.com",
+   "number": 22,
+   "issue_id": 5392252671,
+   "created_at": "2026-09-08T21:47:52Z"
+  },
+  {
+   "repo": "raymondjames090/online-ordering-system-for-restaurant-using-mern-stack",
+   "number": 575,
+   "issue_id": 5392252717,
+   "created_at": "2026-09-08T21:47:53Z"
+  },
+  {
+   "repo": "lambmagic/vnbbvb",
+   "number": 142,
+   "issue_id": 5392252838,
+   "created_at": "2026-09-08T21:47:53Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 358,
+   "issue_id": 5392252794,
+   "created_at": "2026-09-08T21:47:53Z"
+  },
+  {
+   "repo": "Thunderspies/CityOfHeroes",
+   "number": 10,
+   "issue_id": 5392252826,
+   "created_at": "2026-09-08T21:47:53Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "number": 142611,
+   "issue_id": 5392252751,
+   "created_at": "2026-09-08T21:47:53Z"
+  },
+  {
+   "repo": "boo-lang/boo-codehaus-archive",
+   "number": 210,
+   "issue_id": 5392252984,
+   "created_at": "2026-09-08T21:47:55Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 359,
+   "issue_id": 5392253018,
+   "created_at": "2026-09-08T21:47:55Z"
+  },
+  {
+   "repo": "UCD-SERG/serocalculator",
+   "number": 679,
+   "issue_id": 5392252965,
+   "created_at": "2026-09-08T21:47:55Z"
+  },
+  {
+   "repo": "mattgiles/perk",
+   "number": 2315,
+   "issue_id": 5392253059,
+   "created_at": "2026-09-08T21:47:55Z"
+  },
+  {
+   "repo": "michaelmonetized/hms",
+   "number": 1,
+   "issue_id": 5392253300,
+   "created_at": "2026-09-08T21:47:57Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 360,
+   "issue_id": 5392253268,
+   "created_at": "2026-09-08T21:47:57Z"
+  },
+  {
+   "repo": "TransparentLC/status",
+   "number": 4702,
+   "issue_id": 5392253211,
+   "created_at": "2026-09-08T21:47:57Z"
+  },
+  {
+   "repo": "cdelmoral/proteus",
+   "number": 11,
+   "issue_id": 5392253449,
+   "created_at": "2026-09-08T21:47:59Z"
+  },
+  {
+   "repo": "cdelmoral/proteus",
+   "number": 12,
+   "issue_id": 5392253476,
+   "created_at": "2026-09-08T21:47:59Z"
+  },
+  {
+   "repo": "cdelmoral/proteus",
+   "number": 13,
+   "issue_id": 5392253479,
+   "created_at": "2026-09-08T21:47:59Z"
+  },
+  {
+   "repo": "Antikythera-Studios/Sanity-Renewed",
+   "number": 10,
+   "issue_id": 5392253474,
+   "created_at": "2026-09-08T21:47:59Z"
+  },
+  {
+   "repo": "tamasmakos/graphknows",
+   "number": 361,
+   "issue_id": 5392253477,
+   "created_at": "2026-09-08T21:47:59Z"
+  },
+  {
+   "repo": "freegantt/freegantt",
+   "number": 270,
+   "issue_id": 5392253499,
+   "created_at": "2026-09-08T21:47:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-09-08T21:47:00Z",
+   "end_exclusive": "2026-09-08T21:47:03Z",
+   "total_count": 11,
+   "incomplete_results": false,
+   "enumerated": 11
+  },
+  {
+   "start": "2026-09-08T21:47:03Z",
+   "end_exclusive": "2026-09-08T21:47:05Z",
+   "total_count": 3,
+   "incomplete_results": false,
+   "enumerated": 3
+  },
+  {
+   "start": "2026-09-08T21:47:05Z",
+   "end_exclusive": "2026-09-08T21:47:06Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2026-09-08T21:47:06Z",
+   "end_exclusive": "2026-09-08T21:47:07Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 3,
+   "graphql_issue_count": 4,
+   "graphql_visible_count": 3,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2026-09-08T21:47:07Z",
+   "end_exclusive": "2026-09-08T21:47:15Z",
+   "total_count": 20,
+   "incomplete_results": false,
+   "enumerated": 20
+  },
+  {
+   "start": "2026-09-08T21:47:15Z",
+   "end_exclusive": "2026-09-08T21:47:30Z",
+   "total_count": 28,
+   "incomplete_results": false,
+   "enumerated": 28
+  },
+  {
+   "start": "2026-09-08T21:47:30Z",
+   "end_exclusive": "2026-09-08T21:48:00Z",
+   "total_count": 69,
+   "incomplete_results": false,
+   "enumerated": 69
+  }
+ ]
+}

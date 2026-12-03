@@ -1,0 +1,48 @@
+{
+ "repo": "mobinpda-lab/Arvin-clean",
+ "repo_id": 1331763954,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mobinpda-lab/Arvin-clean",
+  "databaseId": 1331763954,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "نرم‌افزار مدیریت کارها و پیگیری‌ها با پشتیبانی از برچسب‌ها، انتخاب چندتایی، عملیات کشیدن به چپ و راست، بایگانی، سطل زباله و پشتیبان‌گیری و بازیابی اطلاعات",
+  "createdAt": "2026-08-12T07:53:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2426
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "45e4202b03a434459e4c021a04efa7e8396359db"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1331763954/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1783
+}

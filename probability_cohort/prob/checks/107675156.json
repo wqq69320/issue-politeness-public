@@ -1,0 +1,48 @@
+{
+ "repo": "labgem/PPanGGOLiN",
+ "repo_id": 107675156,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 0,
+  "2025Q3": 4,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 107675156,
+  "nameWithOwner": "labgem/PPanGGOLiN",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2017-10-20T12:25:15Z",
+  "description": "Build a partitioned pangenome graph from microbial genomes",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8804f27a942417e462085ddf2a7bfbf4c1b0a51f"
+   }
+  },
+  "recent": {
+   "totalCount": 30
+  }
+ },
+ "frame_path": "screen-cache-v1/107675156/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

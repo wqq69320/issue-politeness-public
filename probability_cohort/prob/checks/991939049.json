@@ -1,0 +1,470 @@
+{
+ "repo": "alibaba/ROLL",
+ "repo_id": 991939049,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 155,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 20,
+  "2025Q3": 47,
+  "2025Q4": 32,
+  "2026Q1": 34,
+  "2026Q2": 15,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 0.6451612903225806,
+ "selected": [
+  {
+   "number": 397,
+   "created_at": "2026-03-23T23:40:37Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2025-10-10T04:11:40Z"
+  },
+  {
+   "number": 470,
+   "created_at": "2026-06-30T07:21:31Z"
+  },
+  {
+   "number": 416,
+   "created_at": "2026-04-07T12:48:57Z"
+  },
+  {
+   "number": 386,
+   "created_at": "2026-03-18T06:44:27Z"
+  },
+  {
+   "number": 358,
+   "created_at": "2026-02-20T13:46:59Z"
+  },
+  {
+   "number": 371,
+   "created_at": "2026-03-11T02:05:09Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-07-22T07:49:25Z"
+  },
+  {
+   "number": 291,
+   "created_at": "2025-12-12T08:42:17Z"
+  },
+  {
+   "number": 387,
+   "created_at": "2026-03-18T11:32:12Z"
+  },
+  {
+   "number": 80,
+   "created_at": "2025-07-07T06:52:05Z"
+  },
+  {
+   "number": 394,
+   "created_at": "2026-03-22T07:23:32Z"
+  },
+  {
+   "number": 91,
+   "created_at": "2025-07-12T11:42:50Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-08-01T07:57:43Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2025-08-26T10:04:55Z"
+  },
+  {
+   "number": 472,
+   "created_at": "2026-07-07T08:05:13Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-03-12T11:02:07Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2025-07-16T01:47:18Z"
+  },
+  {
+   "number": 167,
+   "created_at": "2025-09-02T01:48:38Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2025-11-19T10:58:37Z"
+  },
+  {
+   "number": 177,
+   "created_at": "2025-09-26T06:27:27Z"
+  },
+  {
+   "number": 346,
+   "created_at": "2026-02-07T12:04:35Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2025-08-04T09:32:42Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2026-06-07T21:13:45Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-07-10T08:31:36Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2026-03-03T06:52:54Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-11-18T15:11:50Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2025-08-27T12:26:18Z"
+  },
+  {
+   "number": 164,
+   "created_at": "2025-09-01T09:34:50Z"
+  },
+  {
+   "number": 25,
+   "created_at": "2025-06-10T14:31:16Z"
+  },
+  {
+   "number": 409,
+   "created_at": "2026-03-28T23:34:37Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2025-12-30T10:10:00Z"
+  },
+  {
+   "number": 69,
+   "created_at": "2025-06-26T12:08:59Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-07-15T08:48:19Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-07-02T07:18:44Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-11-06T08:27:33Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2025-11-10T21:54:22Z"
+  },
+  {
+   "number": 485,
+   "created_at": "2026-08-21T06:54:50Z"
+  },
+  {
+   "number": 330,
+   "created_at": "2026-01-27T07:32:17Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-08-05T12:55:41Z"
+  },
+  {
+   "number": 3,
+   "created_at": "2025-05-31T04:58:17Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2025-08-07T03:51:35Z"
+  },
+  {
+   "number": 468,
+   "created_at": "2026-06-29T19:02:23Z"
+  },
+  {
+   "number": 325,
+   "created_at": "2026-01-18T10:01:19Z"
+  },
+  {
+   "number": 21,
+   "created_at": "2025-06-09T06:05:13Z"
+  },
+  {
+   "number": 495,
+   "created_at": "2026-09-08T03:37:48Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2025-11-10T09:53:14Z"
+  },
+  {
+   "number": 147,
+   "created_at": "2025-08-20T04:10:04Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2025-07-14T07:29:28Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2025-11-03T09:53:35Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2025-08-18T06:50:58Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-07-11T05:28:00Z"
+  },
+  {
+   "number": 431,
+   "created_at": "2026-04-28T12:40:08Z"
+  },
+  {
+   "number": 104,
+   "created_at": "2025-07-21T06:28:36Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2025-10-31T05:06:48Z"
+  },
+  {
+   "number": 181,
+   "created_at": "2025-09-29T06:35:07Z"
+  },
+  {
+   "number": 373,
+   "created_at": "2026-03-12T12:41:06Z"
+  },
+  {
+   "number": 7,
+   "created_at": "2025-06-04T02:28:39Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2025-09-30T03:40:29Z"
+  },
+  {
+   "number": 275,
+   "created_at": "2025-12-03T14:01:27Z"
+  },
+  {
+   "number": 10,
+   "created_at": "2025-06-05T03:30:06Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2026-05-13T03:25:19Z"
+  },
+  {
+   "number": 8,
+   "created_at": "2025-06-04T03:08:35Z"
+  },
+  {
+   "number": 337,
+   "created_at": "2026-02-04T07:08:25Z"
+  },
+  {
+   "number": 381,
+   "created_at": "2026-03-16T03:36:57Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2025-08-07T13:25:52Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2025-07-28T03:16:02Z"
+  },
+  {
+   "number": 282,
+   "created_at": "2025-12-07T12:19:33Z"
+  },
+  {
+   "number": 58,
+   "created_at": "2025-06-20T10:44:29Z"
+  },
+  {
+   "number": 407,
+   "created_at": "2026-03-27T09:58:51Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2025-08-25T12:20:58Z"
+  },
+  {
+   "number": 429,
+   "created_at": "2026-04-28T08:47:35Z"
+  },
+  {
+   "number": 56,
+   "created_at": "2025-06-20T09:05:30Z"
+  },
+  {
+   "number": 36,
+   "created_at": "2025-06-16T06:28:46Z"
+  },
+  {
+   "number": 484,
+   "created_at": "2026-08-20T09:02:46Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2026-03-15T05:42:06Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2025-07-29T06:33:20Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2025-12-04T03:22:06Z"
+  },
+  {
+   "number": 412,
+   "created_at": "2026-03-30T08:52:30Z"
+  },
+  {
+   "number": 345,
+   "created_at": "2026-02-06T16:45:27Z"
+  },
+  {
+   "number": 326,
+   "created_at": "2026-01-20T12:56:58Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2025-12-30T10:03:23Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-07-25T08:36:49Z"
+  },
+  {
+   "number": 419,
+   "created_at": "2026-04-09T10:01:04Z"
+  },
+  {
+   "number": 55,
+   "created_at": "2025-06-20T03:05:06Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2025-08-18T03:12:25Z"
+  },
+  {
+   "number": 13,
+   "created_at": "2025-06-05T08:13:06Z"
+  },
+  {
+   "number": 402,
+   "created_at": "2026-03-25T17:32:38Z"
+  },
+  {
+   "number": 400,
+   "created_at": "2026-03-25T09:39:08Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-07-23T14:05:58Z"
+  },
+  {
+   "number": 20,
+   "created_at": "2025-06-09T03:31:11Z"
+  },
+  {
+   "number": 11,
+   "created_at": "2025-06-05T03:48:15Z"
+  },
+  {
+   "number": 33,
+   "created_at": "2025-06-13T09:29:57Z"
+  },
+  {
+   "number": 24,
+   "created_at": "2025-06-10T06:54:38Z"
+  },
+  {
+   "number": 6,
+   "created_at": "2025-06-02T15:09:05Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2025-10-17T03:33:03Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2025-12-05T07:06:41Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-07-09T09:19:50Z"
+  },
+  {
+   "number": 114,
+   "created_at": "2025-07-31T12:35:13Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2025-08-04T03:13:11Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "alibaba/ROLL",
+  "databaseId": 991939049,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models",
+  "createdAt": "2025-05-28T11:27:18Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 241
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agentic"
+     }
+    },
+    {
+     "topic": {
+      "name": "rlhf"
+     }
+    },
+    {
+     "topic": {
+      "name": "rlvr"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "601c24422668167398de317ab48019e50faaf6ec"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/991939049/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 238,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

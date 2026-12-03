@@ -1,0 +1,48 @@
+{
+ "repo": "ua-snap/geospatial-vector-veracity",
+ "repo_id": 361936803,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 5,
+  "2025Q3": 0,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 361936803,
+  "nameWithOwner": "ua-snap/geospatial-vector-veracity",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-04-27T00:56:18Z",
+  "description": "Veracious geospatial vector data for use in SNAP tools.",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a6ba8fe05b96b3cce412e7f4c6d4b7637b26be89"
+   }
+  },
+  "recent": {
+   "totalCount": 48
+  }
+ },
+ "frame_path": "screen-cache-v1/361936803/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

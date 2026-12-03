@@ -1,0 +1,101 @@
+{
+ "repo": "totoshko88/RustConn",
+ "repo_id": 1112342502,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 68,
+  "2026Q2": 121,
+  "2026Q3": 97
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "totoshko88/RustConn",
+  "databaseId": 1112342502,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Modern cross-platform connection manager — SSH, RDP, VNC, SPICE, MOSH, Telnet, Serial, Kubernetes and Zero Trust — with a GTK4/libadwaita interface and embedded Rust clients. Linux, macOS, FreeBSD, Windows (WSLg).",
+  "createdAt": "2025-12-08T13:46:11Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 351
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "connection-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "gnome"
+     }
+    },
+    {
+     "topic": {
+      "name": "gtk4"
+     }
+    },
+    {
+     "topic": {
+      "name": "kubernetes"
+     }
+    },
+    {
+     "topic": {
+      "name": "libadwaita"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "mosh"
+     }
+    },
+    {
+     "topic": {
+      "name": "rdp"
+     }
+    },
+    {
+     "topic": {
+      "name": "remote-desktop"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fd5b1893dbd064370716cb9e2aa5a3f74936d78a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1112342502/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 320
+}

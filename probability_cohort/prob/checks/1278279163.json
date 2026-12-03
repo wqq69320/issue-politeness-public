@@ -1,0 +1,50 @@
+{
+ "repo": "flipslidersand-labs/dataguard-rail",
+ "repo_id": 1278279163,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "flipslidersand-labs/dataguard-rail",
+  "databaseId": 1278279163,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Real-time data quality & lineage platform (Rust engine + Go ingestion)",
+  "createdAt": "2026-06-23T16:31:11Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 111
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "875f12833b48b744779e80a76282e52b44dcfffd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1278279163/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 107
+}

@@ -1,0 +1,81 @@
+{
+ "repo": "luceat-lux-vestra/erdMaid",
+ "repo_id": 1214528659,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "luceat-lux-vestra/erdMaid",
+  "databaseId": 1214528659,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "JetBrains IDE plugin for exporting database table metadata as deterministic Mermaid ER diagrams.",
+  "createdAt": "2026-04-18T17:44:37Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 77
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "database"
+     }
+    },
+    {
+     "topic": {
+      "name": "datagrip"
+     }
+    },
+    {
+     "topic": {
+      "name": "entity-relationship-diagram"
+     }
+    },
+    {
+     "topic": {
+      "name": "erd"
+     }
+    },
+    {
+     "topic": {
+      "name": "intellij-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "mermaid"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "61fd331935aacc3197cfe145259f5a1928d9b0b5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1214528659/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 61
+}

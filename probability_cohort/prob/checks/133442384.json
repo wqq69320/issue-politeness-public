@@ -1,0 +1,475 @@
+{
+ "repo": "denoland/deno",
+ "repo_id": 133442384,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 2996,
+ "quarter_counts": {
+  "2025Q1": 530,
+  "2025Q2": 471,
+  "2025Q3": 397,
+  "2025Q4": 332,
+  "2026Q1": 319,
+  "2026Q2": 467,
+  "2026Q3": 419
+ },
+ "pi_issue_given_repo": 0.03337783711615487,
+ "selected": [
+  {
+   "number": 28224,
+   "created_at": "2025-02-21T14:15:11Z"
+  },
+  {
+   "number": 29394,
+   "created_at": "2025-05-20T11:16:22Z"
+  },
+  {
+   "number": 32310,
+   "created_at": "2026-02-24T15:32:23Z"
+  },
+  {
+   "number": 32245,
+   "created_at": "2026-02-20T09:08:18Z"
+  },
+  {
+   "number": 31489,
+   "created_at": "2025-12-03T20:32:17Z"
+  },
+  {
+   "number": 28520,
+   "created_at": "2025-03-16T13:39:01Z"
+  },
+  {
+   "number": 29209,
+   "created_at": "2025-05-08T12:49:28Z"
+  },
+  {
+   "number": 28255,
+   "created_at": "2025-02-23T06:08:50Z"
+  },
+  {
+   "number": 27849,
+   "created_at": "2025-01-28T15:57:05Z"
+  },
+  {
+   "number": 36132,
+   "created_at": "2026-07-17T19:08:58Z"
+  },
+  {
+   "number": 36527,
+   "created_at": "2026-08-10T16:58:22Z"
+  },
+  {
+   "number": 36673,
+   "created_at": "2026-08-24T03:11:40Z"
+  },
+  {
+   "number": 28999,
+   "created_at": "2025-04-22T14:24:39Z"
+  },
+  {
+   "number": 36830,
+   "created_at": "2026-09-13T23:01:05Z"
+  },
+  {
+   "number": 34930,
+   "created_at": "2026-06-05T15:42:57Z"
+  },
+  {
+   "number": 30030,
+   "created_at": "2025-07-08T08:14:31Z"
+  },
+  {
+   "number": 33086,
+   "created_at": "2026-03-30T19:07:23Z"
+  },
+  {
+   "number": 28378,
+   "created_at": "2025-03-03T20:22:58Z"
+  },
+  {
+   "number": 29148,
+   "created_at": "2025-05-03T05:51:50Z"
+  },
+  {
+   "number": 28521,
+   "created_at": "2025-03-16T14:12:53Z"
+  },
+  {
+   "number": 28903,
+   "created_at": "2025-04-15T09:43:06Z"
+  },
+  {
+   "number": 32762,
+   "created_at": "2026-03-15T21:15:03Z"
+  },
+  {
+   "number": 28137,
+   "created_at": "2025-02-16T15:26:16Z"
+  },
+  {
+   "number": 36969,
+   "created_at": "2026-10-05T20:38:33Z"
+  },
+  {
+   "number": 31574,
+   "created_at": "2025-12-11T19:44:15Z"
+  },
+  {
+   "number": 30143,
+   "created_at": "2025-07-19T01:48:15Z"
+  },
+  {
+   "number": 28540,
+   "created_at": "2025-03-18T12:56:29Z"
+  },
+  {
+   "number": 35153,
+   "created_at": "2026-06-11T14:09:01Z"
+  },
+  {
+   "number": 34079,
+   "created_at": "2026-05-15T14:32:10Z"
+  },
+  {
+   "number": 36038,
+   "created_at": "2026-07-14T20:06:59Z"
+  },
+  {
+   "number": 36877,
+   "created_at": "2026-09-21T09:33:49Z"
+  },
+  {
+   "number": 28846,
+   "created_at": "2025-04-11T04:30:30Z"
+  },
+  {
+   "number": 30547,
+   "created_at": "2025-08-27T21:18:12Z"
+  },
+  {
+   "number": 31808,
+   "created_at": "2026-01-10T12:12:12Z"
+  },
+  {
+   "number": 30685,
+   "created_at": "2025-09-10T19:36:53Z"
+  },
+  {
+   "number": 27629,
+   "created_at": "2025-01-10T23:31:21Z"
+  },
+  {
+   "number": 35348,
+   "created_at": "2026-06-19T11:37:54Z"
+  },
+  {
+   "number": 27759,
+   "created_at": "2025-01-21T18:31:24Z"
+  },
+  {
+   "number": 30722,
+   "created_at": "2025-09-15T07:12:12Z"
+  },
+  {
+   "number": 35634,
+   "created_at": "2026-06-30T06:26:44Z"
+  },
+  {
+   "number": 28343,
+   "created_at": "2025-02-28T13:51:13Z"
+  },
+  {
+   "number": 35531,
+   "created_at": "2026-06-26T07:58:21Z"
+  },
+  {
+   "number": 27934,
+   "created_at": "2025-02-02T15:24:03Z"
+  },
+  {
+   "number": 27564,
+   "created_at": "2025-01-06T06:53:48Z"
+  },
+  {
+   "number": 36898,
+   "created_at": "2026-09-24T18:11:20Z"
+  },
+  {
+   "number": 29140,
+   "created_at": "2025-05-02T18:24:16Z"
+  },
+  {
+   "number": 31249,
+   "created_at": "2025-11-11T14:29:15Z"
+  },
+  {
+   "number": 35371,
+   "created_at": "2026-06-19T17:45:08Z"
+  },
+  {
+   "number": 32988,
+   "created_at": "2026-03-25T14:05:12Z"
+  },
+  {
+   "number": 28813,
+   "created_at": "2025-04-08T21:47:28Z"
+  },
+  {
+   "number": 31857,
+   "created_at": "2026-01-15T21:46:04Z"
+  },
+  {
+   "number": 27724,
+   "created_at": "2025-01-18T21:12:58Z"
+  },
+  {
+   "number": 29790,
+   "created_at": "2025-06-17T14:54:17Z"
+  },
+  {
+   "number": 35154,
+   "created_at": "2026-06-11T15:02:35Z"
+  },
+  {
+   "number": 29560,
+   "created_at": "2025-06-02T07:31:52Z"
+  },
+  {
+   "number": 32895,
+   "created_at": "2026-03-21T18:47:13Z"
+  },
+  {
+   "number": 31169,
+   "created_at": "2025-11-03T08:58:50Z"
+  },
+  {
+   "number": 36930,
+   "created_at": "2026-09-30T19:03:52Z"
+  },
+  {
+   "number": 35471,
+   "created_at": "2026-06-24T12:21:56Z"
+  },
+  {
+   "number": 33010,
+   "created_at": "2026-03-26T11:51:29Z"
+  },
+  {
+   "number": 36735,
+   "created_at": "2026-08-29T20:22:37Z"
+  },
+  {
+   "number": 27599,
+   "created_at": "2025-01-09T10:21:59Z"
+  },
+  {
+   "number": 32884,
+   "created_at": "2026-03-21T08:30:18Z"
+  },
+  {
+   "number": 28437,
+   "created_at": "2025-03-09T03:02:26Z"
+  },
+  {
+   "number": 34090,
+   "created_at": "2026-05-15T20:16:09Z"
+  },
+  {
+   "number": 35948,
+   "created_at": "2026-07-10T19:35:36Z"
+  },
+  {
+   "number": 35185,
+   "created_at": "2026-06-13T04:54:05Z"
+  },
+  {
+   "number": 28619,
+   "created_at": "2025-03-25T09:45:06Z"
+  },
+  {
+   "number": 27908,
+   "created_at": "2025-02-01T08:43:09Z"
+  },
+  {
+   "number": 28686,
+   "created_at": "2025-03-31T09:42:06Z"
+  },
+  {
+   "number": 27834,
+   "created_at": "2025-01-26T22:54:17Z"
+  },
+  {
+   "number": 27657,
+   "created_at": "2025-01-13T22:18:54Z"
+  },
+  {
+   "number": 31313,
+   "created_at": "2025-11-16T19:13:50Z"
+  },
+  {
+   "number": 36410,
+   "created_at": "2026-08-04T20:38:53Z"
+  },
+  {
+   "number": 29020,
+   "created_at": "2025-04-23T16:56:11Z"
+  },
+  {
+   "number": 28594,
+   "created_at": "2025-03-22T16:55:54Z"
+  },
+  {
+   "number": 36790,
+   "created_at": "2026-09-07T13:19:07Z"
+  },
+  {
+   "number": 36027,
+   "created_at": "2026-07-14T02:16:49Z"
+  },
+  {
+   "number": 36891,
+   "created_at": "2026-09-23T14:43:07Z"
+  },
+  {
+   "number": 31811,
+   "created_at": "2026-01-10T15:59:01Z"
+  },
+  {
+   "number": 35821,
+   "created_at": "2026-07-06T23:26:00Z"
+  },
+  {
+   "number": 31764,
+   "created_at": "2026-01-04T15:43:01Z"
+  },
+  {
+   "number": 29057,
+   "created_at": "2025-04-26T02:46:55Z"
+  },
+  {
+   "number": 35359,
+   "created_at": "2026-06-19T16:20:42Z"
+  },
+  {
+   "number": 28703,
+   "created_at": "2025-04-01T22:21:19Z"
+  },
+  {
+   "number": 30836,
+   "created_at": "2025-09-24T20:27:59Z"
+  },
+  {
+   "number": 31306,
+   "created_at": "2025-11-16T06:16:35Z"
+  },
+  {
+   "number": 36515,
+   "created_at": "2026-08-09T13:23:05Z"
+  },
+  {
+   "number": 32914,
+   "created_at": "2026-03-22T12:46:42Z"
+  },
+  {
+   "number": 27840,
+   "created_at": "2025-01-27T21:19:35Z"
+  },
+  {
+   "number": 30539,
+   "created_at": "2025-08-27T05:46:32Z"
+  },
+  {
+   "number": 30933,
+   "created_at": "2025-10-06T19:23:53Z"
+  },
+  {
+   "number": 29944,
+   "created_at": "2025-06-30T08:37:48Z"
+  },
+  {
+   "number": 32017,
+   "created_at": "2026-02-02T16:53:14Z"
+  },
+  {
+   "number": 29873,
+   "created_at": "2025-06-24T16:48:25Z"
+  },
+  {
+   "number": 36338,
+   "created_at": "2026-07-29T08:42:40Z"
+  },
+  {
+   "number": 32055,
+   "created_at": "2026-02-04T13:41:12Z"
+  },
+  {
+   "number": 36542,
+   "created_at": "2026-08-11T20:00:45Z"
+  },
+  {
+   "number": 36770,
+   "created_at": "2026-09-04T00:10:12Z"
+  },
+  {
+   "number": 34435,
+   "created_at": "2026-05-27T18:21:10Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "denoland/deno",
+  "databaseId": 133442384,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A modern runtime for JavaScript and TypeScript.",
+  "createdAt": "2018-05-15T01:34:26Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 15258
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "deno"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ed6ff86f71d8550799259dd5e781f833181780c9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/133442384/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3469,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

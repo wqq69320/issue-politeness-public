@@ -1,0 +1,627 @@
+{
+ "seed": "phase2-public-body-language-spotcheck:20261202:9f317a6",
+ "freeze_utc": "2026-12-02T00:05:22.057559+00:00",
+ "candidate_project_count": 136,
+ "project_count": 30,
+ "issue_count": 60,
+ "selection": "Paired one accepted and one language/insufficient-text exclusion in each of 30 randomly ranked projects, from already completed phase-2 certified eligible and scope-reviewed projects containing both classes. Frozen candidate IDs in draw manifest.",
+ "score_rule": "Masked AI reviewer using visible issue body only; English if recognizable substantive reporter-authored English, including quoted or tersely written issue narratives; templated headings, logs, code, URLs, empty body or image alone are insufficient. Predominantly non-English reporter prose includes non-English with English template text.",
+ "masking": "Reviewer saw independently hash-shuffled blind IDs and bodies, not project, title, filter decision, or any response metadata. Judgments recorded before joining with algorithm labels.",
+ "limitations": "Single AI audit of current visible bodies rather than independent human annotation. Balanced convenience sample excludes pass-only and reject-only projects; it cannot estimate prevalence, population error, or the size of language misclassification bias.",
+ "api_read_count": 3,
+ "by_algorithm_decision": {
+  "language_or_insufficient_excluded": {
+   "non_english": 7,
+   "insufficient": 20,
+   "english": 3
+  },
+  "accepted": {
+   "english": 28,
+   "insufficient": 1,
+   "non_english": 1
+  }
+ },
+ "agreements": 55,
+ "judgments": [
+  {
+   "repo": "stark81/VutronMusic",
+   "repo_id": 859623546,
+   "number": 417,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 1,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Chinese",
+   "agrees": true
+  },
+  {
+   "repo": "ytmdesktop/ytmdesktop",
+   "repo_id": 153810819,
+   "number": 1564,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 2,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "equinor/flotilla",
+   "repo_id": 431017185,
+   "number": 2001,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 3,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "openchoreo/openchoreo",
+   "repo_id": 940640976,
+   "number": 1957,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 4,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "tallstackui/tallstackui",
+   "repo_id": 688106651,
+   "number": 1085,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 5,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Portuguese; English headings and UI labels",
+   "agrees": true
+  },
+  {
+   "repo": "Tasshack/dreame-vacuum",
+   "repo_id": 544426802,
+   "number": 1839,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 6,
+   "blinded_judgment": "english",
+   "reviewer_note": "English reporter narrative includes quoted German device error and environment fields",
+   "agrees": false
+  },
+  {
+   "repo": "tallstackui/tallstackui",
+   "repo_id": 688106651,
+   "number": 1187,
+   "screen_decision": "accepted",
+   "blind_id": 7,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "SeedSigner/seedsigner",
+   "repo_id": 321206474,
+   "number": 792,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 8,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+   "repo_id": 537167055,
+   "number": 16098,
+   "screen_decision": "accepted",
+   "blind_id": 9,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+   "repo_id": 648877444,
+   "number": 535,
+   "screen_decision": "accepted",
+   "blind_id": 10,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "llvm/circt",
+   "repo_id": 245072514,
+   "number": 10031,
+   "screen_decision": "accepted",
+   "blind_id": 11,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "microsoft/typescript-go",
+   "repo_id": 860100131,
+   "number": 3903,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 12,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "stack trace and code blocks",
+   "agrees": true
+  },
+  {
+   "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+   "repo_id": 77849146,
+   "number": 1350,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 13,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "bare pointer to URL",
+   "agrees": true
+  },
+  {
+   "repo": "microsoft/winget-cli",
+   "repo_id": 197275130,
+   "number": 5969,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 14,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "command fragment",
+   "agrees": true
+  },
+  {
+   "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+   "repo_id": 648877444,
+   "number": 312,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 15,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Swahili",
+   "agrees": true
+  },
+  {
+   "repo": "openci-org/openci",
+   "repo_id": 809190606,
+   "number": 413,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 16,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "TheGammaSqueeze/GammaOSNext",
+   "repo_id": 994162857,
+   "number": 417,
+   "screen_decision": "accepted",
+   "blind_id": 17,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "eProsima/Fast-DDS",
+   "repo_id": 20296703,
+   "number": 5847,
+   "screen_decision": "accepted",
+   "blind_id": 18,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "alireza0/s-ui",
+   "repo_id": 756611765,
+   "number": 1146,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 19,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Persian",
+   "agrees": true
+  },
+  {
+   "repo": "SeedSigner/seedsigner",
+   "repo_id": 321206474,
+   "number": 682,
+   "screen_decision": "accepted",
+   "blind_id": 20,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "hyperion-project/hyperion.ng",
+   "repo_id": 61202664,
+   "number": 2012,
+   "screen_decision": "accepted",
+   "blind_id": 21,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+   "repo_id": 537167055,
+   "number": 18894,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 22,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "browser/version/URL and fixed form",
+   "agrees": true
+  },
+  {
+   "repo": "ytmdesktop/ytmdesktop",
+   "repo_id": 153810819,
+   "number": 1682,
+   "screen_decision": "accepted",
+   "blind_id": 23,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "fixed checklist and error response",
+   "agrees": false
+  },
+  {
+   "repo": "KhronosGroup/Vulkan-ValidationLayers",
+   "repo_id": 132043451,
+   "number": 10364,
+   "screen_decision": "accepted",
+   "blind_id": 24,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "eProsima/Fast-DDS",
+   "repo_id": 20296703,
+   "number": 5827,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 25,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Chinese; English headings and technical names",
+   "agrees": true
+  },
+  {
+   "repo": "backstage/community-plugins",
+   "repo_id": 749897908,
+   "number": 7870,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 26,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "Faugus/faugus-launcher",
+   "repo_id": 810020712,
+   "number": 207,
+   "screen_decision": "accepted",
+   "blind_id": 27,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "george8188625/Create-Diesel-Generators",
+   "repo_id": 659287829,
+   "number": 396,
+   "screen_decision": "accepted",
+   "blind_id": 28,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "ankitects/anki",
+   "repo_id": 7270538,
+   "number": 5485,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 29,
+   "blinded_judgment": "english",
+   "reviewer_note": "Substantive first-person English issue narrative formatted as a Markdown block quote",
+   "agrees": false
+  },
+  {
+   "repo": "microsoft/winget-cli",
+   "repo_id": 197275130,
+   "number": 6322,
+   "screen_decision": "accepted",
+   "blind_id": 30,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "KhronosGroup/Vulkan-ValidationLayers",
+   "repo_id": 132043451,
+   "number": 12629,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 31,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "test name and code",
+   "agrees": true
+  },
+  {
+   "repo": "TheGammaSqueeze/GammaOSNext",
+   "repo_id": 994162857,
+   "number": 58,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 32,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "French",
+   "agrees": true
+  },
+  {
+   "repo": "rclone/rclone-ui",
+   "repo_id": 920598633,
+   "number": 135,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 33,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "punctuation only",
+   "agrees": true
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "repo_id": 968197216,
+   "number": 21556,
+   "screen_decision": "accepted",
+   "blind_id": 34,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "alireza0/s-ui",
+   "repo_id": 756611765,
+   "number": 869,
+   "screen_decision": "accepted",
+   "blind_id": 35,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "exequtic/apdatifier",
+   "repo_id": 720811019,
+   "number": 127,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 36,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "image only",
+   "agrees": true
+  },
+  {
+   "repo": "llvm/circt",
+   "repo_id": 245072514,
+   "number": 8328,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 37,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "stark81/VutronMusic",
+   "repo_id": 859623546,
+   "number": 150,
+   "screen_decision": "accepted",
+   "blind_id": 38,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Chinese; bilingual headings",
+   "agrees": false
+  },
+  {
+   "repo": "thomaspoignant/go-feature-flag",
+   "repo_id": 320579524,
+   "number": 5636,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 39,
+   "blinded_judgment": "english",
+   "reviewer_note": "Substantive English technical narrative mixed with nested Markdown fences and code",
+   "agrees": false
+  },
+  {
+   "repo": "brainlid/langchain",
+   "repo_id": 665653661,
+   "number": 664,
+   "screen_decision": "accepted",
+   "blind_id": 40,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "backstage/community-plugins",
+   "repo_id": 749897908,
+   "number": 7399,
+   "screen_decision": "accepted",
+   "blind_id": 41,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "thomaspoignant/go-feature-flag",
+   "repo_id": 320579524,
+   "number": 3617,
+   "screen_decision": "accepted",
+   "blind_id": 42,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "george8188625/Create-Diesel-Generators",
+   "repo_id": 659287829,
+   "number": 151,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 43,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "image only",
+   "agrees": true
+  },
+  {
+   "repo": "openci-org/openci",
+   "repo_id": 809190606,
+   "number": 2862,
+   "screen_decision": "accepted",
+   "blind_id": 44,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "EtheaDev/StyledComponents",
+   "repo_id": 560557156,
+   "number": 111,
+   "screen_decision": "accepted",
+   "blind_id": 45,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "equinor/flotilla",
+   "repo_id": 431017185,
+   "number": 2005,
+   "screen_decision": "accepted",
+   "blind_id": 46,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "openchoreo/openchoreo",
+   "repo_id": 940640976,
+   "number": 3825,
+   "screen_decision": "accepted",
+   "blind_id": 47,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "ankitects/anki",
+   "repo_id": 7270538,
+   "number": 4215,
+   "screen_decision": "accepted",
+   "blind_id": 48,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "rclone/rclone-ui",
+   "repo_id": 920598633,
+   "number": 158,
+   "screen_decision": "accepted",
+   "blind_id": 49,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "EtheaDev/StyledComponents",
+   "repo_id": 560557156,
+   "number": 97,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 50,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "compiler log",
+   "agrees": true
+  },
+  {
+   "repo": "Tasshack/dreame-vacuum",
+   "repo_id": 544426802,
+   "number": 1365,
+   "screen_decision": "accepted",
+   "blind_id": 51,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "microsoft/typescript-go",
+   "repo_id": 860100131,
+   "number": 1510,
+   "screen_decision": "accepted",
+   "blind_id": 52,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "repo_id": 968197216,
+   "number": 11102,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 53,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "empty",
+   "agrees": true
+  },
+  {
+   "repo": "brainlid/langchain",
+   "repo_id": 665653661,
+   "number": 289,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 54,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "URL only",
+   "agrees": true
+  },
+  {
+   "repo": "hyperion-project/hyperion.ng",
+   "repo_id": 61202664,
+   "number": 2018,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 55,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "punctuation only",
+   "agrees": true
+  },
+  {
+   "repo": "vitessio/vitess",
+   "repo_id": 11008207,
+   "number": 17722,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 56,
+   "blinded_judgment": "insufficient",
+   "reviewer_note": "issue references and template headings",
+   "agrees": true
+  },
+  {
+   "repo": "Faugus/faugus-launcher",
+   "repo_id": 810020712,
+   "number": 458,
+   "screen_decision": "non_english_or_insufficient_text",
+   "blind_id": 57,
+   "blinded_judgment": "non_english",
+   "reviewer_note": "Spanish",
+   "agrees": true
+  },
+  {
+   "repo": "vitessio/vitess",
+   "repo_id": 11008207,
+   "number": 17547,
+   "screen_decision": "accepted",
+   "blind_id": 58,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "exequtic/apdatifier",
+   "repo_id": 720811019,
+   "number": 131,
+   "screen_decision": "accepted",
+   "blind_id": 59,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  },
+  {
+   "repo": "UltimateDoomBuilder/UltimateDoomBuilder",
+   "repo_id": 77849146,
+   "number": 1351,
+   "screen_decision": "accepted",
+   "blind_id": 60,
+   "blinded_judgment": "english",
+   "reviewer_note": "reporter-language issue narrative",
+   "agrees": true
+  }
+ ]
+}

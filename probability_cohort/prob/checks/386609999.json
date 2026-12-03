@@ -1,0 +1,48 @@
+{
+ "repo": "osunyorg/admin",
+ "repo_id": 386609999,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 386609999,
+  "nameWithOwner": "osunyorg/admin",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-07-16T11:15:42Z",
+  "description": "L'espace d'administration d'osuny",
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a40355842297a18899f692b18ce8f548c6e70207"
+   }
+  },
+  "recent": {
+   "totalCount": 1498
+  }
+ },
+ "frame_path": "screen-cache-v1/386609999/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 414
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "FlawlessNa/Legends",
+ "repo_id": 855740742,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "FlawlessNa/Legends",
+  "databaseId": 855740742,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Videogame botting library",
+  "createdAt": "2024-09-11T11:47:29Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 414
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9a15dea848475f471406406cb3751bdd2a322d29"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/855740742/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 221
+}

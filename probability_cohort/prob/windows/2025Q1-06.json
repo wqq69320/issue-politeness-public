@@ -1,0 +1,140 @@
+{
+ "window": {
+  "window_id": "2025Q1-06",
+  "stratum": "2025Q1",
+  "offset_minute": 95953,
+  "start": "2025-03-08T15:13:00Z",
+  "end_exclusive": "2025-03-08T15:14:00Z"
+ },
+ "rows": [
+  {
+   "repo": "MobileGL-Dev/MobileGlues-release",
+   "number": 125,
+   "issue_id": 2904851527,
+   "created_at": "2025-03-08T15:13:00Z"
+  },
+  {
+   "repo": "ScottBot10/calibre_annas_archive",
+   "number": 10,
+   "issue_id": 2904851541,
+   "created_at": "2025-03-08T15:13:02Z"
+  },
+  {
+   "repo": "jobin-512/event-front-end",
+   "number": 216,
+   "issue_id": 2904851587,
+   "created_at": "2025-03-08T15:13:08Z"
+  },
+  {
+   "repo": "sdn-sense/siterm",
+   "number": 735,
+   "issue_id": 2904851638,
+   "created_at": "2025-03-08T15:13:14Z"
+  },
+  {
+   "repo": "dotenvx/dotenvx",
+   "number": 545,
+   "issue_id": 2904851658,
+   "created_at": "2025-03-08T15:13:16Z"
+  },
+  {
+   "repo": "dart-lang/sdk",
+   "number": 60284,
+   "issue_id": 2904851669,
+   "created_at": "2025-03-08T15:13:17Z"
+  },
+  {
+   "repo": "JoaoRuaCardoso/devops-24-25-1241911",
+   "number": 5,
+   "issue_id": 2904851684,
+   "created_at": "2025-03-08T15:13:19Z"
+  },
+  {
+   "repo": "traggo/server",
+   "number": 201,
+   "issue_id": 2904851706,
+   "created_at": "2025-03-08T15:13:23Z"
+  },
+  {
+   "repo": "acapela000/CharliePage",
+   "number": 5,
+   "issue_id": 2904851722,
+   "created_at": "2025-03-08T15:13:25Z"
+  },
+  {
+   "repo": "dannythehumbleguy/saga-example",
+   "number": 6,
+   "issue_id": 2904851750,
+   "created_at": "2025-03-08T15:13:29Z"
+  },
+  {
+   "repo": "Joacim90/semester-project",
+   "number": 13,
+   "issue_id": 2904851767,
+   "created_at": "2025-03-08T15:13:30Z"
+  },
+  {
+   "repo": "snaprun/snaprun.co",
+   "number": 1,
+   "issue_id": 2904851863,
+   "created_at": "2025-03-08T15:13:41Z"
+  },
+  {
+   "repo": "fbarulli/right_bert",
+   "number": 3,
+   "issue_id": 2904851867,
+   "created_at": "2025-03-08T15:13:42Z"
+  },
+  {
+   "repo": "bisgardo/dupe-nukem",
+   "number": 15,
+   "issue_id": 2904851866,
+   "created_at": "2025-03-08T15:13:42Z"
+  },
+  {
+   "repo": "patientx/ComfyUI-Zluda",
+   "number": 81,
+   "issue_id": 2904851906,
+   "created_at": "2025-03-08T15:13:46Z"
+  },
+  {
+   "repo": "Team-B1ND/dds-web-old",
+   "number": 104,
+   "issue_id": 2904851922,
+   "created_at": "2025-03-08T15:13:48Z"
+  },
+  {
+   "repo": "SColson82/Simple_Client-Server_Communication",
+   "number": 8,
+   "issue_id": 2904851971,
+   "created_at": "2025-03-08T15:13:53Z"
+  },
+  {
+   "repo": "zooniverse/front-end-monorepo",
+   "number": 6747,
+   "issue_id": 2904851974,
+   "created_at": "2025-03-08T15:13:53Z"
+  },
+  {
+   "repo": "ghalex/zapcli",
+   "number": 3,
+   "issue_id": 2904851987,
+   "created_at": "2025-03-08T15:13:55Z"
+  },
+  {
+   "repo": "GauravKarakoti/Colour-Segmentation",
+   "number": 18,
+   "issue_id": 2904852023,
+   "created_at": "2025-03-08T15:13:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-03-08T15:13:00Z",
+   "end_exclusive": "2025-03-08T15:14:00Z",
+   "total_count": 20,
+   "incomplete_results": false,
+   "enumerated": 20
+  }
+ ]
+}

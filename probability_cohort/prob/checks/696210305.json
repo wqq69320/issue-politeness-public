@@ -1,0 +1,168 @@
+{
+ "repo": "equinor/fmu-sumo-sim2sumo",
+ "repo_id": 696210305,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 29,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 6,
+  "2025Q3": 2,
+  "2025Q4": 3,
+  "2026Q1": 5,
+  "2026Q2": 6,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 183,
+   "created_at": "2025-11-04T12:02:18Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2026-04-28T07:02:00Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2026-06-10T12:02:54Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2026-06-10T06:46:35Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2026-06-06T19:35:44Z"
+  },
+  {
+   "number": 185,
+   "created_at": "2025-11-13T13:09:50Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-05-22T07:39:56Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2025-04-08T10:33:01Z"
+  },
+  {
+   "number": 209,
+   "created_at": "2026-04-08T10:14:26Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2025-05-15T11:29:12Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2025-05-22T08:29:49Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2026-10-06T12:26:50Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2025-03-11T14:11:03Z"
+  },
+  {
+   "number": 169,
+   "created_at": "2025-08-18T11:31:09Z"
+  },
+  {
+   "number": 210,
+   "created_at": "2026-04-09T14:26:06Z"
+  },
+  {
+   "number": 180,
+   "created_at": "2025-10-03T12:43:27Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2026-03-26T14:11:12Z"
+  },
+  {
+   "number": 203,
+   "created_at": "2026-03-13T06:17:37Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2026-03-17T12:30:09Z"
+  },
+  {
+   "number": 199,
+   "created_at": "2026-03-05T14:18:59Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2026-03-12T07:34:55Z"
+  },
+  {
+   "number": 140,
+   "created_at": "2025-03-13T15:39:50Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2026-08-28T13:11:10Z"
+  },
+  {
+   "number": 154,
+   "created_at": "2025-05-22T07:35:55Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-07-27T06:41:46Z"
+  },
+  {
+   "number": 150,
+   "created_at": "2025-05-09T06:59:46Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2025-01-23T12:21:43Z"
+  },
+  {
+   "number": 165,
+   "created_at": "2025-07-10T12:07:57Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2026-08-26T12:51:16Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 696210305,
+  "nameWithOwner": "equinor/fmu-sumo-sim2sumo",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-09-25T10:05:23Z",
+  "description": "Upload files from reservoir simulators to azure assisted by sumo",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "613f957000be9ef550d711a76ce117287a1ae642"
+   }
+  },
+  "recent": {
+   "totalCount": 70
+  }
+ },
+ "frame_path": "screen-cache-v1/696210305/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 48,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

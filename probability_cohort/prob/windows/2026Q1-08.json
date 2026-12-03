@@ -1,0 +1,386 @@
+{
+ "window": {
+  "window_id": "2026Q1-08",
+  "stratum": "2026Q1",
+  "offset_minute": 126299,
+  "start": "2026-03-29T16:59:00Z",
+  "end_exclusive": "2026-03-29T17:00:00Z"
+ },
+ "rows": [
+  {
+   "repo": "christianescamilla15-cell/MindScrolling",
+   "number": 286,
+   "issue_id": 4165117475,
+   "created_at": "2026-03-29T16:59:01Z"
+  },
+  {
+   "repo": "uptimereports/iwebup",
+   "number": 812,
+   "issue_id": 4165117880,
+   "created_at": "2026-03-29T16:59:07Z"
+  },
+  {
+   "repo": "VforVitorio/lmcode",
+   "number": 93,
+   "issue_id": 4165117895,
+   "created_at": "2026-03-29T16:59:07Z"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 40645,
+   "issue_id": 4165117867,
+   "created_at": "2026-03-29T16:59:07Z"
+  },
+  {
+   "repo": "pedroborgespj/clone-tabnews",
+   "number": 9,
+   "issue_id": 4165117920,
+   "created_at": "2026-03-29T16:59:07Z"
+  },
+  {
+   "repo": "TheSevenPens/Runbooks",
+   "number": 1,
+   "issue_id": 4165118146,
+   "created_at": "2026-03-29T16:59:10Z"
+  },
+  {
+   "repo": "waaseyaa/framework",
+   "number": 752,
+   "issue_id": 4165118139,
+   "created_at": "2026-03-29T16:59:10Z"
+  },
+  {
+   "repo": "TheSevenPens/Runbooks",
+   "number": 2,
+   "issue_id": 4165118320,
+   "created_at": "2026-03-29T16:59:12Z"
+  },
+  {
+   "repo": "anna-rose-19/CS4100-Project",
+   "number": 16,
+   "issue_id": 4165118475,
+   "created_at": "2026-03-29T16:59:14Z"
+  },
+  {
+   "repo": "waaseyaa/framework",
+   "number": 753,
+   "issue_id": 4165118697,
+   "created_at": "2026-03-29T16:59:17Z"
+  },
+  {
+   "repo": "mihasm/obsidian-autosave-control",
+   "number": 12,
+   "issue_id": 4165118718,
+   "created_at": "2026-03-29T16:59:18Z"
+  },
+  {
+   "repo": "LLIuLLIyJIuku/se-toolkit-lab-8",
+   "number": 3,
+   "issue_id": 4165118757,
+   "created_at": "2026-03-29T16:59:18Z"
+  },
+  {
+   "repo": "vendurehq/nextjs-starter-vendure",
+   "number": 22,
+   "issue_id": 4165118825,
+   "created_at": "2026-03-29T16:59:19Z"
+  },
+  {
+   "repo": "CodeGraphContext/CodeGraphContext",
+   "number": 767,
+   "issue_id": 4165118838,
+   "created_at": "2026-03-29T16:59:19Z"
+  },
+  {
+   "repo": "aninhareis/projeto-de-gerencia-de-software",
+   "number": 2,
+   "issue_id": 4165118808,
+   "created_at": "2026-03-29T16:59:19Z"
+  },
+  {
+   "repo": "TheSevenPens/Runbooks",
+   "number": 3,
+   "issue_id": 4165118853,
+   "created_at": "2026-03-29T16:59:20Z"
+  },
+  {
+   "repo": "TheSevenPens/Runbooks",
+   "number": 4,
+   "issue_id": 4165118895,
+   "created_at": "2026-03-29T16:59:20Z"
+  },
+  {
+   "repo": "data-insider-nyc/sori",
+   "number": 18,
+   "issue_id": 4165118876,
+   "created_at": "2026-03-29T16:59:20Z"
+  },
+  {
+   "repo": "minyic7/fuzhou-mahjong",
+   "number": 99,
+   "issue_id": 4165118957,
+   "created_at": "2026-03-29T16:59:21Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 18,
+   "issue_id": 4165118972,
+   "created_at": "2026-03-29T16:59:22Z"
+  },
+  {
+   "repo": "meetzaveri/craftbase",
+   "number": 56,
+   "issue_id": 4165119000,
+   "created_at": "2026-03-29T16:59:22Z"
+  },
+  {
+   "repo": "heidi-holappa/remarkable-virtual-filesystem",
+   "number": 66,
+   "issue_id": 4165119033,
+   "created_at": "2026-03-29T16:59:22Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 19,
+   "issue_id": 4165119080,
+   "created_at": "2026-03-29T16:59:23Z"
+  },
+  {
+   "repo": "gdsfactory/kfactory",
+   "number": 913,
+   "issue_id": 4165119055,
+   "created_at": "2026-03-29T16:59:23Z"
+  },
+  {
+   "repo": "KestrelSovereignAI/kestrel-sovereign",
+   "number": 406,
+   "issue_id": 4165119177,
+   "created_at": "2026-03-29T16:59:24Z"
+  },
+  {
+   "repo": "siddharthvaddem/openscreen",
+   "number": 253,
+   "issue_id": 4165119172,
+   "created_at": "2026-03-29T16:59:24Z"
+  },
+  {
+   "repo": "fstermann/starlib",
+   "number": 137,
+   "issue_id": 4165119131,
+   "created_at": "2026-03-29T16:59:24Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 20,
+   "issue_id": 4165119196,
+   "created_at": "2026-03-29T16:59:25Z"
+  },
+  {
+   "repo": "nextcloud/nextcloudpi",
+   "number": 2099,
+   "issue_id": 4165119254,
+   "created_at": "2026-03-29T16:59:25Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 21,
+   "issue_id": 4165119305,
+   "created_at": "2026-03-29T16:59:26Z"
+  },
+  {
+   "repo": "annesophiegenet/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 4165119339,
+   "created_at": "2026-03-29T16:59:26Z"
+  },
+  {
+   "repo": "waaseyaa/framework",
+   "number": 754,
+   "issue_id": 4165119343,
+   "created_at": "2026-03-29T16:59:26Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 22,
+   "issue_id": 4165119393,
+   "created_at": "2026-03-29T16:59:27Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 23,
+   "issue_id": 4165119499,
+   "created_at": "2026-03-29T16:59:29Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 24,
+   "issue_id": 4165119597,
+   "created_at": "2026-03-29T16:59:30Z"
+  },
+  {
+   "repo": "stacklok/toolhive-registry-server",
+   "number": 643,
+   "issue_id": 4165119605,
+   "created_at": "2026-03-29T16:59:30Z"
+  },
+  {
+   "repo": "anna-rose-19/CS4100-Project",
+   "number": 17,
+   "issue_id": 4165119653,
+   "created_at": "2026-03-29T16:59:31Z"
+  },
+  {
+   "repo": "jesseheady/technician",
+   "number": 25,
+   "issue_id": 4165119722,
+   "created_at": "2026-03-29T16:59:32Z"
+  },
+  {
+   "repo": "EricOliveira90/meeting-summarizer",
+   "number": 1,
+   "issue_id": 4165119710,
+   "created_at": "2026-03-29T16:59:32Z"
+  },
+  {
+   "repo": "Project-SoBunHaeYo/iOS_SoBunHaeYo",
+   "number": 211,
+   "issue_id": 4165119713,
+   "created_at": "2026-03-29T16:59:32Z"
+  },
+  {
+   "repo": "akashkguw/babybloom",
+   "number": 145,
+   "issue_id": 4165119750,
+   "created_at": "2026-03-29T16:59:33Z"
+  },
+  {
+   "repo": "LivresDIY/udibitdevs.org",
+   "number": 4,
+   "issue_id": 4165119854,
+   "created_at": "2026-03-29T16:59:35Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "number": 57181,
+   "issue_id": 4165119879,
+   "created_at": "2026-03-29T16:59:35Z"
+  },
+  {
+   "repo": "WisdomAlwaysWins/retro-ios",
+   "number": 14,
+   "issue_id": 4165119844,
+   "created_at": "2026-03-29T16:59:35Z"
+  },
+  {
+   "repo": "KestrelSovereignAI/kestrel-sovereign",
+   "number": 407,
+   "issue_id": 4165119955,
+   "created_at": "2026-03-29T16:59:37Z"
+  },
+  {
+   "repo": "stdlib-js/google-summer-of-code",
+   "number": 218,
+   "issue_id": 4165119959,
+   "created_at": "2026-03-29T16:59:37Z"
+  },
+  {
+   "repo": "onkod-Technology/ardey-hub-erp",
+   "number": 2,
+   "issue_id": 4165120017,
+   "created_at": "2026-03-29T16:59:38Z"
+  },
+  {
+   "repo": "jonesrussell/northops-waaseyaa",
+   "number": 76,
+   "issue_id": 4165120110,
+   "created_at": "2026-03-29T16:59:41Z"
+  },
+  {
+   "repo": "base/base",
+   "number": 1772,
+   "issue_id": 4165120114,
+   "created_at": "2026-03-29T16:59:41Z"
+  },
+  {
+   "repo": "matrix-org/matrix.org",
+   "number": 3314,
+   "issue_id": 4165120164,
+   "created_at": "2026-03-29T16:59:42Z"
+  },
+  {
+   "repo": "robsartin/embervault",
+   "number": 169,
+   "issue_id": 4165120163,
+   "created_at": "2026-03-29T16:59:42Z"
+  },
+  {
+   "repo": "SE2Gruppe3/Saboteur",
+   "number": 37,
+   "issue_id": 4165120158,
+   "created_at": "2026-03-29T16:59:42Z"
+  },
+  {
+   "repo": "nanotaboada/java.samples.spring.boot",
+   "number": 288,
+   "issue_id": 4165120269,
+   "created_at": "2026-03-29T16:59:44Z"
+  },
+  {
+   "repo": "qhu-ai-climate/DailyArXiv",
+   "number": 92,
+   "issue_id": 4165120349,
+   "created_at": "2026-03-29T16:59:45Z"
+  },
+  {
+   "repo": "jonesrussell/northops-waaseyaa",
+   "number": 77,
+   "issue_id": 4165120382,
+   "created_at": "2026-03-29T16:59:46Z"
+  },
+  {
+   "repo": "tiptop-co/backend",
+   "number": 19,
+   "issue_id": 4165120438,
+   "created_at": "2026-03-29T16:59:47Z"
+  },
+  {
+   "repo": "solidtop/LunarStorm",
+   "number": 53,
+   "issue_id": 4165120470,
+   "created_at": "2026-03-29T16:59:48Z"
+  },
+  {
+   "repo": "gktgtrkmn/cipherconverter-proto",
+   "number": 1,
+   "issue_id": 4165120553,
+   "created_at": "2026-03-29T16:59:49Z"
+  },
+  {
+   "repo": "SunrisEe41/se-toolkit-lab-8",
+   "number": 1,
+   "issue_id": 4165120575,
+   "created_at": "2026-03-29T16:59:50Z"
+  },
+  {
+   "repo": "zeaoji/MyDailyArXiv",
+   "number": 7,
+   "issue_id": 4165120943,
+   "created_at": "2026-03-29T16:59:57Z"
+  },
+  {
+   "repo": "DoGab/VitalStack",
+   "number": 9,
+   "issue_id": 4165121068,
+   "created_at": "2026-03-29T16:59:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-03-29T16:59:00Z",
+   "end_exclusive": "2026-03-29T17:00:00Z",
+   "total_count": 61,
+   "incomplete_results": false,
+   "enumerated": 61
+  }
+ ]
+}

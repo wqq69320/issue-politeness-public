@@ -1,0 +1,46 @@
+{
+ "repo": "Virtual-Viking-Longship/Ship-Annotations",
+ "repo_id": 659421656,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Virtual-Viking-Longship/Ship-Annotations",
+  "databaseId": 659421656,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Documentation for contextualizing information provided with ship and object models",
+  "createdAt": "2023-06-27T19:55:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 55
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2f779289cd11f368a33f834a1b8395fba9f7d3fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/659421656/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

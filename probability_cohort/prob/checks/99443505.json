@@ -1,0 +1,465 @@
+{
+ "repo": "berkeley-dsep-infra/datahub",
+ "repo_id": 99443505,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 487,
+ "quarter_counts": {
+  "2025Q1": 74,
+  "2025Q2": 79,
+  "2025Q3": 88,
+  "2025Q4": 50,
+  "2026Q1": 92,
+  "2026Q2": 37,
+  "2026Q3": 56
+ },
+ "pi_issue_given_repo": 0.2053388090349076,
+ "selected": [
+  {
+   "number": 7320,
+   "created_at": "2025-07-28T19:40:04Z"
+  },
+  {
+   "number": 6672,
+   "created_at": "2025-01-18T19:59:45Z"
+  },
+  {
+   "number": 7536,
+   "created_at": "2025-09-19T21:05:03Z"
+  },
+  {
+   "number": 6657,
+   "created_at": "2025-01-17T00:28:30Z"
+  },
+  {
+   "number": 7488,
+   "created_at": "2025-09-10T20:24:17Z"
+  },
+  {
+   "number": 7216,
+   "created_at": "2025-06-26T09:56:06Z"
+  },
+  {
+   "number": 7385,
+   "created_at": "2025-08-25T22:37:45Z"
+  },
+  {
+   "number": 6806,
+   "created_at": "2025-02-17T03:09:41Z"
+  },
+  {
+   "number": 6660,
+   "created_at": "2025-01-17T18:23:00Z"
+  },
+  {
+   "number": 8504,
+   "created_at": "2026-09-15T18:12:06Z"
+  },
+  {
+   "number": 7885,
+   "created_at": "2026-01-21T21:14:23Z"
+  },
+  {
+   "number": 8087,
+   "created_at": "2026-03-04T19:45:19Z"
+  },
+  {
+   "number": 7486,
+   "created_at": "2025-09-10T19:18:24Z"
+  },
+  {
+   "number": 8347,
+   "created_at": "2026-07-20T22:33:28Z"
+  },
+  {
+   "number": 7554,
+   "created_at": "2025-09-23T20:00:32Z"
+  },
+  {
+   "number": 6967,
+   "created_at": "2025-04-11T21:30:41Z"
+  },
+  {
+   "number": 6771,
+   "created_at": "2025-02-11T18:16:06Z"
+  },
+  {
+   "number": 7240,
+   "created_at": "2025-07-01T23:52:01Z"
+  },
+  {
+   "number": 6987,
+   "created_at": "2025-04-16T23:28:01Z"
+  },
+  {
+   "number": 6617,
+   "created_at": "2025-01-14T16:59:07Z"
+  },
+  {
+   "number": 8527,
+   "created_at": "2026-09-26T07:23:56Z"
+  },
+  {
+   "number": 7872,
+   "created_at": "2026-01-20T19:01:14Z"
+  },
+  {
+   "number": 6980,
+   "created_at": "2025-04-14T21:11:43Z"
+  },
+  {
+   "number": 6734,
+   "created_at": "2025-01-30T20:14:37Z"
+  },
+  {
+   "number": 8201,
+   "created_at": "2026-04-24T15:19:14Z"
+  },
+  {
+   "number": 6685,
+   "created_at": "2025-01-22T11:09:32Z"
+  },
+  {
+   "number": 8013,
+   "created_at": "2026-02-07T18:20:14Z"
+  },
+  {
+   "number": 6748,
+   "created_at": "2025-02-05T01:51:40Z"
+  },
+  {
+   "number": 6999,
+   "created_at": "2025-04-20T08:19:09Z"
+  },
+  {
+   "number": 7717,
+   "created_at": "2025-12-17T23:20:10Z"
+  },
+  {
+   "number": 7560,
+   "created_at": "2025-09-24T17:43:55Z"
+  },
+  {
+   "number": 6794,
+   "created_at": "2025-02-13T23:04:14Z"
+  },
+  {
+   "number": 7697,
+   "created_at": "2025-12-03T02:18:02Z"
+  },
+  {
+   "number": 7946,
+   "created_at": "2026-01-26T22:09:56Z"
+  },
+  {
+   "number": 7738,
+   "created_at": "2025-12-19T19:33:54Z"
+  },
+  {
+   "number": 7494,
+   "created_at": "2025-09-11T19:33:56Z"
+  },
+  {
+   "number": 7160,
+   "created_at": "2025-06-07T04:50:48Z"
+  },
+  {
+   "number": 8389,
+   "created_at": "2026-08-11T23:15:53Z"
+  },
+  {
+   "number": 8193,
+   "created_at": "2026-04-21T03:54:14Z"
+  },
+  {
+   "number": 7656,
+   "created_at": "2025-11-14T21:43:23Z"
+  },
+  {
+   "number": 6957,
+   "created_at": "2025-04-07T20:50:01Z"
+  },
+  {
+   "number": 8451,
+   "created_at": "2026-08-29T03:13:46Z"
+  },
+  {
+   "number": 8192,
+   "created_at": "2026-04-21T03:50:54Z"
+  },
+  {
+   "number": 7868,
+   "created_at": "2026-01-20T17:14:32Z"
+  },
+  {
+   "number": 7517,
+   "created_at": "2025-09-16T14:32:57Z"
+  },
+  {
+   "number": 7780,
+   "created_at": "2026-01-05T20:35:42Z"
+  },
+  {
+   "number": 8529,
+   "created_at": "2026-09-26T09:38:44Z"
+  },
+  {
+   "number": 7974,
+   "created_at": "2026-01-30T23:04:04Z"
+  },
+  {
+   "number": 7983,
+   "created_at": "2026-02-02T15:46:53Z"
+  },
+  {
+   "number": 8538,
+   "created_at": "2026-09-30T06:36:24Z"
+  },
+  {
+   "number": 6676,
+   "created_at": "2025-01-20T11:03:21Z"
+  },
+  {
+   "number": 8005,
+   "created_at": "2026-02-05T20:15:50Z"
+  },
+  {
+   "number": 7796,
+   "created_at": "2026-01-08T15:58:24Z"
+  },
+  {
+   "number": 8316,
+   "created_at": "2026-06-26T01:30:01Z"
+  },
+  {
+   "number": 7952,
+   "created_at": "2026-01-27T20:20:23Z"
+  },
+  {
+   "number": 6861,
+   "created_at": "2025-03-07T13:06:07Z"
+  },
+  {
+   "number": 7795,
+   "created_at": "2026-01-08T08:03:21Z"
+  },
+  {
+   "number": 7490,
+   "created_at": "2025-09-10T22:29:18Z"
+  },
+  {
+   "number": 8088,
+   "created_at": "2026-03-04T22:52:29Z"
+  },
+  {
+   "number": 7360,
+   "created_at": "2025-08-15T18:17:35Z"
+  },
+  {
+   "number": 7173,
+   "created_at": "2025-06-11T03:41:16Z"
+  },
+  {
+   "number": 6962,
+   "created_at": "2025-04-09T23:42:49Z"
+  },
+  {
+   "number": 7544,
+   "created_at": "2025-09-22T22:08:05Z"
+  },
+  {
+   "number": 8458,
+   "created_at": "2026-09-01T20:26:42Z"
+  },
+  {
+   "number": 7840,
+   "created_at": "2026-01-14T17:24:37Z"
+  },
+  {
+   "number": 7768,
+   "created_at": "2025-12-23T01:03:47Z"
+  },
+  {
+   "number": 7088,
+   "created_at": "2025-05-22T03:40:39Z"
+  },
+  {
+   "number": 7759,
+   "created_at": "2025-12-19T20:23:04Z"
+  },
+  {
+   "number": 8552,
+   "created_at": "2026-10-08T18:24:00Z"
+  },
+  {
+   "number": 7417,
+   "created_at": "2025-09-02T10:47:25Z"
+  },
+  {
+   "number": 7503,
+   "created_at": "2025-09-14T09:12:06Z"
+  },
+  {
+   "number": 7190,
+   "created_at": "2025-06-16T17:53:06Z"
+  },
+  {
+   "number": 8398,
+   "created_at": "2026-08-12T17:57:30Z"
+  },
+  {
+   "number": 7106,
+   "created_at": "2025-05-27T18:02:34Z"
+  },
+  {
+   "number": 7813,
+   "created_at": "2026-01-11T14:16:44Z"
+  },
+  {
+   "number": 6992,
+   "created_at": "2025-04-18T09:25:29Z"
+  },
+  {
+   "number": 8057,
+   "created_at": "2026-02-23T02:40:40Z"
+  },
+  {
+   "number": 8187,
+   "created_at": "2026-04-19T03:26:23Z"
+  },
+  {
+   "number": 7107,
+   "created_at": "2025-05-27T19:19:27Z"
+  },
+  {
+   "number": 7461,
+   "created_at": "2025-09-05T21:41:53Z"
+  },
+  {
+   "number": 8255,
+   "created_at": "2026-05-19T03:42:15Z"
+  },
+  {
+   "number": 7049,
+   "created_at": "2025-05-05T02:49:19Z"
+  },
+  {
+   "number": 7178,
+   "created_at": "2025-06-12T20:34:05Z"
+  },
+  {
+   "number": 6800,
+   "created_at": "2025-02-14T19:47:50Z"
+  },
+  {
+   "number": 7665,
+   "created_at": "2025-11-20T16:47:53Z"
+  },
+  {
+   "number": 8372,
+   "created_at": "2026-07-30T00:31:21Z"
+  },
+  {
+   "number": 7575,
+   "created_at": "2025-09-27T22:05:59Z"
+  },
+  {
+   "number": 7277,
+   "created_at": "2025-07-19T20:47:08Z"
+  },
+  {
+   "number": 7573,
+   "created_at": "2025-09-26T18:11:22Z"
+  },
+  {
+   "number": 7800,
+   "created_at": "2026-01-09T05:30:17Z"
+  },
+  {
+   "number": 8327,
+   "created_at": "2026-07-08T05:37:31Z"
+  },
+  {
+   "number": 6941,
+   "created_at": "2025-04-04T17:23:20Z"
+  },
+  {
+   "number": 7267,
+   "created_at": "2025-07-11T16:59:23Z"
+  },
+  {
+   "number": 8046,
+   "created_at": "2026-02-16T18:39:39Z"
+  },
+  {
+   "number": 8223,
+   "created_at": "2026-05-13T17:06:21Z"
+  },
+  {
+   "number": 7204,
+   "created_at": "2025-06-19T22:21:51Z"
+  },
+  {
+   "number": 7111,
+   "created_at": "2025-05-28T00:15:21Z"
+  },
+  {
+   "number": 8321,
+   "created_at": "2026-06-30T06:08:05Z"
+  },
+  {
+   "number": 7134,
+   "created_at": "2025-06-04T17:30:00Z"
+  },
+  {
+   "number": 7977,
+   "created_at": "2026-01-31T17:22:04Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "berkeley-dsep-infra/datahub",
+  "databaseId": 99443505,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "JupyterHubs for use by Berkeley enrolled students",
+  "createdAt": "2017-08-05T19:26:32Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 2985
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "jupyterhub"
+     }
+    },
+    {
+     "topic": {
+      "name": "helm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f3155d6219bf23997dea7b349ad80454f209565a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/99443505/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1107,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

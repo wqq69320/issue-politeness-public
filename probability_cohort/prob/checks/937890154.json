@@ -1,0 +1,48 @@
+{
+ "repo": "ScanGov/scangov-com",
+ "repo_id": 937890154,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 5,
+  "2025Q3": 10,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 937890154,
+  "nameWithOwner": "ScanGov/scangov-com",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-24T04:34:05Z",
+  "description": "ScanGov",
+  "primaryLanguage": {
+   "name": "CSS"
+  },
+  "licenseInfo": {
+   "spdxId": "CC0-1.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7af3050fcccb407784d842b79c100f2983efdcb9"
+   }
+  },
+  "recent": {
+   "totalCount": 94
+  }
+ },
+ "frame_path": "screen-cache-v1/937890154/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 93
+}

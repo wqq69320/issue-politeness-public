@@ -1,0 +1,50 @@
+{
+ "repo": "johnchampaign/star-wars-rebellion",
+ "repo_id": 1247068265,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "johnchampaign/star-wars-rebellion",
+  "databaseId": 1247068265,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Digital port of FFG's Star Wars: Rebellion. TypeScript engine + React UI. Non-commercial fan project.",
+  "createdAt": "2026-05-22T21:40:25Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 850
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0027a86bd937760aefd2d44e6fddb55f615b37f5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1247068265/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 810
+}

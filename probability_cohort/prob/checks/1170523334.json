@@ -1,0 +1,48 @@
+{
+ "repo": "CS360S26gemini/Campus-Event-Discovery-and-Management-Platform",
+ "repo_id": 1170523334,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CS360S26gemini/Campus-Event-Discovery-and-Management-Platform",
+  "databaseId": 1170523334,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Centralized campus event platform where students discover, filter, and RSVP to events, and organizers create/manage them via a dashboard. Features include real-time updates, attendance & capacity tracking, calendar integration, notifications, and advanced search to streamline campus-wide event coordination.",
+  "createdAt": "2026-03-02T08:09:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 160
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ace5af6fbe8687e5dcc4c2f33be484be3fc1267e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1170523334/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

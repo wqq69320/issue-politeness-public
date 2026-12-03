@@ -1,0 +1,50 @@
+{
+ "repo": "larspohlmann/markdownobserver",
+ "repo_id": 1188493081,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "larspohlmann/markdownobserver",
+  "databaseId": 1188493081,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "MarkdownObserver",
+  "createdAt": "2026-03-22T06:36:01Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 229
+  },
+  "primaryLanguage": {
+   "name": "Swift"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0ce6b934be1c6146a87a86d197c00bb26bb71be3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1188493081/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 229
+}

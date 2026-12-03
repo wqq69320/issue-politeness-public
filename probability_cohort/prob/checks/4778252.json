@@ -1,0 +1,48 @@
+{
+ "repo": "brandon-rhodes/pyephem",
+ "repo_id": 4778252,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 2,
+  "2025Q2": 2,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 4778252,
+  "nameWithOwner": "brandon-rhodes/pyephem",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2012-06-25T05:36:05Z",
+  "description": "Scientific-grade astronomy routines for Python",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6be1e55540fd32aaeff272733190128155e8a35c"
+   }
+  },
+  "recent": {
+   "totalCount": 28
+  }
+ },
+ "frame_path": "screen-cache-v1/4778252/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 11
+}

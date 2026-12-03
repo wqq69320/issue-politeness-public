@@ -1,0 +1,50 @@
+{
+ "repo": "JDonaghy/quadraui",
+ "repo_id": 1226088373,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "JDonaghy/quadraui",
+  "databaseId": 1226088373,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Cross-platform UI primitives with native Windows, Linux, macOS, and TUI rendering backends",
+  "createdAt": "2026-05-01T00:52:26Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1783
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e78b30530cf262ff18552ba71c241919411f9356"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1226088373/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 973
+}

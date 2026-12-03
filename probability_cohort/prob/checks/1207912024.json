@@ -1,0 +1,101 @@
+{
+ "repo": "mohanagy/madar",
+ "repo_id": 1207912024,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mohanagy/madar",
+  "databaseId": 1207912024,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Stop AI coding agents from rediscovering large TypeScript/Node repos with task-aware local context packs.",
+  "createdAt": "2026-04-11T15:14:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 284
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-coding-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "codebase-analysis"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "copilot"
+     }
+    },
+    {
+     "topic": {
+      "name": "cursor"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodejs"
+     }
+    },
+    {
+     "topic": {
+      "name": "static-analysis"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9085211faac8e8b5c780b5161e7d6d3b8f3d091d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1207912024/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 284
+}

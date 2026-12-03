@@ -1,0 +1,101 @@
+{
+ "repo": "aethersdr/AetherSDR",
+ "repo_id": 1180091786,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 218,
+  "2026Q2": 1158,
+  "2026Q3": 600
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "aethersdr/AetherSDR",
+  "databaseId": 1180091786,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Native amateur-radio workstation for FlexRadio (FLEX-6000/8000/Aurora) — Linux, macOS, Windows · Qt6 + C++20",
+  "createdAt": "2026-03-12T17:33:54Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 3661
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "amateur-radio"
+     }
+    },
+    {
+     "topic": {
+      "name": "cpp"
+     }
+    },
+    {
+     "topic": {
+      "name": "flexradio"
+     }
+    },
+    {
+     "topic": {
+      "name": "ham-radio"
+     }
+    },
+    {
+     "topic": {
+      "name": "hf-radio"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "qt6"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdr"
+     }
+    },
+    {
+     "topic": {
+      "name": "smartsdr"
+     }
+    },
+    {
+     "topic": {
+      "name": "software-defined-radio"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8e3b0ec80554821031c668441b7b7f33c00a0e3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1180091786/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3265
+}

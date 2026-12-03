@@ -1,0 +1,17 @@
+{
+ "repo": "9renpoto/upptime",
+ "repo_id": 329003540,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "9renpoto/upptime",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/9renpoto/upptime",
+  "evidence_urls": [
+   "https://github.com/9renpoto/upptime/issues/12552",
+   "https://github.com/9renpoto/upptime/issues/13114",
+   "https://github.com/9renpoto/upptime/issues/13112"
+  ]
+ }
+}

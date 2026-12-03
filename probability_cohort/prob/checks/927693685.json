@@ -1,0 +1,46 @@
+{
+ "repo": "ak-0283/Coding_Club",
+ "repo_id": 927693685,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 37,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 927693685,
+  "nameWithOwner": "ak-0283/Coding_Club",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-05T11:40:35Z",
+  "description": "https://discord.gg/5AZKzWqmU7 Join this website's server for contributing to it and keep up the discussion of improvement and maintainance.",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c002ec477bb2ea5f36e9772fb69ac02ee90b01d4"
+   }
+  },
+  "recent": {
+   "totalCount": 498
+  }
+ },
+ "frame_path": "screen-cache-v1/927693685/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

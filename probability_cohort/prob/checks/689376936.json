@@ -1,0 +1,101 @@
+{
+ "repo": "stackia/rtp2httpd",
+ "repo_id": 689376936,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 31,
+  "2026Q1": 20,
+  "2026Q2": 17,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "stackia/rtp2httpd",
+  "databaseId": 689376936,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
+  "createdAt": "2023-09-09T16:00:41Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 597
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "iptv"
+     }
+    },
+    {
+     "topic": {
+      "name": "iptv-m3u"
+     }
+    },
+    {
+     "topic": {
+      "name": "iptv-player"
+     }
+    },
+    {
+     "topic": {
+      "name": "rtp-proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "rtsp-proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "udpxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "msd-lite"
+     }
+    },
+    {
+     "topic": {
+      "name": "china-iptv"
+     }
+    },
+    {
+     "topic": {
+      "name": "multicast"
+     }
+    },
+    {
+     "topic": {
+      "name": "fast-channel-change"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a54b5ebfbfd7155054900e4dd6e88387053d2160"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/689376936/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 584
+}

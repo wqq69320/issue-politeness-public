@@ -1,0 +1,50 @@
+{
+ "repo": "HikaruEgashira/mise-osquery-extension",
+ "repo_id": 1101825082,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "HikaruEgashira/mise-osquery-extension",
+  "databaseId": 1101825082,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "osquery extension to discover installed packages (mise/asdf)",
+  "createdAt": "2025-11-22T10:03:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 53
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "37233e39568f45c8215ab1c9a6ed64f7fbff7799"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1101825082/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 53
+}

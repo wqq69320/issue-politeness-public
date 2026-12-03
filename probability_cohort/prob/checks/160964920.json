@@ -1,0 +1,164 @@
+{
+ "repo": "traggo/server",
+ "repo_id": 160964920,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 28,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 5,
+  "2025Q3": 3,
+  "2025Q4": 3,
+  "2026Q1": 6,
+  "2026Q2": 1,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 221,
+   "created_at": "2025-09-17T13:54:30Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2026-08-24T02:42:46Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2026-09-24T12:45:59Z"
+  },
+  {
+   "number": 230,
+   "created_at": "2026-01-08T14:34:26Z"
+  },
+  {
+   "number": 203,
+   "created_at": "2025-04-04T21:23:35Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2026-01-20T00:30:02Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-06-19T14:54:52Z"
+  },
+  {
+   "number": 249,
+   "created_at": "2026-09-17T07:59:36Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2025-05-16T06:41:43Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2025-04-28T12:03:56Z"
+  },
+  {
+   "number": 199,
+   "created_at": "2025-01-16T13:38:22Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-03-29T14:54:04Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2026-01-29T21:48:49Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2025-12-23T13:29:14Z"
+  },
+  {
+   "number": 240,
+   "created_at": "2026-02-27T15:00:08Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-08-18T03:44:53Z"
+  },
+  {
+   "number": 253,
+   "created_at": "2026-10-25T01:29:02Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2025-03-08T15:13:23Z"
+  },
+  {
+   "number": 200,
+   "created_at": "2025-02-15T16:52:43Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2026-06-27T22:35:33Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2025-09-16T12:59:35Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2026-02-27T14:17:20Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2026-09-23T14:11:30Z"
+  },
+  {
+   "number": 252,
+   "created_at": "2026-10-13T22:46:29Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-10-08T08:30:06Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2025-06-05T11:20:12Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-01-22T19:27:43Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2025-12-17T02:07:58Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 160964920,
+  "nameWithOwner": "traggo/server",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-12-08T17:58:45Z",
+  "description": "self-hosted tag-based time tracking",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "71b2fe07f1970abbdc39461e1d2d350cfce17e98"
+   }
+  },
+  "recent": {
+   "totalCount": 51
+  }
+ },
+ "frame_path": "screen-cache-v1/160964920/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 32,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

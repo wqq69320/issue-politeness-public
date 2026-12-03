@@ -1,0 +1,48 @@
+{
+ "repo": "oxen-io/session-pysogs",
+ "repo_id": 426498029,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 426498029,
+  "nameWithOwner": "oxen-io/session-pysogs",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-11-10T05:39:49Z",
+  "description": "Python implementation of the Session community server",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "83b97f64d40a1d4b12874d96e35b84e161740220"
+   }
+  },
+  "recent": {
+   "totalCount": 18
+  }
+ },
+ "frame_path": "screen-cache-v1/426498029/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 8
+}

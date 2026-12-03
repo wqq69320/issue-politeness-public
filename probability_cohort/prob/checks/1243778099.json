@@ -1,0 +1,50 @@
+{
+ "repo": "epiforecasts/BVDOutbreakSize",
+ "repo_id": 1243778099,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 13,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "epiforecasts/BVDOutbreakSize",
+  "databaseId": 1243778099,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Joint Bayesian generative Turing model for the 2026 DRC BVD outbreak. Combines exports, deaths and reported suspected cases (with ascertainment) in a single posterior. Includes a no-onward-transmission deaths lower bound.",
+  "createdAt": "2026-05-19T16:50:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 424
+  },
+  "primaryLanguage": {
+   "name": "Julia"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ce75445b0d94ed6a8ca5f5ccac181a910daebddc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1243778099/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 386
+}

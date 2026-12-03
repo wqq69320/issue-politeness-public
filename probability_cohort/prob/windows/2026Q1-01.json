@@ -1,0 +1,194 @@
+{
+ "window": {
+  "window_id": "2026Q1-01",
+  "stratum": "2026Q1",
+  "offset_minute": 25947,
+  "start": "2026-01-19T00:27:00Z",
+  "end_exclusive": "2026-01-19T00:28:00Z"
+ },
+ "rows": [
+  {
+   "repo": "uc-cdis/data-portal",
+   "number": 1753,
+   "issue_id": 3827553528,
+   "created_at": "2026-01-19T00:27:00Z"
+  },
+  {
+   "repo": "pierrechevalier83/workstyle",
+   "number": 74,
+   "issue_id": 3827553557,
+   "created_at": "2026-01-19T00:27:01Z"
+  },
+  {
+   "repo": "TalkLounge/scrolller.com-adblocker",
+   "number": 1,
+   "issue_id": 3827553618,
+   "created_at": "2026-01-19T00:27:03Z"
+  },
+  {
+   "repo": "TheD0ubleC/QQSafeChat",
+   "number": 12,
+   "issue_id": 3827553750,
+   "created_at": "2026-01-19T00:27:10Z"
+  },
+  {
+   "repo": "eclipse-jdt/eclipse.jdt.core",
+   "number": 4757,
+   "issue_id": 3827553860,
+   "created_at": "2026-01-19T00:27:14Z"
+  },
+  {
+   "repo": "omegasavant664083/tk-live-marketing-tool",
+   "number": 1,
+   "issue_id": 3827553874,
+   "created_at": "2026-01-19T00:27:15Z"
+  },
+  {
+   "repo": "brickadia-community/omegga",
+   "number": 81,
+   "issue_id": 3827553913,
+   "created_at": "2026-01-19T00:27:17Z"
+  },
+  {
+   "repo": "6udong-6udong/budong-budong",
+   "number": 31,
+   "issue_id": 3827553953,
+   "created_at": "2026-01-19T00:27:18Z"
+  },
+  {
+   "repo": "torlando-tech/columba",
+   "number": 296,
+   "issue_id": 3827553971,
+   "created_at": "2026-01-19T00:27:19Z"
+  },
+  {
+   "repo": "samuelhaydnarmstrong/ratworks",
+   "number": 40,
+   "issue_id": 3827554017,
+   "created_at": "2026-01-19T00:27:21Z"
+  },
+  {
+   "repo": "SpookyServices/Spookhost-Hosting-Servers-Status",
+   "number": 48744,
+   "issue_id": 3827554097,
+   "created_at": "2026-01-19T00:27:25Z"
+  },
+  {
+   "repo": "clentner/Coach",
+   "number": 49,
+   "issue_id": 3827554122,
+   "created_at": "2026-01-19T00:27:26Z"
+  },
+  {
+   "repo": "Sbayyyy/Sbayy",
+   "number": 87,
+   "issue_id": 3827554204,
+   "created_at": "2026-01-19T00:27:30Z"
+  },
+  {
+   "repo": "MegaPhoenix92/llm-orchestra",
+   "number": 16,
+   "issue_id": 3827554212,
+   "created_at": "2026-01-19T00:27:30Z"
+  },
+  {
+   "repo": "TE-ToshiakiTanaka2/tarnished",
+   "number": 94,
+   "issue_id": 3827554266,
+   "created_at": "2026-01-19T00:27:32Z"
+  },
+  {
+   "repo": "lqdev/luisquintanilla.me",
+   "number": 1819,
+   "issue_id": 3827554249,
+   "created_at": "2026-01-19T00:27:32Z"
+  },
+  {
+   "repo": "dodovlski/Customer-Churn-Analysis-with-R",
+   "number": 1,
+   "issue_id": 3827554290,
+   "created_at": "2026-01-19T00:27:33Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 76395,
+   "issue_id": 3827554318,
+   "created_at": "2026-01-19T00:27:34Z"
+  },
+  {
+   "repo": "Askie01/recipe-application",
+   "number": 426,
+   "issue_id": 3827554343,
+   "created_at": "2026-01-19T00:27:35Z"
+  },
+  {
+   "repo": "TinkerHost/upptime-free-hosting-servers",
+   "number": 42131,
+   "issue_id": 3827554349,
+   "created_at": "2026-01-19T00:27:36Z"
+  },
+  {
+   "repo": "samuelhaydnarmstrong/ratworks",
+   "number": 41,
+   "issue_id": 3827554355,
+   "created_at": "2026-01-19T00:27:36Z"
+  },
+  {
+   "repo": "THBD2/321",
+   "number": 1,
+   "issue_id": 3827554477,
+   "created_at": "2026-01-19T00:27:41Z"
+  },
+  {
+   "repo": "cutiepoka/CleveRoidMacros",
+   "number": 3,
+   "issue_id": 3827554544,
+   "created_at": "2026-01-19T00:27:44Z"
+  },
+  {
+   "repo": "theantichris/ghost",
+   "number": 182,
+   "issue_id": 3827554675,
+   "created_at": "2026-01-19T00:27:50Z"
+  },
+  {
+   "repo": "SkyBornCapstone/game",
+   "number": 53,
+   "issue_id": 3827554694,
+   "created_at": "2026-01-19T00:27:51Z"
+  },
+  {
+   "repo": "100-hours-a-week/12-codoc-12-wiki",
+   "number": 87,
+   "issue_id": 3827554709,
+   "created_at": "2026-01-19T00:27:52Z"
+  },
+  {
+   "repo": "SpookyServices/Spookhost-Hosting-Servers-Status",
+   "number": 48745,
+   "issue_id": 3827554802,
+   "created_at": "2026-01-19T00:27:57Z"
+  },
+  {
+   "repo": "mbanzon/prowl",
+   "number": 12,
+   "issue_id": 3827554808,
+   "created_at": "2026-01-19T00:27:57Z"
+  },
+  {
+   "repo": "tessro/tessro.ai",
+   "number": 1,
+   "issue_id": 3827554834,
+   "created_at": "2026-01-19T00:27:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-01-19T00:27:00Z",
+   "end_exclusive": "2026-01-19T00:28:00Z",
+   "total_count": 29,
+   "incomplete_results": false,
+   "enumerated": 29
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "repo": "openzim/papers",
+ "repo_id": 1387209253,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 5,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 27
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "openzim/papers",
+  "databaseId": 1387209253,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Scraper for downloading the entire books or alike of Project Gutenberg, Open Textboook Library, Wikisource and more",
+  "createdAt": "2026-09-25T09:42:39Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 112
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "offline"
+     }
+    },
+    {
+     "topic": {
+      "name": "scraper"
+     }
+    },
+    {
+     "topic": {
+      "name": "zim"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7190a613a1618f385dc5ad6938479fab6ef63d9c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1387209253/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 59
+}

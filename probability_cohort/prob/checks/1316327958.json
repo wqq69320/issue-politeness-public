@@ -1,0 +1,48 @@
+{
+ "repo": "NO-Group/BookNest",
+ "repo_id": 1316327958,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NO-Group/BookNest",
+  "databaseId": 1316327958,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "BookNest is a Flutter mobile application that turns reading into a social, creative experience. It blends a familiar social feed (quotes, news, polls, events, reels, articles) with a discovery layer for communities, clubs, organizations and schools, and a first-class writing studio where authors publish books in native Markdown and readers consume.",
+  "createdAt": "2026-07-29T16:09:54Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 56
+  },
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b0f71e2eea7ca5572955d6489e8a49902e70fa36"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1316327958/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 56
+}

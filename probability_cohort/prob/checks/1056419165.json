@@ -1,0 +1,101 @@
+{
+ "repo": "structured-world/gitlab-mcp",
+ "repo_id": 1056419165,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 5,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "structured-world/gitlab-mcp",
+  "databaseId": 1056419165,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GitLab MCP server: 66 tools, 246 typed actions for MRs, pipelines, issues, files. JMESPath, RE2 log search, version-aware catalog.",
+  "createdAt": "2025-09-14T03:45:54Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 281
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "devops"
+     }
+    },
+    {
+     "topic": {
+      "name": "gitlab"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp-server"
+     }
+    },
+    {
+     "topic": {
+      "name": "model-context-protocol"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "gitlab-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "gitlab-ci"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6fe1e697225091af8bd7493e8220117c294ea4ee"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1056419165/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 163
+}

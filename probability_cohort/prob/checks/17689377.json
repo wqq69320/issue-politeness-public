@@ -1,0 +1,480 @@
+{
+ "repo": "pre-commit/pre-commit",
+ "repo_id": 17689377,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 208,
+ "quarter_counts": {
+  "2025Q1": 41,
+  "2025Q2": 31,
+  "2025Q3": 38,
+  "2025Q4": 29,
+  "2026Q1": 26,
+  "2026Q2": 18,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": 0.4807692307692308,
+ "selected": [
+  {
+   "number": 3571,
+   "created_at": "2025-11-03T11:35:07Z"
+  },
+  {
+   "number": 3416,
+   "created_at": "2025-02-28T11:57:23Z"
+  },
+  {
+   "number": 3451,
+   "created_at": "2025-04-22T19:09:17Z"
+  },
+  {
+   "number": 3698,
+   "created_at": "2026-05-28T15:09:02Z"
+  },
+  {
+   "number": 3415,
+   "created_at": "2025-02-27T11:04:50Z"
+  },
+  {
+   "number": 3587,
+   "created_at": "2025-11-24T07:34:49Z"
+  },
+  {
+   "number": 3735,
+   "created_at": "2026-08-04T10:02:30Z"
+  },
+  {
+   "number": 3655,
+   "created_at": "2026-04-11T04:12:13Z"
+  },
+  {
+   "number": 3466,
+   "created_at": "2025-05-19T21:04:03Z"
+  },
+  {
+   "number": 3474,
+   "created_at": "2025-05-30T16:12:20Z"
+  },
+  {
+   "number": 3420,
+   "created_at": "2025-03-04T02:29:16Z"
+  },
+  {
+   "number": 3437,
+   "created_at": "2025-03-28T14:52:12Z"
+  },
+  {
+   "number": 3654,
+   "created_at": "2026-04-10T20:22:45Z"
+  },
+  {
+   "number": 3538,
+   "created_at": "2025-09-07T17:44:31Z"
+  },
+  {
+   "number": 3447,
+   "created_at": "2025-04-14T21:30:26Z"
+  },
+  {
+   "number": 3562,
+   "created_at": "2025-10-17T14:16:51Z"
+  },
+  {
+   "number": 3512,
+   "created_at": "2025-08-13T21:17:33Z"
+  },
+  {
+   "number": 3540,
+   "created_at": "2025-09-12T07:05:59Z"
+  },
+  {
+   "number": 3417,
+   "created_at": "2025-02-28T18:13:13Z"
+  },
+  {
+   "number": 3385,
+   "created_at": "2025-01-10T19:25:15Z"
+  },
+  {
+   "number": 3465,
+   "created_at": "2025-05-15T09:29:57Z"
+  },
+  {
+   "number": 3607,
+   "created_at": "2026-01-07T13:00:00Z"
+  },
+  {
+   "number": 3551,
+   "created_at": "2025-10-06T16:40:55Z"
+  },
+  {
+   "number": 3687,
+   "created_at": "2026-05-15T08:21:07Z"
+  },
+  {
+   "number": 3391,
+   "created_at": "2025-01-22T10:29:19Z"
+  },
+  {
+   "number": 3702,
+   "created_at": "2026-06-02T09:26:36Z"
+  },
+  {
+   "number": 3610,
+   "created_at": "2026-01-20T10:02:57Z"
+  },
+  {
+   "number": 3580,
+   "created_at": "2025-11-11T13:23:19Z"
+  },
+  {
+   "number": 3518,
+   "created_at": "2025-08-19T17:19:20Z"
+  },
+  {
+   "number": 3730,
+   "created_at": "2026-07-24T17:21:16Z"
+  },
+  {
+   "number": 3444,
+   "created_at": "2025-04-04T09:08:58Z"
+  },
+  {
+   "number": 3426,
+   "created_at": "2025-03-14T06:17:29Z"
+  },
+  {
+   "number": 3539,
+   "created_at": "2025-09-08T13:13:41Z"
+  },
+  {
+   "number": 3733,
+   "created_at": "2026-08-02T16:57:00Z"
+  },
+  {
+   "number": 3493,
+   "created_at": "2025-07-15T14:52:00Z"
+  },
+  {
+   "number": 3734,
+   "created_at": "2026-08-04T03:54:17Z"
+  },
+  {
+   "number": 3548,
+   "created_at": "2025-10-01T12:40:12Z"
+  },
+  {
+   "number": 3534,
+   "created_at": "2025-09-05T09:43:22Z"
+  },
+  {
+   "number": 3603,
+   "created_at": "2025-12-26T21:26:52Z"
+  },
+  {
+   "number": 3519,
+   "created_at": "2025-08-19T18:33:25Z"
+  },
+  {
+   "number": 3642,
+   "created_at": "2026-03-26T23:05:04Z"
+  },
+  {
+   "number": 3393,
+   "created_at": "2025-01-23T17:54:34Z"
+  },
+  {
+   "number": 3455,
+   "created_at": "2025-04-26T14:19:18Z"
+  },
+  {
+   "number": 3516,
+   "created_at": "2025-08-19T13:49:02Z"
+  },
+  {
+   "number": 3678,
+   "created_at": "2026-05-06T16:27:07Z"
+  },
+  {
+   "number": 3394,
+   "created_at": "2025-01-27T09:24:23Z"
+  },
+  {
+   "number": 3728,
+   "created_at": "2026-07-22T07:31:41Z"
+  },
+  {
+   "number": 3785,
+   "created_at": "2026-10-19T08:59:50Z"
+  },
+  {
+   "number": 3520,
+   "created_at": "2025-08-19T19:00:04Z"
+  },
+  {
+   "number": 3722,
+   "created_at": "2026-07-17T10:46:41Z"
+  },
+  {
+   "number": 3609,
+   "created_at": "2026-01-15T15:20:09Z"
+  },
+  {
+   "number": 3488,
+   "created_at": "2025-07-07T21:10:50Z"
+  },
+  {
+   "number": 3467,
+   "created_at": "2025-05-20T08:03:59Z"
+  },
+  {
+   "number": 3773,
+   "created_at": "2026-10-09T06:31:00Z"
+  },
+  {
+   "number": 3478,
+   "created_at": "2025-06-04T08:24:38Z"
+  },
+  {
+   "number": 3563,
+   "created_at": "2025-10-18T11:08:08Z"
+  },
+  {
+   "number": 3614,
+   "created_at": "2026-02-03T02:16:52Z"
+  },
+  {
+   "number": 3501,
+   "created_at": "2025-07-23T07:49:01Z"
+  },
+  {
+   "number": 3565,
+   "created_at": "2025-10-20T09:47:53Z"
+  },
+  {
+   "number": 3468,
+   "created_at": "2025-05-26T13:43:40Z"
+  },
+  {
+   "number": 3480,
+   "created_at": "2025-06-04T18:53:29Z"
+  },
+  {
+   "number": 3625,
+   "created_at": "2026-02-20T21:29:32Z"
+  },
+  {
+   "number": 3384,
+   "created_at": "2025-01-08T18:14:05Z"
+  },
+  {
+   "number": 3529,
+   "created_at": "2025-08-25T22:45:45Z"
+  },
+  {
+   "number": 3409,
+   "created_at": "2025-02-21T17:53:39Z"
+  },
+  {
+   "number": 3611,
+   "created_at": "2026-01-22T15:54:07Z"
+  },
+  {
+   "number": 3707,
+   "created_at": "2026-06-12T07:49:50Z"
+  },
+  {
+   "number": 3508,
+   "created_at": "2025-08-09T10:16:48Z"
+  },
+  {
+   "number": 3436,
+   "created_at": "2025-03-27T14:56:35Z"
+  },
+  {
+   "number": 3712,
+   "created_at": "2026-06-22T07:57:21Z"
+  },
+  {
+   "number": 3626,
+   "created_at": "2026-02-28T10:10:54Z"
+  },
+  {
+   "number": 3486,
+   "created_at": "2025-06-24T09:53:44Z"
+  },
+  {
+   "number": 3564,
+   "created_at": "2025-10-19T11:51:47Z"
+  },
+  {
+   "number": 3386,
+   "created_at": "2025-01-13T13:44:37Z"
+  },
+  {
+   "number": 3479,
+   "created_at": "2025-06-04T15:09:54Z"
+  },
+  {
+   "number": 3622,
+   "created_at": "2026-02-16T12:35:26Z"
+  },
+  {
+   "number": 3471,
+   "created_at": "2025-05-27T16:45:36Z"
+  },
+  {
+   "number": 3766,
+   "created_at": "2026-09-30T21:58:13Z"
+  },
+  {
+   "number": 3602,
+   "created_at": "2025-12-25T15:36:21Z"
+  },
+  {
+   "number": 3612,
+   "created_at": "2026-01-25T12:34:53Z"
+  },
+  {
+   "number": 3595,
+   "created_at": "2025-12-11T14:54:56Z"
+  },
+  {
+   "number": 3631,
+   "created_at": "2026-03-09T10:16:21Z"
+  },
+  {
+   "number": 3644,
+   "created_at": "2026-03-31T08:08:34Z"
+  },
+  {
+   "number": 3380,
+   "created_at": "2025-01-06T16:03:07Z"
+  },
+  {
+   "number": 3620,
+   "created_at": "2026-02-13T16:51:47Z"
+  },
+  {
+   "number": 3653,
+   "created_at": "2026-04-10T18:34:19Z"
+  },
+  {
+   "number": 3489,
+   "created_at": "2025-07-09T15:27:04Z"
+  },
+  {
+   "number": 3546,
+   "created_at": "2025-09-29T14:10:52Z"
+  },
+  {
+   "number": 3506,
+   "created_at": "2025-08-06T11:07:31Z"
+  },
+  {
+   "number": 3490,
+   "created_at": "2025-07-09T15:50:35Z"
+  },
+  {
+   "number": 3737,
+   "created_at": "2026-08-05T13:39:59Z"
+  },
+  {
+   "number": 3514,
+   "created_at": "2025-08-19T00:53:07Z"
+  },
+  {
+   "number": 3476,
+   "created_at": "2025-06-02T14:55:51Z"
+  },
+  {
+   "number": 3533,
+   "created_at": "2025-09-01T08:42:05Z"
+  },
+  {
+   "number": 3410,
+   "created_at": "2025-02-23T17:41:58Z"
+  },
+  {
+   "number": 3407,
+   "created_at": "2025-02-20T10:24:43Z"
+  },
+  {
+   "number": 3547,
+   "created_at": "2025-09-29T23:17:32Z"
+  },
+  {
+   "number": 3590,
+   "created_at": "2025-11-28T20:25:37Z"
+  },
+  {
+   "number": 3459,
+   "created_at": "2025-05-05T18:35:30Z"
+  },
+  {
+   "number": 3555,
+   "created_at": "2025-10-10T08:49:23Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "pre-commit/pre-commit",
+  "databaseId": 17689377,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A framework for managing and maintaining multi-language pre-commit hooks.",
+  "createdAt": "2014-03-13T00:39:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2326
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "git"
+     }
+    },
+    {
+     "topic": {
+      "name": "pre-commit"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "linter"
+     }
+    },
+    {
+     "topic": {
+      "name": "refactoring"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ba5c4209a6d561b0dff5db24620778d2133d068e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/17689377/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 214,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

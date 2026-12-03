@@ -1,0 +1,17 @@
+{
+ "repo": "datavoid-team/monitor",
+ "repo_id": 1065990652,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "datavoid-team/monitor",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/datavoid-team/monitor",
+  "evidence_urls": [
+   "https://github.com/datavoid-team/monitor/issues/1922",
+   "https://github.com/datavoid-team/monitor/issues/6866",
+   "https://github.com/datavoid-team/monitor/issues/6865"
+  ]
+ }
+}

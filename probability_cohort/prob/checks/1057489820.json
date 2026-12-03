@@ -1,0 +1,48 @@
+{
+ "repo": "ps-copilot-sandbox/copilot-agent-and-mcp",
+ "repo_id": 1057489820,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 5,
+  "2026Q2": 6,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ps-copilot-sandbox/copilot-agent-and-mcp",
+  "databaseId": 1057489820,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-09-15T19:52:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 19
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "569f405ed84777ccb7eee5723247b4cde36304d6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1057489820/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 19
+}

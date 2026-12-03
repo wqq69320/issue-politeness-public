@@ -1,0 +1,50 @@
+{
+ "repo": "asingamaneni/spark-expectations",
+ "repo_id": 691232613,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "asingamaneni/spark-expectations",
+  "databaseId": 691232613,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Python Library to support running data quality rules while the spark job is running⚡",
+  "createdAt": "2023-09-13T19:01:58Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 57
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "22d5ef87e345d2591028a7c6288cbf3b93bd1ea2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/691232613/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 57
+}

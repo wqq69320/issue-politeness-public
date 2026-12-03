@@ -1,0 +1,46 @@
+{
+ "repo": "astrocamp/19th-FitCal",
+ "repo_id": 976571869,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 15,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 976571869,
+  "nameWithOwner": "astrocamp/19th-FitCal",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-02T10:54:37Z",
+  "description": "你是否曾因為餐點卡路里感到困擾?快加入FitCal，輕鬆解決你的問題",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d49213550d7f488084e734897e871fbba3ddfedb"
+   }
+  },
+  "recent": {
+   "totalCount": 170
+  }
+ },
+ "frame_path": "screen-cache-v1/976571869/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

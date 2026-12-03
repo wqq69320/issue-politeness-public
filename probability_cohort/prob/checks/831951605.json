@@ -1,0 +1,86 @@
+{
+ "repo": "RKNF404/chromium-hardening-guide",
+ "repo_id": 831951605,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 4,
+  "2025Q4": 3,
+  "2026Q1": 5,
+  "2026Q2": 23,
+  "2026Q3": 19
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "RKNF404/chromium-hardening-guide",
+  "databaseId": 831951605,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Harden chromium (somewhat) for privacy and security (and performance)",
+  "createdAt": "2024-07-22T03:54:45Z",
+  "licenseInfo": {
+   "spdxId": "MS-PL"
+  },
+  "issues": {
+   "totalCount": 73
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "chromium"
+     }
+    },
+    {
+     "topic": {
+      "name": "chromium-browser"
+     }
+    },
+    {
+     "topic": {
+      "name": "security"
+     }
+    },
+    {
+     "topic": {
+      "name": "browser-security"
+     }
+    },
+    {
+     "topic": {
+      "name": "browser-settings"
+     }
+    },
+    {
+     "topic": {
+      "name": "browserconfig"
+     }
+    },
+    {
+     "topic": {
+      "name": "browsers"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2614f4038c03be4c5c7c026d5ab5764a20d71452"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/831951605/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 71
+}

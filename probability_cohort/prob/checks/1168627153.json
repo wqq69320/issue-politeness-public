@@ -1,0 +1,48 @@
+{
+ "repo": "WangYiJie020/ysyx-submit-test",
+ "repo_id": 1168627153,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "WangYiJie020/ysyx-submit-test",
+  "databaseId": 1168627153,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-02-27T16:00:38Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b6bad52273f79bd16e682763d1369a755c279651"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1168627153/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

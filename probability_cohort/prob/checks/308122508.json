@@ -1,0 +1,64 @@
+{
+ "repo": "justinmchase/uffda",
+ "repo_id": 308122508,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "justinmchase/uffda",
+  "databaseId": 308122508,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Uffda is a parser generator for domain specific languages.",
+  "createdAt": "2020-10-28T19:37:58Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 64
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "compiler"
+     }
+    },
+    {
+     "topic": {
+      "name": "parser"
+     }
+    },
+    {
+     "topic": {
+      "name": "dsl"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bdd9526d9d5de96ecf8125180dfe56fcb4433f9f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/308122508/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 51
+}

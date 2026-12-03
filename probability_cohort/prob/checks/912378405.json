@@ -1,0 +1,50 @@
+{
+ "repo": "gilfort/Zauberei",
+ "repo_id": 912378405,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gilfort/Zauberei",
+  "databaseId": 912378405,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Minecraft Mod about Magic-School uniforms and compatibility between different minecraft magic mods",
+  "createdAt": "2025-01-05T12:13:22Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 18
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "59019ee27bfaf522ff7f79fb1a5edededb00d604"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/912378405/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

@@ -1,0 +1,162 @@
+{
+ "repo": "AndrewGuenther/fck-nat",
+ "repo_id": 423911654,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 27,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 4,
+  "2025Q3": 6,
+  "2025Q4": 1,
+  "2026Q1": 4,
+  "2026Q2": 5,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 120,
+   "created_at": "2025-09-05T03:06:34Z"
+  },
+  {
+   "number": 119,
+   "created_at": "2025-08-27T13:23:22Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-06-09T08:58:20Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2025-07-15T19:18:56Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2026-09-30T02:54:45Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-05-03T21:26:01Z"
+  },
+  {
+   "number": 142,
+   "created_at": "2026-07-30T05:44:50Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2026-01-18T07:56:00Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-02-14T12:52:39Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-02-15T00:01:34Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2026-07-30T08:07:36Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-07-23T11:20:19Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2025-03-22T00:00:01Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2026-01-25T20:22:57Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2026-04-01T05:45:13Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2026-05-11T07:19:36Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2026-04-06T02:27:41Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2025-07-16T14:04:15Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2026-08-13T20:53:40Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-05-05T11:05:36Z"
+  },
+  {
+   "number": 114,
+   "created_at": "2025-06-22T22:42:35Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2026-04-02T20:43:38Z"
+  },
+  {
+   "number": 141,
+   "created_at": "2026-05-14T20:06:46Z"
+  },
+  {
+   "number": 121,
+   "created_at": "2025-09-11T08:06:56Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2026-02-26T08:04:54Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2025-10-15T01:57:38Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2026-02-01T01:09:29Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "AndrewGuenther/fck-nat",
+  "databaseId": 423911654,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Feasible cost konfigurable NAT: An AWS NAT Instance AMI",
+  "createdAt": "2021-11-02T16:06:35Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 98
+  },
+  "primaryLanguage": {
+   "name": "HCL"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e4a64e5a5359d33be0904e7537ea033e5c1290fe"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/423911654/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

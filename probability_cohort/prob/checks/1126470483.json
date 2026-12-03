@@ -1,0 +1,91 @@
+{
+ "repo": "ThinkEx-OSS/thinkex",
+ "repo_id": 1126470483,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 22,
+  "2026Q2": 12,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ThinkEx-OSS/thinkex",
+  "databaseId": 1126470483,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Study and research, grounded in your sources ",
+  "createdAt": "2026-01-02T01:23:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 374
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "notebooklm-alternative"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "cloudflare-workers"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-base"
+     }
+    },
+    {
+     "topic": {
+      "name": "note-taking"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "research"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "14150c28ca83832e43588f190481032bd6bd2740"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1126470483/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 365
+}

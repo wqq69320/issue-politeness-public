@@ -1,0 +1,101 @@
+{
+ "repo": "Abilityai/trinity",
+ "repo_id": 1114031887,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 179,
+  "2026Q2": 557,
+  "2026Q3": 710
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Abilityai/trinity",
+  "databaseId": 1114031887,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.  ",
+  "createdAt": "2025-12-10T19:58:27Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2197
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent-orchestration"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-runtime"
+     }
+    },
+    {
+     "topic": {
+      "name": "agentic-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-governance"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-observability"
+     }
+    },
+    {
+     "topic": {
+      "name": "anthropic"
+     }
+    },
+    {
+     "topic": {
+      "name": "autonomous-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a3f97b5439a51dc3b356d35fb7be12a626b05243"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1114031887/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1885
+}

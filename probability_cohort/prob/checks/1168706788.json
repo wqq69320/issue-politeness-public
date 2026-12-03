@@ -1,0 +1,50 @@
+{
+ "repo": "timo-jakob/timos-claude-code-plugins",
+ "repo_id": 1168706788,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "timo-jakob/timos-claude-code-plugins",
+  "databaseId": 1168706788,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-02-27T17:48:31Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2499
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0d1eba2ea93e93195688871230ef574cd044a4fa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1168706788/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2084
+}

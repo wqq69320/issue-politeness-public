@@ -1,0 +1,48 @@
+{
+ "repo": "SoftwareFactoryDev/CodeGenExtensionBackend",
+ "repo_id": 1093272164,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 12,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SoftwareFactoryDev/CodeGenExtensionBackend",
+  "databaseId": 1093272164,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The backend of code generation part",
+  "createdAt": "2025-11-10T06:29:08Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 35
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0b2832eb79f081f882a96a52781507b04f467912"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1093272164/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

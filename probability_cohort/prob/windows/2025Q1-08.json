@@ -1,0 +1,470 @@
+{
+ "window": {
+  "window_id": "2025Q1-08",
+  "stratum": "2025Q1",
+  "offset_minute": 108778,
+  "start": "2025-03-17T12:58:00Z",
+  "end_exclusive": "2025-03-17T12:59:00Z"
+ },
+ "rows": [
+  {
+   "repo": "woocommerce/woocommerce",
+   "number": 56449,
+   "issue_id": 2924998770,
+   "created_at": "2025-03-17T12:58:00Z"
+  },
+  {
+   "repo": "NoroffFEU/fed2-js2-ca-Martinekong",
+   "number": 11,
+   "issue_id": 2924998853,
+   "created_at": "2025-03-17T12:58:02Z"
+  },
+  {
+   "repo": "Wh1isper/mcp-email-server",
+   "number": 8,
+   "issue_id": 2924998933,
+   "created_at": "2025-03-17T12:58:03Z"
+  },
+  {
+   "repo": "StarBloom-Tech-Industies/StarBloom-OSx64",
+   "number": 1,
+   "issue_id": 2924998918,
+   "created_at": "2025-03-17T12:58:03Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 98,
+   "issue_id": 2924998965,
+   "created_at": "2025-03-17T12:58:04Z"
+  },
+  {
+   "repo": "Bhumir2503/Exerkin",
+   "number": 79,
+   "issue_id": 2924998988,
+   "created_at": "2025-03-17T12:58:05Z"
+  },
+  {
+   "repo": "GNtousakis/llm-commit",
+   "number": 11,
+   "issue_id": 2924999085,
+   "created_at": "2025-03-17T12:58:06Z"
+  },
+  {
+   "repo": "1project-agora1/P_AGORA",
+   "number": 89,
+   "issue_id": 2924999189,
+   "created_at": "2025-03-17T12:58:08Z"
+  },
+  {
+   "repo": "ssm0318/WhoamI-Today-backend",
+   "number": 587,
+   "issue_id": 2924999195,
+   "created_at": "2025-03-17T12:58:09Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 99,
+   "issue_id": 2924999235,
+   "created_at": "2025-03-17T12:58:09Z"
+  },
+  {
+   "repo": "brainlid/langchain",
+   "number": 267,
+   "issue_id": 2924999240,
+   "created_at": "2025-03-17T12:58:09Z"
+  },
+  {
+   "repo": "playbenny/benny",
+   "number": 725,
+   "issue_id": 2924999293,
+   "created_at": "2025-03-17T12:58:10Z"
+  },
+  {
+   "repo": "apache/hertzbeat",
+   "number": 3155,
+   "issue_id": 2924999284,
+   "created_at": "2025-03-17T12:58:10Z"
+  },
+  {
+   "repo": "home-assistant/core",
+   "number": 140801,
+   "issue_id": 2924999385,
+   "created_at": "2025-03-17T12:58:13Z"
+  },
+  {
+   "repo": "TAJSchaaf/LatinNLPTools",
+   "number": 7,
+   "issue_id": 2924999420,
+   "created_at": "2025-03-17T12:58:13Z"
+  },
+  {
+   "repo": "priscilafdias/software_engineering",
+   "number": 36,
+   "issue_id": 2924999396,
+   "created_at": "2025-03-17T12:58:13Z"
+  },
+  {
+   "repo": "Rafi010/3FA071_Gruppe2",
+   "number": 73,
+   "issue_id": 2924999466,
+   "created_at": "2025-03-17T12:58:14Z"
+  },
+  {
+   "repo": "Digital-Square-Tanzania/opensrp-client-chw",
+   "number": 283,
+   "issue_id": 2924999471,
+   "created_at": "2025-03-17T12:58:14Z"
+  },
+  {
+   "repo": "PortableApplications/yuque-portable",
+   "number": 1,
+   "issue_id": 2924999533,
+   "created_at": "2025-03-17T12:58:16Z"
+  },
+  {
+   "repo": "culturecloud/status",
+   "number": 4762,
+   "issue_id": 2924999574,
+   "created_at": "2025-03-17T12:58:17Z"
+  },
+  {
+   "repo": "elastic/kibana",
+   "number": 214733,
+   "issue_id": 2924999583,
+   "created_at": "2025-03-17T12:58:17Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 100,
+   "issue_id": 2924999579,
+   "created_at": "2025-03-17T12:58:17Z"
+  },
+  {
+   "repo": "nestjs/nest",
+   "number": 14790,
+   "issue_id": 2924999664,
+   "created_at": "2025-03-17T12:58:19Z"
+  },
+  {
+   "repo": "kosmikus/lhs2tex",
+   "number": 112,
+   "issue_id": 2924999712,
+   "created_at": "2025-03-17T12:58:20Z"
+  },
+  {
+   "repo": "gaboolic/rime-frost",
+   "number": 172,
+   "issue_id": 2924999752,
+   "created_at": "2025-03-17T12:58:21Z"
+  },
+  {
+   "repo": "paulsengroup/NCHG",
+   "number": 52,
+   "issue_id": 2924999807,
+   "created_at": "2025-03-17T12:58:22Z"
+  },
+  {
+   "repo": "Bhumir2503/Exerkin",
+   "number": 80,
+   "issue_id": 2924999824,
+   "created_at": "2025-03-17T12:58:22Z"
+  },
+  {
+   "repo": "openela/issues",
+   "number": 403,
+   "issue_id": 2924999852,
+   "created_at": "2025-03-17T12:58:23Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 101,
+   "issue_id": 2924999841,
+   "created_at": "2025-03-17T12:58:23Z"
+  },
+  {
+   "repo": "atviriduomenys/spinta",
+   "number": 1216,
+   "issue_id": 2924999884,
+   "created_at": "2025-03-17T12:58:23Z"
+  },
+  {
+   "repo": "smithy-lang/smithy-typescript",
+   "number": 1546,
+   "issue_id": 2924999887,
+   "created_at": "2025-03-17T12:58:24Z"
+  },
+  {
+   "repo": "pyrovelocity/pyrovelocity",
+   "number": 656,
+   "issue_id": 2924999995,
+   "created_at": "2025-03-17T12:58:25Z"
+  },
+  {
+   "repo": "Jeongyounghyeon/expandable-application",
+   "number": 22,
+   "issue_id": 2925000015,
+   "created_at": "2025-03-17T12:58:25Z"
+  },
+  {
+   "repo": "AlistGo/alist",
+   "number": 8157,
+   "issue_id": 2924999994,
+   "created_at": "2025-03-17T12:58:25Z"
+  },
+  {
+   "repo": "stacks-sbtc/sbtc",
+   "number": 1519,
+   "issue_id": 2925000019,
+   "created_at": "2025-03-17T12:58:25Z"
+  },
+  {
+   "repo": "erigontech/erigon",
+   "number": 14186,
+   "issue_id": 2925000030,
+   "created_at": "2025-03-17T12:58:26Z"
+  },
+  {
+   "repo": "pingSubhajit/letraz",
+   "number": 114,
+   "issue_id": 2925000081,
+   "created_at": "2025-03-17T12:58:27Z"
+  },
+  {
+   "repo": "zedy-wj/content-validation",
+   "number": 395,
+   "issue_id": 2925000078,
+   "created_at": "2025-03-17T12:58:27Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 102,
+   "issue_id": 2925000129,
+   "created_at": "2025-03-17T12:58:28Z"
+  },
+  {
+   "repo": "nhsuk/nhsuk-frontend",
+   "number": 1194,
+   "issue_id": 2925000255,
+   "created_at": "2025-03-17T12:58:30Z"
+  },
+  {
+   "repo": "azuradara/neo-act-plugin",
+   "number": 37,
+   "issue_id": 2925000299,
+   "created_at": "2025-03-17T12:58:31Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 103,
+   "issue_id": 2925000379,
+   "created_at": "2025-03-17T12:58:33Z"
+  },
+  {
+   "repo": "1Panel-dev/1Panel",
+   "number": 8174,
+   "issue_id": 2925000438,
+   "created_at": "2025-03-17T12:58:34Z"
+  },
+  {
+   "repo": "beekeeper-studio/beekeeper-studio",
+   "number": 2897,
+   "issue_id": 2925000411,
+   "created_at": "2025-03-17T12:58:34Z"
+  },
+  {
+   "repo": "huandu/go-sqlbuilder",
+   "number": 194,
+   "issue_id": 2925000528,
+   "created_at": "2025-03-17T12:58:36Z"
+  },
+  {
+   "repo": "McRadane/forge-stonks",
+   "number": 16,
+   "issue_id": 2925000612,
+   "created_at": "2025-03-17T12:58:38Z"
+  },
+  {
+   "repo": "autogluon/autogluon",
+   "number": 4984,
+   "issue_id": 2925000640,
+   "created_at": "2025-03-17T12:58:39Z"
+  },
+  {
+   "repo": "digitalinnovationone/dio-lab-open-source",
+   "number": 57339,
+   "issue_id": 2925000721,
+   "created_at": "2025-03-17T12:58:40Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 104,
+   "issue_id": 2925000704,
+   "created_at": "2025-03-17T12:58:40Z"
+  },
+  {
+   "repo": "TAJSchaaf/LatinNLPTools",
+   "number": 8,
+   "issue_id": 2925000727,
+   "created_at": "2025-03-17T12:58:41Z"
+  },
+  {
+   "repo": "tfnt128/Manutencao-Preventiva",
+   "number": 5,
+   "issue_id": 2925000745,
+   "created_at": "2025-03-17T12:58:41Z"
+  },
+  {
+   "repo": "HabibiGirum/task",
+   "number": 1,
+   "issue_id": 2925000818,
+   "created_at": "2025-03-17T12:58:42Z"
+  },
+  {
+   "repo": "divtiply/artupptime",
+   "number": 4669,
+   "issue_id": 2925000769,
+   "created_at": "2025-03-17T12:58:42Z"
+  },
+  {
+   "repo": "ClearskyApp06/ClearskyUI",
+   "number": 325,
+   "issue_id": 2925000888,
+   "created_at": "2025-03-17T12:58:44Z"
+  },
+  {
+   "repo": "BeAPI/beapi-blocks-theme",
+   "number": 105,
+   "issue_id": 2925000921,
+   "created_at": "2025-03-17T12:58:45Z"
+  },
+  {
+   "repo": "mcbrawls/inject",
+   "number": 3,
+   "issue_id": 2925000942,
+   "created_at": "2025-03-17T12:58:45Z"
+  },
+  {
+   "repo": "yangzongzhuan/RuoYi",
+   "number": 283,
+   "issue_id": 2925000958,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "number": 56450,
+   "issue_id": 2925000946,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "repo": "Rkraus458/SquadUp",
+   "number": 18,
+   "issue_id": 2925000969,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "repo": "ihmily/DouyinLiveRecorder",
+   "number": 998,
+   "issue_id": 2925000992,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "repo": "tfnt128/Manutencao-Preventiva",
+   "number": 6,
+   "issue_id": 2925000988,
+   "created_at": "2025-03-17T12:58:46Z"
+  },
+  {
+   "repo": "PlaidMoon99/AI_NaviGo",
+   "number": 118,
+   "issue_id": 2925001010,
+   "created_at": "2025-03-17T12:58:47Z"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "number": 1202,
+   "issue_id": 2925001242,
+   "created_at": "2025-03-17T12:58:49Z"
+  },
+  {
+   "repo": "vodaioan03/UBB-SE-2025-NewFolder",
+   "number": 45,
+   "issue_id": 2925001148,
+   "created_at": "2025-03-17T12:58:49Z"
+  },
+  {
+   "repo": "spring-projects/spring-tools",
+   "number": 1510,
+   "issue_id": 2925001410,
+   "created_at": "2025-03-17T12:58:51Z"
+  },
+  {
+   "repo": "NoroffFEU/fed2-js2-ca-Martinekong",
+   "number": 12,
+   "issue_id": 2925001442,
+   "created_at": "2025-03-17T12:58:52Z"
+  },
+  {
+   "repo": "SpikeInterface/spikeinterface",
+   "number": 3777,
+   "issue_id": 2925001472,
+   "created_at": "2025-03-17T12:58:53Z"
+  },
+  {
+   "repo": "RaiderIO/keystone.guru",
+   "number": 2772,
+   "issue_id": 2925001497,
+   "created_at": "2025-03-17T12:58:53Z"
+  },
+  {
+   "repo": "munich-quantum-toolkit/naviz",
+   "number": 83,
+   "issue_id": 2925001541,
+   "created_at": "2025-03-17T12:58:54Z"
+  },
+  {
+   "repo": "Anassm/Project-D-Plan-D",
+   "number": 14,
+   "issue_id": 2925001593,
+   "created_at": "2025-03-17T12:58:55Z"
+  },
+  {
+   "repo": "open-webui/open-webui",
+   "number": 11762,
+   "issue_id": 2925001603,
+   "created_at": "2025-03-17T12:58:55Z"
+  },
+  {
+   "repo": "onconova/onconova",
+   "number": 17,
+   "issue_id": 2925001609,
+   "created_at": "2025-03-17T12:58:56Z"
+  },
+  {
+   "repo": "virtual-labs/bugs-virtual-labs",
+   "number": 6354,
+   "issue_id": 2925001651,
+   "created_at": "2025-03-17T12:58:56Z"
+  },
+  {
+   "repo": "spf13/viper",
+   "number": 1994,
+   "issue_id": 2925001606,
+   "created_at": "2025-03-17T12:58:56Z"
+  },
+  {
+   "repo": "divtiply/artupptime",
+   "number": 4670,
+   "issue_id": 2925001705,
+   "created_at": "2025-03-17T12:58:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-03-17T12:58:00Z",
+   "end_exclusive": "2025-03-17T12:59:00Z",
+   "total_count": 75,
+   "incomplete_results": false,
+   "enumerated": 75
+  }
+ ]
+}

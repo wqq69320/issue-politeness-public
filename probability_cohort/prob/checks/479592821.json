@@ -1,0 +1,50 @@
+{
+ "repo": "paulmthompson/WhiskerToolbox",
+ "repo_id": 479592821,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 6,
+  "2025Q4": 9,
+  "2026Q1": 1,
+  "2026Q2": 3,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "paulmthompson/WhiskerToolbox",
+  "databaseId": 479592821,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2022-04-09T02:10:04Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 178
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6568418d7b1019161a649af4e27f4a856e7f159f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/479592821/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 149
+}

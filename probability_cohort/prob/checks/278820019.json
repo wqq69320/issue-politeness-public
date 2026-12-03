@@ -1,0 +1,17 @@
+{
+ "repo": "DSWGlobal/dsw-test",
+ "repo_id": 278820019,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "DSWGlobal/dsw-test",
+  "exclude": true,
+  "reason": "Test fixture with repeated New feedback issue titles; research-period issue 8600 contains the placeholder Some new feedback description.",
+  "url": "https://github.com/DSWGlobal/dsw-test",
+  "evidence_urls": [
+   "https://github.com/DSWGlobal/dsw-test/issues/8600",
+   "https://github.com/DSWGlobal/dsw-test/issues/9878",
+   "https://github.com/DSWGlobal/dsw-test/issues/9877"
+  ]
+ }
+}

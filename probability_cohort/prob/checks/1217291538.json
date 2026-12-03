@@ -1,0 +1,101 @@
+{
+ "repo": "crynta/terax-ai",
+ "repo_id": 1217291538,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 399,
+  "2026Q3": 97
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "crynta/terax-ai",
+  "databaseId": 1217291538,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Lightweight (7MB) terminal-first AI-native development environment",
+  "createdAt": "2026-04-21T18:33:12Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 557
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-editor"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "tauri"
+     }
+    },
+    {
+     "topic": {
+      "name": "terminal"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "reactjs"
+     }
+    },
+    {
+     "topic": {
+      "name": "agents"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7b41a52d4b90bd4e21d0906448ff22e4c1c49899"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1217291538/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 539
+}

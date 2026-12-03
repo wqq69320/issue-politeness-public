@@ -1,0 +1,238 @@
+{
+ "repo": "Sienna-Platform/PowerNetworkMatrices.jl",
+ "repo_id": 567009672,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 42,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 3,
+  "2025Q3": 15,
+  "2025Q4": 7,
+  "2026Q1": 5,
+  "2026Q2": 5,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 294,
+   "created_at": "2026-04-23T18:06:16Z"
+  },
+  {
+   "number": 138,
+   "created_at": "2025-07-09T00:26:50Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2025-09-26T22:28:20Z"
+  },
+  {
+   "number": 193,
+   "created_at": "2025-10-28T21:49:01Z"
+  },
+  {
+   "number": 265,
+   "created_at": "2026-03-06T07:51:21Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2025-12-30T18:14:36Z"
+  },
+  {
+   "number": 151,
+   "created_at": "2025-07-15T16:33:24Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-06-30T16:12:30Z"
+  },
+  {
+   "number": 150,
+   "created_at": "2025-07-15T16:27:42Z"
+  },
+  {
+   "number": 162,
+   "created_at": "2025-07-25T00:42:32Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2025-09-09T19:57:08Z"
+  },
+  {
+   "number": 401,
+   "created_at": "2026-10-19T09:51:39Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2026-09-14T17:16:02Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-03-27T14:59:52Z"
+  },
+  {
+   "number": 235,
+   "created_at": "2026-01-03T19:38:38Z"
+  },
+  {
+   "number": 292,
+   "created_at": "2026-04-15T17:37:28Z"
+  },
+  {
+   "number": 300,
+   "created_at": "2026-05-12T17:14:53Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2026-04-02T20:46:12Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-10-29T00:44:37Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2025-07-15T16:03:57Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-03-27T15:07:20Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-01-03T18:56:53Z"
+  },
+  {
+   "number": 163,
+   "created_at": "2025-07-25T02:31:57Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2025-07-15T16:10:50Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2025-07-15T20:09:31Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2025-07-15T19:15:17Z"
+  },
+  {
+   "number": 305,
+   "created_at": "2026-05-20T14:20:46Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-11-26T17:41:54Z"
+  },
+  {
+   "number": 237,
+   "created_at": "2026-01-06T02:24:48Z"
+  },
+  {
+   "number": 229,
+   "created_at": "2025-12-30T02:47:10Z"
+  },
+  {
+   "number": 147,
+   "created_at": "2025-07-15T16:18:04Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2025-07-22T16:52:50Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2025-05-19T23:08:22Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2025-11-04T19:16:29Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2025-04-09T22:56:31Z"
+  },
+  {
+   "number": 404,
+   "created_at": "2026-10-20T14:49:16Z"
+  },
+  {
+   "number": 400,
+   "created_at": "2026-10-14T18:01:06Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2025-07-15T16:19:00Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-11-03T05:33:46Z"
+  },
+  {
+   "number": 103,
+   "created_at": "2025-03-20T23:32:33Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2026-01-06T21:43:48Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2025-07-07T19:40:57Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Sienna-Platform/PowerNetworkMatrices.jl",
+  "databaseId": 567009672,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Methods to generate matrix representations of power systems matrices",
+  "createdAt": "2022-11-16T21:59:51Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 152
+  },
+  "primaryLanguage": {
+   "name": "Julia"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "energy"
+     }
+    },
+    {
+     "topic": {
+      "name": "power"
+     }
+    },
+    {
+     "topic": {
+      "name": "matrices"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a970385fd1a24459f44f8e105776a2561b3d34f6"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/567009672/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 97,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "scala/docs.scala-lang",
+ "repo_id": 2577071,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 4,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 2577071,
+  "nameWithOwner": "scala/docs.scala-lang",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2011-10-14T15:37:14Z",
+  "description": "The Scala Documentation website",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4e5f196ac91388ab09cb8249e23fef413313007c"
+   }
+  },
+  "recent": {
+   "totalCount": 32
+  }
+ },
+ "frame_path": "screen-cache-v1/2577071/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 18
+}

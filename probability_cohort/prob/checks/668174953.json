@@ -1,0 +1,298 @@
+{
+ "repo": "Koromix/koffi",
+ "repo_id": 668174953,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 62,
+ "quarter_counts": {
+  "2025Q1": 15,
+  "2025Q2": 5,
+  "2025Q3": 13,
+  "2025Q4": 4,
+  "2026Q1": 6,
+  "2026Q2": 8,
+  "2026Q3": 9
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 270,
+   "created_at": "2026-07-09T19:54:56Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2025-04-08T16:33:41Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2025-09-13T06:19:30Z"
+  },
+  {
+   "number": 275,
+   "created_at": "2026-08-13T15:28:36Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-01-13T11:19:18Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-12-11T07:29:07Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-11-12T17:23:35Z"
+  },
+  {
+   "number": 261,
+   "created_at": "2026-03-29T16:10:15Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2026-05-19T13:48:27Z"
+  },
+  {
+   "number": 252,
+   "created_at": "2025-11-01T08:09:23Z"
+  },
+  {
+   "number": 248,
+   "created_at": "2025-08-08T18:01:57Z"
+  },
+  {
+   "number": 279,
+   "created_at": "2026-10-23T10:32:29Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2025-07-27T23:38:13Z"
+  },
+  {
+   "number": 230,
+   "created_at": "2025-04-03T21:20:14Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2025-07-28T17:40:55Z"
+  },
+  {
+   "number": 240,
+   "created_at": "2025-07-19T13:08:36Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2026-04-09T21:35:39Z"
+  },
+  {
+   "number": 257,
+   "created_at": "2026-02-11T11:39:53Z"
+  },
+  {
+   "number": 260,
+   "created_at": "2026-03-27T00:26:12Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-01-15T14:04:37Z"
+  },
+  {
+   "number": 265,
+   "created_at": "2026-04-23T13:45:03Z"
+  },
+  {
+   "number": 273,
+   "created_at": "2026-07-23T13:19:27Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2026-04-13T12:31:45Z"
+  },
+  {
+   "number": 229,
+   "created_at": "2025-03-26T08:06:24Z"
+  },
+  {
+   "number": 253,
+   "created_at": "2025-11-12T08:33:40Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2025-01-13T10:54:27Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2025-08-01T08:17:48Z"
+  },
+  {
+   "number": 271,
+   "created_at": "2026-07-10T06:47:03Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2026-08-13T19:15:03Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2025-08-04T18:54:15Z"
+  },
+  {
+   "number": 269,
+   "created_at": "2026-05-26T02:36:39Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2026-09-02T17:34:31Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2025-05-08T14:26:38Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2025-03-12T10:07:45Z"
+  },
+  {
+   "number": 249,
+   "created_at": "2025-08-19T19:28:02Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2025-06-25T07:17:40Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2026-05-20T21:16:47Z"
+  },
+  {
+   "number": 215,
+   "created_at": "2025-01-08T06:03:27Z"
+  },
+  {
+   "number": 232,
+   "created_at": "2025-04-18T11:39:12Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2025-01-21T08:27:51Z"
+  },
+  {
+   "number": 274,
+   "created_at": "2026-08-06T01:50:20Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2025-02-13T09:22:32Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2026-10-27T18:57:20Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2025-07-16T14:53:23Z"
+  },
+  {
+   "number": 244,
+   "created_at": "2025-08-01T07:27:18Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-01-25T03:12:05Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2026-04-09T08:49:10Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-01-13T10:18:33Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2025-03-11T08:15:38Z"
+  },
+  {
+   "number": 259,
+   "created_at": "2026-03-05T04:54:17Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2025-02-17T21:51:43Z"
+  },
+  {
+   "number": 238,
+   "created_at": "2025-07-15T10:57:44Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2025-08-05T14:31:55Z"
+  },
+  {
+   "number": 223,
+   "created_at": "2025-02-06T15:19:58Z"
+  },
+  {
+   "number": 266,
+   "created_at": "2026-05-06T16:10:02Z"
+  },
+  {
+   "number": 272,
+   "created_at": "2026-07-20T09:21:03Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2026-08-20T04:55:24Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2026-02-22T18:46:55Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2025-01-24T12:56:12Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-01-14T01:53:53Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2025-03-14T17:16:41Z"
+  },
+  {
+   "number": 237,
+   "created_at": "2025-07-01T05:37:10Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 668174953,
+  "nameWithOwner": "Koromix/koffi",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-07-19T07:43:42Z",
+  "description": "Fast and easy-to-use C FFI module for Node.js",
+  "primaryLanguage": null,
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2294ba0fa05b6edf1c87c6d9fbe8c66e98b313fe"
+   }
+  },
+  "recent": {
+   "totalCount": 76
+  }
+ },
+ "frame_path": "screen-cache-v1/668174953/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

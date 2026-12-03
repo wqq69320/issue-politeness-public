@@ -1,0 +1,465 @@
+{
+ "repo": "mdn/rari",
+ "repo_id": 819431723,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MPL-2.0",
+ "N_eligible": 120,
+ "quarter_counts": {
+  "2025Q1": 24,
+  "2025Q2": 15,
+  "2025Q3": 12,
+  "2025Q4": 17,
+  "2026Q1": 21,
+  "2026Q2": 15,
+  "2026Q3": 14
+ },
+ "pi_issue_given_repo": 0.8333333333333334,
+ "selected": [
+  {
+   "number": 733,
+   "created_at": "2026-05-27T10:46:01Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-04-25T15:50:32Z"
+  },
+  {
+   "number": 579,
+   "created_at": "2026-03-16T14:10:08Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2025-06-18T11:31:31Z"
+  },
+  {
+   "number": 577,
+   "created_at": "2026-03-16T14:09:21Z"
+  },
+  {
+   "number": 566,
+   "created_at": "2026-03-13T18:51:48Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-01-30T09:10:44Z"
+  },
+  {
+   "number": 879,
+   "created_at": "2026-09-04T11:21:04Z"
+  },
+  {
+   "number": 596,
+   "created_at": "2026-03-22T03:30:01Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2025-11-10T10:18:27Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2025-07-11T21:57:44Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2025-07-11T02:27:06Z"
+  },
+  {
+   "number": 580,
+   "created_at": "2026-03-16T14:10:27Z"
+  },
+  {
+   "number": 792,
+   "created_at": "2026-07-15T09:04:40Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2026-07-17T11:33:56Z"
+  },
+  {
+   "number": 361,
+   "created_at": "2025-11-04T15:37:35Z"
+  },
+  {
+   "number": 349,
+   "created_at": "2025-04-23T20:48:17Z"
+  },
+  {
+   "number": 210,
+   "created_at": "2025-05-07T01:20:43Z"
+  },
+  {
+   "number": 924,
+   "created_at": "2026-09-10T10:35:34Z"
+  },
+  {
+   "number": 502,
+   "created_at": "2026-01-29T12:53:17Z"
+  },
+  {
+   "number": 578,
+   "created_at": "2026-03-16T14:09:44Z"
+  },
+  {
+   "number": 769,
+   "created_at": "2026-06-26T11:11:32Z"
+  },
+  {
+   "number": 732,
+   "created_at": "2026-05-27T09:20:02Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2025-01-24T20:31:07Z"
+  },
+  {
+   "number": 520,
+   "created_at": "2026-02-04T09:25:01Z"
+  },
+  {
+   "number": 279,
+   "created_at": "2025-07-03T13:09:51Z"
+  },
+  {
+   "number": 576,
+   "created_at": "2026-03-16T14:09:02Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-01-30T12:52:49Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2025-04-25T15:28:33Z"
+  },
+  {
+   "number": 776,
+   "created_at": "2026-07-01T15:31:22Z"
+  },
+  {
+   "number": 575,
+   "created_at": "2026-03-16T14:08:46Z"
+  },
+  {
+   "number": 89,
+   "created_at": "2025-01-20T12:18:09Z"
+  },
+  {
+   "number": 368,
+   "created_at": "2025-11-10T08:37:17Z"
+  },
+  {
+   "number": 584,
+   "created_at": "2026-03-18T17:59:37Z"
+  },
+  {
+   "number": 377,
+   "created_at": "2025-11-17T14:29:15Z"
+  },
+  {
+   "number": 841,
+   "created_at": "2026-08-18T12:50:35Z"
+  },
+  {
+   "number": 370,
+   "created_at": "2025-11-10T10:26:02Z"
+  },
+  {
+   "number": 574,
+   "created_at": "2026-03-16T14:08:33Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2025-06-06T14:21:31Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2025-02-13T13:51:51Z"
+  },
+  {
+   "number": 464,
+   "created_at": "2026-01-07T21:52:11Z"
+  },
+  {
+   "number": 821,
+   "created_at": "2026-08-05T04:26:06Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-01-28T11:13:37Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-02-04T02:02:47Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-01-28T12:47:32Z"
+  },
+  {
+   "number": 304,
+   "created_at": "2025-09-09T08:12:46Z"
+  },
+  {
+   "number": 175,
+   "created_at": "2025-03-07T11:26:12Z"
+  },
+  {
+   "number": 318,
+   "created_at": "2025-09-21T02:40:30Z"
+  },
+  {
+   "number": 642,
+   "created_at": "2026-04-21T00:09:05Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-03-02T06:31:21Z"
+  },
+  {
+   "number": 125,
+   "created_at": "2025-02-07T14:16:38Z"
+  },
+  {
+   "number": 842,
+   "created_at": "2026-08-18T12:57:45Z"
+  },
+  {
+   "number": 367,
+   "created_at": "2025-11-10T08:19:15Z"
+  },
+  {
+   "number": 691,
+   "created_at": "2026-05-15T11:11:01Z"
+  },
+  {
+   "number": 616,
+   "created_at": "2025-09-17T23:26:13Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2025-05-12T19:33:46Z"
+  },
+  {
+   "number": 995,
+   "created_at": "2026-10-08T13:57:27Z"
+  },
+  {
+   "number": 86,
+   "created_at": "2025-01-16T01:02:48Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2026-02-12T01:25:51Z"
+  },
+  {
+   "number": 432,
+   "created_at": "2025-12-11T17:25:41Z"
+  },
+  {
+   "number": 706,
+   "created_at": "2026-05-18T13:23:40Z"
+  },
+  {
+   "number": 306,
+   "created_at": "2025-09-09T11:27:35Z"
+  },
+  {
+   "number": 515,
+   "created_at": "2026-02-03T14:42:50Z"
+  },
+  {
+   "number": 573,
+   "created_at": "2026-03-16T14:08:09Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2025-07-04T10:12:13Z"
+  },
+  {
+   "number": 782,
+   "created_at": "2026-07-03T10:59:09Z"
+  },
+  {
+   "number": 104,
+   "created_at": "2025-01-28T09:56:48Z"
+  },
+  {
+   "number": 140,
+   "created_at": "2025-03-06T16:05:46Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2025-07-02T14:39:45Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2025-11-06T09:52:22Z"
+  },
+  {
+   "number": 75,
+   "created_at": "2025-01-06T14:49:43Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-05-18T08:29:18Z"
+  },
+  {
+   "number": 244,
+   "created_at": "2025-06-17T13:24:10Z"
+  },
+  {
+   "number": 396,
+   "created_at": "2025-11-27T11:11:56Z"
+  },
+  {
+   "number": 718,
+   "created_at": "2026-05-22T16:55:39Z"
+  },
+  {
+   "number": 121,
+   "created_at": "2025-02-06T12:49:09Z"
+  },
+  {
+   "number": 545,
+   "created_at": "2026-02-27T16:59:53Z"
+  },
+  {
+   "number": 687,
+   "created_at": "2026-05-13T13:27:13Z"
+  },
+  {
+   "number": 597,
+   "created_at": "2026-01-02T07:08:01Z"
+  },
+  {
+   "number": 248,
+   "created_at": "2025-06-18T10:56:38Z"
+  },
+  {
+   "number": 953,
+   "created_at": "2026-09-23T16:47:35Z"
+  },
+  {
+   "number": 273,
+   "created_at": "2025-07-09T17:54:00Z"
+  },
+  {
+   "number": 503,
+   "created_at": "2026-01-29T13:06:55Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2025-11-10T03:59:43Z"
+  },
+  {
+   "number": 452,
+   "created_at": "2025-12-19T14:37:16Z"
+  },
+  {
+   "number": 561,
+   "created_at": "2026-03-10T16:25:24Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2026-05-11T17:47:41Z"
+  },
+  {
+   "number": 683,
+   "created_at": "2026-05-11T20:35:37Z"
+  },
+  {
+   "number": 791,
+   "created_at": "2026-07-15T09:04:39Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2025-04-28T17:07:18Z"
+  },
+  {
+   "number": 366,
+   "created_at": "2025-11-10T08:09:38Z"
+  },
+  {
+   "number": 435,
+   "created_at": "2025-12-12T11:05:52Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2026-05-07T19:50:16Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-01-28T11:12:17Z"
+  },
+  {
+   "number": 458,
+   "created_at": "2025-12-21T18:08:15Z"
+  },
+  {
+   "number": 416,
+   "created_at": "2025-12-05T13:57:18Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2025-06-03T02:37:03Z"
+  },
+  {
+   "number": 332,
+   "created_at": "2025-10-14T08:49:22Z"
+  },
+  {
+   "number": 135,
+   "created_at": "2025-02-24T05:29:32Z"
+  },
+  {
+   "number": 128,
+   "created_at": "2025-02-10T09:17:39Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "mdn/rari",
+  "databaseId": 819431723,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Rari is a Rust-based build system that transforms markdown into structured JSON, powering MDN Web Docs content and translations since 2024.",
+  "createdAt": "2024-06-24T13:44:38Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 197
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "infra"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2e6b90ba4cd974f3874e0b18d4088743e6324341"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/819431723/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 159,
+ "license_evidence": {
+  "spdx_id": "MPL-2.0",
+  "repo": "mdn/rari",
+  "note": "Project expressly under MPL-2.0; root license also identifies permissive exceptions.",
+  "source": "Manually inspected project grant",
+  "git_oid": "bbe492ccd836224250b36058eb5c98e63b9f0632",
+  "evidence": "https://github.com/mdn/rari/blob/2e6b90ba4cd974f3874e0b18d4088743e6324341/LICENSE"
+ }
+}

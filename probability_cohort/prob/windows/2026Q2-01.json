@@ -1,0 +1,452 @@
+{
+ "window": {
+  "window_id": "2026Q2-01",
+  "stratum": "2026Q2",
+  "offset_minute": 11051,
+  "start": "2026-04-08T16:11:00Z",
+  "end_exclusive": "2026-04-08T16:12:00Z"
+ },
+ "rows": [
+  {
+   "repo": "strawgate/fastforward",
+   "number": 1630,
+   "issue_id": 4225951150,
+   "created_at": "2026-04-08T16:11:02Z"
+  },
+  {
+   "repo": "nordicsemi/Android-nRF-Toolbox",
+   "number": 183,
+   "issue_id": 4225951174,
+   "created_at": "2026-04-08T16:11:02Z"
+  },
+  {
+   "repo": "OrangeXR/CSCI-4317-SEII-Project",
+   "number": 2,
+   "issue_id": 4225951171,
+   "created_at": "2026-04-08T16:11:02Z"
+  },
+  {
+   "repo": "johnhain-msft/gh-abcs-admin",
+   "number": 5,
+   "issue_id": 4225951216,
+   "created_at": "2026-04-08T16:11:03Z"
+  },
+  {
+   "repo": "mrpavelow/iOS-FakeNFT-StarterProject-Extended-Public",
+   "number": 16,
+   "issue_id": 4225951351,
+   "created_at": "2026-04-08T16:11:04Z"
+  },
+  {
+   "repo": "Trinity-S-AI-DNA/t27",
+   "number": 383,
+   "issue_id": 4225951393,
+   "created_at": "2026-04-08T16:11:04Z"
+  },
+  {
+   "repo": "usetrmnl/larapaper",
+   "number": 228,
+   "issue_id": 4225951458,
+   "created_at": "2026-04-08T16:11:05Z"
+  },
+  {
+   "repo": "chieltbest/dbpf",
+   "number": 3,
+   "issue_id": 4225951559,
+   "created_at": "2026-04-08T16:11:06Z"
+  },
+  {
+   "repo": "cliu238/comsa_dashboard",
+   "number": 62,
+   "issue_id": 4225951578,
+   "created_at": "2026-04-08T16:11:06Z"
+  },
+  {
+   "repo": "UiASub/K2-Zephyr",
+   "number": 16,
+   "issue_id": 4225951651,
+   "created_at": "2026-04-08T16:11:07Z"
+  },
+  {
+   "repo": "Izzaaaaaaaaaa/Website-Pekan-Banyumas",
+   "number": 56,
+   "issue_id": 4225951697,
+   "created_at": "2026-04-08T16:11:07Z"
+  },
+  {
+   "repo": "ytmdesktop/ytmdesktop",
+   "number": 1729,
+   "issue_id": 4225951695,
+   "created_at": "2026-04-08T16:11:07Z"
+  },
+  {
+   "repo": "Scalingo/documentation",
+   "number": 3662,
+   "issue_id": 4225951734,
+   "created_at": "2026-04-08T16:11:07Z"
+  },
+  {
+   "repo": "neinna/AdmitDay",
+   "number": 8,
+   "issue_id": 4225951927,
+   "created_at": "2026-04-08T16:11:09Z"
+  },
+  {
+   "repo": "nadvolod/magic-social",
+   "number": 203,
+   "issue_id": 4225952038,
+   "created_at": "2026-04-08T16:11:10Z"
+  },
+  {
+   "repo": "lsnsvra/coffeeshop-nongki",
+   "number": 15,
+   "issue_id": 4225952116,
+   "created_at": "2026-04-08T16:11:11Z"
+  },
+  {
+   "repo": "LeanAndMean/mach10",
+   "number": 81,
+   "issue_id": 4225952081,
+   "created_at": "2026-04-08T16:11:11Z"
+  },
+  {
+   "repo": "arlenos/desktop-shell",
+   "number": 96,
+   "issue_id": 4225952160,
+   "created_at": "2026-04-08T16:11:11Z"
+  },
+  {
+   "repo": "step63r/mahjong-web",
+   "number": 5,
+   "issue_id": 4225952277,
+   "created_at": "2026-04-08T16:11:12Z"
+  },
+  {
+   "repo": "tuftsceeo/SmartPlayground",
+   "number": 136,
+   "issue_id": 4225952182,
+   "created_at": "2026-04-08T16:11:12Z"
+  },
+  {
+   "repo": "BassHous3/taggarr",
+   "number": 14,
+   "issue_id": 4225952324,
+   "created_at": "2026-04-08T16:11:13Z"
+  },
+  {
+   "repo": "KeaKit/KeaKit",
+   "number": 485,
+   "issue_id": 4225952303,
+   "created_at": "2026-04-08T16:11:13Z"
+  },
+  {
+   "repo": "Fusion-CDT/community-reading-list",
+   "number": 74,
+   "issue_id": 4225952409,
+   "created_at": "2026-04-08T16:11:14Z"
+  },
+  {
+   "repo": "datacarpentry/OpenRefine-ecology-lesson",
+   "number": 330,
+   "issue_id": 4225952460,
+   "created_at": "2026-04-08T16:11:14Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 3,
+   "issue_id": 4225952527,
+   "created_at": "2026-04-08T16:11:15Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 4,
+   "issue_id": 4225952568,
+   "created_at": "2026-04-08T16:11:15Z"
+  },
+  {
+   "repo": "daviludvig/sgi",
+   "number": 26,
+   "issue_id": 4225952670,
+   "created_at": "2026-04-08T16:11:16Z"
+  },
+  {
+   "repo": "maslennikov-ig/claude-code-orchestrator-kit",
+   "number": 5,
+   "issue_id": 4225952624,
+   "created_at": "2026-04-08T16:11:16Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 5,
+   "issue_id": 4225952609,
+   "created_at": "2026-04-08T16:11:16Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 7,
+   "issue_id": 4225952688,
+   "created_at": "2026-04-08T16:11:16Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 6,
+   "issue_id": 4225952648,
+   "created_at": "2026-04-08T16:11:16Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 8,
+   "issue_id": 4225952737,
+   "created_at": "2026-04-08T16:11:17Z"
+  },
+  {
+   "repo": "freeaccesscomputercourses-dotcom/skills-expand-your-team-with-copilot",
+   "number": 9,
+   "issue_id": 4225952792,
+   "created_at": "2026-04-08T16:11:17Z"
+  },
+  {
+   "repo": "open-learning-exchange/myplanet",
+   "number": 12758,
+   "issue_id": 4225953007,
+   "created_at": "2026-04-08T16:11:19Z"
+  },
+  {
+   "repo": "MWBMPartners/iHymns",
+   "number": 253,
+   "issue_id": 4225952992,
+   "created_at": "2026-04-08T16:11:19Z"
+  },
+  {
+   "repo": "getpelican/pelican",
+   "number": 3586,
+   "issue_id": 4225953212,
+   "created_at": "2026-04-08T16:11:21Z"
+  },
+  {
+   "repo": "KlingAIResearch/UniVideo",
+   "number": 15,
+   "issue_id": 4225953267,
+   "created_at": "2026-04-08T16:11:22Z"
+  },
+  {
+   "repo": "microsoft/azure-devops-mcp",
+   "number": 1124,
+   "issue_id": 4225953383,
+   "created_at": "2026-04-08T16:11:23Z"
+  },
+  {
+   "repo": "awslabs/filemoverexpress",
+   "number": 6,
+   "issue_id": 4225953455,
+   "created_at": "2026-04-08T16:11:23Z"
+  },
+  {
+   "repo": "hamidfzm/glyph",
+   "number": 61,
+   "issue_id": 4225953484,
+   "created_at": "2026-04-08T16:11:24Z"
+  },
+  {
+   "repo": "muaddibco/RealWorldProblems",
+   "number": 1487,
+   "issue_id": 4225953682,
+   "created_at": "2026-04-08T16:11:26Z"
+  },
+  {
+   "repo": "hamidfzm/glyph",
+   "number": 62,
+   "issue_id": 4225953841,
+   "created_at": "2026-04-08T16:11:27Z"
+  },
+  {
+   "repo": "gqy20/mind",
+   "number": 1508,
+   "issue_id": 4225953923,
+   "created_at": "2026-04-08T16:11:28Z"
+  },
+  {
+   "repo": "BabyB1u3/RT_Rendering_Lab",
+   "number": 136,
+   "issue_id": 4225953958,
+   "created_at": "2026-04-08T16:11:28Z"
+  },
+  {
+   "repo": "ag-grid/ag-grid",
+   "number": 13489,
+   "issue_id": 4225953998,
+   "created_at": "2026-04-08T16:11:29Z"
+  },
+  {
+   "repo": "eProsima/Fast-DDS",
+   "number": 6359,
+   "issue_id": 4225954071,
+   "created_at": "2026-04-08T16:11:30Z"
+  },
+  {
+   "repo": "AY2526S2-CS2103T-T16-2/tp",
+   "number": 123,
+   "issue_id": 4225954098,
+   "created_at": "2026-04-08T16:11:30Z"
+  },
+  {
+   "repo": "worker-sentinel/ghirlandaio",
+   "number": 588,
+   "issue_id": 4225954183,
+   "created_at": "2026-04-08T16:11:30Z"
+  },
+  {
+   "repo": "gqy20/mind",
+   "number": 1509,
+   "issue_id": 4225954412,
+   "created_at": "2026-04-08T16:11:33Z"
+  },
+  {
+   "repo": "i2van/hourglass",
+   "number": 100,
+   "issue_id": 4225954463,
+   "created_at": "2026-04-08T16:11:33Z"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 45314,
+   "issue_id": 4225954515,
+   "created_at": "2026-04-08T16:11:34Z"
+  },
+  {
+   "repo": "cocotb/cocotb",
+   "number": 5498,
+   "issue_id": 4225954729,
+   "created_at": "2026-04-08T16:11:36Z"
+  },
+  {
+   "repo": "mrpavelow/iOS-FakeNFT-StarterProject-Extended-Public",
+   "number": 17,
+   "issue_id": 4225954737,
+   "created_at": "2026-04-08T16:11:36Z"
+  },
+  {
+   "repo": "voidauth/voidauth",
+   "number": 360,
+   "issue_id": 4225954885,
+   "created_at": "2026-04-08T16:11:37Z"
+  },
+  {
+   "repo": "justfalter/renovate-test-repo",
+   "number": 41,
+   "issue_id": 4225954883,
+   "created_at": "2026-04-08T16:11:37Z"
+  },
+  {
+   "repo": "PixelPlayerHQ/PixelPlayer",
+   "number": 1677,
+   "issue_id": 4225954966,
+   "created_at": "2026-04-08T16:11:38Z"
+  },
+  {
+   "repo": "TheGammaSqueeze/GammaOSNext",
+   "number": 296,
+   "issue_id": 4225955196,
+   "created_at": "2026-04-08T16:11:40Z"
+  },
+  {
+   "repo": "rawdripcollective-codec/gh-aw",
+   "number": 312,
+   "issue_id": 4225955513,
+   "created_at": "2026-04-08T16:11:43Z"
+  },
+  {
+   "repo": "visnkmr/backgroundappslist",
+   "number": 2063,
+   "issue_id": 4225955790,
+   "created_at": "2026-04-08T16:11:46Z"
+  },
+  {
+   "repo": "krishnaik06/Machine-Learning-Algorithms-Materials",
+   "number": 6,
+   "issue_id": 4225955774,
+   "created_at": "2026-04-08T16:11:46Z"
+  },
+  {
+   "repo": "OrangeXR/CSCI-4317-SEII-Project",
+   "number": 3,
+   "issue_id": 4225955878,
+   "created_at": "2026-04-08T16:11:47Z"
+  },
+  {
+   "repo": "BabyB1u3/RT_Rendering_Lab",
+   "number": 137,
+   "issue_id": 4225956303,
+   "created_at": "2026-04-08T16:11:51Z"
+  },
+  {
+   "repo": "void-sdk/void",
+   "number": 4,
+   "issue_id": 4225956415,
+   "created_at": "2026-04-08T16:11:52Z"
+  },
+  {
+   "repo": "cronhooks/forum",
+   "number": 27,
+   "issue_id": 4225956423,
+   "created_at": "2026-04-08T16:11:52Z"
+  },
+  {
+   "repo": "ghostwright/shadow",
+   "number": 1,
+   "issue_id": 4225956433,
+   "created_at": "2026-04-08T16:11:52Z"
+  },
+  {
+   "repo": "Vivien60/Formation_OC_Symfony_P13_ecommerce-And-API",
+   "number": 9,
+   "issue_id": 4225956744,
+   "created_at": "2026-04-08T16:11:55Z"
+  },
+  {
+   "repo": "asingamaneni/spark-expectations",
+   "number": 59,
+   "issue_id": 4225956846,
+   "created_at": "2026-04-08T16:11:56Z"
+  },
+  {
+   "repo": "omnimind-ai/OmniBot",
+   "number": 103,
+   "issue_id": 4225956826,
+   "created_at": "2026-04-08T16:11:56Z"
+  },
+  {
+   "repo": "structured-world/gitlab-mcp",
+   "number": 407,
+   "issue_id": 4225956871,
+   "created_at": "2026-04-08T16:11:57Z"
+  },
+  {
+   "repo": "nadvolod/magic-social",
+   "number": 204,
+   "issue_id": 4225956981,
+   "created_at": "2026-04-08T16:11:58Z"
+  },
+  {
+   "repo": "project-ethea/After_the_Storm",
+   "number": 115,
+   "issue_id": 4225957023,
+   "created_at": "2026-04-08T16:11:58Z"
+  },
+  {
+   "repo": "mirrorstack-ai/app-module-sdk",
+   "number": 52,
+   "issue_id": 4225957128,
+   "created_at": "2026-04-08T16:11:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-04-08T16:11:00Z",
+   "end_exclusive": "2026-04-08T16:12:00Z",
+   "total_count": 72,
+   "incomplete_results": false,
+   "enumerated": 72
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "window": {
+  "window_id": "2025Q4-02",
+  "stratum": "2025Q4",
+  "offset_minute": 37744,
+  "start": "2025-10-27T05:04:00Z",
+  "end_exclusive": "2025-10-27T05:05:00Z"
+ },
+ "rows": [
+  {
+   "repo": "paul0127-dev/team_project03",
+   "number": 23,
+   "issue_id": 3555067721,
+   "created_at": "2025-10-27T05:04:02Z"
+  },
+  {
+   "repo": "buerokratt/LLM-Module",
+   "number": 146,
+   "issue_id": 3555067947,
+   "created_at": "2025-10-27T05:04:08Z"
+  },
+  {
+   "repo": "AI4quantum/maestro",
+   "number": 770,
+   "issue_id": 3555068264,
+   "created_at": "2025-10-27T05:04:16Z"
+  },
+  {
+   "repo": "kubernetes-csi/external-resizer",
+   "number": 540,
+   "issue_id": 3555068282,
+   "created_at": "2025-10-27T05:04:17Z"
+  },
+  {
+   "repo": "theolsson/theolsson.github.io",
+   "number": 11,
+   "issue_id": 3555068303,
+   "created_at": "2025-10-27T05:04:18Z"
+  },
+  {
+   "repo": "circuit-synth/circuit-synth",
+   "number": 336,
+   "issue_id": 3555068326,
+   "created_at": "2025-10-27T05:04:18Z"
+  },
+  {
+   "repo": "TinkerHost/upptime-free-hosting-servers",
+   "number": 33581,
+   "issue_id": 3555068448,
+   "created_at": "2025-10-27T05:04:21Z"
+  },
+  {
+   "repo": "Team-MYKKU/mykku-be",
+   "number": 77,
+   "issue_id": 3555068542,
+   "created_at": "2025-10-27T05:04:24Z"
+  },
+  {
+   "repo": "Yonokid/PyTaiko",
+   "number": 128,
+   "issue_id": 3555068672,
+   "created_at": "2025-10-27T05:04:28Z"
+  },
+  {
+   "repo": "Kusitms32th-KuCheck/KuCheck-server",
+   "number": 63,
+   "issue_id": 3555068734,
+   "created_at": "2025-10-27T05:04:30Z"
+  },
+  {
+   "repo": "Gustavoo151/detection-of-potholes-in-urban-roads",
+   "number": 3,
+   "issue_id": 3555068804,
+   "created_at": "2025-10-27T05:04:32Z"
+  },
+  {
+   "repo": "chowderdv-dotcom/VI",
+   "number": 2,
+   "issue_id": 3555068855,
+   "created_at": "2025-10-27T05:04:33Z"
+  },
+  {
+   "repo": "sanketborate-dev/approach_1",
+   "number": 1,
+   "issue_id": 3555068994,
+   "created_at": "2025-10-27T05:04:37Z"
+  },
+  {
+   "repo": "githubdoe/DFTFringe",
+   "number": 254,
+   "issue_id": 3555069130,
+   "created_at": "2025-10-27T05:04:43Z"
+  },
+  {
+   "repo": "openchoreo/openchoreo",
+   "number": 583,
+   "issue_id": 3555069546,
+   "created_at": "2025-10-27T05:04:58Z"
+  },
+  {
+   "repo": "pombase/website",
+   "number": 2428,
+   "issue_id": 3555069572,
+   "created_at": "2025-10-27T05:04:58Z"
+  },
+  {
+   "repo": "yoshithac/csce247-escape-game",
+   "number": 173,
+   "issue_id": 3555069563,
+   "created_at": "2025-10-27T05:04:58Z"
+  },
+  {
+   "repo": "Milton-Moses/Collocate",
+   "number": 10,
+   "issue_id": 3555069575,
+   "created_at": "2025-10-27T05:04:59Z"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "number": 10409,
+   "issue_id": 3555069579,
+   "created_at": "2025-10-27T05:04:59Z"
+  },
+  {
+   "repo": "mshr1-create/exchange-rate-app",
+   "number": 3,
+   "issue_id": 3555069581,
+   "created_at": "2025-10-27T05:04:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-10-27T05:04:00Z",
+   "end_exclusive": "2025-10-27T05:05:00Z",
+   "total_count": 20,
+   "incomplete_results": false,
+   "enumerated": 20
+  }
+ ]
+}

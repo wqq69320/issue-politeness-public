@@ -1,0 +1,50 @@
+{
+ "repo": "TheAnsarya/Nexen",
+ "repo_id": 1097998214,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 6,
+  "2026Q2": 20,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TheAnsarya/Nexen",
+  "databaseId": 1097998214,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Multi-system emulator (NES, SNES, GB, GBA, PCE, SMS/GG, WS) for Windows, Linux and macOS",
+  "createdAt": "2025-11-17T05:55:49Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 2563
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "162729d3da818dde942617920f7266f749af71c7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1097998214/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2563
+}

@@ -1,0 +1,60 @@
+{
+ "repo": "open-webui/open-webui",
+ "repo_id": 701547123,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1397,
+  "2025Q2": 1000,
+  "2025Q3": 845,
+  "2025Q4": 630,
+  "2026Q1": 729,
+  "2026Q2": 704,
+  "2026Q3": 862
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 701547123,
+  "nameWithOwner": "open-webui/open-webui",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-10-06T22:08:27Z",
+  "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+  "primaryLanguage": {
+   "name": "Svelte"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "926f826eaef6179c092a936eede6c7363e425975"
+   }
+  },
+  "recent": {
+   "totalCount": 8709
+  }
+ },
+ "frame_path": "screen-cache-v1/701547123/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 7519,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "926f826eaef6179c092a936eede6c7363e425975",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "99f39e7feff29c93342877adad2d5c15e707444c",
+    "spdx_id": null
+   }
+  }
+ }
+}

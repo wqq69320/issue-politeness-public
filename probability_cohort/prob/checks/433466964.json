@@ -1,0 +1,48 @@
+{
+ "repo": "kazewong/flowMC",
+ "repo_id": 433466964,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 6,
+  "2025Q3": 1,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 433466964,
+  "nameWithOwner": "kazewong/flowMC",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-11-30T14:42:03Z",
+  "description": "Normalizing-flow enhanced sampling package for probabilistic inference in Jax",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b6a06e50aad4d2a08913ed1ca1bb69a692198270"
+   }
+  },
+  "recent": {
+   "totalCount": 32
+  }
+ },
+ "frame_path": "screen-cache-v1/433466964/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

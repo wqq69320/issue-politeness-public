@@ -1,0 +1,61 @@
+{
+ "repo": "pkgxdev/pantry",
+ "repo_id": 556421325,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 9,
+  "2025Q3": 16,
+  "2025Q4": 8,
+  "2026Q1": 7,
+  "2026Q2": 16,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pkgxdev/pantry",
+  "databaseId": 556421325,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "pkg manifests",
+  "createdAt": "2022-10-23T20:13:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 10709
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "package-manifests"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a9d4a5da146e80683d2484dc09aa6c852fcfdabd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/556421325/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4881,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "a9d4a5da146e80683d2484dc09aa6c852fcfdabd",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "window": {
+  "window_id": "2025Q4-01",
+  "stratum": "2025Q4",
+  "offset_minute": 20341,
+  "start": "2025-10-15T03:01:00Z",
+  "end_exclusive": "2025-10-15T03:02:00Z"
+ },
+ "rows": [
+  {
+   "repo": "iflastandards/platform",
+   "number": 443,
+   "issue_id": 3516153932,
+   "created_at": "2025-10-15T03:01:00Z"
+  },
+  {
+   "repo": "AY2526S1-CS2103T-T12-2/tp",
+   "number": 112,
+   "issue_id": 3516153935,
+   "created_at": "2025-10-15T03:01:00Z"
+  },
+  {
+   "repo": "lilliefaith/MI103_lillianacollins_project2FINALmod",
+   "number": 4,
+   "issue_id": 3516153945,
+   "created_at": "2025-10-15T03:01:00Z"
+  },
+  {
+   "repo": "CMPUT301F25yellow/yellow-project",
+   "number": 28,
+   "issue_id": 3516153937,
+   "created_at": "2025-10-15T03:01:00Z"
+  },
+  {
+   "repo": "agile-students-fall2025/4-final-tasklatte",
+   "number": 47,
+   "issue_id": 3516153969,
+   "created_at": "2025-10-15T03:01:01Z"
+  },
+  {
+   "repo": "DSWGlobal/dsw-test",
+   "number": 8304,
+   "issue_id": 3516154034,
+   "created_at": "2025-10-15T03:01:04Z"
+  },
+  {
+   "repo": "mrmccaffrey/Concerto-Accompaniment",
+   "number": 1,
+   "issue_id": 3516154082,
+   "created_at": "2025-10-15T03:01:06Z"
+  },
+  {
+   "repo": "allaneno/FS25_MI103_Project02",
+   "number": 2,
+   "issue_id": 3516154112,
+   "created_at": "2025-10-15T03:01:07Z"
+  },
+  {
+   "repo": "Rafi653/vibe_project",
+   "number": 42,
+   "issue_id": 3516154120,
+   "created_at": "2025-10-15T03:01:08Z"
+  },
+  {
+   "repo": "Zhoues/RoboRefer",
+   "number": 19,
+   "issue_id": 3516154150,
+   "created_at": "2025-10-15T03:01:09Z"
+  },
+  {
+   "repo": "HackAtUCI/irvinehacks-site",
+   "number": 667,
+   "issue_id": 3516154184,
+   "created_at": "2025-10-15T03:01:11Z"
+  },
+  {
+   "repo": "Raphael-Mabille/The_404_room",
+   "number": 59,
+   "issue_id": 3516154219,
+   "created_at": "2025-10-15T03:01:12Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 4275,
+   "issue_id": 3516154214,
+   "created_at": "2025-10-15T03:01:12Z"
+  },
+  {
+   "repo": "GTNewHorizons/GT-New-Horizons-Modpack",
+   "number": 22011,
+   "issue_id": 3516154243,
+   "created_at": "2025-10-15T03:01:13Z"
+  },
+  {
+   "repo": "lachlan-jones5/baremetalai",
+   "number": 29,
+   "issue_id": 3516154301,
+   "created_at": "2025-10-15T03:01:16Z"
+  },
+  {
+   "repo": "lejianwen/rustdesk-api",
+   "number": 435,
+   "issue_id": 3516154308,
+   "created_at": "2025-10-15T03:01:17Z"
+  },
+  {
+   "repo": "IsHYuhi/DSRFGD",
+   "number": 13,
+   "issue_id": 3516154318,
+   "created_at": "2025-10-15T03:01:18Z"
+  },
+  {
+   "repo": "deepseek-ai/DeepGEMM",
+   "number": 216,
+   "issue_id": 3516154331,
+   "created_at": "2025-10-15T03:01:18Z"
+  },
+  {
+   "repo": "fromhgbwithluv/WSA-Script",
+   "number": 2022,
+   "issue_id": 3516154346,
+   "created_at": "2025-10-15T03:01:19Z"
+  },
+  {
+   "repo": "tiffanie-Healy/angular-flower-delivery-app",
+   "number": 82,
+   "issue_id": 3516154352,
+   "created_at": "2025-10-15T03:01:19Z"
+  },
+  {
+   "repo": "luizm/action-sh-checker",
+   "number": 66,
+   "issue_id": 3516154355,
+   "created_at": "2025-10-15T03:01:19Z"
+  },
+  {
+   "repo": "omnifaces/omnifaces",
+   "number": 911,
+   "issue_id": 3516154387,
+   "created_at": "2025-10-15T03:01:21Z"
+  },
+  {
+   "repo": "getsentry/sentry-cocoa",
+   "number": 6424,
+   "issue_id": 3516154517,
+   "created_at": "2025-10-15T03:01:27Z"
+  },
+  {
+   "repo": "agile-students-fall2025/4-final-tasklatte",
+   "number": 48,
+   "issue_id": 3516154535,
+   "created_at": "2025-10-15T03:01:28Z"
+  },
+  {
+   "repo": "hypertrons/hypertrons-crx",
+   "number": 986,
+   "issue_id": 3516154652,
+   "created_at": "2025-10-15T03:01:33Z"
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "number": 11179,
+   "issue_id": 3516154789,
+   "created_at": "2025-10-15T03:01:38Z"
+  },
+  {
+   "repo": "LottieFiles/dotlottie-rs",
+   "number": 410,
+   "issue_id": 3516154800,
+   "created_at": "2025-10-15T03:01:39Z"
+  },
+  {
+   "repo": "VirusAngelic/virusvape",
+   "number": 39,
+   "issue_id": 3516154805,
+   "created_at": "2025-10-15T03:01:39Z"
+  },
+  {
+   "repo": "jd-opensource/joyagent-jdgenie",
+   "number": 358,
+   "issue_id": 3516154989,
+   "created_at": "2025-10-15T03:01:45Z"
+  },
+  {
+   "repo": "HackAtUCI/irvinehacks-site",
+   "number": 668,
+   "issue_id": 3516154983,
+   "created_at": "2025-10-15T03:01:45Z"
+  },
+  {
+   "repo": "kevin9682003/dongru.github.io",
+   "number": 1,
+   "issue_id": 3516155015,
+   "created_at": "2025-10-15T03:01:47Z"
+  },
+  {
+   "repo": "exercism/python",
+   "number": 4011,
+   "issue_id": 3516155054,
+   "created_at": "2025-10-15T03:01:49Z"
+  },
+  {
+   "repo": "0anth/damage-counter",
+   "number": 32,
+   "issue_id": 3516155083,
+   "created_at": "2025-10-15T03:01:50Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 1,
+   "issue_id": 3516155124,
+   "created_at": "2025-10-15T03:01:52Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 2,
+   "issue_id": 3516155150,
+   "created_at": "2025-10-15T03:01:52Z"
+  },
+  {
+   "repo": "mleenorris/ComicMaintainer",
+   "number": 141,
+   "issue_id": 3516155183,
+   "created_at": "2025-10-15T03:01:53Z"
+  },
+  {
+   "repo": "tiffanie-Healy/angular-flower-delivery-app",
+   "number": 83,
+   "issue_id": 3516155164,
+   "created_at": "2025-10-15T03:01:53Z"
+  },
+  {
+   "repo": "imputnet/helium",
+   "number": 266,
+   "issue_id": 3516155162,
+   "created_at": "2025-10-15T03:01:53Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 3,
+   "issue_id": 3516155173,
+   "created_at": "2025-10-15T03:01:53Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 4,
+   "issue_id": 3516155191,
+   "created_at": "2025-10-15T03:01:54Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 6,
+   "issue_id": 3516155233,
+   "created_at": "2025-10-15T03:01:55Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 5,
+   "issue_id": 3516155214,
+   "created_at": "2025-10-15T03:01:55Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 7,
+   "issue_id": 3516155247,
+   "created_at": "2025-10-15T03:01:56Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 9,
+   "issue_id": 3516155276,
+   "created_at": "2025-10-15T03:01:57Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 8,
+   "issue_id": 3516155261,
+   "created_at": "2025-10-15T03:01:57Z"
+  },
+  {
+   "repo": "ni-sh-a-char/DekkhO",
+   "number": 5701,
+   "issue_id": 3516155303,
+   "created_at": "2025-10-15T03:01:58Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 10,
+   "issue_id": 3516155299,
+   "created_at": "2025-10-15T03:01:58Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 12,
+   "issue_id": 3516155328,
+   "created_at": "2025-10-15T03:01:59Z"
+  },
+  {
+   "repo": "brandttru/Focus-Bear-Onboarding",
+   "number": 11,
+   "issue_id": 3516155313,
+   "created_at": "2025-10-15T03:01:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-10-15T03:01:00Z",
+   "end_exclusive": "2025-10-15T03:01:15Z",
+   "total_count": 14,
+   "incomplete_results": false,
+   "enumerated": 14
+  },
+  {
+   "start": "2025-10-15T03:01:15Z",
+   "end_exclusive": "2025-10-15T03:01:16Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 0,
+   "graphql_issue_count": 1,
+   "graphql_visible_count": 0,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2025-10-15T03:01:16Z",
+   "end_exclusive": "2025-10-15T03:01:18Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 2
+  },
+  {
+   "start": "2025-10-15T03:01:18Z",
+   "end_exclusive": "2025-10-15T03:01:22Z",
+   "total_count": 6,
+   "incomplete_results": false,
+   "enumerated": 6
+  },
+  {
+   "start": "2025-10-15T03:01:22Z",
+   "end_exclusive": "2025-10-15T03:01:30Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 2
+  },
+  {
+   "start": "2025-10-15T03:01:30Z",
+   "end_exclusive": "2025-10-15T03:01:37Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2025-10-15T03:01:37Z",
+   "end_exclusive": "2025-10-15T03:01:39Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2025-10-15T03:01:39Z",
+   "end_exclusive": "2025-10-15T03:01:40Z",
+   "total_count": 2,
+   "incomplete_results": false,
+   "enumerated": 2
+  },
+  {
+   "start": "2025-10-15T03:01:40Z",
+   "end_exclusive": "2025-10-15T03:01:41Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 0,
+   "graphql_issue_count": 1,
+   "graphql_visible_count": 0,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2025-10-15T03:01:41Z",
+   "end_exclusive": "2025-10-15T03:01:45Z",
+   "total_count": 0,
+   "incomplete_results": false,
+   "enumerated": 0
+  },
+  {
+   "start": "2025-10-15T03:01:45Z",
+   "end_exclusive": "2025-10-15T03:02:00Z",
+   "total_count": 21,
+   "incomplete_results": false,
+   "enumerated": 21
+  }
+ ]
+}

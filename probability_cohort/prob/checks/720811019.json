@@ -1,0 +1,452 @@
+{
+ "repo": "exequtic/apdatifier",
+ "repo_id": 720811019,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 114,
+ "quarter_counts": {
+  "2025Q1": 17,
+  "2025Q2": 16,
+  "2025Q3": 21,
+  "2025Q4": 19,
+  "2026Q1": 17,
+  "2026Q2": 10,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": 0.8771929824561403,
+ "selected": [
+  {
+   "number": 147,
+   "created_at": "2025-11-27T21:28:55Z"
+  },
+  {
+   "number": 149,
+   "created_at": "2025-12-05T17:37:50Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2025-09-05T10:12:05Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2026-02-01T21:27:01Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2026-09-08T20:16:05Z"
+  },
+  {
+   "number": 99,
+   "created_at": "2025-05-07T12:03:15Z"
+  },
+  {
+   "number": 108,
+   "created_at": "2025-06-13T10:10:36Z"
+  },
+  {
+   "number": 150,
+   "created_at": "2025-12-05T17:55:39Z"
+  },
+  {
+   "number": 62,
+   "created_at": "2025-01-06T18:04:21Z"
+  },
+  {
+   "number": 169,
+   "created_at": "2026-01-20T13:35:12Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2025-11-14T22:22:34Z"
+  },
+  {
+   "number": 120,
+   "created_at": "2025-07-11T15:05:20Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2026-05-30T21:52:44Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-03-02T03:21:24Z"
+  },
+  {
+   "number": 115,
+   "created_at": "2025-07-03T05:25:27Z"
+  },
+  {
+   "number": 204,
+   "created_at": "2026-03-24T22:17:42Z"
+  },
+  {
+   "number": 175,
+   "created_at": "2026-02-03T20:05:50Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2025-06-14T17:12:33Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2025-11-24T04:21:39Z"
+  },
+  {
+   "number": 210,
+   "created_at": "2026-05-14T01:53:33Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2025-11-02T21:40:55Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2026-06-19T15:27:04Z"
+  },
+  {
+   "number": 97,
+   "created_at": "2025-04-27T13:00:11Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2026-07-05T20:47:41Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2025-08-05T15:36:43Z"
+  },
+  {
+   "number": 114,
+   "created_at": "2025-07-03T02:33:59Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2025-07-06T06:42:51Z"
+  },
+  {
+   "number": 215,
+   "created_at": "2026-06-18T20:29:06Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2025-07-22T00:28:24Z"
+  },
+  {
+   "number": 105,
+   "created_at": "2025-06-06T14:18:16Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2026-09-15T10:47:21Z"
+  },
+  {
+   "number": 112,
+   "created_at": "2025-06-28T18:34:50Z"
+  },
+  {
+   "number": 172,
+   "created_at": "2026-01-27T21:08:42Z"
+  },
+  {
+   "number": 98,
+   "created_at": "2025-05-02T13:36:37Z"
+  },
+  {
+   "number": 157,
+   "created_at": "2025-12-08T22:41:54Z"
+  },
+  {
+   "number": 60,
+   "created_at": "2025-01-03T16:12:22Z"
+  },
+  {
+   "number": 170,
+   "created_at": "2026-01-25T10:46:32Z"
+  },
+  {
+   "number": 154,
+   "created_at": "2025-12-07T12:31:10Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2025-12-07T19:40:42Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2025-08-26T08:55:42Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2025-06-09T08:54:50Z"
+  },
+  {
+   "number": 135,
+   "created_at": "2025-09-03T04:29:38Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-03-02T20:15:42Z"
+  },
+  {
+   "number": 95,
+   "created_at": "2025-03-31T13:19:19Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2025-05-09T10:00:05Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2026-10-10T14:00:05Z"
+  },
+  {
+   "number": 138,
+   "created_at": "2025-09-07T12:25:19Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2025-12-09T10:08:14Z"
+  },
+  {
+   "number": 184,
+   "created_at": "2026-02-21T15:02:33Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2025-09-20T17:00:31Z"
+  },
+  {
+   "number": 190,
+   "created_at": "2026-02-25T05:14:45Z"
+  },
+  {
+   "number": 121,
+   "created_at": "2025-07-11T15:25:31Z"
+  },
+  {
+   "number": 231,
+   "created_at": "2026-09-05T21:51:20Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2026-06-24T09:02:54Z"
+  },
+  {
+   "number": 74,
+   "created_at": "2025-02-18T01:13:47Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2025-08-23T08:22:31Z"
+  },
+  {
+   "number": 244,
+   "created_at": "2026-10-18T14:45:11Z"
+  },
+  {
+   "number": 179,
+   "created_at": "2026-02-10T11:53:41Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2026-06-19T18:11:19Z"
+  },
+  {
+   "number": 192,
+   "created_at": "2026-02-25T17:01:04Z"
+  },
+  {
+   "number": 205,
+   "created_at": "2026-03-28T16:06:49Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2025-06-20T15:58:57Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2025-08-09T11:19:29Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-09-12T21:33:03Z"
+  },
+  {
+   "number": 212,
+   "created_at": "2026-05-26T15:57:43Z"
+  },
+  {
+   "number": 141,
+   "created_at": "2025-10-06T19:19:58Z"
+  },
+  {
+   "number": 69,
+   "created_at": "2025-01-28T11:47:04Z"
+  },
+  {
+   "number": 227,
+   "created_at": "2026-08-03T03:07:48Z"
+  },
+  {
+   "number": 70,
+   "created_at": "2025-02-06T18:47:57Z"
+  },
+  {
+   "number": 125,
+   "created_at": "2025-07-27T15:30:22Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2026-03-17T18:44:06Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2026-02-06T04:51:28Z"
+  },
+  {
+   "number": 91,
+   "created_at": "2025-03-22T14:15:36Z"
+  },
+  {
+   "number": 140,
+   "created_at": "2025-10-01T21:14:42Z"
+  },
+  {
+   "number": 61,
+   "created_at": "2025-01-03T16:23:14Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2025-07-22T09:37:57Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2025-06-13T17:38:45Z"
+  },
+  {
+   "number": 64,
+   "created_at": "2025-01-17T17:05:45Z"
+  },
+  {
+   "number": 223,
+   "created_at": "2026-07-05T06:57:17Z"
+  },
+  {
+   "number": 119,
+   "created_at": "2025-07-08T23:30:02Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2025-12-04T11:02:40Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-03-13T18:28:37Z"
+  },
+  {
+   "number": 68,
+   "created_at": "2025-01-26T22:03:34Z"
+  },
+  {
+   "number": 208,
+   "created_at": "2026-05-04T21:53:52Z"
+  },
+  {
+   "number": 161,
+   "created_at": "2025-12-13T15:50:49Z"
+  },
+  {
+   "number": 92,
+   "created_at": "2025-03-24T17:37:03Z"
+  },
+  {
+   "number": 65,
+   "created_at": "2025-01-21T21:41:24Z"
+  },
+  {
+   "number": 104,
+   "created_at": "2025-06-02T04:23:54Z"
+  },
+  {
+   "number": 153,
+   "created_at": "2025-12-05T23:31:15Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2025-04-03T05:07:10Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-07-08T23:18:46Z"
+  },
+  {
+   "number": 173,
+   "created_at": "2026-02-01T07:19:44Z"
+  },
+  {
+   "number": 165,
+   "created_at": "2025-12-24T11:05:31Z"
+  },
+  {
+   "number": 159,
+   "created_at": "2025-12-10T13:29:38Z"
+  },
+  {
+   "number": 155,
+   "created_at": "2025-12-07T15:45:07Z"
+  },
+  {
+   "number": 88,
+   "created_at": "2025-03-14T08:23:32Z"
+  },
+  {
+   "number": 124,
+   "created_at": "2025-07-25T00:55:40Z"
+  },
+  {
+   "number": 195,
+   "created_at": "2026-03-12T20:43:58Z"
+  },
+  {
+   "number": 102,
+   "created_at": "2025-05-22T13:53:05Z"
+  },
+  {
+   "number": 178,
+   "created_at": "2026-02-08T00:42:09Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 720811019,
+  "nameWithOwner": "exequtic/apdatifier",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-11-19T17:11:54Z",
+  "description": "KDE Plasma widget that tracks updates for ArchLinux, Plasma Widgets, Flatpak, and Firmware, providing notifications for new ones",
+  "primaryLanguage": {
+   "name": "QML"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b0adb86956ab437b42a22a629f284ee0af34e36d"
+   }
+  },
+  "recent": {
+   "totalCount": 137
+  }
+ },
+ "frame_path": "screen-cache-v1/720811019/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 129,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

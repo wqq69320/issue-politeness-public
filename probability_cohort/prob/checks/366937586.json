@@ -1,0 +1,50 @@
+{
+ "repo": "ChaseHuegel/swordfish-engine",
+ "repo_id": 366937586,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ChaseHuegel/swordfish-engine",
+  "databaseId": 366937586,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "C# engine built on ECS and multithreading with high performance and modding in mind.",
+  "createdAt": "2021-05-13T04:53:18Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 816
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4fb5958d4461fb773bf7c4c953c6225603e4ddcf"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/366937586/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 140
+}

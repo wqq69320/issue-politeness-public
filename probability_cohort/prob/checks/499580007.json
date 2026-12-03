@@ -1,0 +1,452 @@
+{
+ "repo": "foundryvtt/dnd5e",
+ "repo_id": 499580007,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 1288,
+ "quarter_counts": {
+  "2025Q1": 237,
+  "2025Q2": 180,
+  "2025Q3": 237,
+  "2025Q4": 147,
+  "2026Q1": 118,
+  "2026Q2": 156,
+  "2026Q3": 157
+ },
+ "pi_issue_given_repo": 0.07763975155279502,
+ "selected": [
+  {
+   "number": 7409,
+   "created_at": "2026-09-05T19:47:03Z"
+  },
+  {
+   "number": 5434,
+   "created_at": "2025-03-28T19:32:56Z"
+  },
+  {
+   "number": 5028,
+   "created_at": "2025-01-21T12:59:00Z"
+  },
+  {
+   "number": 6997,
+   "created_at": "2026-05-10T08:54:50Z"
+  },
+  {
+   "number": 5098,
+   "created_at": "2025-02-02T21:37:35Z"
+  },
+  {
+   "number": 5029,
+   "created_at": "2025-01-21T14:28:42Z"
+  },
+  {
+   "number": 5969,
+   "created_at": "2025-08-13T20:37:40Z"
+  },
+  {
+   "number": 6022,
+   "created_at": "2025-08-16T13:25:34Z"
+  },
+  {
+   "number": 7397,
+   "created_at": "2026-09-02T14:06:57Z"
+  },
+  {
+   "number": 6033,
+   "created_at": "2025-08-17T06:55:04Z"
+  },
+  {
+   "number": 6061,
+   "created_at": "2025-08-22T08:29:03Z"
+  },
+  {
+   "number": 7599,
+   "created_at": "2026-10-08T12:29:11Z"
+  },
+  {
+   "number": 7626,
+   "created_at": "2026-10-18T12:29:25Z"
+  },
+  {
+   "number": 7393,
+   "created_at": "2026-08-30T15:03:02Z"
+  },
+  {
+   "number": 7615,
+   "created_at": "2026-10-14T02:51:30Z"
+  },
+  {
+   "number": 5344,
+   "created_at": "2025-03-06T15:22:05Z"
+  },
+  {
+   "number": 6235,
+   "created_at": "2025-09-24T14:33:48Z"
+  },
+  {
+   "number": 5579,
+   "created_at": "2025-05-01T08:31:38Z"
+  },
+  {
+   "number": 6728,
+   "created_at": "2026-02-14T21:18:59Z"
+  },
+  {
+   "number": 6718,
+   "created_at": "2026-02-12T17:22:39Z"
+  },
+  {
+   "number": 6184,
+   "created_at": "2025-09-13T09:16:43Z"
+  },
+  {
+   "number": 7570,
+   "created_at": "2026-10-03T11:02:07Z"
+  },
+  {
+   "number": 6023,
+   "created_at": "2025-08-16T14:19:29Z"
+  },
+  {
+   "number": 7419,
+   "created_at": "2026-09-07T21:03:46Z"
+  },
+  {
+   "number": 7357,
+   "created_at": "2026-08-19T14:54:38Z"
+  },
+  {
+   "number": 6368,
+   "created_at": "2025-11-03T18:24:33Z"
+  },
+  {
+   "number": 5770,
+   "created_at": "2025-06-16T18:46:31Z"
+  },
+  {
+   "number": 7446,
+   "created_at": "2026-09-12T12:02:32Z"
+  },
+  {
+   "number": 6464,
+   "created_at": "2025-11-27T17:33:15Z"
+  },
+  {
+   "number": 6154,
+   "created_at": "2025-09-07T21:45:53Z"
+  },
+  {
+   "number": 5718,
+   "created_at": "2025-05-24T07:01:04Z"
+  },
+  {
+   "number": 5762,
+   "created_at": "2025-06-13T09:04:08Z"
+  },
+  {
+   "number": 6741,
+   "created_at": "2026-02-19T19:06:31Z"
+  },
+  {
+   "number": 5924,
+   "created_at": "2025-08-06T08:58:39Z"
+  },
+  {
+   "number": 6556,
+   "created_at": "2025-12-11T16:49:24Z"
+  },
+  {
+   "number": 5366,
+   "created_at": "2025-03-11T07:04:37Z"
+  },
+  {
+   "number": 7022,
+   "created_at": "2026-05-30T23:01:25Z"
+  },
+  {
+   "number": 5956,
+   "created_at": "2025-08-12T19:16:27Z"
+  },
+  {
+   "number": 6902,
+   "created_at": "2026-04-06T02:02:38Z"
+  },
+  {
+   "number": 6156,
+   "created_at": "2025-09-07T23:53:57Z"
+  },
+  {
+   "number": 7617,
+   "created_at": "2026-10-14T09:41:07Z"
+  },
+  {
+   "number": 6833,
+   "created_at": "2026-03-15T21:46:15Z"
+  },
+  {
+   "number": 5322,
+   "created_at": "2025-03-04T21:44:08Z"
+  },
+  {
+   "number": 6218,
+   "created_at": "2025-09-19T21:29:08Z"
+  },
+  {
+   "number": 7606,
+   "created_at": "2026-10-10T19:11:44Z"
+  },
+  {
+   "number": 7228,
+   "created_at": "2026-07-06T21:31:43Z"
+  },
+  {
+   "number": 7538,
+   "created_at": "2026-09-25T23:30:06Z"
+  },
+  {
+   "number": 6225,
+   "created_at": "2025-09-21T16:50:55Z"
+  },
+  {
+   "number": 6938,
+   "created_at": "2026-04-14T22:31:01Z"
+  },
+  {
+   "number": 5330,
+   "created_at": "2025-03-05T14:17:46Z"
+  },
+  {
+   "number": 5449,
+   "created_at": "2025-03-31T04:42:07Z"
+  },
+  {
+   "number": 6539,
+   "created_at": "2025-12-09T14:32:31Z"
+  },
+  {
+   "number": 5229,
+   "created_at": "2025-02-19T07:55:42Z"
+  },
+  {
+   "number": 6610,
+   "created_at": "2026-01-07T17:24:29Z"
+  },
+  {
+   "number": 6098,
+   "created_at": "2025-08-29T12:31:21Z"
+  },
+  {
+   "number": 5272,
+   "created_at": "2025-02-25T02:23:49Z"
+  },
+  {
+   "number": 5298,
+   "created_at": "2025-03-01T00:26:20Z"
+  },
+  {
+   "number": 5677,
+   "created_at": "2025-05-15T22:19:54Z"
+  },
+  {
+   "number": 5926,
+   "created_at": "2025-08-06T21:05:27Z"
+  },
+  {
+   "number": 5991,
+   "created_at": "2025-08-14T17:01:22Z"
+  },
+  {
+   "number": 5095,
+   "created_at": "2025-02-02T18:32:20Z"
+  },
+  {
+   "number": 7117,
+   "created_at": "2026-06-12T13:43:13Z"
+  },
+  {
+   "number": 6090,
+   "created_at": "2025-08-28T13:01:50Z"
+  },
+  {
+   "number": 6247,
+   "created_at": "2025-09-26T14:24:18Z"
+  },
+  {
+   "number": 7290,
+   "created_at": "2026-07-29T23:49:42Z"
+  },
+  {
+   "number": 5031,
+   "created_at": "2025-01-21T17:44:34Z"
+  },
+  {
+   "number": 5282,
+   "created_at": "2025-02-26T18:41:01Z"
+  },
+  {
+   "number": 6638,
+   "created_at": "2026-01-18T19:43:19Z"
+  },
+  {
+   "number": 7569,
+   "created_at": "2026-10-03T08:38:26Z"
+  },
+  {
+   "number": 6975,
+   "created_at": "2026-04-29T18:52:17Z"
+  },
+  {
+   "number": 6143,
+   "created_at": "2025-09-05T06:57:23Z"
+  },
+  {
+   "number": 6730,
+   "created_at": "2026-02-15T00:20:58Z"
+  },
+  {
+   "number": 5803,
+   "created_at": "2025-07-01T02:41:22Z"
+  },
+  {
+   "number": 5784,
+   "created_at": "2025-06-21T22:28:34Z"
+  },
+  {
+   "number": 5734,
+   "created_at": "2025-05-30T18:44:34Z"
+  },
+  {
+   "number": 6245,
+   "created_at": "2025-09-25T21:44:27Z"
+  },
+  {
+   "number": 7616,
+   "created_at": "2026-10-14T09:19:24Z"
+  },
+  {
+   "number": 6909,
+   "created_at": "2026-04-08T12:28:31Z"
+  },
+  {
+   "number": 6991,
+   "created_at": "2026-05-06T18:35:37Z"
+  },
+  {
+   "number": 7514,
+   "created_at": "2026-09-20T22:14:16Z"
+  },
+  {
+   "number": 6330,
+   "created_at": "2025-10-25T03:21:33Z"
+  },
+  {
+   "number": 6578,
+   "created_at": "2025-12-18T22:26:14Z"
+  },
+  {
+   "number": 6574,
+   "created_at": "2025-12-17T11:44:12Z"
+  },
+  {
+   "number": 7259,
+   "created_at": "2026-07-16T01:40:10Z"
+  },
+  {
+   "number": 6838,
+   "created_at": "2026-03-22T21:49:26Z"
+  },
+  {
+   "number": 6937,
+   "created_at": "2026-04-14T20:15:22Z"
+  },
+  {
+   "number": 6968,
+   "created_at": "2026-04-26T14:48:25Z"
+  },
+  {
+   "number": 5445,
+   "created_at": "2025-03-30T16:13:00Z"
+  },
+  {
+   "number": 5064,
+   "created_at": "2025-01-27T15:46:08Z"
+  },
+  {
+   "number": 6828,
+   "created_at": "2026-03-12T23:26:54Z"
+  },
+  {
+   "number": 6826,
+   "created_at": "2026-03-11T17:24:26Z"
+  },
+  {
+   "number": 5252,
+   "created_at": "2025-02-23T14:18:39Z"
+  },
+  {
+   "number": 5167,
+   "created_at": "2025-02-13T16:27:38Z"
+  },
+  {
+   "number": 6048,
+   "created_at": "2025-08-18T23:07:24Z"
+  },
+  {
+   "number": 6228,
+   "created_at": "2025-09-22T03:53:24Z"
+  },
+  {
+   "number": 5306,
+   "created_at": "2025-03-02T12:41:59Z"
+  },
+  {
+   "number": 6900,
+   "created_at": "2026-04-05T20:22:20Z"
+  },
+  {
+   "number": 7335,
+   "created_at": "2026-08-12T23:30:17Z"
+  },
+  {
+   "number": 7571,
+   "created_at": "2026-10-03T13:47:54Z"
+  },
+  {
+   "number": 6118,
+   "created_at": "2025-09-01T21:43:05Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 499580007,
+  "nameWithOwner": "foundryvtt/dnd5e",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-06-03T16:32:55Z",
+  "description": "An implementation of the 5th Edition game system for Foundry Virtual Tabletop (http://foundryvtt.com).",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2605bf45b88334a173746fc666063c0dfa82666d"
+   }
+  },
+  "recent": {
+   "totalCount": 2582
+  }
+ },
+ "frame_path": "screen-cache-v1/499580007/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1803,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

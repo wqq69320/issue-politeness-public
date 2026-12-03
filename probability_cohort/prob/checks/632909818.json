@@ -1,0 +1,46 @@
+{
+ "repo": "digitalinnovationone/dio-lab-open-source",
+ "repo_id": 632909818,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 3,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 632909818,
+  "nameWithOwner": "digitalinnovationone/dio-lab-open-source",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-04-26T11:34:25Z",
+  "description": "Repositório do lab \"Contribuindo em um Projeto Open Source no GitHub\" da Digital Innovation One.",
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ecd965b50912527e94ecec0b57544239d48133fd"
+   }
+  },
+  "recent": {
+   "totalCount": 3727
+  }
+ },
+ "frame_path": "screen-cache-v1/632909818/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 390
+}

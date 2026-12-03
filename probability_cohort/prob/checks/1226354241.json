@@ -1,0 +1,46 @@
+{
+ "repo": "yuros-learncamp/framework-riset",
+ "repo_id": 1226354241,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yuros-learncamp/framework-riset",
+  "databaseId": 1226354241,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-05-01T09:34:39Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 27
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "affc408e4d396ef61025da53a2dae1512b5b57e4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1226354241/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

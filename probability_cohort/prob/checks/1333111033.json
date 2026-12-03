@@ -1,0 +1,101 @@
+{
+ "repo": "currentbits/solenta",
+ "repo_id": 1333111033,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "currentbits/solenta",
+  "databaseId": 1333111033,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Free desktop app to run AI coding agents in parallel: Claude Code, Codex, Cursor, OpenCode, Kimi, Grok. Worktree per thread, shared memory.",
+  "createdAt": "2026-08-13T12:48:33Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1401
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent-orchestration"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-coding-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "coding-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "cursor"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "git-worktree"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8cd67c5c9991a2766ce3ea233beef893048ff462"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1333111033/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1184
+}

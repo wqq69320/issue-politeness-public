@@ -1,0 +1,452 @@
+{
+ "repo": "ClickHouse/clickhouse-java",
+ "repo_id": 63421322,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 475,
+ "quarter_counts": {
+  "2025Q1": 84,
+  "2025Q2": 126,
+  "2025Q3": 60,
+  "2025Q4": 49,
+  "2026Q1": 52,
+  "2026Q2": 25,
+  "2026Q3": 55
+ },
+ "pi_issue_given_repo": 0.21052631578947367,
+ "selected": [
+  {
+   "number": 3244,
+   "created_at": "2026-10-21T08:21:36Z"
+  },
+  {
+   "number": 2431,
+   "created_at": "2025-06-05T12:30:37Z"
+  },
+  {
+   "number": 2401,
+   "created_at": "2025-06-02T15:31:57Z"
+  },
+  {
+   "number": 2572,
+   "created_at": "2025-09-09T10:29:42Z"
+  },
+  {
+   "number": 2787,
+   "created_at": "2026-03-12T23:08:04Z"
+  },
+  {
+   "number": 2434,
+   "created_at": "2025-06-06T17:42:06Z"
+  },
+  {
+   "number": 2327,
+   "created_at": "2025-04-22T22:56:14Z"
+  },
+  {
+   "number": 3248,
+   "created_at": "2026-10-22T01:46:47Z"
+  },
+  {
+   "number": 2726,
+   "created_at": "2026-01-28T06:22:50Z"
+  },
+  {
+   "number": 2907,
+   "created_at": "2026-07-02T19:21:57Z"
+  },
+  {
+   "number": 2361,
+   "created_at": "2025-05-14T10:30:36Z"
+  },
+  {
+   "number": 2162,
+   "created_at": "2025-02-19T08:24:37Z"
+  },
+  {
+   "number": 2529,
+   "created_at": "2025-08-08T17:35:42Z"
+  },
+  {
+   "number": 2092,
+   "created_at": "2025-01-16T02:47:39Z"
+  },
+  {
+   "number": 2606,
+   "created_at": "2025-09-30T21:44:57Z"
+  },
+  {
+   "number": 2786,
+   "created_at": "2026-03-12T22:44:20Z"
+  },
+  {
+   "number": 2650,
+   "created_at": "2025-11-07T18:32:22Z"
+  },
+  {
+   "number": 2582,
+   "created_at": "2025-09-11T02:01:33Z"
+  },
+  {
+   "number": 2457,
+   "created_at": "2025-06-16T12:54:20Z"
+  },
+  {
+   "number": 2703,
+   "created_at": "2025-12-30T12:54:57Z"
+  },
+  {
+   "number": 2675,
+   "created_at": "2025-12-02T15:06:16Z"
+  },
+  {
+   "number": 2397,
+   "created_at": "2025-05-29T23:16:33Z"
+  },
+  {
+   "number": 3143,
+   "created_at": "2026-09-18T23:35:44Z"
+  },
+  {
+   "number": 2700,
+   "created_at": "2025-12-19T15:41:23Z"
+  },
+  {
+   "number": 3175,
+   "created_at": "2026-10-01T12:35:31Z"
+  },
+  {
+   "number": 2576,
+   "created_at": "2025-09-10T00:29:18Z"
+  },
+  {
+   "number": 2307,
+   "created_at": "2025-04-15T10:05:31Z"
+  },
+  {
+   "number": 2755,
+   "created_at": "2026-02-24T18:49:38Z"
+  },
+  {
+   "number": 2500,
+   "created_at": "2025-07-22T15:15:29Z"
+  },
+  {
+   "number": 2377,
+   "created_at": "2025-05-20T20:15:56Z"
+  },
+  {
+   "number": 2978,
+   "created_at": "2026-07-29T08:38:45Z"
+  },
+  {
+   "number": 2671,
+   "created_at": "2025-12-01T09:19:25Z"
+  },
+  {
+   "number": 2455,
+   "created_at": "2025-06-16T10:34:57Z"
+  },
+  {
+   "number": 3114,
+   "created_at": "2026-09-10T07:31:56Z"
+  },
+  {
+   "number": 2573,
+   "created_at": "2025-09-09T10:37:53Z"
+  },
+  {
+   "number": 2867,
+   "created_at": "2026-06-08T13:39:18Z"
+  },
+  {
+   "number": 2709,
+   "created_at": "2026-01-09T19:01:08Z"
+  },
+  {
+   "number": 3092,
+   "created_at": "2026-09-01T10:00:03Z"
+  },
+  {
+   "number": 2654,
+   "created_at": "2025-11-10T13:34:58Z"
+  },
+  {
+   "number": 2298,
+   "created_at": "2025-04-09T17:26:57Z"
+  },
+  {
+   "number": 2345,
+   "created_at": "2025-05-01T11:22:29Z"
+  },
+  {
+   "number": 2404,
+   "created_at": "2025-06-02T19:52:09Z"
+  },
+  {
+   "number": 2617,
+   "created_at": "2025-10-17T14:35:56Z"
+  },
+  {
+   "number": 2649,
+   "created_at": "2025-11-07T18:09:26Z"
+  },
+  {
+   "number": 2827,
+   "created_at": "2026-04-15T22:32:23Z"
+  },
+  {
+   "number": 2478,
+   "created_at": "2025-06-30T17:22:42Z"
+  },
+  {
+   "number": 2409,
+   "created_at": "2025-06-03T11:11:05Z"
+  },
+  {
+   "number": 3145,
+   "created_at": "2026-09-23T18:23:58Z"
+  },
+  {
+   "number": 2198,
+   "created_at": "2025-03-05T12:36:37Z"
+  },
+  {
+   "number": 3189,
+   "created_at": "2026-10-07T14:59:08Z"
+  },
+  {
+   "number": 2399,
+   "created_at": "2025-06-02T09:23:45Z"
+  },
+  {
+   "number": 2340,
+   "created_at": "2025-04-25T09:42:23Z"
+  },
+  {
+   "number": 2415,
+   "created_at": "2025-06-04T03:42:20Z"
+  },
+  {
+   "number": 2174,
+   "created_at": "2025-02-25T21:15:50Z"
+  },
+  {
+   "number": 2672,
+   "created_at": "2025-12-01T15:40:49Z"
+  },
+  {
+   "number": 2323,
+   "created_at": "2025-04-22T14:14:23Z"
+  },
+  {
+   "number": 2845,
+   "created_at": "2026-04-28T05:14:47Z"
+  },
+  {
+   "number": 2738,
+   "created_at": "2026-02-09T16:51:05Z"
+  },
+  {
+   "number": 2217,
+   "created_at": "2025-03-13T13:14:15Z"
+  },
+  {
+   "number": 2263,
+   "created_at": "2025-04-01T05:45:33Z"
+  },
+  {
+   "number": 2418,
+   "created_at": "2025-06-04T03:50:55Z"
+  },
+  {
+   "number": 2411,
+   "created_at": "2025-06-04T03:11:44Z"
+  },
+  {
+   "number": 2352,
+   "created_at": "2025-05-07T18:41:22Z"
+  },
+  {
+   "number": 2078,
+   "created_at": "2025-01-09T10:57:30Z"
+  },
+  {
+   "number": 2537,
+   "created_at": "2025-08-13T12:13:29Z"
+  },
+  {
+   "number": 2662,
+   "created_at": "2025-11-19T02:05:30Z"
+  },
+  {
+   "number": 2384,
+   "created_at": "2025-05-22T16:35:06Z"
+  },
+  {
+   "number": 2182,
+   "created_at": "2025-02-26T17:29:06Z"
+  },
+  {
+   "number": 2420,
+   "created_at": "2025-06-04T03:56:09Z"
+  },
+  {
+   "number": 2622,
+   "created_at": "2025-10-23T10:52:03Z"
+  },
+  {
+   "number": 2407,
+   "created_at": "2025-06-03T07:03:33Z"
+  },
+  {
+   "number": 2134,
+   "created_at": "2025-02-08T06:33:49Z"
+  },
+  {
+   "number": 2080,
+   "created_at": "2025-01-09T23:58:44Z"
+  },
+  {
+   "number": 2739,
+   "created_at": "2026-02-09T20:02:56Z"
+  },
+  {
+   "number": 2065,
+   "created_at": "2025-01-02T08:50:31Z"
+  },
+  {
+   "number": 2719,
+   "created_at": "2026-01-21T05:57:04Z"
+  },
+  {
+   "number": 2466,
+   "created_at": "2025-06-23T17:55:27Z"
+  },
+  {
+   "number": 2440,
+   "created_at": "2025-06-10T19:10:15Z"
+  },
+  {
+   "number": 2122,
+   "created_at": "2025-01-28T14:57:22Z"
+  },
+  {
+   "number": 2825,
+   "created_at": "2026-04-14T01:35:20Z"
+  },
+  {
+   "number": 2196,
+   "created_at": "2025-03-04T08:20:06Z"
+  },
+  {
+   "number": 2232,
+   "created_at": "2025-03-19T15:14:10Z"
+  },
+  {
+   "number": 2491,
+   "created_at": "2025-07-10T09:16:39Z"
+  },
+  {
+   "number": 2743,
+   "created_at": "2026-02-12T18:43:13Z"
+  },
+  {
+   "number": 2096,
+   "created_at": "2025-01-17T10:47:52Z"
+  },
+  {
+   "number": 2904,
+   "created_at": "2026-06-30T06:45:31Z"
+  },
+  {
+   "number": 2429,
+   "created_at": "2025-06-05T09:45:10Z"
+  },
+  {
+   "number": 2795,
+   "created_at": "2026-03-18T03:32:52Z"
+  },
+  {
+   "number": 2461,
+   "created_at": "2025-06-18T22:14:54Z"
+  },
+  {
+   "number": 2532,
+   "created_at": "2025-08-12T04:31:38Z"
+  },
+  {
+   "number": 2118,
+   "created_at": "2025-01-27T18:21:59Z"
+  },
+  {
+   "number": 3113,
+   "created_at": "2026-09-10T07:21:43Z"
+  },
+  {
+   "number": 2450,
+   "created_at": "2025-06-12T08:19:42Z"
+  },
+  {
+   "number": 3199,
+   "created_at": "2026-10-09T21:02:33Z"
+  },
+  {
+   "number": 2374,
+   "created_at": "2025-05-17T22:18:48Z"
+  },
+  {
+   "number": 2789,
+   "created_at": "2026-03-13T11:33:15Z"
+  },
+  {
+   "number": 2977,
+   "created_at": "2026-07-29T08:38:43Z"
+  },
+  {
+   "number": 2422,
+   "created_at": "2025-06-04T20:02:53Z"
+  },
+  {
+   "number": 2519,
+   "created_at": "2025-07-31T20:46:29Z"
+  },
+  {
+   "number": 2527,
+   "created_at": "2025-08-07T01:11:25Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 63421322,
+  "nameWithOwner": "ClickHouse/clickhouse-java",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2016-07-15T12:48:27Z",
+  "description": "ClickHouse Java Clients & JDBC Driver",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "27d63e9414a9d278c2b598ce3754f50d2144310b"
+   }
+  },
+  "recent": {
+   "totalCount": 1726
+  }
+ },
+ "frame_path": "screen-cache-v1/63421322/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 583,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "plenoai/plenoai.github.io",
+ "repo_id": 242489841,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "plenoai/plenoai.github.io",
+  "databaseId": 242489841,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2020-02-23T09:31:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 61
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "17608d62d0d54d0ecee0a54def85d98c795b7a77"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/242489841/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 60
+}

@@ -1,0 +1,71 @@
+{
+ "repo": "ORNLSlicer/ORNLSlicer",
+ "repo_id": 625912642,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 3,
+  "2025Q3": 2,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ORNLSlicer/ORNLSlicer",
+  "databaseId": 625912642,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ORNLSlicer is an open-source slicing and toolpath planning framework developed at Oak Ridge National Laboratory (ORNL) for additive manufacturing processes.",
+  "createdAt": "2023-04-10T11:41:55Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 144
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "3d-printing"
+     }
+    },
+    {
+     "topic": {
+      "name": "additive-manufacturing"
+     }
+    },
+    {
+     "topic": {
+      "name": "slicing"
+     }
+    },
+    {
+     "topic": {
+      "name": "toolpath-generation"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "20f4eaef78a062b42e3951391531ec7764c38ebc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/625912642/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 87
+}

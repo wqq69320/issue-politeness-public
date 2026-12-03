@@ -1,0 +1,46 @@
+{
+ "repo": "Team-B1ND/dds-web-old",
+ "repo_id": 774239274,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 774239274,
+  "nameWithOwner": "Team-B1ND/dds-web-old",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-03-19T07:37:32Z",
+  "description": "스마트 스쿨 플랫폼 '도담도담' React 디자인 시스템",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b506e2b03d13534512aa4558d4e78c747a5a1ccc"
+   }
+  },
+  "recent": {
+   "totalCount": 34
+  }
+ },
+ "frame_path": "screen-cache-v1/774239274/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

@@ -1,0 +1,81 @@
+{
+ "repo": "LNVPS/api",
+ "repo_id": 940510256,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 21,
+  "2025Q2": 6,
+  "2025Q3": 5,
+  "2025Q4": 0,
+  "2026Q1": 44,
+  "2026Q2": 17,
+  "2026Q3": 116
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "LNVPS/api",
+  "databaseId": 940510256,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "API backend for LNVPS",
+  "createdAt": "2025-02-28T09:55:54Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 220
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "bitcoin"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxmox"
+     }
+    },
+    {
+     "topic": {
+      "name": "vps"
+     }
+    },
+    {
+     "topic": {
+      "name": "nostr"
+     }
+    },
+    {
+     "topic": {
+      "name": "kvm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6a0e0999f81cb91f26f5f760e2e4ee37fd798642"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/940510256/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 214,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "6a0e0999f81cb91f26f5f760e2e4ee37fd798642",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

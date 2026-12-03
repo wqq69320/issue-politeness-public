@@ -1,0 +1,48 @@
+{
+ "repo": "ValOvinnikov/sf-mono",
+ "repo_id": 1285384454,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ValOvinnikov/sf-mono",
+  "databaseId": 1285384454,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-06-30T18:47:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 4543
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4a913a01ed869ed987eacaf86af18f5e4ba850e1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1285384454/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3253
+}

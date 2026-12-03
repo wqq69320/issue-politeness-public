@@ -1,0 +1,48 @@
+{
+ "repo": "SimonVTinjar/IDATG2901-Bacheloropgave",
+ "repo_id": 1131051184,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SimonVTinjar/IDATG2901-Bacheloropgave",
+  "databaseId": 1131051184,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-01-09T11:57:19Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 47
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8a98c88eb9f9921f0f49aeb6feb921842be765f3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1131051184/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

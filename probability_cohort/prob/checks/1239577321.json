@@ -1,0 +1,48 @@
+{
+ "repo": "valtherys/job-exchange",
+ "repo_id": 1239577321,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "valtherys/job-exchange",
+  "databaseId": 1239577321,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "💼🔎 API-based job search and vacancy tracker (Kotlin, Jetpack Compose)",
+  "createdAt": "2026-05-15T08:21:31Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 72
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39e54f6cf20d2ca9f6f8e2e4ecd4afc7f343bd53"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1239577321/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 72
+}

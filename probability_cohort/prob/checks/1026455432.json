@@ -1,0 +1,96 @@
+{
+ "repo": "circuit-synth/circuit-synth",
+ "repo_id": 1026455432,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 79,
+  "2026Q1": 9,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "circuit-synth/circuit-synth",
+  "databaseId": 1026455432,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Better Boards, Faster!  Python-defined circuits with Claude Code as your intelligent design partner",
+  "createdAt": "2025-07-25T23:31:48Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 333
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cad"
+     }
+    },
+    {
+     "topic": {
+      "name": "ecad"
+     }
+    },
+    {
+     "topic": {
+      "name": "eda"
+     }
+    },
+    {
+     "topic": {
+      "name": "electronics"
+     }
+    },
+    {
+     "topic": {
+      "name": "engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "kicad"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "schematics"
+     }
+    },
+    {
+     "topic": {
+      "name": "tools-and-automation"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3aaff18c056de7cbe8f5b0a3e1e6e7e7895f544e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1026455432/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 93
+}

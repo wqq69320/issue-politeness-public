@@ -1,0 +1,48 @@
+{
+ "repo": "GreatScottyMac/RooFlow",
+ "repo_id": 941288493,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 18,
+  "2025Q2": 36,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 941288493,
+  "nameWithOwner": "GreatScottyMac/RooFlow",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-01T23:36:41Z",
+  "description": "RooFlow - Enhanced Memory Bank System with ☢️Footgun Power☢️  Next-gen Memory Bank system with five integrated modes and system-level customization. Uses Roo Code's experimental \"Footgun\" feature for deep AI assistant customization while maintaining efficient token usage! ",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "60a801f61e43417a5067d7007e62909d61f3ba17"
+   }
+  },
+  "recent": {
+   "totalCount": 58
+  }
+ },
+ "frame_path": "screen-cache-v1/941288493/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 57
+}

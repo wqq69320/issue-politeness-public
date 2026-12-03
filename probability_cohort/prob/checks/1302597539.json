@@ -1,0 +1,101 @@
+{
+ "repo": "JetBrains/ytdb-slate",
+ "repo_id": 1302597539,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "JetBrains/ytdb-slate",
+  "databaseId": 1302597539,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": " Design-first feature development for the pi coding agent. Slate researches, designs, implements and reviews each change. You judge the design and keep control of the code without reading every line.",
+  "createdAt": "2026-07-16T09:37:43Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 448
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "code-review"
+     }
+    },
+    {
+     "topic": {
+      "name": "coding-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "pi-extension"
+     }
+    },
+    {
+     "topic": {
+      "name": "agentic-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-assisted-development"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-code-review"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-coding-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "design-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "developer-tools"
+     }
+    },
+    {
+     "topic": {
+      "name": "pi-coding-agent"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "03c0faccfe782e2a22dc1cd144ce12e860f37b8e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1302597539/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 408
+}

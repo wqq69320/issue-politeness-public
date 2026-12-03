@@ -1,0 +1,96 @@
+{
+ "repo": "tina4stack/tina4-python",
+ "repo_id": 367719165,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 18,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tina4stack/tina4-python",
+  "databaseId": 367719165,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Tina4 Python",
+  "createdAt": "2021-05-15T19:58:07Z",
+  "licenseInfo": {
+   "spdxId": "MPL-2.0"
+  },
+  "issues": {
+   "totalCount": 88
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "jinja2"
+     }
+    },
+    {
+     "topic": {
+      "name": "migrations"
+     }
+    },
+    {
+     "topic": {
+      "name": "orm-framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "sockets"
+     }
+    },
+    {
+     "topic": {
+      "name": "swagger"
+     }
+    },
+    {
+     "topic": {
+      "name": "twig"
+     }
+    },
+    {
+     "topic": {
+      "name": "wsdl"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7d4cb608c573f869b4f0d3dca9b0db4d2b17e03f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/367719165/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 68
+}

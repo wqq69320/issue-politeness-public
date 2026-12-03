@@ -1,0 +1,314 @@
+{
+ "window": {
+  "window_id": "2026Q1-06",
+  "stratum": "2026Q1",
+  "offset_minute": 96313,
+  "start": "2026-03-08T21:13:00Z",
+  "end_exclusive": "2026-03-08T21:14:00Z"
+ },
+ "rows": [
+  {
+   "repo": "pbarriat/elic-status",
+   "number": 940,
+   "issue_id": 4042187528,
+   "created_at": "2026-03-08T21:13:00Z"
+  },
+  {
+   "repo": "juanfra012/Examen-Seria-III",
+   "number": 10,
+   "issue_id": 4042187535,
+   "created_at": "2026-03-08T21:13:00Z"
+  },
+  {
+   "repo": "chimpanze/noda",
+   "number": 202,
+   "issue_id": 4042187550,
+   "created_at": "2026-03-08T21:13:01Z"
+  },
+  {
+   "repo": "daviddans/FIC-GEI-4-CIIE",
+   "number": 48,
+   "issue_id": 4042187748,
+   "created_at": "2026-03-08T21:13:02Z"
+  },
+  {
+   "repo": "chimpanze/noda",
+   "number": 203,
+   "issue_id": 4042187788,
+   "created_at": "2026-03-08T21:13:02Z"
+  },
+  {
+   "repo": "stackia/rtp2httpd",
+   "number": 391,
+   "issue_id": 4042187760,
+   "created_at": "2026-03-08T21:13:02Z"
+  },
+  {
+   "repo": "rethinkdb/horizon",
+   "number": 904,
+   "issue_id": 4042187851,
+   "created_at": "2026-03-08T21:13:04Z"
+  },
+  {
+   "repo": "chimpanze/noda",
+   "number": 204,
+   "issue_id": 4042187825,
+   "created_at": "2026-03-08T21:13:04Z"
+  },
+  {
+   "repo": "connectwithprakash/lazyflow",
+   "number": 281,
+   "issue_id": 4042187855,
+   "created_at": "2026-03-08T21:13:04Z"
+  },
+  {
+   "repo": "CERN-QTI/quantum-gates",
+   "number": 39,
+   "issue_id": 4042187829,
+   "created_at": "2026-03-08T21:13:04Z"
+  },
+  {
+   "repo": "socallinuxexpo/scale-network",
+   "number": 1183,
+   "issue_id": 4042187884,
+   "created_at": "2026-03-08T21:13:05Z"
+  },
+  {
+   "repo": "FreshRSS/FreshRSS",
+   "number": 8581,
+   "issue_id": 4042187857,
+   "created_at": "2026-03-08T21:13:05Z"
+  },
+  {
+   "repo": "CS360S26gemini/Campus-Event-Discovery-and-Management-Platform",
+   "number": 29,
+   "issue_id": 4042187868,
+   "created_at": "2026-03-08T21:13:05Z"
+  },
+  {
+   "repo": "MathildeMertz/M3-DeveloppementLogiciel-HMI",
+   "number": 2,
+   "issue_id": 4042187966,
+   "created_at": "2026-03-08T21:13:08Z"
+  },
+  {
+   "repo": "itdojp/categorical-software-design-book",
+   "number": 71,
+   "issue_id": 4042188030,
+   "created_at": "2026-03-08T21:13:10Z"
+  },
+  {
+   "repo": "Emplexx/Aluminium",
+   "number": 56,
+   "issue_id": 4042188145,
+   "created_at": "2026-03-08T21:13:12Z"
+  },
+  {
+   "repo": "afedziukovich/SkillGrove",
+   "number": 55,
+   "issue_id": 4042188184,
+   "created_at": "2026-03-08T21:13:13Z"
+  },
+  {
+   "repo": "pnz1990/agentex",
+   "number": 284,
+   "issue_id": 4042188180,
+   "created_at": "2026-03-08T21:13:13Z"
+  },
+  {
+   "repo": "Bavizer/MingleGame-SL",
+   "number": 1,
+   "issue_id": 4042188162,
+   "created_at": "2026-03-08T21:13:13Z"
+  },
+  {
+   "repo": "Jizukiru/matrix-operations",
+   "number": 2,
+   "issue_id": 4042188202,
+   "created_at": "2026-03-08T21:13:14Z"
+  },
+  {
+   "repo": "hummat/BetterBots",
+   "number": 41,
+   "issue_id": 4042188280,
+   "created_at": "2026-03-08T21:13:17Z"
+  },
+  {
+   "repo": "saparj/cisco-ip-phone-selfservice",
+   "number": 30,
+   "issue_id": 4042188366,
+   "created_at": "2026-03-08T21:13:21Z"
+  },
+  {
+   "repo": "MathildeMertz/M3-DeveloppementLogiciel-HMI",
+   "number": 3,
+   "issue_id": 4042188429,
+   "created_at": "2026-03-08T21:13:23Z"
+  },
+  {
+   "repo": "EvaLok/schema-org-json-ld",
+   "number": 812,
+   "issue_id": 4042188423,
+   "created_at": "2026-03-08T21:13:23Z"
+  },
+  {
+   "repo": "takara9/marmot",
+   "number": 202,
+   "issue_id": 4042188455,
+   "created_at": "2026-03-08T21:13:24Z"
+  },
+  {
+   "repo": "jonssons-io/project-yoshi",
+   "number": 39,
+   "issue_id": 4042188509,
+   "created_at": "2026-03-08T21:13:26Z"
+  },
+  {
+   "repo": "C4G/AtlantaFoodConsortium",
+   "number": 27,
+   "issue_id": 4042188604,
+   "created_at": "2026-03-08T21:13:30Z"
+  },
+  {
+   "repo": "pbarriat/elic-status",
+   "number": 941,
+   "issue_id": 4042188663,
+   "created_at": "2026-03-08T21:13:32Z"
+  },
+  {
+   "repo": "abhiramgorle/Job-Notifications",
+   "number": 9789,
+   "issue_id": 4042188655,
+   "created_at": "2026-03-08T21:13:32Z"
+  },
+  {
+   "repo": "LrGenius/LrGeniusAI",
+   "number": 44,
+   "issue_id": 4042188705,
+   "created_at": "2026-03-08T21:13:34Z"
+  },
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 29494,
+   "issue_id": 4042188698,
+   "created_at": "2026-03-08T21:13:34Z"
+  },
+  {
+   "repo": "mishaturnbull/edgegraph",
+   "number": 127,
+   "issue_id": 4042188779,
+   "created_at": "2026-03-08T21:13:36Z"
+  },
+  {
+   "repo": "george8188625/Create-Diesel-Generators",
+   "number": 268,
+   "issue_id": 4042188804,
+   "created_at": "2026-03-08T21:13:37Z"
+  },
+  {
+   "repo": "CortexLM/bounty",
+   "number": 24340,
+   "issue_id": 4042188795,
+   "created_at": "2026-03-08T21:13:37Z"
+  },
+  {
+   "repo": "Hzj-jie/koreader-202411",
+   "number": 442,
+   "issue_id": 4042188852,
+   "created_at": "2026-03-08T21:13:38Z"
+  },
+  {
+   "repo": "RDM3DC/TopEquations",
+   "number": 28,
+   "issue_id": 4042188871,
+   "created_at": "2026-03-08T21:13:39Z"
+  },
+  {
+   "repo": "NPGrant81/fantasy-football-pi",
+   "number": 161,
+   "issue_id": 4042188973,
+   "created_at": "2026-03-08T21:13:43Z"
+  },
+  {
+   "repo": "yeoutmani/erp-ticketing-ai-module",
+   "number": 74,
+   "issue_id": 4042189022,
+   "created_at": "2026-03-08T21:13:44Z"
+  },
+  {
+   "repo": "lorenschwartz/pantry",
+   "number": 7,
+   "issue_id": 4042189013,
+   "created_at": "2026-03-08T21:13:44Z"
+  },
+  {
+   "repo": "Husky-Quantitative-Group/hqg-dashboard",
+   "number": 102,
+   "issue_id": 4042189185,
+   "created_at": "2026-03-08T21:13:49Z"
+  },
+  {
+   "repo": "Ryu0523/CaliTex",
+   "number": 1,
+   "issue_id": 4042189198,
+   "created_at": "2026-03-08T21:13:49Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "number": 40268,
+   "issue_id": 4042189210,
+   "created_at": "2026-03-08T21:13:50Z"
+  },
+  {
+   "repo": "MathildeMertz/M3-DeveloppementLogiciel-HMI",
+   "number": 4,
+   "issue_id": 4042189254,
+   "created_at": "2026-03-08T21:13:52Z"
+  },
+  {
+   "repo": "g0rchy/Solar-IoT-Solution",
+   "number": 6,
+   "issue_id": 4042189323,
+   "created_at": "2026-03-08T21:13:54Z"
+  },
+  {
+   "repo": "lepahc/kynetic-spec",
+   "number": 715,
+   "issue_id": 4042189365,
+   "created_at": "2026-03-08T21:13:56Z"
+  },
+  {
+   "repo": "HJfod/LevelTrashcan",
+   "number": 2,
+   "issue_id": 4042189388,
+   "created_at": "2026-03-08T21:13:57Z"
+  },
+  {
+   "repo": "cartaorobbin/pyramid-client-builder",
+   "number": 7,
+   "issue_id": 4042189428,
+   "created_at": "2026-03-08T21:13:58Z"
+  },
+  {
+   "repo": "uberhunde/morning-study-2026",
+   "number": 59,
+   "issue_id": 4042189425,
+   "created_at": "2026-03-08T21:13:58Z"
+  },
+  {
+   "repo": "FathimaMahamood/healthcare-claim-clean-architecture-api",
+   "number": 9,
+   "issue_id": 4042189460,
+   "created_at": "2026-03-08T21:13:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-03-08T21:13:00Z",
+   "end_exclusive": "2026-03-08T21:14:00Z",
+   "total_count": 49,
+   "incomplete_results": false,
+   "enumerated": 49
+  }
+ ]
+}

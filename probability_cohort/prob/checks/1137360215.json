@@ -1,0 +1,50 @@
+{
+ "repo": "open-metadata/docs-om",
+ "repo_id": 1137360215,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 32,
+  "2026Q2": 25,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "open-metadata/docs-om",
+  "databaseId": 1137360215,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-01-19T09:14:50Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 351
+  },
+  "primaryLanguage": {
+   "name": "MDX"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fc399586aafb2d7f1ac22f0318229d1da7da9956"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1137360215/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 263
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "dredfearn74-star/dwr-music-bot",
+ "repo_id": 1311224940,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dredfearn74-star/dwr-music-bot",
+  "databaseId": 1311224940,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Posts DWR Music content (reels + images) to Faceboo + Instagram on a schedule.",
+  "createdAt": "2026-07-24T16:27:11Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 126
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "759b00c7ca3b0f5c5bf8948102d135b5826ee22f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1311224940/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 89
+}

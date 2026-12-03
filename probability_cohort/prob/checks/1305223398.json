@@ -1,0 +1,48 @@
+{
+ "repo": "featherweight-design/the-99",
+ "repo_id": 1305223398,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "featherweight-design/the-99",
+  "databaseId": 1305223398,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "MTG Commander companion: build decks from the collection you own",
+  "createdAt": "2026-07-18T21:00:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 198
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4f702e933225ca4371f242dde9d6685692e35c0e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1305223398/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 171
+}

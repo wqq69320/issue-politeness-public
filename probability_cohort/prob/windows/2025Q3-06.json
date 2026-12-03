@@ -1,0 +1,254 @@
+{
+ "window": {
+  "window_id": "2025Q3-06",
+  "stratum": "2025Q3",
+  "offset_minute": 95652,
+  "start": "2025-09-05T10:12:00Z",
+  "end_exclusive": "2025-09-05T10:13:00Z"
+ },
+ "rows": [
+  {
+   "repo": "funmusicplace/mirlo",
+   "number": 1452,
+   "issue_id": 3387014028,
+   "created_at": "2025-09-05T10:12:00Z"
+  },
+  {
+   "repo": "rube-by-composio/composio",
+   "number": 7599,
+   "issue_id": 3387014180,
+   "created_at": "2025-09-05T10:12:02Z"
+  },
+  {
+   "repo": "exequtic/apdatifier",
+   "number": 137,
+   "issue_id": 3387014499,
+   "created_at": "2025-09-05T10:12:05Z"
+  },
+  {
+   "repo": "open-formulieren/open-forms",
+   "number": 5586,
+   "issue_id": 3387014646,
+   "created_at": "2025-09-05T10:12:06Z"
+  },
+  {
+   "repo": "9oormthon-univ/2025_SEASONTHON_TEAM_90_FE",
+   "number": 21,
+   "issue_id": 3387014633,
+   "created_at": "2025-09-05T10:12:06Z"
+  },
+  {
+   "repo": "Telefonica/mistica-design",
+   "number": 2317,
+   "issue_id": 3387014669,
+   "created_at": "2025-09-05T10:12:06Z"
+  },
+  {
+   "repo": "backstage/backstage",
+   "number": 31070,
+   "issue_id": 3387014729,
+   "created_at": "2025-09-05T10:12:08Z"
+  },
+  {
+   "repo": "hovanhoa/upptime",
+   "number": 54,
+   "issue_id": 3387014805,
+   "created_at": "2025-09-05T10:12:09Z"
+  },
+  {
+   "repo": "Nathanael-KT/jeobran69367-Gestion_produit_Tech",
+   "number": 4,
+   "issue_id": 3387014996,
+   "created_at": "2025-09-05T10:12:12Z"
+  },
+  {
+   "repo": "jj-for-everyone/jj-for-everyone.github.io",
+   "number": 8,
+   "issue_id": 3387015082,
+   "created_at": "2025-09-05T10:12:14Z"
+  },
+  {
+   "repo": "decentraland/unity-explorer",
+   "number": 5281,
+   "issue_id": 3387015240,
+   "created_at": "2025-09-05T10:12:18Z"
+  },
+  {
+   "repo": "Vijeesh2011/NEOVENTRIX",
+   "number": 1,
+   "issue_id": 3387015402,
+   "created_at": "2025-09-05T10:12:22Z"
+  },
+  {
+   "repo": "gray-mueller/food-delivery-clone-app-using-react-native",
+   "number": 97,
+   "issue_id": 3387015423,
+   "created_at": "2025-09-05T10:12:23Z"
+  },
+  {
+   "repo": "FreeCAD/FreeCAD",
+   "number": 23668,
+   "issue_id": 3387015650,
+   "created_at": "2025-09-05T10:12:24Z"
+  },
+  {
+   "repo": "labgem/PPanGGOLiN",
+   "number": 350,
+   "issue_id": 3387015802,
+   "created_at": "2025-09-05T10:12:27Z"
+  },
+  {
+   "repo": "gofr-dev/gofr-cli",
+   "number": 60,
+   "issue_id": 3387015813,
+   "created_at": "2025-09-05T10:12:28Z"
+  },
+  {
+   "repo": "yutian81/auto-email",
+   "number": 2,
+   "issue_id": 3387015926,
+   "created_at": "2025-09-05T10:12:30Z"
+  },
+  {
+   "repo": "dotkernel/queue",
+   "number": 62,
+   "issue_id": 3387016020,
+   "created_at": "2025-09-05T10:12:31Z"
+  },
+  {
+   "repo": "rejuve-bio/annotation-query-backend",
+   "number": 111,
+   "issue_id": 3498782416,
+   "created_at": "2025-09-05T10:12:31Z"
+  },
+  {
+   "repo": "renlixing87/savextube",
+   "number": 8,
+   "issue_id": 3387016185,
+   "created_at": "2025-09-05T10:12:34Z"
+  },
+  {
+   "repo": "projectdiscovery/proxify",
+   "number": 728,
+   "issue_id": 3387016273,
+   "created_at": "2025-09-05T10:12:36Z"
+  },
+  {
+   "repo": "hamboneZA/caffeine",
+   "number": 15687,
+   "issue_id": 3387016338,
+   "created_at": "2025-09-05T10:12:38Z"
+  },
+  {
+   "repo": "k2-fsa/icefall",
+   "number": 2018,
+   "issue_id": 3387016344,
+   "created_at": "2025-09-05T10:12:38Z"
+  },
+  {
+   "repo": "Vdor01/orarendtervezo",
+   "number": 29,
+   "issue_id": 3387016419,
+   "created_at": "2025-09-05T10:12:40Z"
+  },
+  {
+   "repo": "KJMAN678/detection_game",
+   "number": 17,
+   "issue_id": 3387016400,
+   "created_at": "2025-09-05T10:12:40Z"
+  },
+  {
+   "repo": "esqLABS/esqlabsR",
+   "number": 883,
+   "issue_id": 3387016520,
+   "created_at": "2025-09-05T10:12:43Z"
+  },
+  {
+   "repo": "openci-org/openci",
+   "number": 398,
+   "issue_id": 3387016551,
+   "created_at": "2025-09-05T10:12:43Z"
+  },
+  {
+   "repo": "supatt-lab/SingCellaR",
+   "number": 25,
+   "issue_id": 3387016857,
+   "created_at": "2025-09-05T10:12:47Z"
+  },
+  {
+   "repo": "VictoriaMetrics/VictoriaMetrics",
+   "number": 9689,
+   "issue_id": 3387016915,
+   "created_at": "2025-09-05T10:12:48Z"
+  },
+  {
+   "repo": "Py-Contributors/support",
+   "number": 687,
+   "issue_id": 3387017011,
+   "created_at": "2025-09-05T10:12:50Z"
+  },
+  {
+   "repo": "Pometry/Raphtory",
+   "number": 2259,
+   "issue_id": 3387017173,
+   "created_at": "2025-09-05T10:12:53Z"
+  },
+  {
+   "repo": "Fernanda-ribas/SoftMarea",
+   "number": 8,
+   "issue_id": 3387017229,
+   "created_at": "2025-09-05T10:12:54Z"
+  },
+  {
+   "repo": "silenceboychen/silenceboychen.github.io",
+   "number": 75,
+   "issue_id": 3387017321,
+   "created_at": "2025-09-05T10:12:55Z"
+  },
+  {
+   "repo": "caelestia-dots/shell",
+   "number": 570,
+   "issue_id": 3387017587,
+   "created_at": "2025-09-05T10:12:56Z"
+  },
+  {
+   "repo": "gray-mueller/food-delivery-clone-app-using-react-native",
+   "number": 98,
+   "issue_id": 3387017564,
+   "created_at": "2025-09-05T10:12:56Z"
+  },
+  {
+   "repo": "TencentBlueKing/blueking-dbm",
+   "number": 12811,
+   "issue_id": 3387017620,
+   "created_at": "2025-09-05T10:12:57Z"
+  },
+  {
+   "repo": "RMI/tpr",
+   "number": 354,
+   "issue_id": 3387017607,
+   "created_at": "2025-09-05T10:12:57Z"
+  },
+  {
+   "repo": "kartoza/IGRAC-GGIS",
+   "number": 973,
+   "issue_id": 3387017679,
+   "created_at": "2025-09-05T10:12:58Z"
+  },
+  {
+   "repo": "SE-UUlm/snowballr-frontend",
+   "number": 511,
+   "issue_id": 3387017689,
+   "created_at": "2025-09-05T10:12:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-09-05T10:12:00Z",
+   "end_exclusive": "2025-09-05T10:13:00Z",
+   "total_count": 39,
+   "incomplete_results": false,
+   "enumerated": 39
+  }
+ ]
+}

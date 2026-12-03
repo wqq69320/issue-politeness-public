@@ -1,0 +1,48 @@
+{
+ "repo": "QuickBackupMultiMod-Dev/QuickBackupM-Reforged",
+ "repo_id": 954577179,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 3,
+  "2025Q4": 3,
+  "2026Q1": 3,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 954577179,
+  "nameWithOwner": "QuickBackupMultiMod-Dev/QuickBackupM-Reforged",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-25T09:46:27Z",
+  "description": "A backup / restore mod, with multiple backup slots",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d058c68537a1cbd696ee103162de9b2f7b5e098a"
+   }
+  },
+  "recent": {
+   "totalCount": 43
+  }
+ },
+ "frame_path": "screen-cache-v1/954577179/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 41
+}

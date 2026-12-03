@@ -1,0 +1,454 @@
+{
+ "repo": "raycast/extensions",
+ "repo_id": 408858330,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 4622,
+ "quarter_counts": {
+  "2025Q1": 808,
+  "2025Q2": 670,
+  "2025Q3": 595,
+  "2025Q4": 679,
+  "2026Q1": 634,
+  "2026Q2": 578,
+  "2026Q3": 528
+ },
+ "pi_issue_given_repo": 0.021635655560363478,
+ "selected": [
+  {
+   "number": 30521,
+   "created_at": "2026-08-25T15:57:09Z"
+  },
+  {
+   "number": 23168,
+   "created_at": "2025-11-26T14:36:48Z"
+  },
+  {
+   "number": 16244,
+   "created_at": "2025-01-09T18:46:50Z"
+  },
+  {
+   "number": 17098,
+   "created_at": "2025-02-16T05:21:29Z"
+  },
+  {
+   "number": 26633,
+   "created_at": "2026-03-25T09:02:35Z"
+  },
+  {
+   "number": 23290,
+   "created_at": "2025-12-01T10:28:29Z"
+  },
+  {
+   "number": 17835,
+   "created_at": "2025-03-14T03:36:00Z"
+  },
+  {
+   "number": 24673,
+   "created_at": "2026-01-19T16:34:21Z"
+  },
+  {
+   "number": 21330,
+   "created_at": "2025-09-03T14:16:56Z"
+  },
+  {
+   "number": 31300,
+   "created_at": "2026-09-19T17:34:40Z"
+  },
+  {
+   "number": 22837,
+   "created_at": "2025-11-12T10:15:47Z"
+  },
+  {
+   "number": 16425,
+   "created_at": "2025-01-17T10:07:05Z"
+  },
+  {
+   "number": 23442,
+   "created_at": "2025-12-05T14:31:52Z"
+  },
+  {
+   "number": 24873,
+   "created_at": "2026-01-26T11:14:24Z"
+  },
+  {
+   "number": 23738,
+   "created_at": "2025-12-17T12:27:37Z"
+  },
+  {
+   "number": 21183,
+   "created_at": "2025-08-26T15:52:05Z"
+  },
+  {
+   "number": 31477,
+   "created_at": "2026-09-24T08:06:47Z"
+  },
+  {
+   "number": 22402,
+   "created_at": "2025-10-24T15:05:18Z"
+  },
+  {
+   "number": 23822,
+   "created_at": "2025-12-19T23:10:14Z"
+  },
+  {
+   "number": 31301,
+   "created_at": "2026-09-19T17:37:21Z"
+  },
+  {
+   "number": 30133,
+   "created_at": "2026-08-11T10:49:56Z"
+  },
+  {
+   "number": 27059,
+   "created_at": "2026-04-09T18:11:32Z"
+  },
+  {
+   "number": 23261,
+   "created_at": "2025-11-30T13:27:49Z"
+  },
+  {
+   "number": 19590,
+   "created_at": "2025-06-03T21:09:34Z"
+  },
+  {
+   "number": 32437,
+   "created_at": "2026-10-16T12:03:33Z"
+  },
+  {
+   "number": 20959,
+   "created_at": "2025-08-14T13:53:36Z"
+  },
+  {
+   "number": 28442,
+   "created_at": "2026-05-30T19:21:46Z"
+  },
+  {
+   "number": 19090,
+   "created_at": "2025-05-11T01:54:28Z"
+  },
+  {
+   "number": 20564,
+   "created_at": "2025-07-21T06:52:05Z"
+  },
+  {
+   "number": 32842,
+   "created_at": "2026-10-27T23:14:38Z"
+  },
+  {
+   "number": 24790,
+   "created_at": "2026-01-23T09:10:07Z"
+  },
+  {
+   "number": 23932,
+   "created_at": "2025-12-24T09:55:30Z"
+  },
+  {
+   "number": 29361,
+   "created_at": "2026-07-10T17:47:44Z"
+  },
+  {
+   "number": 16685,
+   "created_at": "2025-01-29T10:26:11Z"
+  },
+  {
+   "number": 25706,
+   "created_at": "2026-02-22T17:16:15Z"
+  },
+  {
+   "number": 30510,
+   "created_at": "2026-08-25T08:00:49Z"
+  },
+  {
+   "number": 29019,
+   "created_at": "2026-06-25T13:39:32Z"
+  },
+  {
+   "number": 31273,
+   "created_at": "2026-09-18T18:28:27Z"
+  },
+  {
+   "number": 29966,
+   "created_at": "2026-08-04T12:30:20Z"
+  },
+  {
+   "number": 17421,
+   "created_at": "2025-02-28T01:59:58Z"
+  },
+  {
+   "number": 16791,
+   "created_at": "2025-02-03T17:11:33Z"
+  },
+  {
+   "number": 22967,
+   "created_at": "2025-11-19T06:33:23Z"
+  },
+  {
+   "number": 21344,
+   "created_at": "2025-09-03T19:49:49Z"
+  },
+  {
+   "number": 20196,
+   "created_at": "2025-07-02T18:11:12Z"
+  },
+  {
+   "number": 17315,
+   "created_at": "2025-02-25T13:01:20Z"
+  },
+  {
+   "number": 21445,
+   "created_at": "2025-09-09T05:43:14Z"
+  },
+  {
+   "number": 24930,
+   "created_at": "2026-01-28T12:20:04Z"
+  },
+  {
+   "number": 27385,
+   "created_at": "2026-04-23T18:25:31Z"
+  },
+  {
+   "number": 25880,
+   "created_at": "2026-02-27T12:26:54Z"
+  },
+  {
+   "number": 20015,
+   "created_at": "2025-06-24T13:27:25Z"
+  },
+  {
+   "number": 17093,
+   "created_at": "2025-02-15T21:46:54Z"
+  },
+  {
+   "number": 28119,
+   "created_at": "2026-05-19T09:36:27Z"
+  },
+  {
+   "number": 20478,
+   "created_at": "2025-07-16T14:15:33Z"
+  },
+  {
+   "number": 28435,
+   "created_at": "2026-05-30T10:36:27Z"
+  },
+  {
+   "number": 19939,
+   "created_at": "2025-06-20T13:11:09Z"
+  },
+  {
+   "number": 32334,
+   "created_at": "2026-10-14T08:58:36Z"
+  },
+  {
+   "number": 19221,
+   "created_at": "2025-05-16T02:55:32Z"
+  },
+  {
+   "number": 22598,
+   "created_at": "2025-11-02T20:43:08Z"
+  },
+  {
+   "number": 24689,
+   "created_at": "2026-01-19T22:00:23Z"
+  },
+  {
+   "number": 20612,
+   "created_at": "2025-07-23T19:41:05Z"
+  },
+  {
+   "number": 30236,
+   "created_at": "2026-08-15T19:08:17Z"
+  },
+  {
+   "number": 26678,
+   "created_at": "2026-03-26T16:24:42Z"
+  },
+  {
+   "number": 29403,
+   "created_at": "2026-07-13T06:57:38Z"
+  },
+  {
+   "number": 32557,
+   "created_at": "2026-10-20T02:41:10Z"
+  },
+  {
+   "number": 23512,
+   "created_at": "2025-12-08T15:48:17Z"
+  },
+  {
+   "number": 20191,
+   "created_at": "2025-07-02T13:23:23Z"
+  },
+  {
+   "number": 30364,
+   "created_at": "2026-08-20T09:27:43Z"
+  },
+  {
+   "number": 23721,
+   "created_at": "2025-12-17T00:16:09Z"
+  },
+  {
+   "number": 26921,
+   "created_at": "2026-04-04T16:16:47Z"
+  },
+  {
+   "number": 18051,
+   "created_at": "2025-03-22T10:27:43Z"
+  },
+  {
+   "number": 18178,
+   "created_at": "2025-03-27T07:06:29Z"
+  },
+  {
+   "number": 21774,
+   "created_at": "2025-09-23T22:44:58Z"
+  },
+  {
+   "number": 23230,
+   "created_at": "2025-11-29T04:43:37Z"
+  },
+  {
+   "number": 28484,
+   "created_at": "2026-06-02T03:18:36Z"
+  },
+  {
+   "number": 24697,
+   "created_at": "2026-01-20T09:43:26Z"
+  },
+  {
+   "number": 23413,
+   "created_at": "2025-12-04T11:12:38Z"
+  },
+  {
+   "number": 30675,
+   "created_at": "2026-08-31T23:26:03Z"
+  },
+  {
+   "number": 18752,
+   "created_at": "2025-04-24T01:31:16Z"
+  },
+  {
+   "number": 17973,
+   "created_at": "2025-03-19T10:20:35Z"
+  },
+  {
+   "number": 20317,
+   "created_at": "2025-07-08T21:19:44Z"
+  },
+  {
+   "number": 21453,
+   "created_at": "2025-09-09T12:37:45Z"
+  },
+  {
+   "number": 22342,
+   "created_at": "2025-10-22T16:14:41Z"
+  },
+  {
+   "number": 20873,
+   "created_at": "2025-08-09T10:38:33Z"
+  },
+  {
+   "number": 23116,
+   "created_at": "2025-11-24T17:01:52Z"
+  },
+  {
+   "number": 23143,
+   "created_at": "2025-11-25T10:58:18Z"
+  },
+  {
+   "number": 20463,
+   "created_at": "2025-07-15T21:25:28Z"
+  },
+  {
+   "number": 27024,
+   "created_at": "2026-04-08T20:58:28Z"
+  },
+  {
+   "number": 19112,
+   "created_at": "2025-05-12T10:00:21Z"
+  },
+  {
+   "number": 16383,
+   "created_at": "2025-01-15T12:02:34Z"
+  },
+  {
+   "number": 18429,
+   "created_at": "2025-04-07T03:58:28Z"
+  },
+  {
+   "number": 20118,
+   "created_at": "2025-06-28T17:09:58Z"
+  },
+  {
+   "number": 26524,
+   "created_at": "2026-03-21T08:19:58Z"
+  },
+  {
+   "number": 17218,
+   "created_at": "2025-02-21T15:21:23Z"
+  },
+  {
+   "number": 16326,
+   "created_at": "2025-01-12T19:40:08Z"
+  },
+  {
+   "number": 21571,
+   "created_at": "2025-09-15T14:56:47Z"
+  },
+  {
+   "number": 24890,
+   "created_at": "2026-01-27T06:04:31Z"
+  },
+  {
+   "number": 20872,
+   "created_at": "2025-08-09T10:29:26Z"
+  },
+  {
+   "number": 26533,
+   "created_at": "2026-03-21T14:21:00Z"
+  },
+  {
+   "number": 23252,
+   "created_at": "2025-11-30T02:59:35Z"
+  },
+  {
+   "number": 16206,
+   "created_at": "2025-01-07T13:48:03Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "raycast/extensions",
+  "databaseId": 408858330,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Everything you need to extend Raycast.",
+  "createdAt": "2021-09-21T14:43:50Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 11856
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1415d9d06b6a9073f84d11f85680b4321b315e01"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/408858330/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4897,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "ICT-4-A/Frontend",
+ "repo_id": 1110468072,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ICT-4-A/Frontend",
+  "databaseId": 1110468072,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "vscode Frontend",
+  "createdAt": "2025-12-05T08:35:26Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 69
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8a071cb2953c01bb654bf45bfc93a55dde295306"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1110468072/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69
+}

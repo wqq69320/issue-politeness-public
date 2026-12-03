@@ -1,0 +1,66 @@
+{
+ "repo": "TommyRadan/AlphaEngine",
+ "repo_id": 66215816,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "TommyRadan/AlphaEngine",
+  "databaseId": 66215816,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Cross-platform 3D graphics engine built in C++. Used for creating small games and simulations.",
+  "createdAt": "2016-08-21T19:07:07Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 193
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "computer-graphics"
+     }
+    },
+    {
+     "topic": {
+      "name": "game-engine"
+     }
+    },
+    {
+     "topic": {
+      "name": "opengl"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fa5bc1f335d87d597877032722bbfd770ff007a3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/66215816/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 160
+}

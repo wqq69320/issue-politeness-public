@@ -1,0 +1,50 @@
+{
+ "repo": "kinako-omiso/TURN-OFF",
+ "repo_id": 1332950755,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "kinako-omiso/TURN-OFF",
+  "databaseId": 1332950755,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-08-13T09:43:03Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 48
+  },
+  "primaryLanguage": {
+   "name": "GDScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ea00cd9fb6f3b32de19ca05905ad24c1a2e1730a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1332950755/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 48
+}

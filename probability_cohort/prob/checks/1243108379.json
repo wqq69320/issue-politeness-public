@@ -1,0 +1,101 @@
+{
+ "repo": "liminisapp/liminis-context-graph",
+ "repo_id": 1243108379,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "liminisapp/liminis-context-graph",
+  "databaseId": 1243108379,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Thin Rust knowledge-graph service over LadybugDB. Logical successor to the Python graphiti fork.",
+  "createdAt": "2026-05-19T03:55:30Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 431
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "context-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "embeddings"
+     }
+    },
+    {
+     "topic": {
+      "name": "graph-database"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphiti"
+     }
+    },
+    {
+     "topic": {
+      "name": "knowledge-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "kuzu"
+     }
+    },
+    {
+     "topic": {
+      "name": "ladybugdb"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "semantic-search"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "739643c5d61874a86de8aca6e682d9848841686e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1243108379/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 289
+}

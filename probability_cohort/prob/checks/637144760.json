@@ -1,0 +1,17 @@
+{
+ "repo": "sars-cov-2-variants/lineage-proposals",
+ "repo_id": 637144760,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "sars-cov-2-variants/lineage-proposals",
+  "exclude": true,
+  "reason": "Repository explicitly dedicated to scientific lineage proposals.",
+  "url": "https://github.com/sars-cov-2-variants/lineage-proposals",
+  "evidence_urls": [
+   "https://github.com/sars-cov-2-variants/lineage-proposals/issues/2354",
+   "https://github.com/sars-cov-2-variants/lineage-proposals/issues/3624",
+   "https://github.com/sars-cov-2-variants/lineage-proposals/issues/3623"
+  ]
+ }
+}

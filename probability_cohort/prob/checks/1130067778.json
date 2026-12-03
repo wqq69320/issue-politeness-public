@@ -1,0 +1,101 @@
+{
+ "repo": "andymai/gridfinity-layout-tool",
+ "repo_id": 1130067778,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 12,
+  "2026Q2": 59,
+  "2026Q3": 235
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "andymai/gridfinity-layout-tool",
+  "databaseId": 1130067778,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A web app to plan drawer layouts with Gridfinity, a modular storage system that you 3D print. Design bins, and export baseplates as STL, STEP, or 3MF.",
+  "createdAt": "2026-01-08T01:38:28Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 609
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "3d-printing"
+     }
+    },
+    {
+     "topic": {
+      "name": "gridfinity"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "pwa"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "drawer-organizer"
+     }
+    },
+    {
+     "topic": {
+      "name": "3d-visualization"
+     }
+    },
+    {
+     "topic": {
+      "name": "parametric-design"
+     }
+    },
+    {
+     "topic": {
+      "name": "playwright"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0961595eb454c99c456c90e7e79a5878c0af5540"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1130067778/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 510
+}

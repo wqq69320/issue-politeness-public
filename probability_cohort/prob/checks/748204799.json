@@ -1,0 +1,101 @@
+{
+ "repo": "worldbank/GeoE3",
+ "repo_id": 748204799,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "worldbank/GeoE3",
+  "databaseId": 748204799,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Geospatial Enabling Environments for Employment (GeoE3)",
+  "createdAt": "2024-01-25T13:51:48Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 302
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "gender"
+     }
+    },
+    {
+     "topic": {
+      "name": "worldbank"
+     }
+    },
+    {
+     "topic": {
+      "name": "worldbank-gost"
+     }
+    },
+    {
+     "topic": {
+      "name": "accessibility"
+     }
+    },
+    {
+     "topic": {
+      "name": "employment"
+     }
+    },
+    {
+     "topic": {
+      "name": "infrastructure"
+     }
+    },
+    {
+     "topic": {
+      "name": "jobs"
+     }
+    },
+    {
+     "topic": {
+      "name": "qgis-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "spatial"
+     }
+    },
+    {
+     "topic": {
+      "name": "spatial-barriers"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "62c391432605f53e71aa1bd1aea344ec6b9302ee"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/748204799/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 178
+}

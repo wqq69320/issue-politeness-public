@@ -1,0 +1,50 @@
+{
+ "repo": "ericfitz/tmi-ux",
+ "repo_id": 961685732,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ericfitz/tmi-ux",
+  "databaseId": 961685732,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "TMI-UX is a web application front end for threat model and data flow diagram editing, and is the front-end to the TMI API server.  It supports OAuth and OIDC and supports real-time simultaneous collaborative editing of data flow diagrams.",
+  "createdAt": "2025-04-07T02:08:39Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 548
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4bf7106a085adea5dca7fcfa8b14370d3cb6b873"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/961685732/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 258
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "tobeeyi/devops-capstone-project",
+ "repo_id": 1258776140,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tobeeyi/devops-capstone-project",
+  "databaseId": 1258776140,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-06-03T22:59:02Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "582951aa172fd82fd176730d4f3475e80eec8112"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1258776140/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

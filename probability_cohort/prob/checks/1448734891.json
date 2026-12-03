@@ -1,0 +1,46 @@
+{
+ "repo": "redpanda-data/community",
+ "repo_id": 1448734891,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 2,
+  "2025Q3": 1,
+  "2025Q4": 1,
+  "2026Q1": 6,
+  "2026Q2": 9,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "redpanda-data/community",
+  "databaseId": 1448734891,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Issues and discussions for Redpanda streaming, rpk and the Redpanda Operator",
+  "createdAt": "2026-11-06T20:49:26Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 196
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "116491cc52bb65a056ea637f1eca1bea427e7884"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1448734891/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46
+}

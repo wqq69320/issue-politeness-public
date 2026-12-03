@@ -1,0 +1,59 @@
+{
+ "repo": "vereis/blog-2",
+ "repo_id": 1108557206,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vereis/blog-2",
+  "databaseId": 1108557206,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-12-02T15:55:44Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 75
+  },
+  "primaryLanguage": {
+   "name": "Elixir"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "blog"
+     }
+    },
+    {
+     "topic": {
+      "name": "elixir"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3995c020cc21b35671c99c77d28d69363323ba41"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1108557206/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 75
+}

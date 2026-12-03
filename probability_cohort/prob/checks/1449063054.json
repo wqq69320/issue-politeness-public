@@ -1,0 +1,50 @@
+{
+ "repo": "automate-the-things/go-qrdb",
+ "repo_id": 1449063054,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "automate-the-things/go-qrdb",
+  "databaseId": 1449063054,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Standalone and raft replicated database server with mysql, postgres and etcd wire compatibility. Key/value, timeseries and vector database engines. Transparent in-transit and at-rest encryption.",
+  "createdAt": "2026-11-07T05:36:59Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1448
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "032ed3cd8fe27348019189753b930ac788871222"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1449063054/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 565
+}

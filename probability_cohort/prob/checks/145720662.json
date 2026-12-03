@@ -1,0 +1,388 @@
+{
+ "repo": "nhsuk/nhsuk-frontend",
+ "repo_id": 145720662,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 84,
+ "quarter_counts": {
+  "2025Q1": 13,
+  "2025Q2": 28,
+  "2025Q3": 10,
+  "2025Q4": 6,
+  "2026Q1": 6,
+  "2026Q2": 7,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1227,
+   "created_at": "2025-04-10T11:49:46Z"
+  },
+  {
+   "number": 2102,
+   "created_at": "2026-09-22T14:55:31Z"
+  },
+  {
+   "number": 1352,
+   "created_at": "2025-06-03T07:27:38Z"
+  },
+  {
+   "number": 1980,
+   "created_at": "2026-06-22T09:31:16Z"
+  },
+  {
+   "number": 1232,
+   "created_at": "2025-04-16T15:52:14Z"
+  },
+  {
+   "number": 2127,
+   "created_at": "2026-09-30T13:59:09Z"
+  },
+  {
+   "number": 1598,
+   "created_at": "2025-09-16T15:23:31Z"
+  },
+  {
+   "number": 2142,
+   "created_at": "2026-10-14T19:32:50Z"
+  },
+  {
+   "number": 1151,
+   "created_at": "2025-02-20T10:10:15Z"
+  },
+  {
+   "number": 1948,
+   "created_at": "2026-06-02T10:45:10Z"
+  },
+  {
+   "number": 1286,
+   "created_at": "2025-05-07T07:52:50Z"
+  },
+  {
+   "number": 1362,
+   "created_at": "2025-06-06T08:36:18Z"
+  },
+  {
+   "number": 2166,
+   "created_at": "2026-10-26T11:15:57Z"
+  },
+  {
+   "number": 2085,
+   "created_at": "2026-09-06T09:25:20Z"
+  },
+  {
+   "number": 1390,
+   "created_at": "2025-06-13T08:46:11Z"
+  },
+  {
+   "number": 1304,
+   "created_at": "2025-05-14T11:23:58Z"
+  },
+  {
+   "number": 1410,
+   "created_at": "2025-06-17T23:03:30Z"
+  },
+  {
+   "number": 1608,
+   "created_at": "2025-09-29T10:38:34Z"
+  },
+  {
+   "number": 1347,
+   "created_at": "2025-06-02T16:04:00Z"
+  },
+  {
+   "number": 1458,
+   "created_at": "2025-07-03T15:52:39Z"
+  },
+  {
+   "number": 1226,
+   "created_at": "2025-04-10T10:22:15Z"
+  },
+  {
+   "number": 1360,
+   "created_at": "2025-06-05T15:43:44Z"
+  },
+  {
+   "number": 1476,
+   "created_at": "2025-07-11T12:22:29Z"
+  },
+  {
+   "number": 1724,
+   "created_at": "2025-12-02T00:00:56Z"
+  },
+  {
+   "number": 1119,
+   "created_at": "2025-02-11T08:33:26Z"
+  },
+  {
+   "number": 1885,
+   "created_at": "2026-04-13T11:08:46Z"
+  },
+  {
+   "number": 1464,
+   "created_at": "2025-07-08T12:53:53Z"
+  },
+  {
+   "number": 1168,
+   "created_at": "2025-03-05T11:07:05Z"
+  },
+  {
+   "number": 1242,
+   "created_at": "2025-04-17T11:39:04Z"
+  },
+  {
+   "number": 1406,
+   "created_at": "2025-06-17T11:43:45Z"
+  },
+  {
+   "number": 1773,
+   "created_at": "2026-01-16T12:16:45Z"
+  },
+  {
+   "number": 2034,
+   "created_at": "2026-08-07T09:01:10Z"
+  },
+  {
+   "number": 1772,
+   "created_at": "2026-01-15T16:29:19Z"
+  },
+  {
+   "number": 1311,
+   "created_at": "2025-05-20T12:47:40Z"
+  },
+  {
+   "number": 1852,
+   "created_at": "2026-03-13T16:13:39Z"
+  },
+  {
+   "number": 1351,
+   "created_at": "2025-06-03T07:24:46Z"
+  },
+  {
+   "number": 1873,
+   "created_at": "2026-03-27T10:36:12Z"
+  },
+  {
+   "number": 1115,
+   "created_at": "2025-02-10T17:11:08Z"
+  },
+  {
+   "number": 1287,
+   "created_at": "2025-05-07T18:57:34Z"
+  },
+  {
+   "number": 1988,
+   "created_at": "2026-06-30T10:28:11Z"
+  },
+  {
+   "number": 1171,
+   "created_at": "2025-03-05T16:35:24Z"
+  },
+  {
+   "number": 1573,
+   "created_at": "2025-09-12T08:18:01Z"
+  },
+  {
+   "number": 1799,
+   "created_at": "2026-02-10T09:35:01Z"
+  },
+  {
+   "number": 1407,
+   "created_at": "2025-06-17T11:44:41Z"
+  },
+  {
+   "number": 1127,
+   "created_at": "2025-02-11T16:41:12Z"
+  },
+  {
+   "number": 2079,
+   "created_at": "2026-09-01T10:07:59Z"
+  },
+  {
+   "number": 1100,
+   "created_at": "2025-01-13T12:30:23Z"
+  },
+  {
+   "number": 1169,
+   "created_at": "2025-03-05T13:20:05Z"
+  },
+  {
+   "number": 1099,
+   "created_at": "2025-01-13T11:49:38Z"
+  },
+  {
+   "number": 2113,
+   "created_at": "2026-09-24T12:01:06Z"
+  },
+  {
+   "number": 1619,
+   "created_at": "2025-10-13T13:35:06Z"
+  },
+  {
+   "number": 1566,
+   "created_at": "2025-09-05T08:54:47Z"
+  },
+  {
+   "number": 1237,
+   "created_at": "2025-04-17T11:20:37Z"
+  },
+  {
+   "number": 1153,
+   "created_at": "2025-02-21T10:40:30Z"
+  },
+  {
+   "number": 1097,
+   "created_at": "2025-01-10T03:19:59Z"
+  },
+  {
+   "number": 1650,
+   "created_at": "2025-10-28T15:12:15Z"
+  },
+  {
+   "number": 2130,
+   "created_at": "2026-10-01T14:23:50Z"
+  },
+  {
+   "number": 1800,
+   "created_at": "2026-02-10T14:18:54Z"
+  },
+  {
+   "number": 1397,
+   "created_at": "2025-06-13T11:29:54Z"
+  },
+  {
+   "number": 1117,
+   "created_at": "2025-02-11T08:04:46Z"
+  },
+  {
+   "number": 1270,
+   "created_at": "2025-04-29T10:03:54Z"
+  },
+  {
+   "number": 1236,
+   "created_at": "2025-04-17T11:13:28Z"
+  },
+  {
+   "number": 2114,
+   "created_at": "2026-09-24T12:12:57Z"
+  },
+  {
+   "number": 1235,
+   "created_at": "2025-04-17T11:07:53Z"
+  },
+  {
+   "number": 1238,
+   "created_at": "2025-04-17T11:24:36Z"
+  },
+  {
+   "number": 1557,
+   "created_at": "2025-09-02T09:07:58Z"
+  },
+  {
+   "number": 1735,
+   "created_at": "2025-12-08T14:55:18Z"
+  },
+  {
+   "number": 1208,
+   "created_at": "2025-04-03T11:53:24Z"
+  },
+  {
+   "number": 1535,
+   "created_at": "2025-08-14T14:40:49Z"
+  },
+  {
+   "number": 1924,
+   "created_at": "2026-05-22T11:53:38Z"
+  },
+  {
+   "number": 2092,
+   "created_at": "2026-09-10T16:53:06Z"
+  },
+  {
+   "number": 1146,
+   "created_at": "2025-02-18T15:39:43Z"
+  },
+  {
+   "number": 1372,
+   "created_at": "2025-06-10T15:41:30Z"
+  },
+  {
+   "number": 2076,
+   "created_at": "2026-08-26T14:01:10Z"
+  },
+  {
+   "number": 1882,
+   "created_at": "2026-04-10T09:13:49Z"
+  },
+  {
+   "number": 1665,
+   "created_at": "2025-11-03T12:45:45Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2026-07-02T12:34:47Z"
+  },
+  {
+   "number": 1357,
+   "created_at": "2025-06-04T12:26:03Z"
+  },
+  {
+   "number": 1348,
+   "created_at": "2025-06-02T16:10:43Z"
+  },
+  {
+   "number": 1461,
+   "created_at": "2025-07-04T11:04:47Z"
+  },
+  {
+   "number": 2066,
+   "created_at": "2026-08-21T11:15:55Z"
+  },
+  {
+   "number": 1632,
+   "created_at": "2025-10-20T12:01:48Z"
+  },
+  {
+   "number": 1887,
+   "created_at": "2026-04-14T11:01:22Z"
+  },
+  {
+   "number": 1345,
+   "created_at": "2025-06-02T10:19:46Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 145720662,
+  "nameWithOwner": "nhsuk/nhsuk-frontend",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-08-22T14:29:13Z",
+  "description": "NHS.UK frontend contains the code you need to start building user interfaces for NHS websites and services.",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3a902221e038a462c940071d63e0b0e48d6e1128"
+   }
+  },
+  "recent": {
+   "totalCount": 160
+  }
+ },
+ "frame_path": "screen-cache-v1/145720662/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 109,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

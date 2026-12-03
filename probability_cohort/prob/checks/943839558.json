@@ -1,0 +1,81 @@
+{
+ "repo": "Driolar/SoccerTheory-Pharo",
+ "repo_id": 943839558,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Driolar/SoccerTheory-Pharo",
+  "databaseId": 943839558,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Software application to visualize the Theory of Soccer. It is written in Pharo.",
+  "createdAt": "2025-03-06T10:55:52Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 56
+  },
+  "primaryLanguage": {
+   "name": "Smalltalk"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "pharo"
+     }
+    },
+    {
+     "topic": {
+      "name": "2d"
+     }
+    },
+    {
+     "topic": {
+      "name": "soccer"
+     }
+    },
+    {
+     "topic": {
+      "name": "strategy"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphics"
+     }
+    },
+    {
+     "topic": {
+      "name": "smalltalk"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5e76c7f47c69258003ba140ae7e06082ed62e39a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/943839558/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 56
+}

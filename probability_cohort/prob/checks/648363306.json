@@ -1,0 +1,48 @@
+{
+ "repo": "playbenny/benny",
+ "repo_id": 648363306,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 648363306,
+  "nameWithOwner": "playbenny/benny",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-06-01T19:53:04Z",
+  "description": "a live music environment",
+  "primaryLanguage": {
+   "name": "Max"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dba73ad87089e4a250466e83774a5cf2586247f4"
+   }
+  },
+  "recent": {
+   "totalCount": 471
+  }
+ },
+ "frame_path": "screen-cache-v1/648363306/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

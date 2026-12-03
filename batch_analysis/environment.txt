@@ -1,0 +1,14 @@
+numpy==2.2.0
+pandas==2.2.3
+scipy==1.15.2
+statsmodels==0.15.0
+matplotlib==3.9.3
+threadpoolctl==3.6.0
+scikit-learn==1.6.1
+spacy==3.8.11
+en-core-web-sm==3.8.0
+convokit==5.0.0
+vaderSentiment==3.3.2
+pyarrow==26.0.1
+joblib==1.5.0
+PyYAML==6.0.2

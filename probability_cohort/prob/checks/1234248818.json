@@ -1,0 +1,76 @@
+{
+ "repo": "ElJijuna/code-languages",
+ "repo_id": 1234248818,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ElJijuna/code-languages",
+  "databaseId": 1234248818,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Typed, zero-dependency metadata for programming languages: names, versions, extensions, logos, i18n, detection helpers, and lazy-loadable API for developer tools, docs, IDEs, and code analysis workflows.",
+  "createdAt": "2026-05-09T23:54:27Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 461
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "api"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-lang"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-language-detector"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2a6c57d107971d1c9007bee91db1641b0c38b2cb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1234248818/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 384
+}

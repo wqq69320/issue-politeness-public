@@ -1,0 +1,50 @@
+{
+ "repo": "tomio2480/techbook-template",
+ "repo_id": 1122796569,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tomio2480/techbook-template",
+  "databaseId": 1122796569,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Vivliostyle を使用した技術書自動組版テンプレート",
+  "createdAt": "2025-12-25T14:28:30Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 78
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7c185e834415e6bf80f0a47eb13f9aa0e8f66af5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1122796569/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 77
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "arzoo0511/ecoplay",
+ "repo_id": 1097361286,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 86,
+  "2026Q3": 21
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "arzoo0511/ecoplay",
+  "databaseId": 1097361286,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "gamified platform for environment study",
+  "createdAt": "2025-11-16T02:51:57Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 133
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "639f3ea3cd96cb16149fbc35275e79c851f731cc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1097361286/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 133
+}

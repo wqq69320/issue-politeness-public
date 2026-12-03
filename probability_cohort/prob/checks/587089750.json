@@ -1,0 +1,89 @@
+{
+ "repo": "stdlib-js/google-summer-of-code",
+ "repo_id": 587089750,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 18,
+  "2025Q2": 22,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 36,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "stdlib-js/google-summer-of-code",
+  "databaseId": 587089750,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Google Summer of Code resources.",
+  "createdAt": "2023-01-09T23:42:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 195
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "gsoc"
+     }
+    },
+    {
+     "topic": {
+      "name": "summerofcode"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "mathematics"
+     }
+    },
+    {
+     "topic": {
+      "name": "nodejs"
+     }
+    },
+    {
+     "topic": {
+      "name": "scientific-computing"
+     }
+    },
+    {
+     "topic": {
+      "name": "statistics"
+     }
+    },
+    {
+     "topic": {
+      "name": "stdlib"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "211af879c695e503b224713b7c80889a9166cbd1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/587089750/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

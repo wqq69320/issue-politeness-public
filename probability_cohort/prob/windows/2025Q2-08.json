@@ -1,0 +1,140 @@
+{
+ "window": {
+  "window_id": "2025Q2-08",
+  "stratum": "2025Q2",
+  "offset_minute": 116922,
+  "start": "2025-06-21T04:42:00Z",
+  "end_exclusive": "2025-06-21T04:43:00Z"
+ },
+ "rows": [
+  {
+   "repo": "soeasyjx/mylibrary",
+   "number": 2006,
+   "issue_id": 3164754818,
+   "created_at": "2025-06-21T04:42:00Z"
+  },
+  {
+   "repo": "holidayfhd/myVue",
+   "number": 1879,
+   "issue_id": 3164754817,
+   "created_at": "2025-06-21T04:42:00Z"
+  },
+  {
+   "repo": "lishoulong/blog2",
+   "number": 2026,
+   "issue_id": 3164754831,
+   "created_at": "2025-06-21T04:42:01Z"
+  },
+  {
+   "repo": "DanielMera24/LabWebSpaMeraDaniel",
+   "number": 3,
+   "issue_id": 3164754853,
+   "created_at": "2025-06-21T04:42:04Z"
+  },
+  {
+   "repo": "CherryHQ/cherry-studio",
+   "number": 7428,
+   "issue_id": 3164754887,
+   "created_at": "2025-06-21T04:42:06Z"
+  },
+  {
+   "repo": "tradingview/lightweight-charts",
+   "number": 1908,
+   "issue_id": 3164754878,
+   "created_at": "2025-06-21T04:42:06Z"
+  },
+  {
+   "repo": "manveer-kaur0/DesktopApp1",
+   "number": 1,
+   "issue_id": 3164755067,
+   "created_at": "2025-06-21T04:42:12Z"
+  },
+  {
+   "repo": "emdeh/systems-and-risk-management",
+   "number": 1,
+   "issue_id": 3164755068,
+   "created_at": "2025-06-21T04:42:13Z"
+  },
+  {
+   "repo": "EPA-Ireland-Updates-Unofficial/epa_ireland_scraper",
+   "number": 1014,
+   "issue_id": 3164755089,
+   "created_at": "2025-06-21T04:42:15Z"
+  },
+  {
+   "repo": "google/xls",
+   "number": 2448,
+   "issue_id": 3164755156,
+   "created_at": "2025-06-21T04:42:24Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 16034,
+   "issue_id": 3164755167,
+   "created_at": "2025-06-21T04:42:24Z"
+  },
+  {
+   "repo": "woowacourse-teams/2024-chongdae-market",
+   "number": 771,
+   "issue_id": 3164755247,
+   "created_at": "2025-06-21T04:42:36Z"
+  },
+  {
+   "repo": "CaffeineMC/sodium",
+   "number": 3168,
+   "issue_id": 3164755283,
+   "created_at": "2025-06-21T04:42:39Z"
+  },
+  {
+   "repo": "desmondortr/Hcbsbd",
+   "number": 3,
+   "issue_id": 3164755307,
+   "created_at": "2025-06-21T04:42:41Z"
+  },
+  {
+   "repo": "tallstackui/tallstackui",
+   "number": 1025,
+   "issue_id": 3164755347,
+   "created_at": "2025-06-21T04:42:45Z"
+  },
+  {
+   "repo": "brandon-rhodes/pyephem",
+   "number": 289,
+   "issue_id": 3164755369,
+   "created_at": "2025-06-21T04:42:48Z"
+  },
+  {
+   "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+   "number": 123561,
+   "issue_id": 3164755380,
+   "created_at": "2025-06-21T04:42:49Z"
+  },
+  {
+   "repo": "APPisode-Dev/run-or-not",
+   "number": 82,
+   "issue_id": 3164755393,
+   "created_at": "2025-06-21T04:42:50Z"
+  },
+  {
+   "repo": "Perry2004/AI-OOTD",
+   "number": 11,
+   "issue_id": 3164755399,
+   "created_at": "2025-06-21T04:42:51Z"
+  },
+  {
+   "repo": "DanielMera24/LabWebSpaMeraDaniel",
+   "number": 4,
+   "issue_id": 3164755445,
+   "created_at": "2025-06-21T04:42:58Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-06-21T04:42:00Z",
+   "end_exclusive": "2025-06-21T04:43:00Z",
+   "total_count": 20,
+   "incomplete_results": false,
+   "enumerated": 20
+  }
+ ]
+}

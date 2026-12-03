@@ -1,0 +1,48 @@
+{
+ "repo": "jeffblankenburg/collectyourcards.com",
+ "repo_id": 1040348572,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jeffblankenburg/collectyourcards.com",
+  "databaseId": 1040348572,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-08-18T20:52:28Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 96
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "35705a2cb7f77376d217cd832d2a867942710180"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1040348572/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 96
+}

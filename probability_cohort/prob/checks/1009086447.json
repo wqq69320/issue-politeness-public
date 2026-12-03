@@ -1,0 +1,17 @@
+{
+ "repo": "pbarriat/elic-status",
+ "repo_id": 1009086447,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "pbarriat/elic-status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/pbarriat/elic-status",
+  "evidence_urls": [
+   "https://github.com/pbarriat/elic-status/issues/940",
+   "https://github.com/pbarriat/elic-status/issues/941",
+   "https://github.com/pbarriat/elic-status/issues/4620"
+  ]
+ }
+}

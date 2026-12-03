@@ -1,0 +1,18 @@
+{
+ "repo": "flowarp/containers",
+ "repo_id": 611285145,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "flowarp/containers",
+  "exclude": true,
+  "reason": "Recurring Renovate dashboards in a container synchronization repository.",
+  "url": "https://github.com/flowarp/containers",
+  "evidence_urls": [
+   "https://github.com/flowarp/containers/issues/22498",
+   "https://github.com/flowarp/containers/issues/46393",
+   "https://github.com/flowarp/containers/issues/46390"
+  ]
+ },
+ "frame_path": "screen-cache-v1/611285145/inventory.json"
+}

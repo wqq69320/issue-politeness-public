@@ -1,0 +1,48 @@
+{
+ "repo": "tact-lang/create-tact",
+ "repo_id": 968013325,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 10,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 968013325,
+  "nameWithOwner": "tact-lang/create-tact",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-17T11:08:11Z",
+  "description": "Template for simple Tact project",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a6590aea833c9715b91ae21c82cb8a0a6f5ab210"
+   }
+  },
+  "recent": {
+   "totalCount": 19
+  }
+ },
+ "frame_path": "screen-cache-v1/968013325/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 19
+}

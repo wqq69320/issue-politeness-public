@@ -1,0 +1,50 @@
+{
+ "repo": "blackwhitehere/acme-portal-sdk",
+ "repo_id": 969160135,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "blackwhitehere/acme-portal-sdk",
+  "databaseId": 969160135,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "acme-portal-sdk helps to manage deployments for applications that implement \"flows\" (Jobs/DAGs/Workflows). It's intended to be used with acme-portal VSCode extension.",
+  "createdAt": "2025-04-19T14:23:12Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 20
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "976a969627ef10f8512740ffcddeec4f2feb7584"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/969160135/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 20
+}

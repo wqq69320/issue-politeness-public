@@ -1,0 +1,46 @@
+{
+ "repo": "4nswer-me/RetroGPT",
+ "repo_id": 902057143,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 902057143,
+  "nameWithOwner": "4nswer-me/RetroGPT",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-12-11T20:28:30Z",
+  "description": "Source code for retrogpt.xyz",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7b4e3625d0c6e03bcc23f6a508ea7c3bcbddea2b"
+   }
+  },
+  "recent": {
+   "totalCount": 68
+  }
+ },
+ "frame_path": "screen-cache-v1/902057143/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 68
+}

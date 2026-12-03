@@ -1,0 +1,304 @@
+{
+ "repo": "WordPress/two-factor",
+ "repo_id": 25655458,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-2.0",
+ "N_eligible": 56,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 5,
+  "2025Q3": 3,
+  "2025Q4": 8,
+  "2026Q1": 11,
+  "2026Q2": 4,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 953,
+   "created_at": "2026-08-09T23:33:27Z"
+  },
+  {
+   "number": 1014,
+   "created_at": "2026-10-02T20:24:41Z"
+  },
+  {
+   "number": 944,
+   "created_at": "2026-07-23T21:50:27Z"
+  },
+  {
+   "number": 883,
+   "created_at": "2026-04-25T02:10:53Z"
+  },
+  {
+   "number": 678,
+   "created_at": "2025-04-16T08:18:38Z"
+  },
+  {
+   "number": 934,
+   "created_at": "2026-07-22T23:12:58Z"
+  },
+  {
+   "number": 898,
+   "created_at": "2026-06-07T21:23:17Z"
+  },
+  {
+   "number": 957,
+   "created_at": "2026-08-10T04:08:11Z"
+  },
+  {
+   "number": 726,
+   "created_at": "2025-12-06T13:47:12Z"
+  },
+  {
+   "number": 847,
+   "created_at": "2026-03-23T03:09:35Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2025-02-13T11:09:26Z"
+  },
+  {
+   "number": 731,
+   "created_at": "2025-12-10T18:04:08Z"
+  },
+  {
+   "number": 937,
+   "created_at": "2026-07-23T00:13:24Z"
+  },
+  {
+   "number": 718,
+   "created_at": "2025-09-15T18:04:58Z"
+  },
+  {
+   "number": 682,
+   "created_at": "2025-04-24T15:58:36Z"
+  },
+  {
+   "number": 710,
+   "created_at": "2025-07-29T16:00:08Z"
+  },
+  {
+   "number": 672,
+   "created_at": "2025-03-11T14:30:46Z"
+  },
+  {
+   "number": 978,
+   "created_at": "2026-09-09T14:27:20Z"
+  },
+  {
+   "number": 783,
+   "created_at": "2026-02-09T17:28:50Z"
+  },
+  {
+   "number": 796,
+   "created_at": "2026-02-16T19:54:11Z"
+  },
+  {
+   "number": 662,
+   "created_at": "2025-01-15T07:21:38Z"
+  },
+  {
+   "number": 954,
+   "created_at": "2026-08-09T23:34:41Z"
+  },
+  {
+   "number": 795,
+   "created_at": "2026-02-15T07:40:40Z"
+  },
+  {
+   "number": 704,
+   "created_at": "2025-07-06T16:12:14Z"
+  },
+  {
+   "number": 827,
+   "created_at": "2026-03-11T04:00:15Z"
+  },
+  {
+   "number": 811,
+   "created_at": "2026-02-24T04:05:20Z"
+  },
+  {
+   "number": 722,
+   "created_at": "2025-11-07T18:08:59Z"
+  },
+  {
+   "number": 1012,
+   "created_at": "2026-10-02T07:18:58Z"
+  },
+  {
+   "number": 680,
+   "created_at": "2025-04-22T18:40:44Z"
+  },
+  {
+   "number": 860,
+   "created_at": "2026-03-29T01:03:17Z"
+  },
+  {
+   "number": 743,
+   "created_at": "2025-12-22T09:09:56Z"
+  },
+  {
+   "number": 945,
+   "created_at": "2026-07-25T17:08:36Z"
+  },
+  {
+   "number": 723,
+   "created_at": "2025-11-13T19:33:45Z"
+  },
+  {
+   "number": 671,
+   "created_at": "2025-02-26T14:40:41Z"
+  },
+  {
+   "number": 943,
+   "created_at": "2026-07-23T21:50:27Z"
+  },
+  {
+   "number": 732,
+   "created_at": "2025-12-10T18:13:32Z"
+  },
+  {
+   "number": 1022,
+   "created_at": "2026-10-09T07:33:10Z"
+  },
+  {
+   "number": 894,
+   "created_at": "2026-05-20T13:05:20Z"
+  },
+  {
+   "number": 956,
+   "created_at": "2026-08-10T03:30:09Z"
+  },
+  {
+   "number": 918,
+   "created_at": "2026-07-03T04:20:44Z"
+  },
+  {
+   "number": 959,
+   "created_at": "2026-08-13T06:48:35Z"
+  },
+  {
+   "number": 919,
+   "created_at": "2026-07-03T04:20:58Z"
+  },
+  {
+   "number": 941,
+   "created_at": "2026-07-23T19:12:29Z"
+  },
+  {
+   "number": 747,
+   "created_at": "2026-01-07T08:55:25Z"
+  },
+  {
+   "number": 670,
+   "created_at": "2025-02-14T17:59:22Z"
+  },
+  {
+   "number": 871,
+   "created_at": "2026-04-07T09:36:25Z"
+  },
+  {
+   "number": 855,
+   "created_at": "2026-03-28T06:43:47Z"
+  },
+  {
+   "number": 727,
+   "created_at": "2025-12-09T12:19:56Z"
+  },
+  {
+   "number": 936,
+   "created_at": "2026-07-22T23:40:20Z"
+  },
+  {
+   "number": 693,
+   "created_at": "2025-06-05T13:05:29Z"
+  },
+  {
+   "number": 920,
+   "created_at": "2026-07-03T04:21:14Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2025-04-23T14:06:56Z"
+  },
+  {
+   "number": 797,
+   "created_at": "2026-02-16T19:54:40Z"
+  },
+  {
+   "number": 1008,
+   "created_at": "2026-09-29T06:53:40Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2026-02-17T19:59:15Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2025-12-10T11:36:47Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "WordPress/two-factor",
+  "databaseId": 25655458,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Two-Factor Authentication for WordPress.",
+  "createdAt": "2014-10-23T20:03:04Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 401
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "wordpress-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "totp"
+     }
+    },
+    {
+     "topic": {
+      "name": "2fa"
+     }
+    },
+    {
+     "topic": {
+      "name": "authentication"
+     }
+    },
+    {
+     "topic": {
+      "name": "wordpress"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fc403e7e40a30cd238872d499b804539fb98ec19"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/25655458/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 101,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

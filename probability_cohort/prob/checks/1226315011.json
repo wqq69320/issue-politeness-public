@@ -1,0 +1,101 @@
+{
+ "repo": "gnana997/periscope",
+ "repo_id": 1226315011,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gnana997/periscope",
+  "databaseId": 1226315011,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Self-hosted multi-cluster Kubernetes console for EKS. Keyless Pod Identity / IRSA, OIDC auth + human impersonation, structured audit logs, live SSE views, schema-aware editor, Helm + Karpenter + AWS Access insights (v1.1). Single binary, no static credentials.",
+  "createdAt": "2026-05-01T08:27:26Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 99
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "go"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "k8s"
+     }
+    },
+    {
+     "topic": {
+      "name": "oidc"
+     }
+    },
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "v1"
+     }
+    },
+    {
+     "topic": {
+      "name": "audit-log"
+     }
+    },
+    {
+     "topic": {
+      "name": "eks"
+     }
+    },
+    {
+     "topic": {
+      "name": "helm"
+     }
+    },
+    {
+     "topic": {
+      "name": "irsa"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d401ba18934979e3e9fe89ddf2997cfc9bebf5f9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1226315011/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 99
+}

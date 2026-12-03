@@ -1,0 +1,48 @@
+{
+ "repo": "vdslab/theme2025-eucalyptus",
+ "repo_id": 975273871,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vdslab/theme2025-eucalyptus",
+  "databaseId": 975273871,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-04-30T03:59:09Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 42
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "868597772d9cc62b658ab880b6d25f3993fcde6d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/975273871/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 42
+}

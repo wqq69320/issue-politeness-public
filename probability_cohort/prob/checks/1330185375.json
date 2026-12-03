@@ -1,0 +1,50 @@
+{
+ "repo": "puj-course/FIS_2630_1204_G2",
+ "repo_id": 1330185375,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "puj-course/FIS_2630_1204_G2",
+  "databaseId": 1330185375,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GASTROFLOW",
+  "createdAt": "2026-08-10T19:36:17Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 304
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8d440be3a1a8005d790b121ec72d79670603ad57"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1330185375/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 253
+}

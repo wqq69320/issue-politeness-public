@@ -1,0 +1,101 @@
+{
+ "repo": "mloda-ai/mloda",
+ "repo_id": 912112456,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 1,
+  "2025Q3": 3,
+  "2025Q4": 16,
+  "2026Q1": 20,
+  "2026Q2": 147,
+  "2026Q3": 598
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mloda-ai/mloda",
+  "databaseId": 912112456,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "mloda.ai - Open Data Access for AI and ML. Plugin-based. Traceable. Framework-agnostic.",
+  "createdAt": "2025-01-04T16:31:21Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1561
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "community-driven"
+     }
+    },
+    {
+     "topic": {
+      "name": "context-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "feature-engineering"
+     }
+    },
+    {
+     "topic": {
+      "name": "plugin-framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-access"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-pipeline"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "mlops"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1f34ef33c79e07c22aa68dcd728d68cdaa3e64f8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/912112456/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1150
+}

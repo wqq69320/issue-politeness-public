@@ -1,0 +1,101 @@
+{
+ "repo": "hugimuni-labs/brnrd",
+ "repo_id": 1194527686,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "hugimuni-labs/brnrd",
+  "databaseId": 1194527686,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A persistent, reachable resident behind Claude Code, Codex, Grok Build, steer it from Telegram/GitHub/WhatsApp, it keeps working while you're away. It opened >1K PRs on this repo. Self-hosted, $12 hosted.",
+  "createdAt": "2026-03-28T13:32:44Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 807
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agentic-coding"
+     }
+    },
+    {
+     "topic": {
+      "name": "agentic-coding-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "anthropic"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "autonomous-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli-automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "coding-agent"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "445c216ccb83e196bc98e9aea1a7fcf9e6412625"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1194527686/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 757
+}

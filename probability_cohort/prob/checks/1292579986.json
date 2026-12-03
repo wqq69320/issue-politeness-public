@@ -1,0 +1,50 @@
+{
+ "repo": "nvergez/orchestrator",
+ "repo_id": 1292579986,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nvergez/orchestrator",
+  "databaseId": 1292579986,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Slack AI coding agent orchestrator",
+  "createdAt": "2026-07-07T16:39:50Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 58
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "951be3d76eb47189618b15b17a726836a58c957a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1292579986/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 58
+}

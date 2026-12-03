@@ -1,0 +1,101 @@
+{
+ "repo": "jin-bo/agentao",
+ "repo_id": 1154071796,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jin-bo/agentao",
+  "databaseId": 1154071796,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Local-first, governed AI agent runtime for Python — embed it in your app, or run it as a CLI or ACP server. Permissions, MCP, memory and audit replay built in.",
+  "createdAt": "2026-02-10T01:30:42Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 91
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "acp"
+     }
+    },
+    {
+     "topic": {
+      "name": "agent-framework"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "local-first"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "model-context-protocol"
+     }
+    },
+    {
+     "topic": {
+      "name": "openai-compatible"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "feb5b3e1c15e4a979cc479c827968b85febde5c4"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1154071796/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 70
+}

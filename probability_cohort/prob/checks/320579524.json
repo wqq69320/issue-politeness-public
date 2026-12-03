@@ -1,0 +1,465 @@
+{
+ "repo": "thomaspoignant/go-feature-flag",
+ "repo_id": 320579524,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 90,
+ "quarter_counts": {
+  "2025Q1": 11,
+  "2025Q2": 5,
+  "2025Q3": 14,
+  "2025Q4": 18,
+  "2026Q1": 14,
+  "2026Q2": 7,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 4133,
+   "created_at": "2025-10-20T10:59:19Z"
+  },
+  {
+   "number": 4320,
+   "created_at": "2025-11-19T16:18:06Z"
+  },
+  {
+   "number": 3106,
+   "created_at": "2025-02-20T16:15:07Z"
+  },
+  {
+   "number": 4736,
+   "created_at": "2026-02-02T16:21:01Z"
+  },
+  {
+   "number": 4330,
+   "created_at": "2025-11-20T06:14:21Z"
+  },
+  {
+   "number": 3876,
+   "created_at": "2025-09-09T18:34:35Z"
+  },
+  {
+   "number": 6301,
+   "created_at": "2026-10-20T15:19:20Z"
+  },
+  {
+   "number": 3307,
+   "created_at": "2025-04-12T07:25:24Z"
+  },
+  {
+   "number": 4067,
+   "created_at": "2025-10-13T12:47:46Z"
+  },
+  {
+   "number": 4629,
+   "created_at": "2026-01-14T10:39:03Z"
+  },
+  {
+   "number": 4711,
+   "created_at": "2026-01-27T16:31:35Z"
+  },
+  {
+   "number": 4569,
+   "created_at": "2026-01-04T02:01:40Z"
+  },
+  {
+   "number": 3848,
+   "created_at": "2025-09-04T18:20:29Z"
+  },
+  {
+   "number": 6101,
+   "created_at": "2026-09-24T20:25:31Z"
+  },
+  {
+   "number": 4843,
+   "created_at": "2026-02-18T12:13:44Z"
+  },
+  {
+   "number": 4139,
+   "created_at": "2025-10-26T03:40:04Z"
+  },
+  {
+   "number": 4319,
+   "created_at": "2025-11-19T15:51:16Z"
+  },
+  {
+   "number": 5635,
+   "created_at": "2026-07-16T15:38:21Z"
+  },
+  {
+   "number": 3203,
+   "created_at": "2025-03-13T00:41:40Z"
+  },
+  {
+   "number": 3740,
+   "created_at": "2025-08-05T19:56:01Z"
+  },
+  {
+   "number": 3108,
+   "created_at": "2025-02-21T10:17:12Z"
+  },
+  {
+   "number": 6292,
+   "created_at": "2026-10-19T16:13:14Z"
+  },
+  {
+   "number": 3208,
+   "created_at": "2025-03-15T09:08:31Z"
+  },
+  {
+   "number": 3366,
+   "created_at": "2025-04-25T09:18:52Z"
+  },
+  {
+   "number": 4024,
+   "created_at": "2025-10-06T07:10:10Z"
+  },
+  {
+   "number": 6352,
+   "created_at": "2026-10-26T18:19:13Z"
+  },
+  {
+   "number": 6117,
+   "created_at": "2026-09-25T13:03:28Z"
+  },
+  {
+   "number": 4023,
+   "created_at": "2025-10-06T07:01:55Z"
+  },
+  {
+   "number": 5133,
+   "created_at": "2026-04-18T15:05:22Z"
+  },
+  {
+   "number": 4346,
+   "created_at": "2025-11-21T02:30:44Z"
+  },
+  {
+   "number": 4697,
+   "created_at": "2026-01-23T16:10:20Z"
+  },
+  {
+   "number": 4392,
+   "created_at": "2025-12-02T14:06:32Z"
+  },
+  {
+   "number": 6308,
+   "created_at": "2026-10-21T08:41:35Z"
+  },
+  {
+   "number": 5144,
+   "created_at": "2026-04-23T16:06:05Z"
+  },
+  {
+   "number": 3617,
+   "created_at": "2025-07-04T18:32:50Z"
+  },
+  {
+   "number": 3074,
+   "created_at": "2025-02-12T10:02:14Z"
+  },
+  {
+   "number": 3447,
+   "created_at": "2025-05-23T06:12:25Z"
+  },
+  {
+   "number": 6171,
+   "created_at": "2026-10-02T19:11:44Z"
+  },
+  {
+   "number": 3659,
+   "created_at": "2025-07-18T10:35:54Z"
+  },
+  {
+   "number": 6351,
+   "created_at": "2026-10-26T17:35:04Z"
+  },
+  {
+   "number": 4201,
+   "created_at": "2025-11-01T07:16:03Z"
+  },
+  {
+   "number": 5463,
+   "created_at": "2026-06-16T09:44:22Z"
+  },
+  {
+   "number": 6269,
+   "created_at": "2026-10-18T21:12:25Z"
+  },
+  {
+   "number": 5426,
+   "created_at": "2026-06-11T20:51:39Z"
+  },
+  {
+   "number": 5135,
+   "created_at": "2026-04-20T14:54:49Z"
+  },
+  {
+   "number": 6169,
+   "created_at": "2026-10-02T16:18:20Z"
+  },
+  {
+   "number": 5651,
+   "created_at": "2026-07-17T07:08:38Z"
+  },
+  {
+   "number": 3391,
+   "created_at": "2025-05-02T17:41:02Z"
+  },
+  {
+   "number": 3955,
+   "created_at": "2025-09-22T14:48:11Z"
+  },
+  {
+   "number": 5671,
+   "created_at": "2026-07-22T06:03:31Z"
+  },
+  {
+   "number": 6338,
+   "created_at": "2026-10-24T09:15:55Z"
+  },
+  {
+   "number": 5020,
+   "created_at": "2026-03-23T12:03:19Z"
+  },
+  {
+   "number": 5198,
+   "created_at": "2026-04-29T13:52:10Z"
+  },
+  {
+   "number": 6299,
+   "created_at": "2026-10-20T13:24:01Z"
+  },
+  {
+   "number": 4506,
+   "created_at": "2025-12-16T09:27:03Z"
+  },
+  {
+   "number": 3280,
+   "created_at": "2025-04-04T06:40:23Z"
+  },
+  {
+   "number": 3042,
+   "created_at": "2025-02-06T14:18:27Z"
+  },
+  {
+   "number": 4341,
+   "created_at": "2025-11-21T00:21:38Z"
+  },
+  {
+   "number": 4835,
+   "created_at": "2026-02-16T12:51:57Z"
+  },
+  {
+   "number": 4266,
+   "created_at": "2025-11-06T11:38:01Z"
+  },
+  {
+   "number": 4673,
+   "created_at": "2026-01-20T14:52:02Z"
+  },
+  {
+   "number": 3654,
+   "created_at": "2025-07-15T05:33:56Z"
+  },
+  {
+   "number": 6291,
+   "created_at": "2026-10-19T16:02:49Z"
+  },
+  {
+   "number": 4785,
+   "created_at": "2026-02-10T11:23:06Z"
+  },
+  {
+   "number": 4700,
+   "created_at": "2026-01-23T17:03:02Z"
+  },
+  {
+   "number": 4288,
+   "created_at": "2025-11-11T13:52:28Z"
+  },
+  {
+   "number": 3606,
+   "created_at": "2025-07-01T12:42:15Z"
+  },
+  {
+   "number": 5675,
+   "created_at": "2026-07-23T12:45:31Z"
+  },
+  {
+   "number": 3140,
+   "created_at": "2025-02-24T07:36:09Z"
+  },
+  {
+   "number": 3660,
+   "created_at": "2025-07-18T16:27:25Z"
+  },
+  {
+   "number": 3207,
+   "created_at": "2025-03-13T16:03:35Z"
+  },
+  {
+   "number": 5321,
+   "created_at": "2026-05-23T09:31:36Z"
+  },
+  {
+   "number": 4842,
+   "created_at": "2026-02-18T10:35:06Z"
+  },
+  {
+   "number": 5855,
+   "created_at": "2026-08-17T13:32:05Z"
+  },
+  {
+   "number": 4910,
+   "created_at": "2026-03-03T07:53:02Z"
+  },
+  {
+   "number": 4265,
+   "created_at": "2025-11-06T07:21:03Z"
+  },
+  {
+   "number": 4387,
+   "created_at": "2025-12-01T16:19:12Z"
+  },
+  {
+   "number": 3737,
+   "created_at": "2025-08-04T13:05:06Z"
+  },
+  {
+   "number": 3228,
+   "created_at": "2025-03-17T17:25:36Z"
+  },
+  {
+   "number": 6336,
+   "created_at": "2026-10-23T15:57:08Z"
+  },
+  {
+   "number": 3613,
+   "created_at": "2025-07-03T16:23:46Z"
+  },
+  {
+   "number": 3918,
+   "created_at": "2025-09-18T18:07:05Z"
+  },
+  {
+   "number": 6297,
+   "created_at": "2026-10-20T12:40:25Z"
+  },
+  {
+   "number": 4877,
+   "created_at": "2026-02-25T21:01:29Z"
+  },
+  {
+   "number": 4105,
+   "created_at": "2025-10-17T09:55:54Z"
+  },
+  {
+   "number": 3714,
+   "created_at": "2025-07-30T20:24:31Z"
+  },
+  {
+   "number": 3142,
+   "created_at": "2025-02-24T14:18:57Z"
+  },
+  {
+   "number": 3144,
+   "created_at": "2025-02-25T14:47:54Z"
+  },
+  {
+   "number": 3640,
+   "created_at": "2025-07-10T12:55:31Z"
+  },
+  {
+   "number": 6167,
+   "created_at": "2026-10-02T15:53:26Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "thomaspoignant/go-feature-flag",
+  "databaseId": 320579524,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GO Feature Flag is a simple, complete and lightweight self-hosted cloud native feature flag solution 100% Open Source — built on OpenFeature 🎛️",
+  "createdAt": "2020-12-11T13:19:17Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 423
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "feature-flags"
+     }
+    },
+    {
+     "topic": {
+      "name": "feature-toggles"
+     }
+    },
+    {
+     "topic": {
+      "name": "feature-flag"
+     }
+    },
+    {
+     "topic": {
+      "name": "feature-toggle"
+     }
+    },
+    {
+     "topic": {
+      "name": "feature-toggling"
+     }
+    },
+    {
+     "topic": {
+      "name": "continuous-delivery"
+     }
+    },
+    {
+     "topic": {
+      "name": "continuous-deployment"
+     }
+    },
+    {
+     "topic": {
+      "name": "continuous-testing"
+     }
+    },
+    {
+     "topic": {
+      "name": "variants"
+     }
+    },
+    {
+     "topic": {
+      "name": "toggles"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "01244c9d0d2735a49ba949408dd4be5a87691803"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/320579524/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 132,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

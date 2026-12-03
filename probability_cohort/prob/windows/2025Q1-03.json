@@ -1,0 +1,344 @@
+{
+ "window": {
+  "window_id": "2025Q1-03",
+  "stratum": "2025Q1",
+  "offset_minute": 22672,
+  "start": "2025-01-16T17:52:00Z",
+  "end_exclusive": "2025-01-16T17:53:00Z"
+ },
+ "rows": [
+  {
+   "repo": "AlmaLinux/updates",
+   "number": 1008,
+   "issue_id": 2793397805,
+   "created_at": "2025-01-16T17:52:01Z"
+  },
+  {
+   "repo": "theblackturtle/fprobe",
+   "number": 5,
+   "issue_id": 2793397825,
+   "created_at": "2025-01-16T17:52:02Z"
+  },
+  {
+   "repo": "aysieelf/AysieElf-Games-Backend",
+   "number": 18,
+   "issue_id": 2793397875,
+   "created_at": "2025-01-16T17:52:03Z"
+  },
+  {
+   "repo": "lifufkd/ChatWave",
+   "number": 6,
+   "issue_id": 2793397906,
+   "created_at": "2025-01-16T17:52:04Z"
+  },
+  {
+   "repo": "Jackett/Jackett",
+   "number": 15821,
+   "issue_id": 2793397925,
+   "created_at": "2025-01-16T17:52:05Z"
+  },
+  {
+   "repo": "graphql/graphql-federation-spec",
+   "number": 139,
+   "issue_id": 2793397940,
+   "created_at": "2025-01-16T17:52:05Z"
+  },
+  {
+   "repo": "nickgaray/osh-docker-template",
+   "number": 4,
+   "issue_id": 2793397957,
+   "created_at": "2025-01-16T17:52:06Z"
+  },
+  {
+   "repo": "aysieelf/AysieElf-Games-Backend",
+   "number": 19,
+   "issue_id": 2793397972,
+   "created_at": "2025-01-16T17:52:07Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 35081,
+   "issue_id": 2793398035,
+   "created_at": "2025-01-16T17:52:09Z"
+  },
+  {
+   "repo": "NAlexPear/tracing-stackdriver",
+   "number": 33,
+   "issue_id": 2793398054,
+   "created_at": "2025-01-16T17:52:10Z"
+  },
+  {
+   "repo": "noblepayne/dotenvx-flake",
+   "number": 1,
+   "issue_id": 2793398038,
+   "created_at": "2025-01-16T17:52:10Z"
+  },
+  {
+   "repo": "tempac1702/temp",
+   "number": 2467,
+   "issue_id": 2793398090,
+   "created_at": "2025-01-16T17:52:12Z"
+  },
+  {
+   "repo": "fkdl0048/merchants-journey",
+   "number": 57,
+   "issue_id": 2793398122,
+   "created_at": "2025-01-16T17:52:12Z"
+  },
+  {
+   "repo": "Laraleon131091/skills-hello-github-actions",
+   "number": 5,
+   "issue_id": 2793398119,
+   "created_at": "2025-01-16T17:52:12Z"
+  },
+  {
+   "repo": "aysieelf/AysieElf-Games-Backend",
+   "number": 20,
+   "issue_id": 2793398146,
+   "created_at": "2025-01-16T17:52:13Z"
+  },
+  {
+   "repo": "ZeroK-RTS/CrashReports",
+   "number": 127294,
+   "issue_id": 2793398171,
+   "created_at": "2025-01-16T17:52:14Z"
+  },
+  {
+   "repo": "OpenHausIO/frontend",
+   "number": 152,
+   "issue_id": 2793398167,
+   "created_at": "2025-01-16T17:52:14Z"
+  },
+  {
+   "repo": "malmeloo/FindMy.py",
+   "number": 100,
+   "issue_id": 2793398178,
+   "created_at": "2025-01-16T17:52:14Z"
+  },
+  {
+   "repo": "Leets-Official/EatMate-BE",
+   "number": 57,
+   "issue_id": 2793398273,
+   "created_at": "2025-01-16T17:52:18Z"
+  },
+  {
+   "repo": "jirpo9/jobs.cz_web_scraper",
+   "number": 8,
+   "issue_id": 2793398334,
+   "created_at": "2025-01-16T17:52:20Z"
+  },
+  {
+   "repo": "github-nakasho/quantph",
+   "number": 11291,
+   "issue_id": 2793398383,
+   "created_at": "2025-01-16T17:52:22Z"
+  },
+  {
+   "repo": "18F/tock",
+   "number": 1842,
+   "issue_id": 2793398426,
+   "created_at": "2025-01-16T17:52:23Z"
+  },
+  {
+   "repo": "pgdogdev/pgdog",
+   "number": 11,
+   "issue_id": 2793398425,
+   "created_at": "2025-01-16T17:52:23Z"
+  },
+  {
+   "repo": "dpom/mirror-rM2",
+   "number": 1,
+   "issue_id": 2793398524,
+   "created_at": "2025-01-16T17:52:26Z"
+  },
+  {
+   "repo": "luckercz/MobBuddies",
+   "number": 11,
+   "issue_id": 2793398544,
+   "created_at": "2025-01-16T17:52:27Z"
+  },
+  {
+   "repo": "chaitin/SafeLine",
+   "number": 1135,
+   "issue_id": 2793398573,
+   "created_at": "2025-01-16T17:52:28Z"
+  },
+  {
+   "repo": "JockeyDoe/MMM-Autobahn",
+   "number": 7,
+   "issue_id": 2793398561,
+   "created_at": "2025-01-16T17:52:28Z"
+  },
+  {
+   "repo": "bcdev/xrlint",
+   "number": 21,
+   "issue_id": 2793398626,
+   "created_at": "2025-01-16T17:52:30Z"
+  },
+  {
+   "repo": "PNNL-CompBio/coderdata",
+   "number": 299,
+   "issue_id": 2793398675,
+   "created_at": "2025-01-16T17:52:32Z"
+  },
+  {
+   "repo": "Raul072103/MyDrive",
+   "number": 14,
+   "issue_id": 2793398707,
+   "created_at": "2025-01-16T17:52:33Z"
+  },
+  {
+   "repo": "ua-snap/geospatial-vector-veracity",
+   "number": 142,
+   "issue_id": 2793398732,
+   "created_at": "2025-01-16T17:52:34Z"
+  },
+  {
+   "repo": "snobbee/todo-list",
+   "number": 294,
+   "issue_id": 2793398717,
+   "created_at": "2025-01-16T17:52:34Z"
+  },
+  {
+   "repo": "meeb/bandcampsync",
+   "number": 24,
+   "issue_id": 2793398760,
+   "created_at": "2025-01-16T17:52:35Z"
+  },
+  {
+   "repo": "saadeghi/daisyui",
+   "number": 3391,
+   "issue_id": 2793398766,
+   "created_at": "2025-01-16T17:52:36Z"
+  },
+  {
+   "repo": "the-via/app",
+   "number": 290,
+   "issue_id": 2793398805,
+   "created_at": "2025-01-16T17:52:36Z"
+  },
+  {
+   "repo": "MarkusLoeffler01/Portfolio",
+   "number": 8,
+   "issue_id": 2793398889,
+   "created_at": "2025-01-16T17:52:39Z"
+  },
+  {
+   "repo": "ilyahimself/AffiniaRepository",
+   "number": 5,
+   "issue_id": 2793398875,
+   "created_at": "2025-01-16T17:52:39Z"
+  },
+  {
+   "repo": "mypdns/matrix",
+   "number": 35082,
+   "issue_id": 2793398936,
+   "created_at": "2025-01-16T17:52:41Z"
+  },
+  {
+   "repo": "neelabo/NeeView",
+   "number": 1024,
+   "issue_id": 2793398965,
+   "created_at": "2025-01-16T17:52:42Z"
+  },
+  {
+   "repo": "RRST-NHK-Project/rrst-ros2-ws",
+   "number": 5,
+   "issue_id": 2793398988,
+   "created_at": "2025-01-16T17:52:42Z"
+  },
+  {
+   "repo": "biologysvsu/student-info",
+   "number": 18,
+   "issue_id": 2793398995,
+   "created_at": "2025-01-16T17:52:43Z"
+  },
+  {
+   "repo": "Zeldruck/Albion-Online-ZQRadar",
+   "number": 41,
+   "issue_id": 2793399035,
+   "created_at": "2025-01-16T17:52:44Z"
+  },
+  {
+   "repo": "spooooony/Spoony-Android",
+   "number": 52,
+   "issue_id": 2793399066,
+   "created_at": "2025-01-16T17:52:45Z"
+  },
+  {
+   "repo": "amaybaum-dev/vprofile-project",
+   "number": 208,
+   "issue_id": 2793399151,
+   "created_at": "2025-01-16T17:52:48Z"
+  },
+  {
+   "repo": "zeta-chain/node",
+   "number": 3365,
+   "issue_id": 2793399192,
+   "created_at": "2025-01-16T17:52:49Z"
+  },
+  {
+   "repo": "aryamantestorg/aryamantestrepo",
+   "number": 34,
+   "issue_id": 2793399210,
+   "created_at": "2025-01-16T17:52:50Z"
+  },
+  {
+   "repo": "CHI-CityTech/META-Blended-Reality-Performance-System",
+   "number": 1,
+   "issue_id": 2793399258,
+   "created_at": "2025-01-16T17:52:51Z"
+  },
+  {
+   "repo": "swyddfa/esbonio",
+   "number": 945,
+   "issue_id": 2793399250,
+   "created_at": "2025-01-16T17:52:51Z"
+  },
+  {
+   "repo": "emmett-framework/granian",
+   "number": 486,
+   "issue_id": 2793399267,
+   "created_at": "2025-01-16T17:52:52Z"
+  },
+  {
+   "repo": "joffrey-bion/krossbow",
+   "number": 609,
+   "issue_id": 2793399284,
+   "created_at": "2025-01-16T17:52:52Z"
+  },
+  {
+   "repo": "Hausadressschlussel-Tool/HASky",
+   "number": 64,
+   "issue_id": 2793399333,
+   "created_at": "2025-01-16T17:52:53Z"
+  },
+  {
+   "repo": "luckercz/MobBuddies",
+   "number": 12,
+   "issue_id": 2793399307,
+   "created_at": "2025-01-16T17:52:53Z"
+  },
+  {
+   "repo": "replaysMike/WallMonitor",
+   "number": 3,
+   "issue_id": 2793399317,
+   "created_at": "2025-01-16T17:52:53Z"
+  },
+  {
+   "repo": "github-nakasho/quantph",
+   "number": 11292,
+   "issue_id": 2793399459,
+   "created_at": "2025-01-16T17:52:57Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-01-16T17:52:00Z",
+   "end_exclusive": "2025-01-16T17:53:00Z",
+   "total_count": 54,
+   "incomplete_results": false,
+   "enumerated": 54
+  }
+ ]
+}

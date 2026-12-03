@@ -1,0 +1,48 @@
+{
+ "repo": "whale-net/everything",
+ "repo_id": 1039802045,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "whale-net/everything",
+  "databaseId": 1039802045,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "whale-net monorepo",
+  "createdAt": "2025-08-18T02:12:13Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1309
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f5a2c7cc311a3f5c341ed7370a474d7b7f7a0313"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1039802045/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 1298
+}

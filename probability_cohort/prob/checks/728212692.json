@@ -1,0 +1,268 @@
+{
+ "repo": "Mahmud0808/ColorBlendr",
+ "repo_id": 728212692,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 54,
+ "quarter_counts": {
+  "2025Q1": 14,
+  "2025Q2": 7,
+  "2025Q3": 8,
+  "2025Q4": 11,
+  "2026Q1": 3,
+  "2026Q2": 4,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 224,
+   "created_at": "2025-07-15T12:54:51Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-11-16T04:34:00Z"
+  },
+  {
+   "number": 201,
+   "created_at": "2025-03-02T11:19:44Z"
+  },
+  {
+   "number": 292,
+   "created_at": "2026-06-05T20:17:36Z"
+  },
+  {
+   "number": 176,
+   "created_at": "2025-01-17T09:17:22Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-06-18T16:41:55Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2025-12-15T17:44:01Z"
+  },
+  {
+   "number": 253,
+   "created_at": "2025-11-01T19:05:20Z"
+  },
+  {
+   "number": 183,
+   "created_at": "2025-01-29T11:57:38Z"
+  },
+  {
+   "number": 179,
+   "created_at": "2025-01-24T22:08:58Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2025-09-25T09:31:52Z"
+  },
+  {
+   "number": 189,
+   "created_at": "2025-02-11T09:09:06Z"
+  },
+  {
+   "number": 307,
+   "created_at": "2026-08-07T09:49:49Z"
+  },
+  {
+   "number": 324,
+   "created_at": "2026-10-27T20:20:04Z"
+  },
+  {
+   "number": 217,
+   "created_at": "2025-06-17T22:30:31Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2026-03-18T11:42:00Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2026-08-24T09:23:33Z"
+  },
+  {
+   "number": 211,
+   "created_at": "2025-05-07T06:09:10Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2025-10-26T01:25:02Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2025-09-30T09:57:03Z"
+  },
+  {
+   "number": 172,
+   "created_at": "2025-01-08T16:02:13Z"
+  },
+  {
+   "number": 257,
+   "created_at": "2025-11-22T09:17:20Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-02-26T19:56:24Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2026-05-20T06:07:00Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2025-03-21T18:01:23Z"
+  },
+  {
+   "number": 260,
+   "created_at": "2025-12-09T22:55:12Z"
+  },
+  {
+   "number": 185,
+   "created_at": "2025-02-04T18:05:35Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2025-07-04T17:25:16Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2025-05-31T22:33:51Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2025-02-07T01:50:11Z"
+  },
+  {
+   "number": 202,
+   "created_at": "2025-03-05T07:58:58Z"
+  },
+  {
+   "number": 282,
+   "created_at": "2026-03-27T06:19:53Z"
+  },
+  {
+   "number": 303,
+   "created_at": "2026-08-02T19:53:30Z"
+  },
+  {
+   "number": 261,
+   "created_at": "2025-12-10T19:41:42Z"
+  },
+  {
+   "number": 252,
+   "created_at": "2025-11-01T16:55:36Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2025-06-03T01:52:51Z"
+  },
+  {
+   "number": 265,
+   "created_at": "2025-12-27T12:26:36Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2025-07-17T05:24:36Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-06-15T21:13:15Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2025-09-23T19:53:22Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2025-09-26T08:16:19Z"
+  },
+  {
+   "number": 287,
+   "created_at": "2026-05-11T15:58:21Z"
+  },
+  {
+   "number": 312,
+   "created_at": "2026-09-02T19:12:16Z"
+  },
+  {
+   "number": 191,
+   "created_at": "2025-02-21T16:47:02Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2026-02-25T00:32:06Z"
+  },
+  {
+   "number": 318,
+   "created_at": "2026-10-04T06:20:33Z"
+  },
+  {
+   "number": 288,
+   "created_at": "2026-05-12T11:41:17Z"
+  },
+  {
+   "number": 215,
+   "created_at": "2025-06-15T11:54:35Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2025-12-26T09:32:18Z"
+  },
+  {
+   "number": 245,
+   "created_at": "2025-09-28T12:10:55Z"
+  },
+  {
+   "number": 203,
+   "created_at": "2025-03-13T05:35:26Z"
+  },
+  {
+   "number": 188,
+   "created_at": "2025-02-11T08:50:28Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-11-17T15:04:51Z"
+  },
+  {
+   "number": 313,
+   "created_at": "2026-09-21T08:02:45Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 728212692,
+  "nameWithOwner": "Mahmud0808/ColorBlendr",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-12-06T13:20:16Z",
+  "description": "An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, background saturation, and more for a personalized look.",
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f78629dafa571aeb8c4c17c40ea265087ae9a31e"
+   }
+  },
+  "recent": {
+   "totalCount": 71
+  }
+ },
+ "frame_path": "screen-cache-v1/728212692/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 56,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

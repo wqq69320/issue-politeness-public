@@ -1,0 +1,48 @@
+{
+ "repo": "MetaMask/metamask-design-system",
+ "repo_id": 858471444,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 86,
+  "2025Q3": 7,
+  "2025Q4": 1,
+  "2026Q1": 22,
+  "2026Q2": 32,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 858471444,
+  "nameWithOwner": "MetaMask/metamask-design-system",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-09-17T00:32:55Z",
+  "description": "The design system for MetaMask products",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7940256858e6f278d624e894cd33db3ad9e665fe"
+   }
+  },
+  "recent": {
+   "totalCount": 385
+  }
+ },
+ "frame_path": "screen-cache-v1/858471444/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 199
+}

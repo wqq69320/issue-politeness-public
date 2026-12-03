@@ -1,0 +1,50 @@
+{
+ "repo": "AlexanderMattTurner/agent-glovebox",
+ "repo_id": 1248442200,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 5
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "AlexanderMattTurner/agent-glovebox",
+  "databaseId": 1248442200,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A minimal-friction secure experience that lets agents do their work. (beta)",
+  "createdAt": "2026-05-24T16:42:35Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 923
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2345e3198014657be2f8bbc2439da08478440a31"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1248442200/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 777
+}

@@ -1,0 +1,460 @@
+{
+ "repo": "Azure/azure-functions-core-tools",
+ "repo_id": 77990768,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 267,
+ "quarter_counts": {
+  "2025Q1": 55,
+  "2025Q2": 27,
+  "2025Q3": 43,
+  "2025Q4": 26,
+  "2026Q1": 18,
+  "2026Q2": 39,
+  "2026Q3": 54
+ },
+ "pi_issue_given_repo": 0.37453183520599254,
+ "selected": [
+  {
+   "number": 4743,
+   "created_at": "2025-11-20T18:26:16Z"
+  },
+  {
+   "number": 5633,
+   "created_at": "2026-09-25T17:17:17Z"
+  },
+  {
+   "number": 4657,
+   "created_at": "2025-09-24T20:23:36Z"
+  },
+  {
+   "number": 4339,
+   "created_at": "2025-03-24T23:18:27Z"
+  },
+  {
+   "number": 4677,
+   "created_at": "2025-10-11T00:23:21Z"
+  },
+  {
+   "number": 5645,
+   "created_at": "2026-09-25T17:38:17Z"
+  },
+  {
+   "number": 4290,
+   "created_at": "2025-03-06T17:27:42Z"
+  },
+  {
+   "number": 4291,
+   "created_at": "2025-03-10T16:23:48Z"
+  },
+  {
+   "number": 4649,
+   "created_at": "2025-09-15T10:00:39Z"
+  },
+  {
+   "number": 4230,
+   "created_at": "2025-01-13T17:46:14Z"
+  },
+  {
+   "number": 4597,
+   "created_at": "2025-08-11T18:17:29Z"
+  },
+  {
+   "number": 4689,
+   "created_at": "2025-10-22T17:18:29Z"
+  },
+  {
+   "number": 5200,
+   "created_at": "2026-05-29T18:46:31Z"
+  },
+  {
+   "number": 4278,
+   "created_at": "2025-02-21T11:29:52Z"
+  },
+  {
+   "number": 5772,
+   "created_at": "2026-10-27T04:38:51Z"
+  },
+  {
+   "number": 5642,
+   "created_at": "2026-09-25T17:32:53Z"
+  },
+  {
+   "number": 5627,
+   "created_at": "2026-09-25T17:06:22Z"
+  },
+  {
+   "number": 5056,
+   "created_at": "2026-05-20T23:20:50Z"
+  },
+  {
+   "number": 5636,
+   "created_at": "2026-09-25T17:22:23Z"
+  },
+  {
+   "number": 4322,
+   "created_at": "2025-03-21T17:06:32Z"
+  },
+  {
+   "number": 4757,
+   "created_at": "2025-12-15T05:40:09Z"
+  },
+  {
+   "number": 4260,
+   "created_at": "2025-02-06T23:32:38Z"
+  },
+  {
+   "number": 4293,
+   "created_at": "2025-03-10T21:34:50Z"
+  },
+  {
+   "number": 4276,
+   "created_at": "2025-02-19T19:16:44Z"
+  },
+  {
+   "number": 4581,
+   "created_at": "2025-08-06T18:43:45Z"
+  },
+  {
+   "number": 5205,
+   "created_at": "2026-05-29T19:05:57Z"
+  },
+  {
+   "number": 5623,
+   "created_at": "2026-09-24T15:48:58Z"
+  },
+  {
+   "number": 4740,
+   "created_at": "2025-11-19T18:04:59Z"
+  },
+  {
+   "number": 4856,
+   "created_at": "2026-04-17T15:04:14Z"
+  },
+  {
+   "number": 5638,
+   "created_at": "2026-09-25T17:25:53Z"
+  },
+  {
+   "number": 5579,
+   "created_at": "2026-09-02T23:07:31Z"
+  },
+  {
+   "number": 4796,
+   "created_at": "2026-02-16T12:20:29Z"
+  },
+  {
+   "number": 4667,
+   "created_at": "2025-10-03T12:44:54Z"
+  },
+  {
+   "number": 5573,
+   "created_at": "2026-08-26T10:37:48Z"
+  },
+  {
+   "number": 4605,
+   "created_at": "2025-08-15T09:21:40Z"
+  },
+  {
+   "number": 5641,
+   "created_at": "2026-09-25T17:31:01Z"
+  },
+  {
+   "number": 4567,
+   "created_at": "2025-08-04T13:05:18Z"
+  },
+  {
+   "number": 5577,
+   "created_at": "2026-09-01T06:50:08Z"
+  },
+  {
+   "number": 5562,
+   "created_at": "2026-08-18T22:24:52Z"
+  },
+  {
+   "number": 5199,
+   "created_at": "2026-05-29T18:38:58Z"
+  },
+  {
+   "number": 4458,
+   "created_at": "2025-06-04T22:14:23Z"
+  },
+  {
+   "number": 5213,
+   "created_at": "2026-05-29T19:14:09Z"
+  },
+  {
+   "number": 5657,
+   "created_at": "2026-09-25T17:58:36Z"
+  },
+  {
+   "number": 4722,
+   "created_at": "2025-11-13T08:56:40Z"
+  },
+  {
+   "number": 5457,
+   "created_at": "2026-07-01T21:50:42Z"
+  },
+  {
+   "number": 4700,
+   "created_at": "2025-11-03T19:30:24Z"
+  },
+  {
+   "number": 4328,
+   "created_at": "2025-03-24T23:00:44Z"
+  },
+  {
+   "number": 4595,
+   "created_at": "2025-08-11T18:16:28Z"
+  },
+  {
+   "number": 5526,
+   "created_at": "2026-08-07T15:14:24Z"
+  },
+  {
+   "number": 4501,
+   "created_at": "2025-07-04T08:21:51Z"
+  },
+  {
+   "number": 5270,
+   "created_at": "2026-06-02T02:47:36Z"
+  },
+  {
+   "number": 5202,
+   "created_at": "2026-05-29T18:52:30Z"
+  },
+  {
+   "number": 4596,
+   "created_at": "2025-08-11T18:16:56Z"
+  },
+  {
+   "number": 4235,
+   "created_at": "2025-01-17T17:25:18Z"
+  },
+  {
+   "number": 5203,
+   "created_at": "2026-05-29T18:53:37Z"
+  },
+  {
+   "number": 4271,
+   "created_at": "2025-02-19T19:06:22Z"
+  },
+  {
+   "number": 4845,
+   "created_at": "2026-03-30T14:07:29Z"
+  },
+  {
+   "number": 5647,
+   "created_at": "2026-09-25T17:40:11Z"
+  },
+  {
+   "number": 4950,
+   "created_at": "2026-05-11T22:10:20Z"
+  },
+  {
+   "number": 4594,
+   "created_at": "2025-08-11T18:15:49Z"
+  },
+  {
+   "number": 4331,
+   "created_at": "2025-03-24T23:09:04Z"
+  },
+  {
+   "number": 4263,
+   "created_at": "2025-02-11T14:52:43Z"
+  },
+  {
+   "number": 4539,
+   "created_at": "2025-07-17T23:32:13Z"
+  },
+  {
+   "number": 5310,
+   "created_at": "2026-06-04T00:16:11Z"
+  },
+  {
+   "number": 5652,
+   "created_at": "2026-09-25T17:49:46Z"
+  },
+  {
+   "number": 4641,
+   "created_at": "2025-09-08T13:35:37Z"
+  },
+  {
+   "number": 4632,
+   "created_at": "2025-09-04T17:01:14Z"
+  },
+  {
+   "number": 5569,
+   "created_at": "2026-08-24T22:20:01Z"
+  },
+  {
+   "number": 5019,
+   "created_at": "2026-05-18T12:10:58Z"
+  },
+  {
+   "number": 4797,
+   "created_at": "2026-02-16T22:44:15Z"
+  },
+  {
+   "number": 4343,
+   "created_at": "2025-03-28T13:52:50Z"
+  },
+  {
+   "number": 4822,
+   "created_at": "2026-03-07T23:33:45Z"
+  },
+  {
+   "number": 4869,
+   "created_at": "2026-04-22T12:57:16Z"
+  },
+  {
+   "number": 4269,
+   "created_at": "2025-02-17T08:06:39Z"
+  },
+  {
+   "number": 5435,
+   "created_at": "2026-06-29T12:21:26Z"
+  },
+  {
+   "number": 4258,
+   "created_at": "2025-02-05T23:00:04Z"
+  },
+  {
+   "number": 4508,
+   "created_at": "2025-07-08T17:46:27Z"
+  },
+  {
+   "number": 4281,
+   "created_at": "2025-02-24T10:16:46Z"
+  },
+  {
+   "number": 4262,
+   "created_at": "2025-02-09T22:00:50Z"
+  },
+  {
+   "number": 5467,
+   "created_at": "2026-07-13T19:38:04Z"
+  },
+  {
+   "number": 5626,
+   "created_at": "2026-09-25T17:04:29Z"
+  },
+  {
+   "number": 4500,
+   "created_at": "2025-07-03T08:20:09Z"
+  },
+  {
+   "number": 4617,
+   "created_at": "2025-08-25T16:32:57Z"
+  },
+  {
+   "number": 4282,
+   "created_at": "2025-02-25T00:36:25Z"
+  },
+  {
+   "number": 5664,
+   "created_at": "2026-09-28T23:17:33Z"
+  },
+  {
+   "number": 4852,
+   "created_at": "2026-04-11T15:36:39Z"
+  },
+  {
+   "number": 4794,
+   "created_at": "2026-02-12T20:55:43Z"
+  },
+  {
+   "number": 5654,
+   "created_at": "2026-09-25T17:53:04Z"
+  },
+  {
+   "number": 5616,
+   "created_at": "2026-09-22T18:59:10Z"
+  },
+  {
+   "number": 4759,
+   "created_at": "2025-12-19T02:08:23Z"
+  },
+  {
+   "number": 4352,
+   "created_at": "2025-04-08T16:45:17Z"
+  },
+  {
+   "number": 4253,
+   "created_at": "2025-02-04T19:10:09Z"
+  },
+  {
+   "number": 4283,
+   "created_at": "2025-02-26T08:34:28Z"
+  },
+  {
+   "number": 4698,
+   "created_at": "2025-10-31T10:11:40Z"
+  },
+  {
+   "number": 4254,
+   "created_at": "2025-02-04T19:24:02Z"
+  },
+  {
+   "number": 4400,
+   "created_at": "2025-05-01T16:52:32Z"
+  },
+  {
+   "number": 4779,
+   "created_at": "2026-01-22T10:09:56Z"
+  },
+  {
+   "number": 5640,
+   "created_at": "2026-09-25T17:29:24Z"
+  },
+  {
+   "number": 4847,
+   "created_at": "2026-04-01T12:48:37Z"
+  },
+  {
+   "number": 4481,
+   "created_at": "2025-06-19T20:46:16Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "Azure/azure-functions-core-tools",
+  "databaseId": 77990768,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Command line tools for Azure Functions",
+  "createdAt": "2017-01-04T07:09:00Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2767
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "azure-functions"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1390deee73b10ef63e7e673f41d3c9e36a548aa7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/77990768/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 495,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

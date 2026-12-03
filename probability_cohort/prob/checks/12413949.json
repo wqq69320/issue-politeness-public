@@ -1,0 +1,48 @@
+{
+ "repo": "2ndalpha/gasmask",
+ "repo_id": 12413949,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "2ndalpha/gasmask",
+  "databaseId": 12413949,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Hosts file manager for macOS",
+  "createdAt": "2013-08-27T18:19:46Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 166
+  },
+  "primaryLanguage": {
+   "name": "Objective-C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7e0fa133a4584db5d465525e2812bda271e57893"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/12413949/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2
+}

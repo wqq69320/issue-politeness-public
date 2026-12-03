@@ -1,0 +1,50 @@
+{
+ "repo": "vitest-community/vitest-browser-react",
+ "repo_id": 839015238,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 4,
+  "2025Q2": 4,
+  "2025Q3": 3,
+  "2025Q4": 7,
+  "2026Q1": 2,
+  "2026Q2": 2,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "vitest-community/vitest-browser-react",
+  "databaseId": 839015238,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Render React components in Vitest Browser Mode",
+  "createdAt": "2024-08-06T19:48:54Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 33
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8b5169f28da5978742e1caf59c0a21015b56d60"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/839015238/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

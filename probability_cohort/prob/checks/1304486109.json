@@ -1,0 +1,50 @@
+{
+ "repo": "bryanthaboi/gen1recomp",
+ "repo_id": 1304486109,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1807
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "bryanthaboi/gen1recomp",
+  "databaseId": 1304486109,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+  "createdAt": "2026-07-18T00:29:27Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 2362
+  },
+  "primaryLanguage": {
+   "name": "Lua"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cae6d0f9fa350544d8856e6bfb083abf412c11c5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1304486109/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2281
+}

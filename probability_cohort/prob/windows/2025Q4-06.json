@@ -1,0 +1,311 @@
+{
+ "window": {
+  "window_id": "2025Q4-06",
+  "stratum": "2025Q4",
+  "offset_minute": 101893,
+  "start": "2025-12-10T18:13:00Z",
+  "end_exclusive": "2025-12-10T18:14:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Abdi-1454/WaitSmart-System-",
+   "number": 4,
+   "issue_id": 3716282637,
+   "created_at": "2025-12-10T18:13:02Z"
+  },
+  {
+   "repo": "Xx-IKERO-90-xX/java-AccesoDatos2DAMU",
+   "number": 5,
+   "issue_id": 3716282757,
+   "created_at": "2025-12-10T18:13:05Z"
+  },
+  {
+   "repo": "fecgov/fec-cms",
+   "number": 6917,
+   "issue_id": 3716282792,
+   "created_at": "2025-12-10T18:13:06Z"
+  },
+  {
+   "repo": "GerB/avatarresize",
+   "number": 3,
+   "issue_id": 3716283023,
+   "created_at": "2025-12-10T18:13:10Z"
+  },
+  {
+   "repo": "nasa-fornax/fornax-demo-notebooks",
+   "number": 582,
+   "issue_id": 3716283404,
+   "created_at": "2025-12-10T18:13:12Z"
+  },
+  {
+   "repo": "DukeCosmology/roman_imsim",
+   "number": 70,
+   "issue_id": 3716283440,
+   "created_at": "2025-12-10T18:13:13Z"
+  },
+  {
+   "repo": "EmreArapcicUevak/EE418-Introduction-to-Machine-Learning-Project",
+   "number": 3,
+   "issue_id": 3716283480,
+   "created_at": "2025-12-10T18:13:14Z"
+  },
+  {
+   "repo": "sudoswap/upptime",
+   "number": 4744,
+   "issue_id": 3716283467,
+   "created_at": "2025-12-10T18:13:14Z"
+  },
+  {
+   "repo": "Yuliya65/Camel",
+   "number": 18,
+   "issue_id": 3716283797,
+   "created_at": "2025-12-10T18:13:17Z"
+  },
+  {
+   "repo": "cel-expr/cel-java",
+   "number": 890,
+   "issue_id": 3716283851,
+   "created_at": "2025-12-10T18:13:19Z"
+  },
+  {
+   "repo": "link-foundation/test-anywhere",
+   "number": 106,
+   "issue_id": 3716283966,
+   "created_at": "2025-12-10T18:13:21Z"
+  },
+  {
+   "repo": "novasamatech/parity-signer",
+   "number": 2537,
+   "issue_id": 3716283955,
+   "created_at": "2025-12-10T18:13:21Z"
+  },
+  {
+   "repo": "benc-uk/kubeview",
+   "number": 150,
+   "issue_id": 3716283946,
+   "created_at": "2025-12-10T18:13:21Z"
+  },
+  {
+   "repo": "OffchainLabs/community-helm-charts",
+   "number": 197,
+   "issue_id": 3716284081,
+   "created_at": "2025-12-10T18:13:24Z"
+  },
+  {
+   "repo": "ROCm/TheRock",
+   "number": 2509,
+   "issue_id": 3716284118,
+   "created_at": "2025-12-10T18:13:25Z"
+  },
+  {
+   "repo": "stephenmott/webmonitor",
+   "number": 620,
+   "issue_id": 3716284234,
+   "created_at": "2025-12-10T18:13:27Z"
+  },
+  {
+   "repo": "Abdi-1454/WaitSmart-System-",
+   "number": 5,
+   "issue_id": 3716284608,
+   "created_at": "2025-12-10T18:13:29Z"
+  },
+  {
+   "repo": "prototyp33/barcelona-housing-demographics-analyzer",
+   "number": 132,
+   "issue_id": 3716284710,
+   "created_at": "2025-12-10T18:13:31Z"
+  },
+  {
+   "repo": "Virtual-Viking-Longship/Ship-Annotations",
+   "number": 109,
+   "issue_id": 3716284728,
+   "created_at": "2025-12-10T18:13:31Z"
+  },
+  {
+   "repo": "WordPress/two-factor",
+   "number": 732,
+   "issue_id": 3716284756,
+   "created_at": "2025-12-10T18:13:32Z"
+  },
+  {
+   "repo": "GaloisInc/saw-script",
+   "number": 2901,
+   "issue_id": 3716284923,
+   "created_at": "2025-12-10T18:13:36Z"
+  },
+  {
+   "repo": "EMOD-Hub/issues-and-discussions",
+   "number": 84,
+   "issue_id": 3961232332,
+   "created_at": "2025-12-10T18:13:38Z"
+  },
+  {
+   "repo": "GraceMcPadden2/Amazon-Replica-Database-Demo",
+   "number": 4,
+   "issue_id": 3716285000,
+   "created_at": "2025-12-10T18:13:38Z"
+  },
+  {
+   "repo": "marleomac3/test",
+   "number": 3,
+   "issue_id": 3716285225,
+   "created_at": "2025-12-10T18:13:42Z"
+  },
+  {
+   "repo": "Jamesephraim/Shechem-Songs",
+   "number": 1,
+   "issue_id": 3716285323,
+   "created_at": "2025-12-10T18:13:44Z"
+  },
+  {
+   "repo": "NetOfficeFw/NetOffice",
+   "number": 450,
+   "issue_id": 3716285361,
+   "created_at": "2025-12-10T18:13:45Z"
+  },
+  {
+   "repo": "kaitranntt/ccs",
+   "number": 73,
+   "issue_id": 3716285364,
+   "created_at": "2025-12-10T18:13:45Z"
+  },
+  {
+   "repo": "NOAA-EMC/RWPS",
+   "number": 19,
+   "issue_id": 3716285385,
+   "created_at": "2025-12-10T18:13:46Z"
+  },
+  {
+   "repo": "theagentrouter/agent-router",
+   "number": 1644,
+   "issue_id": 3716285427,
+   "created_at": "2025-12-10T18:13:47Z"
+  },
+  {
+   "repo": "dehero/mwscr",
+   "number": 389,
+   "issue_id": 3716285459,
+   "created_at": "2025-12-10T18:13:47Z"
+  },
+  {
+   "repo": "mdn/browser-compat-data",
+   "number": 28632,
+   "issue_id": 3716285432,
+   "created_at": "2025-12-10T18:13:47Z"
+  },
+  {
+   "repo": "microsoft/typescript-go",
+   "number": 2323,
+   "issue_id": 3716285516,
+   "created_at": "2025-12-10T18:13:48Z"
+  },
+  {
+   "repo": "SAG2004/Unit-Converter-app",
+   "number": 1,
+   "issue_id": 3716285535,
+   "created_at": "2025-12-10T18:13:49Z"
+  },
+  {
+   "repo": "w3c/editing",
+   "number": 516,
+   "issue_id": 3716285544,
+   "created_at": "2025-12-10T18:13:49Z"
+  },
+  {
+   "repo": "cbradley0925/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 3716285993,
+   "created_at": "2025-12-10T18:13:53Z"
+  },
+  {
+   "repo": "MahakalAvtar/skills-getting-started-with-github-copilot",
+   "number": 1,
+   "issue_id": 3716285989,
+   "created_at": "2025-12-10T18:13:53Z"
+  },
+  {
+   "repo": "ebi-chebi/ChEBI",
+   "number": 4811,
+   "issue_id": 3716286011,
+   "created_at": "2025-12-10T18:13:53Z"
+  },
+  {
+   "repo": "SimplifyJobs/Summer2027-Internships",
+   "number": 9122,
+   "issue_id": 3716286091,
+   "created_at": "2025-12-10T18:13:55Z"
+  },
+  {
+   "repo": "TycheSoftwares/product-delivery-date-for-woocommerce-lite",
+   "number": 232,
+   "issue_id": 3716286133,
+   "created_at": "2025-12-10T18:13:55Z"
+  },
+  {
+   "repo": "dhanji/g3",
+   "number": 45,
+   "issue_id": 3716286086,
+   "created_at": "2025-12-10T18:13:55Z"
+  },
+  {
+   "repo": "flclashx/FlClashX",
+   "number": 32,
+   "issue_id": 3716286136,
+   "created_at": "2025-12-10T18:13:56Z"
+  },
+  {
+   "repo": "jvpacheco07/Stellar-Void",
+   "number": 6,
+   "issue_id": 3716286272,
+   "created_at": "2025-12-10T18:13:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-12-10T18:13:00Z",
+   "end_exclusive": "2025-12-10T18:13:15Z",
+   "total_count": 8,
+   "incomplete_results": false,
+   "enumerated": 8
+  },
+  {
+   "start": "2025-12-10T18:13:15Z",
+   "end_exclusive": "2025-12-10T18:13:16Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 0,
+   "graphql_issue_count": 1,
+   "graphql_visible_count": 0,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2025-12-10T18:13:16Z",
+   "end_exclusive": "2025-12-10T18:13:18Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2025-12-10T18:13:18Z",
+   "end_exclusive": "2025-12-10T18:13:22Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 4
+  },
+  {
+   "start": "2025-12-10T18:13:22Z",
+   "end_exclusive": "2025-12-10T18:13:30Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 4
+  },
+  {
+   "start": "2025-12-10T18:13:30Z",
+   "end_exclusive": "2025-12-10T18:14:00Z",
+   "total_count": 25,
+   "incomplete_results": false,
+   "enumerated": 25
+  }
+ ]
+}

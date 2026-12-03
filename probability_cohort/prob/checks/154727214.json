@@ -1,0 +1,37 @@
+{
+ "repo": "Deech08/whampy",
+ "repo_id": 154727214,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 154727214,
+  "nameWithOwner": "Deech08/whampy",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-10-25T19:37:58Z",
+  "description": "Python Package to Interact with, Visualize, and Analyze the Wisconsin H-Alpha Mapper - Sky Survey",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ab791c2169baff950653aa928e854e1186188f53"
+   }
+  },
+  "recent": {
+   "totalCount": 2
+  }
+ }
+}

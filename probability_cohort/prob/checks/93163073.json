@@ -1,0 +1,505 @@
+{
+ "repo": "dependabot/dependabot-core",
+ "repo_id": 93163073,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 1386,
+ "quarter_counts": {
+  "2025Q1": 169,
+  "2025Q2": 193,
+  "2025Q3": 164,
+  "2025Q4": 171,
+  "2026Q1": 173,
+  "2026Q2": 245,
+  "2026Q3": 215
+ },
+ "pi_issue_given_repo": 0.07215007215007214,
+ "selected": [
+  {
+   "number": 12362,
+   "created_at": "2025-06-02T13:27:38Z"
+  },
+  {
+   "number": 15551,
+   "created_at": "2026-07-10T11:44:52Z"
+  },
+  {
+   "number": 12049,
+   "created_at": "2025-04-14T13:37:44Z"
+  },
+  {
+   "number": 12782,
+   "created_at": "2025-08-05T17:32:05Z"
+  },
+  {
+   "number": 16354,
+   "created_at": "2026-09-19T07:59:12Z"
+  },
+  {
+   "number": 13347,
+   "created_at": "2025-10-21T07:10:13Z"
+  },
+  {
+   "number": 13456,
+   "created_at": "2025-11-02T20:00:33Z"
+  },
+  {
+   "number": 12246,
+   "created_at": "2025-05-12T15:42:34Z"
+  },
+  {
+   "number": 14223,
+   "created_at": "2026-02-19T08:18:42Z"
+  },
+  {
+   "number": 15245,
+   "created_at": "2026-06-07T16:25:04Z"
+  },
+  {
+   "number": 16319,
+   "created_at": "2026-09-17T03:33:14Z"
+  },
+  {
+   "number": 14116,
+   "created_at": "2026-02-06T06:53:45Z"
+  },
+  {
+   "number": 14998,
+   "created_at": "2026-05-12T23:08:19Z"
+  },
+  {
+   "number": 13226,
+   "created_at": "2025-10-03T21:45:48Z"
+  },
+  {
+   "number": 11202,
+   "created_at": "2025-01-02T11:07:51Z"
+  },
+  {
+   "number": 12072,
+   "created_at": "2025-04-16T12:01:37Z"
+  },
+  {
+   "number": 12672,
+   "created_at": "2025-07-21T15:06:33Z"
+  },
+  {
+   "number": 11450,
+   "created_at": "2025-01-30T17:58:41Z"
+  },
+  {
+   "number": 13984,
+   "created_at": "2026-01-20T05:17:48Z"
+  },
+  {
+   "number": 14168,
+   "created_at": "2026-02-12T17:33:29Z"
+  },
+  {
+   "number": 11253,
+   "created_at": "2025-01-08T22:17:47Z"
+  },
+  {
+   "number": 16037,
+   "created_at": "2026-08-25T21:48:57Z"
+  },
+  {
+   "number": 14207,
+   "created_at": "2026-02-17T22:07:00Z"
+  },
+  {
+   "number": 12814,
+   "created_at": "2025-08-11T06:56:54Z"
+  },
+  {
+   "number": 15077,
+   "created_at": "2026-05-20T06:13:04Z"
+  },
+  {
+   "number": 14346,
+   "created_at": "2026-03-03T07:33:59Z"
+  },
+  {
+   "number": 15624,
+   "created_at": "2026-07-20T09:20:03Z"
+  },
+  {
+   "number": 15388,
+   "created_at": "2026-06-23T15:07:06Z"
+  },
+  {
+   "number": 14675,
+   "created_at": "2026-04-09T21:34:21Z"
+  },
+  {
+   "number": 11266,
+   "created_at": "2025-01-10T10:31:03Z"
+  },
+  {
+   "number": 15161,
+   "created_at": "2026-05-28T01:21:16Z"
+  },
+  {
+   "number": 15111,
+   "created_at": "2026-05-22T04:40:00Z"
+  },
+  {
+   "number": 14076,
+   "created_at": "2026-02-02T14:31:28Z"
+  },
+  {
+   "number": 13860,
+   "created_at": "2025-12-25T11:06:20Z"
+  },
+  {
+   "number": 14593,
+   "created_at": "2026-04-01T00:03:31Z"
+  },
+  {
+   "number": 15210,
+   "created_at": "2026-06-03T10:07:02Z"
+  },
+  {
+   "number": 16373,
+   "created_at": "2026-09-22T19:42:14Z"
+  },
+  {
+   "number": 16725,
+   "created_at": "2026-10-27T09:50:06Z"
+  },
+  {
+   "number": 11489,
+   "created_at": "2025-02-05T07:52:39Z"
+  },
+  {
+   "number": 12033,
+   "created_at": "2025-04-11T14:27:47Z"
+  },
+  {
+   "number": 16601,
+   "created_at": "2026-10-15T21:19:13Z"
+  },
+  {
+   "number": 11887,
+   "created_at": "2025-03-24T08:05:50Z"
+  },
+  {
+   "number": 12507,
+   "created_at": "2025-06-23T23:26:47Z"
+  },
+  {
+   "number": 13154,
+   "created_at": "2025-09-23T07:46:35Z"
+  },
+  {
+   "number": 11479,
+   "created_at": "2025-02-04T14:15:09Z"
+  },
+  {
+   "number": 12928,
+   "created_at": "2025-08-23T14:49:20Z"
+  },
+  {
+   "number": 15681,
+   "created_at": "2026-07-26T11:30:05Z"
+  },
+  {
+   "number": 16480,
+   "created_at": "2026-10-05T15:53:09Z"
+  },
+  {
+   "number": 13886,
+   "created_at": "2026-01-06T11:33:14Z"
+  },
+  {
+   "number": 14576,
+   "created_at": "2026-03-30T14:13:56Z"
+  },
+  {
+   "number": 12662,
+   "created_at": "2025-07-17T23:51:24Z"
+  },
+  {
+   "number": 14750,
+   "created_at": "2026-04-17T07:21:45Z"
+  },
+  {
+   "number": 16095,
+   "created_at": "2026-08-30T15:21:34Z"
+  },
+  {
+   "number": 13011,
+   "created_at": "2025-09-03T21:12:02Z"
+  },
+  {
+   "number": 13195,
+   "created_at": "2025-09-29T13:49:08Z"
+  },
+  {
+   "number": 15338,
+   "created_at": "2026-06-16T16:26:46Z"
+  },
+  {
+   "number": 12155,
+   "created_at": "2025-04-28T02:07:13Z"
+  },
+  {
+   "number": 12414,
+   "created_at": "2025-06-09T14:08:06Z"
+  },
+  {
+   "number": 11556,
+   "created_at": "2025-02-11T20:24:07Z"
+  },
+  {
+   "number": 15104,
+   "created_at": "2026-05-21T15:23:19Z"
+  },
+  {
+   "number": 14040,
+   "created_at": "2026-01-29T00:14:10Z"
+  },
+  {
+   "number": 13664,
+   "created_at": "2025-11-29T15:17:44Z"
+  },
+  {
+   "number": 15846,
+   "created_at": "2026-08-10T15:52:44Z"
+  },
+  {
+   "number": 12875,
+   "created_at": "2025-08-19T13:19:47Z"
+  },
+  {
+   "number": 13724,
+   "created_at": "2025-12-07T03:03:38Z"
+  },
+  {
+   "number": 11595,
+   "created_at": "2025-02-14T00:30:28Z"
+  },
+  {
+   "number": 16596,
+   "created_at": "2026-10-15T16:13:15Z"
+  },
+  {
+   "number": 11263,
+   "created_at": "2025-01-09T23:39:51Z"
+  },
+  {
+   "number": 16629,
+   "created_at": "2026-10-19T14:17:34Z"
+  },
+  {
+   "number": 12995,
+   "created_at": "2025-09-02T11:10:31Z"
+  },
+  {
+   "number": 11474,
+   "created_at": "2025-02-04T00:45:56Z"
+  },
+  {
+   "number": 14843,
+   "created_at": "2026-04-28T09:27:24Z"
+  },
+  {
+   "number": 11364,
+   "created_at": "2025-01-21T22:29:51Z"
+  },
+  {
+   "number": 14528,
+   "created_at": "2026-03-25T09:37:53Z"
+  },
+  {
+   "number": 13366,
+   "created_at": "2025-10-22T22:11:45Z"
+  },
+  {
+   "number": 12320,
+   "created_at": "2025-05-26T15:04:03Z"
+  },
+  {
+   "number": 16634,
+   "created_at": "2026-10-19T23:52:34Z"
+  },
+  {
+   "number": 14642,
+   "created_at": "2026-04-07T13:05:08Z"
+  },
+  {
+   "number": 14983,
+   "created_at": "2026-05-12T07:00:50Z"
+  },
+  {
+   "number": 13610,
+   "created_at": "2025-11-22T16:20:01Z"
+  },
+  {
+   "number": 12087,
+   "created_at": "2025-04-17T14:02:24Z"
+  },
+  {
+   "number": 15043,
+   "created_at": "2026-05-17T17:30:23Z"
+  },
+  {
+   "number": 11293,
+   "created_at": "2025-01-14T08:52:28Z"
+  },
+  {
+   "number": 11945,
+   "created_at": "2025-04-01T18:39:09Z"
+  },
+  {
+   "number": 14903,
+   "created_at": "2026-05-04T11:17:28Z"
+  },
+  {
+   "number": 12832,
+   "created_at": "2025-08-13T09:21:29Z"
+  },
+  {
+   "number": 14752,
+   "created_at": "2026-04-17T10:58:54Z"
+  },
+  {
+   "number": 11257,
+   "created_at": "2025-01-09T17:34:14Z"
+  },
+  {
+   "number": 15274,
+   "created_at": "2026-06-11T15:56:50Z"
+  },
+  {
+   "number": 15385,
+   "created_at": "2026-06-23T08:22:12Z"
+  },
+  {
+   "number": 15979,
+   "created_at": "2026-08-21T11:24:33Z"
+  },
+  {
+   "number": 11837,
+   "created_at": "2025-03-17T04:12:31Z"
+  },
+  {
+   "number": 16662,
+   "created_at": "2026-10-23T08:20:11Z"
+  },
+  {
+   "number": 16114,
+   "created_at": "2026-08-31T17:56:55Z"
+  },
+  {
+   "number": 16538,
+   "created_at": "2026-10-12T05:05:27Z"
+  },
+  {
+   "number": 15516,
+   "created_at": "2026-07-07T09:48:04Z"
+  },
+  {
+   "number": 15969,
+   "created_at": "2026-08-20T09:52:23Z"
+  },
+  {
+   "number": 12220,
+   "created_at": "2025-05-07T13:00:52Z"
+  },
+  {
+   "number": 11861,
+   "created_at": "2025-03-20T20:38:55Z"
+  },
+  {
+   "number": 13574,
+   "created_at": "2025-11-17T20:28:43Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "dependabot/dependabot-core",
+  "databaseId": 93163073,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🤖 Dependabot's core logic for creating update PRs.",
+  "createdAt": "2017-06-02T12:23:31Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 5268
+  },
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "elixir"
+     }
+    },
+    {
+     "topic": {
+      "name": "ruby"
+     }
+    },
+    {
+     "topic": {
+      "name": "php"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "javascript"
+     }
+    },
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "dotnet"
+     }
+    },
+    {
+     "topic": {
+      "name": "go"
+     }
+    },
+    {
+     "topic": {
+      "name": "elm"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ac36263fae302d45a0c9060824563931242817bc"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/93163073/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1476,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

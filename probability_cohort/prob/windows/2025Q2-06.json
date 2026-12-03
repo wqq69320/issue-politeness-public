@@ -1,0 +1,228 @@
+{
+ "window": {
+  "window_id": "2025Q2-06",
+  "stratum": "2025Q2",
+  "offset_minute": 84138,
+  "start": "2025-05-29T10:18:00Z",
+  "end_exclusive": "2025-05-29T10:19:00Z"
+ },
+ "rows": [
+  {
+   "repo": "webcompat/web-bugs",
+   "number": 158926,
+   "issue_id": 3099861192,
+   "created_at": "2025-05-29T10:18:01Z"
+  },
+  {
+   "repo": "ValentinPy1/KUTowerDefense",
+   "number": 70,
+   "issue_id": 3099861270,
+   "created_at": "2025-05-29T10:18:03Z"
+  },
+  {
+   "repo": "eu-digital-identity-wallet/eudi-lib-sdjwt-swift",
+   "number": 62,
+   "issue_id": 3099861387,
+   "created_at": "2025-05-29T10:18:06Z"
+  },
+  {
+   "repo": "TingluoHuang/proxy-test",
+   "number": 137484,
+   "issue_id": 3099861512,
+   "created_at": "2025-05-29T10:18:10Z"
+  },
+  {
+   "repo": "masa-codehub/wind-compass",
+   "number": 12,
+   "issue_id": 3099861568,
+   "created_at": "2025-05-29T10:18:11Z"
+  },
+  {
+   "repo": "vantage6/vantage6",
+   "number": 2013,
+   "issue_id": 3099861625,
+   "created_at": "2025-05-29T10:18:13Z"
+  },
+  {
+   "repo": "Sekai-World/uptime-monitor",
+   "number": 563,
+   "issue_id": 3099861719,
+   "created_at": "2025-05-29T10:18:15Z"
+  },
+  {
+   "repo": "phil-scott-78/RedPajama",
+   "number": 1,
+   "issue_id": 3099861735,
+   "created_at": "2025-05-29T10:18:16Z"
+  },
+  {
+   "repo": "mozilla-ai/agent-factory",
+   "number": 24,
+   "issue_id": 3099862089,
+   "created_at": "2025-05-29T10:18:17Z"
+  },
+  {
+   "repo": "fork-maintainers/iceraven-browser",
+   "number": 927,
+   "issue_id": 3099862138,
+   "created_at": "2025-05-29T10:18:19Z"
+  },
+  {
+   "repo": "Flowseal/zapret-discord-youtube",
+   "number": 3070,
+   "issue_id": 3099862157,
+   "created_at": "2025-05-29T10:18:19Z"
+  },
+  {
+   "repo": "marcoslucianops/DeepStream-Yolo",
+   "number": 642,
+   "issue_id": 3099862189,
+   "created_at": "2025-05-29T10:18:20Z"
+  },
+  {
+   "repo": "kq5-vcd/devops-capstone-project",
+   "number": 2,
+   "issue_id": 3099862261,
+   "created_at": "2025-05-29T10:18:22Z"
+  },
+  {
+   "repo": "cloudinsar/s1-workflows",
+   "number": 26,
+   "issue_id": 3099862310,
+   "created_at": "2025-05-29T10:18:23Z"
+  },
+  {
+   "repo": "zdhxiong/mdui",
+   "number": 389,
+   "issue_id": 3099862404,
+   "created_at": "2025-05-29T10:18:25Z"
+  },
+  {
+   "repo": "doruk-sistem/usesafe-DPC-UI",
+   "number": 202,
+   "issue_id": 3099862407,
+   "created_at": "2025-05-29T10:18:25Z"
+  },
+  {
+   "repo": "ziglang/translate-c",
+   "number": 49,
+   "issue_id": 3455694791,
+   "created_at": "2025-05-29T10:18:27Z"
+  },
+  {
+   "repo": "esi/esi-issues",
+   "number": 1422,
+   "issue_id": 3099862573,
+   "created_at": "2025-05-29T10:18:29Z"
+  },
+  {
+   "repo": "AncientTexts/DiffLite",
+   "number": 9,
+   "issue_id": 3099863020,
+   "created_at": "2025-05-29T10:18:35Z"
+  },
+  {
+   "repo": "Rello/analytics",
+   "number": 476,
+   "issue_id": 3099863123,
+   "created_at": "2025-05-29T10:18:37Z"
+  },
+  {
+   "repo": "Annddreyy/paradox-inc-test",
+   "number": 1,
+   "issue_id": 3099863120,
+   "created_at": "2025-05-29T10:18:37Z"
+  },
+  {
+   "repo": "hollowstrawberry/kohya-colab",
+   "number": 308,
+   "issue_id": 3099863103,
+   "created_at": "2025-05-29T10:18:37Z"
+  },
+  {
+   "repo": "GoGradually/SuperBoard",
+   "number": 79,
+   "issue_id": 3099863264,
+   "created_at": "2025-05-29T10:18:41Z"
+  },
+  {
+   "repo": "amitshekhariitbhu/PRDownloader",
+   "number": 221,
+   "issue_id": 3099863742,
+   "created_at": "2025-05-29T10:18:48Z"
+  },
+  {
+   "repo": "2025-1-alpha/fe_geulowup",
+   "number": 86,
+   "issue_id": 3099863871,
+   "created_at": "2025-05-29T10:18:49Z"
+  },
+  {
+   "repo": "masa-codehub/wind-compass",
+   "number": 13,
+   "issue_id": 3099864018,
+   "created_at": "2025-05-29T10:18:53Z"
+  },
+  {
+   "repo": "NepNeplov/Lab3",
+   "number": 1,
+   "issue_id": 3099864316,
+   "created_at": "2025-05-29T10:18:57Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-05-29T10:18:00Z",
+   "end_exclusive": "2025-05-29T10:18:30Z",
+   "total_count": 18,
+   "incomplete_results": false,
+   "enumerated": 18
+  },
+  {
+   "start": "2025-05-29T10:18:30Z",
+   "end_exclusive": "2025-05-29T10:18:37Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2025-05-29T10:18:37Z",
+   "end_exclusive": "2025-05-29T10:18:38Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 3,
+   "graphql_issue_count": 4,
+   "graphql_visible_count": 3,
+   "graphql_has_next_page": false,
+   "rest_graphql_visible_ids_equal": true
+  },
+  {
+   "start": "2025-05-29T10:18:38Z",
+   "end_exclusive": "2025-05-29T10:18:39Z",
+   "total_count": 0,
+   "incomplete_results": false,
+   "enumerated": 0
+  },
+  {
+   "start": "2025-05-29T10:18:39Z",
+   "end_exclusive": "2025-05-29T10:18:41Z",
+   "total_count": 0,
+   "incomplete_results": false,
+   "enumerated": 0
+  },
+  {
+   "start": "2025-05-29T10:18:41Z",
+   "end_exclusive": "2025-05-29T10:18:45Z",
+   "total_count": 1,
+   "incomplete_results": false,
+   "enumerated": 1
+  },
+  {
+   "start": "2025-05-29T10:18:45Z",
+   "end_exclusive": "2025-05-29T10:19:00Z",
+   "total_count": 4,
+   "incomplete_results": false,
+   "enumerated": 4
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "repo": "Bzi-Han/AndroidSurfaceImgui",
+ "repo_id": 656847772,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Bzi-Han/AndroidSurfaceImgui",
+  "databaseId": 656847772,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Example for Android Dear ImGui, support the remote draw.",
+  "createdAt": "2023-06-21T19:08:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 40
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "imgui"
+     }
+    },
+    {
+     "topic": {
+      "name": "remote"
+     }
+    },
+    {
+     "topic": {
+      "name": "android-imgui"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "26de5d1e4eb1408b040c7b98b574757eda4784d7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/656847772/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

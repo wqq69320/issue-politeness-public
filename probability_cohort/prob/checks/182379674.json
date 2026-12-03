@@ -1,0 +1,71 @@
+{
+ "repo": "dracula/jetbrains",
+ "repo_id": 182379674,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 5,
+  "2026Q2": 3,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "dracula/jetbrains",
+  "databaseId": 182379674,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "🧛🏻‍♂️ Dark theme for JetBrains IDEs",
+  "createdAt": "2019-04-20T08:16:05Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 104
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "dracula"
+     }
+    },
+    {
+     "topic": {
+      "name": "jetbrains"
+     }
+    },
+    {
+     "topic": {
+      "name": "theme"
+     }
+    },
+    {
+     "topic": {
+      "name": "dark-theme"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "718eb13e3b9879b4ed8f4a89a9eed3823c946efa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/182379674/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 17
+}

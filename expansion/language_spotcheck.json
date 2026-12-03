@@ -1,0 +1,566 @@
+{
+ "review_type": "single assistant read of up to first 590 cleaned characters, not independent human validation; no reply fields consulted",
+ "selection": "rank by SHA256(spot-20261201-v1:{band}:{repo}:{number}) ascending; first 38 small, first 37 medium among nonempty joined sample/hydration. Selection frame held 3334 small and 3294 medium; before final re-selection/fixes. Counts refer to this original snapshot.",
+ "reviewed": 75,
+ "results": {
+  "english_project_issue": 70,
+  "english_internal_coordination": 2,
+  "insufficient_cleaned_prose": 1,
+  "imported_history": 1,
+  "empty_placeholder": 1
+ },
+ "summary": {
+  "clear_eligibility_or_temporal_provenance_failures": 3,
+  "legitimate_internal_or_administrative_tickets": 2,
+  "wrong_language_only": 0,
+  "log_only": 0,
+  "mixed_template_and_english_examples": [
+   "duplicati/ngclient#467",
+   "Admidio/admidio#1883",
+   "axcore/tartube#741",
+   "jgraph/drawio#5494"
+  ],
+  "interpretation": "Several readable English reports retain form prompts; retained template text can contaminate future politeness scoring. No inferences on whether ordinary prose was AI-authored."
+ },
+ "secondary_check": {
+  "unvalidated_mechanical_flags_in_same_snapshot": {
+   "go-vikunja/vikunja_import_marker": 29,
+   "egovernments/DIGIT-Frontend_to_be_filled": 1
+  },
+  "notes": "These counts only match literal indicators, the extra rows were not individually read."
+ },
+ "cases": [
+  {
+   "repo": "CommunityToolkit/Maui",
+   "number": 2947,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "duplicati/ngclient",
+   "number": 467,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "axcore/tartube",
+   "number": 726,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ratgdo/esphome-ratgdo",
+   "number": 480,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "MODSetter/SurfSense",
+   "number": 344,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "googleapis/google-cloud-node",
+   "number": 8292,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ThirteenAG/GTAIV.EFLC.FusionFix",
+   "number": 1266,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "marketcalls/openalgo",
+   "number": 1275,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "nim-lang/nimony",
+   "number": 2637,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ThirteenAG/GTAIV.EFLC.FusionFix",
+   "number": 1432,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 76,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "cognizant-ai-lab/neuro-san-studio",
+   "number": 751,
+   "band": "small",
+   "classification": "english_internal_coordination",
+   "assessment": "Umbrella development ticket that summarizes earlier work; meaningful authored prose, different genre from support requests."
+  },
+  {
+   "repo": "MODSetter/SurfSense",
+   "number": 18,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "DeterminateSystems/nix-installer",
+   "number": 1489,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "cognizant-ai-lab/neuro-san-studio",
+   "number": 663,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 41,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 94,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Admidio/admidio",
+   "number": 1883,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "googleapis/google-cloud-node",
+   "number": 7350,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "marketcalls/openalgo",
+   "number": 307,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 155,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "axcore/tartube",
+   "number": 744,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "DeterminateSystems/nix-installer",
+   "number": 1790,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "mthom/scryer-prolog",
+   "number": 2894,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Admidio/admidio",
+   "number": 1770,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "mjordan/islandora_workbench",
+   "number": 965,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "CommunityToolkit/Maui",
+   "number": 2967,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "cognizant-ai-lab/neuro-san-studio",
+   "number": 424,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 248,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "axcore/tartube",
+   "number": 741,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "DeterminateSystems/nix-installer",
+   "number": 1490,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "coder/registry",
+   "number": 112,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "DeterminateSystems/nix-installer",
+   "number": 1391,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "nf-core/differentialabundance",
+   "number": 678,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "cognizant-ai-lab/neuro-san-studio",
+   "number": 1082,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 162,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "MattFiler/OpenCAGE",
+   "number": 521,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "KieronQuinn/uTag",
+   "number": 187,
+   "band": "small",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "huggingface/trl",
+   "number": 2784,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Bubberstation/Bubberstation",
+   "number": 4965,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "number": 1047,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "newton-physics/newton",
+   "number": 1710,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "remix-run/react-router",
+   "number": 13373,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "newton-physics/newton",
+   "number": 4526,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "number": 1167,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "number": 2711,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "number": 1093,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "LiveContainer/LiveContainer",
+   "number": 1241,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Bubberstation/Bubberstation",
+   "number": 3080,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "number": 3192,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "LiveContainer/LiveContainer",
+   "number": 1628,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "number": 4300,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "RMC-14/RMC-14",
+   "number": 7979,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "huggingface/trl",
+   "number": 2809,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "number": 34984,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "number": 960,
+   "band": "medium",
+   "classification": "insufficient_cleaned_prose",
+   "assessment": "Template classification, attachment, Title placeholder and device/version metadata remain. Raw issue title and fenced reproduction contain text, but neither is scored under the body-only cleaner."
+  },
+  {
+   "repo": "jgraph/drawio",
+   "number": 5494,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "number": 1112,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "newton-physics/newton",
+   "number": 500,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "number": 4471,
+   "band": "medium",
+   "classification": "english_internal_coordination",
+   "assessment": "Administrative stakeholder confirmation and acceptance criteria; authored English related to software development."
+  },
+  {
+   "repo": "remix-run/react-router",
+   "number": 12893,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ChrisTitusTech/winutil",
+   "number": 3270,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "ZalithLauncher/ZalithLauncher2",
+   "number": 2088,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "dependency-check/DependencyCheck",
+   "number": 7649,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "go-vikunja/vikunja",
+   "number": 547,
+   "band": "medium",
+   "classification": "imported_history",
+   "assessment": "Body attributes original issue to 2023 on another tracker and embeds prior discussion; GitHub opening does not mark the original question."
+  },
+  {
+   "repo": "Courseplay/Courseplay_FS25",
+   "number": 1221,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "number": 3340,
+   "band": "medium",
+   "classification": "empty_placeholder",
+   "assessment": "Whole cleaned text is To be filled."
+  },
+  {
+   "repo": "hey-api/hey-api",
+   "number": 3311,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "RMC-14/RMC-14",
+   "number": 5333,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "huggingface/trl",
+   "number": 7035,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "number": 34751,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "dependency-check/DependencyCheck",
+   "number": 7849,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "egovernments/DIGIT-Frontend",
+   "number": 2558,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "jgraph/drawio",
+   "number": 5383,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  },
+  {
+   "repo": "Bubberstation/Bubberstation",
+   "number": 3864,
+   "band": "medium",
+   "classification": "english_project_issue",
+   "assessment": "Identifiable English report, question or development request."
+  }
+ ],
+ "raw_follow_up": {
+  "true_source_eligibility_failures": 2,
+  "cleaned_text_representation_failures_with_usable_raw_english": 1,
+  "case": "ZalithLauncher/ZalithLauncher2#960",
+  "verification": "Raw reproduction field contains an author instruction. The form renders reproduction as fenced Markdown, which the general cleaner discarded. This text differs from the source template placeholder. Retain this issue and recover the prose from the form field.",
+  "template_url": "https://github.com/ZalithLauncher/ZalithLauncher2/blob/HEAD/.github/ISSUE_TEMPLATE/bug_report.yml"
+ }
+}

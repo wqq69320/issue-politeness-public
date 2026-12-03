@@ -1,0 +1,452 @@
+{
+ "repo": "TheGammaSqueeze/GammaOSNext",
+ "repo_id": 994162857,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 355,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 25,
+  "2025Q3": 44,
+  "2025Q4": 48,
+  "2026Q1": 108,
+  "2026Q2": 57,
+  "2026Q3": 51
+ },
+ "pi_issue_given_repo": 0.28169014084507044,
+ "selected": [
+  {
+   "number": 319,
+   "created_at": "2026-05-01T19:57:04Z"
+  },
+  {
+   "number": 6,
+   "created_at": "2025-06-02T20:31:40Z"
+  },
+  {
+   "number": 440,
+   "created_at": "2026-10-17T07:03:02Z"
+  },
+  {
+   "number": 187,
+   "created_at": "2026-01-23T09:17:00Z"
+  },
+  {
+   "number": 442,
+   "created_at": "2026-10-20T02:09:42Z"
+  },
+  {
+   "number": 95,
+   "created_at": "2025-11-29T23:36:28Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2026-01-05T07:35:21Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2026-02-04T09:51:56Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-09-28T08:02:29Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2025-12-26T17:52:37Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2026-01-05T23:29:11Z"
+  },
+  {
+   "number": 408,
+   "created_at": "2026-08-20T16:18:02Z"
+  },
+  {
+   "number": 49,
+   "created_at": "2025-08-30T22:23:06Z"
+  },
+  {
+   "number": 371,
+   "created_at": "2026-07-13T04:10:57Z"
+  },
+  {
+   "number": 358,
+   "created_at": "2026-06-15T22:45:38Z"
+  },
+  {
+   "number": 52,
+   "created_at": "2025-08-31T07:15:44Z"
+  },
+  {
+   "number": 10,
+   "created_at": "2025-06-03T18:25:03Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2026-04-19T04:51:55Z"
+  },
+  {
+   "number": 40,
+   "created_at": "2025-08-13T09:17:10Z"
+  },
+  {
+   "number": 449,
+   "created_at": "2026-10-26T00:16:44Z"
+  },
+  {
+   "number": 17,
+   "created_at": "2025-06-10T14:11:06Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2026-04-24T17:15:12Z"
+  },
+  {
+   "number": 265,
+   "created_at": "2026-03-11T19:21:03Z"
+  },
+  {
+   "number": 113,
+   "created_at": "2025-12-22T14:35:34Z"
+  },
+  {
+   "number": 342,
+   "created_at": "2026-05-21T17:47:19Z"
+  },
+  {
+   "number": 404,
+   "created_at": "2026-08-13T06:34:40Z"
+  },
+  {
+   "number": 336,
+   "created_at": "2026-05-11T01:35:59Z"
+  },
+  {
+   "number": 36,
+   "created_at": "2025-08-08T06:36:25Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-03-04T01:15:39Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2026-03-10T16:19:14Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2026-02-21T22:41:47Z"
+  },
+  {
+   "number": 67,
+   "created_at": "2025-09-20T08:39:10Z"
+  },
+  {
+   "number": 296,
+   "created_at": "2026-04-08T16:11:40Z"
+  },
+  {
+   "number": 425,
+   "created_at": "2026-10-03T20:51:35Z"
+  },
+  {
+   "number": 60,
+   "created_at": "2025-09-08T23:07:52Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2026-02-02T11:48:16Z"
+  },
+  {
+   "number": 63,
+   "created_at": "2025-09-11T01:19:54Z"
+  },
+  {
+   "number": 272,
+   "created_at": "2026-03-14T20:54:39Z"
+  },
+  {
+   "number": 436,
+   "created_at": "2026-10-12T14:45:37Z"
+  },
+  {
+   "number": 338,
+   "created_at": "2026-05-13T18:24:25Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-10-03T07:10:12Z"
+  },
+  {
+   "number": 332,
+   "created_at": "2026-05-06T15:19:58Z"
+  },
+  {
+   "number": 64,
+   "created_at": "2025-09-14T17:28:41Z"
+  },
+  {
+   "number": 426,
+   "created_at": "2026-10-03T20:56:15Z"
+  },
+  {
+   "number": 51,
+   "created_at": "2025-08-31T01:25:39Z"
+  },
+  {
+   "number": 196,
+   "created_at": "2026-01-26T04:09:40Z"
+  },
+  {
+   "number": 302,
+   "created_at": "2026-04-16T16:56:55Z"
+  },
+  {
+   "number": 45,
+   "created_at": "2025-08-27T18:32:16Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2026-07-06T20:05:44Z"
+  },
+  {
+   "number": 235,
+   "created_at": "2026-02-10T12:43:53Z"
+  },
+  {
+   "number": 288,
+   "created_at": "2026-03-26T17:17:04Z"
+  },
+  {
+   "number": 90,
+   "created_at": "2025-11-22T17:10:31Z"
+  },
+  {
+   "number": 2,
+   "created_at": "2025-06-02T17:40:32Z"
+  },
+  {
+   "number": 349,
+   "created_at": "2026-06-05T18:22:27Z"
+  },
+  {
+   "number": 413,
+   "created_at": "2026-08-30T09:42:33Z"
+  },
+  {
+   "number": 331,
+   "created_at": "2026-05-05T15:49:23Z"
+  },
+  {
+   "number": 240,
+   "created_at": "2026-02-17T19:08:46Z"
+  },
+  {
+   "number": 191,
+   "created_at": "2026-01-24T19:55:02Z"
+  },
+  {
+   "number": 94,
+   "created_at": "2025-11-28T14:39:03Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2026-01-02T12:17:18Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2026-02-10T07:48:42Z"
+  },
+  {
+   "number": 395,
+   "created_at": "2026-08-05T05:18:10Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-07-13T09:57:55Z"
+  },
+  {
+   "number": 180,
+   "created_at": "2026-01-20T16:06:11Z"
+  },
+  {
+   "number": 8,
+   "created_at": "2025-06-02T23:13:07Z"
+  },
+  {
+   "number": 441,
+   "created_at": "2026-10-20T00:27:39Z"
+  },
+  {
+   "number": 434,
+   "created_at": "2026-10-09T21:07:50Z"
+  },
+  {
+   "number": 321,
+   "created_at": "2026-05-02T07:40:25Z"
+  },
+  {
+   "number": 396,
+   "created_at": "2026-08-05T23:45:18Z"
+  },
+  {
+   "number": 427,
+   "created_at": "2026-10-03T20:58:33Z"
+  },
+  {
+   "number": 11,
+   "created_at": "2025-06-04T11:37:40Z"
+  },
+  {
+   "number": 419,
+   "created_at": "2026-09-24T00:41:53Z"
+  },
+  {
+   "number": 48,
+   "created_at": "2025-08-29T23:04:46Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2026-03-27T11:47:28Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2025-12-11T15:41:20Z"
+  },
+  {
+   "number": 423,
+   "created_at": "2026-09-30T17:27:36Z"
+  },
+  {
+   "number": 398,
+   "created_at": "2026-08-06T07:48:38Z"
+  },
+  {
+   "number": 186,
+   "created_at": "2026-01-23T06:45:07Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2026-03-12T16:30:23Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2026-03-05T07:23:11Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2025-12-28T10:22:39Z"
+  },
+  {
+   "number": 300,
+   "created_at": "2026-04-12T13:39:59Z"
+  },
+  {
+   "number": 250,
+   "created_at": "2026-02-28T21:19:19Z"
+  },
+  {
+   "number": 171,
+   "created_at": "2026-01-14T21:23:50Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-10-15T20:08:09Z"
+  },
+  {
+   "number": 38,
+   "created_at": "2025-08-10T09:23:36Z"
+  },
+  {
+   "number": 333,
+   "created_at": "2026-05-08T14:11:41Z"
+  },
+  {
+   "number": 96,
+   "created_at": "2025-11-30T13:18:50Z"
+  },
+  {
+   "number": 75,
+   "created_at": "2025-09-29T16:03:06Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2026-04-10T11:36:39Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2025-12-07T00:20:37Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2026-07-31T05:41:43Z"
+  },
+  {
+   "number": 366,
+   "created_at": "2026-06-30T16:41:39Z"
+  },
+  {
+   "number": 188,
+   "created_at": "2026-01-23T12:06:12Z"
+  },
+  {
+   "number": 167,
+   "created_at": "2026-01-11T18:48:28Z"
+  },
+  {
+   "number": 86,
+   "created_at": "2025-10-26T20:54:26Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2025-11-26T08:33:16Z"
+  },
+  {
+   "number": 412,
+   "created_at": "2026-08-27T01:57:51Z"
+  },
+  {
+   "number": 353,
+   "created_at": "2026-06-12T08:48:59Z"
+  },
+  {
+   "number": 386,
+   "created_at": "2026-08-01T07:43:28Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "TheGammaSqueeze/GammaOSNext",
+  "databaseId": 994162857,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "GammaOS Next. Android 14 GSI distribution tailored for handheld gaming consoles. ",
+  "createdAt": "2025-06-01T10:59:05Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 417
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3ed709a29b26625f8cd52f98e164c98acb609beb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/994162857/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 402,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

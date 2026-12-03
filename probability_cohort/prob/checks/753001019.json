@@ -1,0 +1,108 @@
+{
+ "repo": "stefanpejcic/OpenPanel",
+ "repo_id": 753001019,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 30,
+  "2025Q2": 66,
+  "2025Q3": 44,
+  "2025Q4": 47,
+  "2026Q1": 23,
+  "2026Q2": 21,
+  "2026Q3": 40
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "stefanpejcic/OpenPanel",
+  "databaseId": 753001019,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open source web hosting control panel built around containers ✌️",
+  "createdAt": "2024-02-05T09:22:06Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 1087
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "control-panel"
+     }
+    },
+    {
+     "topic": {
+      "name": "hosting"
+     }
+    },
+    {
+     "topic": {
+      "name": "panel"
+     }
+    },
+    {
+     "topic": {
+      "name": "hosting-panel"
+     }
+    },
+    {
+     "topic": {
+      "name": "containers"
+     }
+    },
+    {
+     "topic": {
+      "name": "podman"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "open-source"
+     }
+    },
+    {
+     "topic": {
+      "name": "openpanel"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4b908c0ba593420654e27b581b8791a1f0da16ba"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/753001019/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 744,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "4b908c0ba593420654e27b581b8791a1f0da16ba",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE": {
+    "oid": "22ecbab1cadf59fba29cd0898f05830dccbcd7b0",
+    "spdx_id": null
+   }
+  }
+ }
+}

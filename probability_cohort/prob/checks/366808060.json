@@ -1,0 +1,17 @@
+{
+ "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+ "repo_id": 366808060,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "GiuseppeFilingeri/upgraded-symmetrical-waddle",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/GiuseppeFilingeri/upgraded-symmetrical-waddle",
+  "evidence_urls": [
+   "https://github.com/GiuseppeFilingeri/upgraded-symmetrical-waddle/issues/111884",
+   "https://github.com/GiuseppeFilingeri/upgraded-symmetrical-waddle/issues/113467",
+   "https://github.com/GiuseppeFilingeri/upgraded-symmetrical-waddle/issues/118722"
+  ]
+ }
+}

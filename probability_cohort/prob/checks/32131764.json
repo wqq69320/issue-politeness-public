@@ -1,0 +1,50 @@
+{
+ "repo": "Pingus/pingus",
+ "repo_id": 32131764,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 3,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Pingus/pingus",
+  "databaseId": 32131764,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2015-03-13T05:40:24Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 197
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7aaf1dec5868132f5348d98c2be2794a0543a9cd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/32131764/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 8
+}

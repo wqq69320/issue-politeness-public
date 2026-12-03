@@ -1,0 +1,66 @@
+{
+ "repo": "octokit/create-octokit-project.js",
+ "repo_id": 214510435,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "octokit/create-octokit-project.js",
+  "databaseId": 214510435,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "\"npm init\" script to create a new Octokit JS module",
+  "createdAt": "2019-10-11T19:04:02Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 36
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "octokit-js"
+     }
+    },
+    {
+     "topic": {
+      "name": "tooling"
+     }
+    },
+    {
+     "topic": {
+      "name": "hacktoberfest"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2cf60f854b9d3f3a9244acf6c6c274a74e47adfb"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/214510435/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 2
+}

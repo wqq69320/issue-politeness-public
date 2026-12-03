@@ -1,0 +1,96 @@
+{
+ "repo": "chuspeeism/dashi-taskboard",
+ "repo_id": 1311108439,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 26
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "chuspeeism/dashi-taskboard",
+  "databaseId": 1311108439,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness",
+  "createdAt": "2026-07-24T14:14:07Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 99
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex-app"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex-desktop"
+     }
+    },
+    {
+     "topic": {
+      "name": "codex-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "dsh"
+     }
+    },
+    {
+     "topic": {
+      "name": "dsh-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "skills"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "74ef777fb5975371814e60d2345f15332fdface5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1311108439/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 96
+}

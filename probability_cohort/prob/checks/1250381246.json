@@ -1,0 +1,48 @@
+{
+ "repo": "yusuf3435V2/travel-simulator",
+ "repo_id": 1250381246,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yusuf3435V2/travel-simulator",
+  "databaseId": 1250381246,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A Python-based geospatial analysis tool that takes a proposed transport infrastructure location, assesses the current coverage gap it would address, and simulates the likely impact on surrounding demand — producing an interactive map and a structured recommendation ready for a non-technical client.",
+  "createdAt": "2026-05-26T15:16:32Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 103
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5d2a6792145ada25f9fa7bfc0275267b9a5af6e7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1250381246/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 103
+}

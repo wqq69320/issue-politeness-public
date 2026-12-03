@@ -1,0 +1,71 @@
+{
+ "repo": "Klisee/pokemon-reloaded-android",
+ "repo_id": 1414121102,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Klisee/pokemon-reloaded-android",
+  "databaseId": 1414121102,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Port no oficial de Pokemon Reloaded a Android, sobre OpenGMK",
+  "createdAt": "2026-10-11T08:34:39Z",
+  "licenseInfo": {
+   "spdxId": "GPL-2.0"
+  },
+  "issues": {
+   "totalCount": 186
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "gamemaker"
+     }
+    },
+    {
+     "topic": {
+      "name": "opengmk"
+     }
+    },
+    {
+     "topic": {
+      "name": "pokemon-reloaded"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "596a71886a5b983eb800d8dcad186e21124c7ba7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1414121102/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 149
+}

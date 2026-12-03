@@ -1,0 +1,50 @@
+{
+ "repo": "daviddans/FIC-GEI-4-CIIE",
+ "repo_id": 1147096127,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "daviddans/FIC-GEI-4-CIIE",
+  "databaseId": 1147096127,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Repositorio para las practicas de la asignatura Entornos Inmersivos, Interactivos y de Entretenimiento del grado en ingeniería informática de la FIC (UDC)",
+  "createdAt": "2026-02-01T07:20:01Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 27
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b93f16353605d1d7708c94e900cfd9f41b373bc5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1147096127/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

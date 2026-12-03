@@ -1,0 +1,50 @@
+{
+ "repo": "real-life-org/wot-spec",
+ "repo_id": 1219768707,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 54,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "real-life-org/wot-spec",
+  "databaseId": 1219768707,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Web of Trust protocol specification",
+  "createdAt": "2026-04-24T07:43:28Z",
+  "licenseInfo": {
+   "spdxId": "CC-BY-4.0"
+  },
+  "issues": {
+   "totalCount": 85
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "69843064389375087d55228b3ad551cfcc437444"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1219768707/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 85
+}

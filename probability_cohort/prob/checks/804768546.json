@@ -1,0 +1,48 @@
+{
+ "repo": "JHubi1/ollama-app",
+ "repo_id": 804768546,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 16,
+  "2025Q2": 1,
+  "2025Q3": 12,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 804768546,
+  "nameWithOwner": "JHubi1/ollama-app",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-05-23T08:26:49Z",
+  "description": "A modern and easy-to-use client for Ollama",
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3759d32049771096b172b99400edae6d4f1a2557"
+   }
+  },
+  "recent": {
+   "totalCount": 58
+  }
+ },
+ "frame_path": "screen-cache-v1/804768546/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.sqlite*
+frames/
+opening/
+templates/

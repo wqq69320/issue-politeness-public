@@ -1,0 +1,37 @@
+{
+ "repo": "wleepang/DesktopDeployR",
+ "repo_id": 56124711,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 56124711,
+  "nameWithOwner": "wleepang/DesktopDeployR",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2016-04-13T05:51:35Z",
+  "description": "A framework for deploying self-contained R-based applications to the desktop",
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2ddb93dc5c2efbb4ecce9230d0b4fa46cf8f6d09"
+   }
+  },
+  "recent": {
+   "totalCount": 5
+  }
+ }
+}

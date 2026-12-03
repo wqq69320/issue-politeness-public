@@ -1,0 +1,272 @@
+{
+ "repo": "klikli-dev/modonomicon",
+ "repo_id": 418977924,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 51,
+ "quarter_counts": {
+  "2025Q1": 9,
+  "2025Q2": 4,
+  "2025Q3": 10,
+  "2025Q4": 6,
+  "2026Q1": 7,
+  "2026Q2": 6,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 307,
+   "created_at": "2025-08-31T23:57:52Z"
+  },
+  {
+   "number": 293,
+   "created_at": "2025-05-05T21:08:44Z"
+  },
+  {
+   "number": 385,
+   "created_at": "2026-09-18T18:52:56Z"
+  },
+  {
+   "number": 304,
+   "created_at": "2025-08-04T09:21:29Z"
+  },
+  {
+   "number": 312,
+   "created_at": "2025-10-09T01:23:56Z"
+  },
+  {
+   "number": 278,
+   "created_at": "2025-01-30T17:50:04Z"
+  },
+  {
+   "number": 339,
+   "created_at": "2026-03-25T16:46:19Z"
+  },
+  {
+   "number": 322,
+   "created_at": "2026-01-25T20:12:33Z"
+  },
+  {
+   "number": 408,
+   "created_at": "2026-10-10T09:00:08Z"
+  },
+  {
+   "number": 315,
+   "created_at": "2025-11-30T20:11:38Z"
+  },
+  {
+   "number": 305,
+   "created_at": "2025-08-04T14:03:24Z"
+  },
+  {
+   "number": 325,
+   "created_at": "2026-02-24T19:10:41Z"
+  },
+  {
+   "number": 377,
+   "created_at": "2026-07-28T02:22:53Z"
+  },
+  {
+   "number": 324,
+   "created_at": "2026-02-04T18:33:06Z"
+  },
+  {
+   "number": 375,
+   "created_at": "2026-06-26T06:03:31Z"
+  },
+  {
+   "number": 411,
+   "created_at": "2026-10-18T12:29:23Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2025-02-11T14:54:45Z"
+  },
+  {
+   "number": 389,
+   "created_at": "2026-09-19T23:30:12Z"
+  },
+  {
+   "number": 388,
+   "created_at": "2026-09-19T13:28:27Z"
+  },
+  {
+   "number": 295,
+   "created_at": "2025-05-28T18:51:07Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2025-09-17T17:13:21Z"
+  },
+  {
+   "number": 285,
+   "created_at": "2025-03-09T03:37:30Z"
+  },
+  {
+   "number": 317,
+   "created_at": "2025-12-10T09:01:12Z"
+  },
+  {
+   "number": 329,
+   "created_at": "2026-03-18T07:25:06Z"
+  },
+  {
+   "number": 296,
+   "created_at": "2025-06-27T14:08:51Z"
+  },
+  {
+   "number": 316,
+   "created_at": "2025-12-02T14:17:40Z"
+  },
+  {
+   "number": 283,
+   "created_at": "2025-03-05T14:05:19Z"
+  },
+  {
+   "number": 303,
+   "created_at": "2025-08-03T12:59:40Z"
+  },
+  {
+   "number": 306,
+   "created_at": "2025-08-05T16:56:44Z"
+  },
+  {
+   "number": 387,
+   "created_at": "2026-09-19T13:26:59Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2025-01-17T15:40:29Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2025-11-24T14:12:23Z"
+  },
+  {
+   "number": 321,
+   "created_at": "2026-01-10T18:42:53Z"
+  },
+  {
+   "number": 302,
+   "created_at": "2025-08-02T12:59:29Z"
+  },
+  {
+   "number": 300,
+   "created_at": "2025-07-31T12:51:56Z"
+  },
+  {
+   "number": 294,
+   "created_at": "2025-05-11T10:52:41Z"
+  },
+  {
+   "number": 319,
+   "created_at": "2025-12-24T17:29:25Z"
+  },
+  {
+   "number": 349,
+   "created_at": "2026-04-12T22:08:14Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2026-08-29T16:19:07Z"
+  },
+  {
+   "number": 410,
+   "created_at": "2026-10-16T19:06:31Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2025-03-01T13:26:38Z"
+  },
+  {
+   "number": 340,
+   "created_at": "2026-03-30T15:40:35Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2025-03-16T19:11:41Z"
+  },
+  {
+   "number": 348,
+   "created_at": "2026-04-12T11:33:19Z"
+  },
+  {
+   "number": 279,
+   "created_at": "2025-02-09T06:42:43Z"
+  },
+  {
+   "number": 370,
+   "created_at": "2026-06-04T21:12:33Z"
+  },
+  {
+   "number": 301,
+   "created_at": "2025-07-31T15:19:54Z"
+  },
+  {
+   "number": 276,
+   "created_at": "2025-01-03T09:09:25Z"
+  },
+  {
+   "number": 373,
+   "created_at": "2026-06-16T03:27:41Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2025-09-05T06:22:50Z"
+  },
+  {
+   "number": 368,
+   "created_at": "2026-06-01T07:12:12Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "klikli-dev/modonomicon",
+  "databaseId": 418977924,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Data-driven minecraft in-game documentation with progress visualization.",
+  "createdAt": "2021-10-19T15:13:41Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 301
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "forge"
+     }
+    },
+    {
+     "topic": {
+      "name": "minecraft"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ad3350947b6ab1d6b2e5b6b54e8e5e998d739815"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/418977924/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 71,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "klikli-dev/modonomicon",
+  "note": "The README explicitly places project-authored code and assets under MIT and documents separately attributed third-party files.",
+  "source": "Manually inspected project grant",
+  "git_oid": "3904caa0504dac51f252c70b15cddce0ad9fa811",
+  "evidence": "https://github.com/klikli-dev/modonomicon/blob/ad3350947b6ab1d6b2e5b6b54e8e5e998d739815/README.md"
+ }
+}

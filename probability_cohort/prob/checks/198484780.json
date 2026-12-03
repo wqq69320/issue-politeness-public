@@ -1,0 +1,60 @@
+{
+ "repo": "beekeeper-studio/beekeeper-studio",
+ "repo_id": 198484780,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 104,
+  "2025Q2": 156,
+  "2025Q3": 106,
+  "2025Q4": 85,
+  "2026Q1": 73,
+  "2026Q2": 110,
+  "2026Q3": 72
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 198484780,
+  "nameWithOwner": "beekeeper-studio/beekeeper-studio",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-07-23T18:12:33Z",
+  "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ec4c91edbf5ae8dd22be572a5e748fceba35498f"
+   }
+  },
+  "recent": {
+   "totalCount": 1444
+  }
+ },
+ "frame_path": "screen-cache-v1/198484780/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 971,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "ec4c91edbf5ae8dd22be572a5e748fceba35498f",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "3445a8148b2c0784787530e45ff4056b3a476c02",
+    "spdx_id": null
+   }
+  }
+ }
+}

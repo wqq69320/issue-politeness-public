@@ -1,0 +1,101 @@
+{
+ "repo": "decdn/decdn",
+ "repo_id": 1189038838,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 70,
+  "2026Q2": 410,
+  "2026Q3": 524
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "decdn/decdn",
+  "databaseId": 1189038838,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Decentralized CDN where nodes cache and serve content-addressed blobs over iroh QUIC, and clients pay per-MB via off-chain USDC shared payment pools.",
+  "createdAt": "2026-03-22T22:53:39Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 1372
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "decdn"
+     }
+    },
+    {
+     "topic": {
+      "name": "decentralized"
+     }
+    },
+    {
+     "topic": {
+      "name": "iroh"
+     }
+    },
+    {
+     "topic": {
+      "name": "iroh-gossip"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "cdn"
+     }
+    },
+    {
+     "topic": {
+      "name": "content-delivery-network"
+     }
+    },
+    {
+     "topic": {
+      "name": "arbitrum"
+     }
+    },
+    {
+     "topic": {
+      "name": "blake3"
+     }
+    },
+    {
+     "topic": {
+      "name": "content-addressable"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6fd8d3856c3242d69de3207d257c411eec67bd0c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1189038838/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1187
+}

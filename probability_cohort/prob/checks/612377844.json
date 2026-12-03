@@ -1,0 +1,76 @@
+{
+ "repo": "gyro-lang/gyro",
+ "repo_id": 612377844,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gyro-lang/gyro",
+  "databaseId": 612377844,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Keeping the balance while staying in control of everything you write!",
+  "createdAt": "2023-03-10T20:12:17Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 166
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "compiler"
+     }
+    },
+    {
+     "topic": {
+      "name": "cross-language-compilation"
+     }
+    },
+    {
+     "topic": {
+      "name": "gyro"
+     }
+    },
+    {
+     "topic": {
+      "name": "programming-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "syntax-extensible"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c6c246c3291b098238bdd9019df7953c314c693f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/612377844/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 159
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "montge/Spin",
+ "repo_id": 1104833975,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "montge/Spin",
+  "databaseId": 1104833975,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Explicit state logic model checking tool -- 2002 winner of the ACM System Software Award.",
+  "createdAt": "2025-11-26T18:53:41Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 23
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4a1552633d534571302282858d1355bed20ad056"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1104833975/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 23
+}

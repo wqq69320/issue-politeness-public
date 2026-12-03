@@ -1,0 +1,218 @@
+{
+ "window": {
+  "window_id": "2025Q4-08",
+  "stratum": "2025Q4",
+  "offset_minute": 120782,
+  "start": "2025-12-23T21:02:00Z",
+  "end_exclusive": "2025-12-23T21:03:00Z"
+ },
+ "rows": [
+  {
+   "repo": "Alert-Testing/alert-infra-canary",
+   "number": 16296,
+   "issue_id": 3758552574,
+   "created_at": "2025-12-23T21:02:01Z"
+  },
+  {
+   "repo": "thomaspoignant/go-feature-flag",
+   "number": 4543,
+   "issue_id": 3758552930,
+   "created_at": "2025-12-23T21:02:03Z"
+  },
+  {
+   "repo": "adomi-io/listing-lab",
+   "number": 6,
+   "issue_id": 3758552914,
+   "created_at": "2025-12-23T21:02:03Z"
+  },
+  {
+   "repo": "Striketing/STR-UTM",
+   "number": 6588,
+   "issue_id": 3758553055,
+   "created_at": "2025-12-23T21:02:08Z"
+  },
+  {
+   "repo": "astro-trove/trove",
+   "number": 75,
+   "issue_id": 3758553087,
+   "created_at": "2025-12-23T21:02:09Z"
+  },
+  {
+   "repo": "Frank-Montgomery-Jr/The-Passion-Project",
+   "number": 43,
+   "issue_id": 3758553091,
+   "created_at": "2025-12-23T21:02:09Z"
+  },
+  {
+   "repo": "safe-global/safe-services-status",
+   "number": 9560,
+   "issue_id": 3758553225,
+   "created_at": "2025-12-23T21:02:14Z"
+  },
+  {
+   "repo": "askama-rs/askama",
+   "number": 641,
+   "issue_id": 3758553235,
+   "created_at": "2025-12-23T21:02:14Z"
+  },
+  {
+   "repo": "engerlab/brachyutils",
+   "number": 59,
+   "issue_id": 3758553278,
+   "created_at": "2025-12-23T21:02:16Z"
+  },
+  {
+   "repo": "safe-global/safe-services-status",
+   "number": 9561,
+   "issue_id": 3758553397,
+   "created_at": "2025-12-23T21:02:20Z"
+  },
+  {
+   "repo": "allenk/GeminiWatermarkTool",
+   "number": 8,
+   "issue_id": 3758553424,
+   "created_at": "2025-12-23T21:02:21Z"
+  },
+  {
+   "repo": "allinbits/dither.chat",
+   "number": 504,
+   "issue_id": 3758553453,
+   "created_at": "2025-12-23T21:02:22Z"
+  },
+  {
+   "repo": "raymondjames090/delivery-app-open-source",
+   "number": 55,
+   "issue_id": 3758553536,
+   "created_at": "2025-12-23T21:02:25Z"
+  },
+  {
+   "repo": "cumbucadev/gitcaos",
+   "number": 224,
+   "issue_id": 3758553555,
+   "created_at": "2025-12-23T21:02:26Z"
+  },
+  {
+   "repo": "newfriday/misc",
+   "number": 9,
+   "issue_id": 3758553592,
+   "created_at": "2025-12-23T21:02:27Z"
+  },
+  {
+   "repo": "Parvin-Meta-2/Parvin-meta-2-day-7",
+   "number": 4,
+   "issue_id": 3758554199,
+   "created_at": "2025-12-23T21:02:38Z"
+  },
+  {
+   "repo": "graalvm/graalvm-community-jdk21u",
+   "number": 234,
+   "issue_id": 3758554235,
+   "created_at": "2025-12-23T21:02:40Z"
+  },
+  {
+   "repo": "Striketing/STR-UTM",
+   "number": 6589,
+   "issue_id": 3758554232,
+   "created_at": "2025-12-23T21:02:40Z"
+  },
+  {
+   "repo": "gfx-rs/wgpu",
+   "number": 8781,
+   "issue_id": 3758554262,
+   "created_at": "2025-12-23T21:02:41Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 68871,
+   "issue_id": 3758554346,
+   "created_at": "2025-12-23T21:02:45Z"
+  },
+  {
+   "repo": "aura-historia/webapp",
+   "number": 290,
+   "issue_id": 3758554475,
+   "created_at": "2025-12-23T21:02:50Z"
+  },
+  {
+   "repo": "nvpro-samples/vk_gltf_renderer",
+   "number": 34,
+   "issue_id": 3758554538,
+   "created_at": "2025-12-23T21:02:52Z"
+  },
+  {
+   "repo": "OnlyLoveKFC/ProteinAE_v1",
+   "number": 2,
+   "issue_id": 3758554548,
+   "created_at": "2025-12-23T21:02:52Z"
+  },
+  {
+   "repo": "etrandafir93/mystika",
+   "number": 3,
+   "issue_id": 3758554559,
+   "created_at": "2025-12-23T21:02:53Z"
+  },
+  {
+   "repo": "ThatRozebudDude/FPS-Plus-Public",
+   "number": 211,
+   "issue_id": 3758554624,
+   "created_at": "2025-12-23T21:02:53Z"
+  },
+  {
+   "repo": "HeitorQueiroga49355/integrador-1",
+   "number": 35,
+   "issue_id": 3758554929,
+   "created_at": "2025-12-23T21:02:55Z"
+  },
+  {
+   "repo": "ublue-os/bazzite",
+   "number": 3697,
+   "issue_id": 3758554962,
+   "created_at": "2025-12-23T21:02:56Z"
+  },
+  {
+   "repo": "project-studying-dotnet/Streetcode-Server-November-2025",
+   "number": 230,
+   "issue_id": 3758554995,
+   "created_at": "2025-12-23T21:02:57Z"
+  },
+  {
+   "repo": "AndyMik90/Aperant",
+   "number": 222,
+   "issue_id": 3758555008,
+   "created_at": "2025-12-23T21:02:58Z"
+  },
+  {
+   "repo": "Cordonnier-Software/Android-Nestarr",
+   "number": 54,
+   "issue_id": 3758555019,
+   "created_at": "2025-12-23T21:02:58Z"
+  },
+  {
+   "repo": "muxinc/player.style",
+   "number": 214,
+   "issue_id": 3758555036,
+   "created_at": "2025-12-23T21:02:59Z"
+  },
+  {
+   "repo": "etrandafir93/mystika",
+   "number": 4,
+   "issue_id": 3758555040,
+   "created_at": "2025-12-23T21:02:59Z"
+  },
+  {
+   "repo": "neams-th-coe/cardinal_amr",
+   "number": 30,
+   "issue_id": 3758555042,
+   "created_at": "2025-12-23T21:02:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-12-23T21:02:00Z",
+   "end_exclusive": "2025-12-23T21:03:00Z",
+   "total_count": 33,
+   "incomplete_results": false,
+   "enumerated": 33
+  }
+ ]
+}

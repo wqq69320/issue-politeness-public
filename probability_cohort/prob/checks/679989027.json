@@ -1,0 +1,17 @@
+{
+ "repo": "macalegin-admin/status",
+ "repo_id": 679989027,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "macalegin-admin/status",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/macalegin-admin/status",
+  "evidence_urls": [
+   "https://github.com/macalegin-admin/status/issues/297",
+   "https://github.com/macalegin-admin/status/issues/319",
+   "https://github.com/macalegin-admin/status/issues/318"
+  ]
+ }
+}

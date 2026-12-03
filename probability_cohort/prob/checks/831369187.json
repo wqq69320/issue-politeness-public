@@ -1,0 +1,48 @@
+{
+ "repo": "Skelmis/Hermes",
+ "repo_id": 831369187,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 831369187,
+  "nameWithOwner": "Skelmis/Hermes",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-07-20T10:57:56Z",
+  "description": "A single pane of glass for static code analysis",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "94e00c51f2b9ddea3921cb4273145ebfe02d1fa7"
+   }
+  },
+  "recent": {
+   "totalCount": 30
+  }
+ },
+ "frame_path": "screen-cache-v1/831369187/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 29
+}

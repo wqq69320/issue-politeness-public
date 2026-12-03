@@ -1,0 +1,454 @@
+{
+ "repo": "WhatYouThing/NoFrills",
+ "repo_id": 856444733,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 106,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 9,
+  "2025Q3": 23,
+  "2025Q4": 22,
+  "2026Q1": 14,
+  "2026Q2": 12,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": 0.9433962264150944,
+ "selected": [
+  {
+   "number": 142,
+   "created_at": "2026-08-09T02:29:59Z"
+  },
+  {
+   "number": 119,
+   "created_at": "2026-05-01T09:08:18Z"
+  },
+  {
+   "number": 102,
+   "created_at": "2026-03-02T06:50:55Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2026-07-09T06:06:11Z"
+  },
+  {
+   "number": 33,
+   "created_at": "2025-08-01T11:07:47Z"
+  },
+  {
+   "number": 21,
+   "created_at": "2025-07-04T15:41:58Z"
+  },
+  {
+   "number": 74,
+   "created_at": "2025-11-15T14:00:21Z"
+  },
+  {
+   "number": 22,
+   "created_at": "2025-07-05T14:31:55Z"
+  },
+  {
+   "number": 86,
+   "created_at": "2025-12-30T00:39:54Z"
+  },
+  {
+   "number": 89,
+   "created_at": "2026-01-04T06:09:34Z"
+  },
+  {
+   "number": 38,
+   "created_at": "2025-08-15T19:43:29Z"
+  },
+  {
+   "number": 106,
+   "created_at": "2026-03-14T00:22:23Z"
+  },
+  {
+   "number": 126,
+   "created_at": "2026-06-01T23:46:51Z"
+  },
+  {
+   "number": 51,
+   "created_at": "2025-09-08T06:10:08Z"
+  },
+  {
+   "number": 116,
+   "created_at": "2026-04-15T14:56:47Z"
+  },
+  {
+   "number": 34,
+   "created_at": "2025-08-01T11:52:06Z"
+  },
+  {
+   "number": 32,
+   "created_at": "2025-08-01T10:12:07Z"
+  },
+  {
+   "number": 43,
+   "created_at": "2025-08-27T03:00:01Z"
+  },
+  {
+   "number": 5,
+   "created_at": "2025-02-13T18:22:14Z"
+  },
+  {
+   "number": 137,
+   "created_at": "2026-07-28T10:08:20Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2026-06-12T11:50:01Z"
+  },
+  {
+   "number": 15,
+   "created_at": "2025-06-12T12:08:46Z"
+  },
+  {
+   "number": 77,
+   "created_at": "2025-11-17T08:22:50Z"
+  },
+  {
+   "number": 128,
+   "created_at": "2026-06-16T02:13:54Z"
+  },
+  {
+   "number": 8,
+   "created_at": "2025-03-25T17:28:22Z"
+  },
+  {
+   "number": 68,
+   "created_at": "2025-11-01T14:10:21Z"
+  },
+  {
+   "number": 71,
+   "created_at": "2025-11-10T17:05:25Z"
+  },
+  {
+   "number": 88,
+   "created_at": "2026-01-01T00:57:57Z"
+  },
+  {
+   "number": 129,
+   "created_at": "2026-06-17T12:44:30Z"
+  },
+  {
+   "number": 93,
+   "created_at": "2026-01-12T17:17:21Z"
+  },
+  {
+   "number": 35,
+   "created_at": "2025-08-01T17:24:07Z"
+  },
+  {
+   "number": 147,
+   "created_at": "2026-09-09T22:51:45Z"
+  },
+  {
+   "number": 26,
+   "created_at": "2025-07-25T14:33:59Z"
+  },
+  {
+   "number": 85,
+   "created_at": "2025-12-28T08:15:29Z"
+  },
+  {
+   "number": 97,
+   "created_at": "2026-02-26T15:39:35Z"
+  },
+  {
+   "number": 150,
+   "created_at": "2026-09-29T21:40:20Z"
+  },
+  {
+   "number": 12,
+   "created_at": "2025-05-10T19:36:28Z"
+  },
+  {
+   "number": 46,
+   "created_at": "2025-08-29T03:59:34Z"
+  },
+  {
+   "number": 146,
+   "created_at": "2026-09-08T18:43:58Z"
+  },
+  {
+   "number": 95,
+   "created_at": "2026-01-26T12:04:16Z"
+  },
+  {
+   "number": 20,
+   "created_at": "2025-06-28T23:07:45Z"
+  },
+  {
+   "number": 13,
+   "created_at": "2025-06-09T23:12:47Z"
+  },
+  {
+   "number": 30,
+   "created_at": "2025-07-30T17:59:15Z"
+  },
+  {
+   "number": 3,
+   "created_at": "2025-01-12T21:12:12Z"
+  },
+  {
+   "number": 107,
+   "created_at": "2026-03-14T09:38:37Z"
+  },
+  {
+   "number": 110,
+   "created_at": "2026-03-25T17:47:21Z"
+  },
+  {
+   "number": 53,
+   "created_at": "2025-09-19T11:39:54Z"
+  },
+  {
+   "number": 84,
+   "created_at": "2025-12-24T00:12:19Z"
+  },
+  {
+   "number": 79,
+   "created_at": "2025-11-24T15:45:00Z"
+  },
+  {
+   "number": 73,
+   "created_at": "2025-11-14T15:19:41Z"
+  },
+  {
+   "number": 29,
+   "created_at": "2025-07-30T02:57:17Z"
+  },
+  {
+   "number": 76,
+   "created_at": "2025-11-16T18:22:52Z"
+  },
+  {
+   "number": 6,
+   "created_at": "2025-03-06T19:48:27Z"
+  },
+  {
+   "number": 61,
+   "created_at": "2025-10-17T04:36:09Z"
+  },
+  {
+   "number": 101,
+   "created_at": "2026-03-01T16:27:09Z"
+  },
+  {
+   "number": 80,
+   "created_at": "2025-11-26T08:24:43Z"
+  },
+  {
+   "number": 78,
+   "created_at": "2025-11-22T21:43:46Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2026-07-15T09:48:11Z"
+  },
+  {
+   "number": 111,
+   "created_at": "2026-03-29T00:25:40Z"
+  },
+  {
+   "number": 19,
+   "created_at": "2025-06-27T19:29:19Z"
+  },
+  {
+   "number": 122,
+   "created_at": "2026-05-16T18:31:24Z"
+  },
+  {
+   "number": 81,
+   "created_at": "2025-11-28T16:57:32Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2026-09-18T23:38:24Z"
+  },
+  {
+   "number": 44,
+   "created_at": "2025-08-27T16:34:46Z"
+  },
+  {
+   "number": 109,
+   "created_at": "2026-03-19T00:38:03Z"
+  },
+  {
+   "number": 27,
+   "created_at": "2025-07-25T16:42:57Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2026-08-10T12:02:17Z"
+  },
+  {
+   "number": 67,
+   "created_at": "2025-10-23T17:46:21Z"
+  },
+  {
+   "number": 4,
+   "created_at": "2025-02-09T07:22:26Z"
+  },
+  {
+   "number": 92,
+   "created_at": "2026-01-11T09:58:35Z"
+  },
+  {
+   "number": 65,
+   "created_at": "2025-10-21T05:30:36Z"
+  },
+  {
+   "number": 152,
+   "created_at": "2026-10-11T12:46:30Z"
+  },
+  {
+   "number": 62,
+   "created_at": "2025-10-19T03:24:30Z"
+  },
+  {
+   "number": 23,
+   "created_at": "2025-07-14T13:06:12Z"
+  },
+  {
+   "number": 138,
+   "created_at": "2026-07-28T10:42:42Z"
+  },
+  {
+   "number": 47,
+   "created_at": "2025-08-30T16:49:25Z"
+  },
+  {
+   "number": 87,
+   "created_at": "2025-12-30T15:13:18Z"
+  },
+  {
+   "number": 16,
+   "created_at": "2025-06-13T10:21:55Z"
+  },
+  {
+   "number": 149,
+   "created_at": "2026-09-26T11:39:29Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2026-07-28T08:51:39Z"
+  },
+  {
+   "number": 7,
+   "created_at": "2025-03-15T22:23:37Z"
+  },
+  {
+   "number": 54,
+   "created_at": "2025-09-30T18:04:20Z"
+  },
+  {
+   "number": 145,
+   "created_at": "2026-08-14T18:44:30Z"
+  },
+  {
+   "number": 9,
+   "created_at": "2025-03-29T10:28:18Z"
+  },
+  {
+   "number": 14,
+   "created_at": "2025-06-10T09:02:04Z"
+  },
+  {
+   "number": 83,
+   "created_at": "2025-12-06T16:26:55Z"
+  },
+  {
+   "number": 18,
+   "created_at": "2025-06-27T07:20:01Z"
+  },
+  {
+   "number": 131,
+   "created_at": "2026-07-09T21:26:38Z"
+  },
+  {
+   "number": 123,
+   "created_at": "2026-05-17T04:24:04Z"
+  },
+  {
+   "number": 10,
+   "created_at": "2025-04-18T19:23:07Z"
+  },
+  {
+   "number": 118,
+   "created_at": "2026-04-30T22:19:43Z"
+  },
+  {
+   "number": 100,
+   "created_at": "2026-02-28T02:20:45Z"
+  },
+  {
+   "number": 41,
+   "created_at": "2025-08-23T17:27:01Z"
+  },
+  {
+   "number": 82,
+   "created_at": "2025-11-28T20:40:41Z"
+  },
+  {
+   "number": 140,
+   "created_at": "2026-07-28T13:48:37Z"
+  },
+  {
+   "number": 135,
+   "created_at": "2026-07-27T20:07:05Z"
+  },
+  {
+   "number": 144,
+   "created_at": "2026-08-10T19:28:17Z"
+  },
+  {
+   "number": 37,
+   "created_at": "2025-08-05T17:45:23Z"
+  },
+  {
+   "number": 117,
+   "created_at": "2026-04-29T13:05:56Z"
+  },
+  {
+   "number": 125,
+   "created_at": "2026-05-23T15:06:18Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "WhatYouThing/NoFrills",
+  "databaseId": 856444733,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "It's in the name. Simple and effective Hypixel Skyblock mod for modern versions of Minecraft.",
+  "createdAt": "2024-09-12T15:30:36Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 121
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7ad90b09283b1f45f7849290c994d5e462fc05ca"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/856444733/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 116,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

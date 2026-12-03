@@ -1,0 +1,452 @@
+{
+ "repo": "saadeghi/daisyui",
+ "repo_id": 316836816,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 554,
+ "quarter_counts": {
+  "2025Q1": 163,
+  "2025Q2": 109,
+  "2025Q3": 79,
+  "2025Q4": 72,
+  "2026Q1": 44,
+  "2026Q2": 43,
+  "2026Q3": 37
+ },
+ "pi_issue_given_repo": 0.18050541516245489,
+ "selected": [
+  {
+   "number": 4060,
+   "created_at": "2025-08-15T15:17:39Z"
+  },
+  {
+   "number": 4667,
+   "created_at": "2026-08-08T22:26:14Z"
+  },
+  {
+   "number": 3938,
+   "created_at": "2025-06-03T10:25:47Z"
+  },
+  {
+   "number": 4095,
+   "created_at": "2025-09-04T21:46:47Z"
+  },
+  {
+   "number": 3617,
+   "created_at": "2025-03-07T14:23:19Z"
+  },
+  {
+   "number": 4197,
+   "created_at": "2025-10-20T04:11:51Z"
+  },
+  {
+   "number": 4475,
+   "created_at": "2026-03-24T03:17:21Z"
+  },
+  {
+   "number": 3991,
+   "created_at": "2025-07-11T02:42:37Z"
+  },
+  {
+   "number": 3691,
+   "created_at": "2025-03-17T18:50:56Z"
+  },
+  {
+   "number": 3679,
+   "created_at": "2025-03-15T04:00:30Z"
+  },
+  {
+   "number": 4023,
+   "created_at": "2025-07-26T02:49:33Z"
+  },
+  {
+   "number": 4007,
+   "created_at": "2025-07-18T09:08:27Z"
+  },
+  {
+   "number": 3979,
+   "created_at": "2025-07-02T19:49:41Z"
+  },
+  {
+   "number": 3893,
+   "created_at": "2025-05-18T09:34:20Z"
+  },
+  {
+   "number": 4176,
+   "created_at": "2025-10-11T19:38:37Z"
+  },
+  {
+   "number": 3678,
+   "created_at": "2025-03-15T03:31:17Z"
+  },
+  {
+   "number": 4487,
+   "created_at": "2026-04-02T16:24:42Z"
+  },
+  {
+   "number": 4826,
+   "created_at": "2026-10-22T09:34:21Z"
+  },
+  {
+   "number": 4014,
+   "created_at": "2025-07-21T17:39:08Z"
+  },
+  {
+   "number": 3530,
+   "created_at": "2025-02-21T11:23:50Z"
+  },
+  {
+   "number": 4367,
+   "created_at": "2026-01-05T19:44:17Z"
+  },
+  {
+   "number": 4093,
+   "created_at": "2025-09-04T11:49:10Z"
+  },
+  {
+   "number": 3817,
+   "created_at": "2025-04-24T21:56:32Z"
+  },
+  {
+   "number": 3524,
+   "created_at": "2025-02-20T19:10:30Z"
+  },
+  {
+   "number": 4521,
+   "created_at": "2026-05-13T12:13:23Z"
+  },
+  {
+   "number": 4207,
+   "created_at": "2025-10-22T06:08:19Z"
+  },
+  {
+   "number": 3614,
+   "created_at": "2025-03-07T05:03:20Z"
+  },
+  {
+   "number": 3509,
+   "created_at": "2025-02-18T10:23:32Z"
+  },
+  {
+   "number": 4586,
+   "created_at": "2026-06-26T10:39:32Z"
+  },
+  {
+   "number": 3743,
+   "created_at": "2025-04-03T05:50:50Z"
+  },
+  {
+   "number": 3886,
+   "created_at": "2025-05-16T12:56:22Z"
+  },
+  {
+   "number": 4740,
+   "created_at": "2026-09-08T09:40:44Z"
+  },
+  {
+   "number": 3573,
+   "created_at": "2025-03-02T00:23:53Z"
+  },
+  {
+   "number": 3448,
+   "created_at": "2025-02-02T19:23:08Z"
+  },
+  {
+   "number": 3911,
+   "created_at": "2025-05-24T12:03:07Z"
+  },
+  {
+   "number": 3399,
+   "created_at": "2025-01-18T19:44:00Z"
+  },
+  {
+   "number": 4004,
+   "created_at": "2025-07-17T07:12:33Z"
+  },
+  {
+   "number": 3842,
+   "created_at": "2025-05-03T08:01:27Z"
+  },
+  {
+   "number": 4382,
+   "created_at": "2026-01-15T20:03:42Z"
+  },
+  {
+   "number": 3636,
+   "created_at": "2025-03-10T11:38:41Z"
+  },
+  {
+   "number": 4590,
+   "created_at": "2026-06-27T04:10:08Z"
+  },
+  {
+   "number": 4574,
+   "created_at": "2026-06-22T17:18:44Z"
+  },
+  {
+   "number": 4400,
+   "created_at": "2026-01-24T15:19:10Z"
+  },
+  {
+   "number": 4387,
+   "created_at": "2026-01-17T07:58:20Z"
+  },
+  {
+   "number": 3676,
+   "created_at": "2025-03-15T01:13:46Z"
+  },
+  {
+   "number": 3928,
+   "created_at": "2025-05-30T22:45:22Z"
+  },
+  {
+   "number": 4404,
+   "created_at": "2026-01-27T07:29:30Z"
+  },
+  {
+   "number": 3882,
+   "created_at": "2025-05-15T19:36:36Z"
+  },
+  {
+   "number": 3705,
+   "created_at": "2025-03-20T22:16:47Z"
+  },
+  {
+   "number": 3986,
+   "created_at": "2025-07-08T11:54:50Z"
+  },
+  {
+   "number": 3454,
+   "created_at": "2025-02-04T21:17:13Z"
+  },
+  {
+   "number": 4617,
+   "created_at": "2026-07-07T10:32:47Z"
+  },
+  {
+   "number": 3737,
+   "created_at": "2025-04-01T09:40:37Z"
+  },
+  {
+   "number": 3753,
+   "created_at": "2025-04-05T22:33:55Z"
+  },
+  {
+   "number": 4591,
+   "created_at": "2026-06-27T08:34:58Z"
+  },
+  {
+   "number": 4812,
+   "created_at": "2026-10-14T15:49:05Z"
+  },
+  {
+   "number": 4177,
+   "created_at": "2025-10-13T03:52:42Z"
+  },
+  {
+   "number": 3561,
+   "created_at": "2025-03-01T04:25:04Z"
+  },
+  {
+   "number": 4584,
+   "created_at": "2026-06-26T05:27:26Z"
+  },
+  {
+   "number": 3601,
+   "created_at": "2025-03-05T17:42:25Z"
+  },
+  {
+   "number": 4601,
+   "created_at": "2026-07-01T23:22:28Z"
+  },
+  {
+   "number": 3805,
+   "created_at": "2025-04-21T16:34:04Z"
+  },
+  {
+   "number": 3922,
+   "created_at": "2025-05-28T16:48:19Z"
+  },
+  {
+   "number": 4306,
+   "created_at": "2025-11-23T05:58:06Z"
+  },
+  {
+   "number": 3402,
+   "created_at": "2025-01-19T07:48:25Z"
+  },
+  {
+   "number": 4116,
+   "created_at": "2025-09-12T20:10:30Z"
+  },
+  {
+   "number": 4822,
+   "created_at": "2026-10-16T07:32:35Z"
+  },
+  {
+   "number": 3918,
+   "created_at": "2025-05-27T07:47:06Z"
+  },
+  {
+   "number": 3723,
+   "created_at": "2025-03-25T14:24:44Z"
+  },
+  {
+   "number": 4191,
+   "created_at": "2025-10-16T12:25:22Z"
+  },
+  {
+   "number": 4105,
+   "created_at": "2025-09-09T21:05:06Z"
+  },
+  {
+   "number": 4011,
+   "created_at": "2025-07-21T16:20:18Z"
+  },
+  {
+   "number": 3381,
+   "created_at": "2025-01-14T15:18:29Z"
+  },
+  {
+   "number": 3739,
+   "created_at": "2025-04-01T16:20:45Z"
+  },
+  {
+   "number": 3415,
+   "created_at": "2025-01-26T17:20:13Z"
+  },
+  {
+   "number": 3794,
+   "created_at": "2025-04-17T07:14:22Z"
+  },
+  {
+   "number": 3734,
+   "created_at": "2025-03-31T00:41:20Z"
+  },
+  {
+   "number": 4597,
+   "created_at": "2026-06-29T17:49:19Z"
+  },
+  {
+   "number": 3586,
+   "created_at": "2025-03-03T20:37:45Z"
+  },
+  {
+   "number": 3473,
+   "created_at": "2025-02-08T18:03:58Z"
+  },
+  {
+   "number": 4084,
+   "created_at": "2025-09-02T07:54:53Z"
+  },
+  {
+   "number": 4320,
+   "created_at": "2025-11-29T05:21:50Z"
+  },
+  {
+   "number": 3684,
+   "created_at": "2025-03-16T18:30:35Z"
+  },
+  {
+   "number": 3471,
+   "created_at": "2025-02-07T08:42:12Z"
+  },
+  {
+   "number": 3535,
+   "created_at": "2025-02-22T16:56:15Z"
+  },
+  {
+   "number": 4580,
+   "created_at": "2026-06-25T18:42:56Z"
+  },
+  {
+   "number": 4016,
+   "created_at": "2025-07-21T18:53:59Z"
+  },
+  {
+   "number": 3724,
+   "created_at": "2025-03-25T17:23:07Z"
+  },
+  {
+   "number": 4600,
+   "created_at": "2026-07-01T19:40:08Z"
+  },
+  {
+   "number": 4708,
+   "created_at": "2026-08-27T17:03:12Z"
+  },
+  {
+   "number": 3769,
+   "created_at": "2025-04-09T14:31:46Z"
+  },
+  {
+   "number": 3709,
+   "created_at": "2025-03-21T07:13:11Z"
+  },
+  {
+   "number": 4157,
+   "created_at": "2025-10-07T01:44:54Z"
+  },
+  {
+   "number": 4436,
+   "created_at": "2026-02-11T09:24:07Z"
+  },
+  {
+   "number": 3542,
+   "created_at": "2025-02-24T06:07:09Z"
+  },
+  {
+   "number": 4308,
+   "created_at": "2025-11-24T10:38:32Z"
+  },
+  {
+   "number": 4791,
+   "created_at": "2026-10-09T19:08:20Z"
+  },
+  {
+   "number": 3880,
+   "created_at": "2025-05-14T19:12:26Z"
+  },
+  {
+   "number": 4231,
+   "created_at": "2025-11-01T08:55:52Z"
+  },
+  {
+   "number": 4531,
+   "created_at": "2026-05-19T20:59:37Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 316836816,
+  "nameWithOwner": "saadeghi/daisyui",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-11-28T22:57:27Z",
+  "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "42c76795161d81b723988e5b7848c07697abbce0"
+   }
+  },
+  "recent": {
+   "totalCount": 724
+  }
+ },
+ "frame_path": "screen-cache-v1/316836816/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 586,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

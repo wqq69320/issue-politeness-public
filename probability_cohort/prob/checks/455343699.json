@@ -1,0 +1,313 @@
+{
+ "repo": "googlemaps/android-maps-compose",
+ "repo_id": 455343699,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 57,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 4,
+  "2025Q3": 14,
+  "2025Q4": 7,
+  "2026Q1": 11,
+  "2026Q2": 4,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 753,
+   "created_at": "2025-09-03T10:39:17Z"
+  },
+  {
+   "number": 776,
+   "created_at": "2025-09-23T15:12:16Z"
+  },
+  {
+   "number": 1028,
+   "created_at": "2026-10-07T05:37:43Z"
+  },
+  {
+   "number": 698,
+   "created_at": "2025-04-08T07:01:12Z"
+  },
+  {
+   "number": 694,
+   "created_at": "2025-03-17T18:25:47Z"
+  },
+  {
+   "number": 938,
+   "created_at": "2026-06-30T14:15:59Z"
+  },
+  {
+   "number": 853,
+   "created_at": "2026-02-25T06:25:39Z"
+  },
+  {
+   "number": 669,
+   "created_at": "2025-01-08T23:55:30Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2026-07-23T10:52:08Z"
+  },
+  {
+   "number": 875,
+   "created_at": "2026-03-19T10:44:03Z"
+  },
+  {
+   "number": 740,
+   "created_at": "2025-08-26T14:56:23Z"
+  },
+  {
+   "number": 865,
+   "created_at": "2026-03-11T08:27:06Z"
+  },
+  {
+   "number": 942,
+   "created_at": "2026-07-08T11:16:44Z"
+  },
+  {
+   "number": 876,
+   "created_at": "2026-03-20T09:20:02Z"
+  },
+  {
+   "number": 788,
+   "created_at": "2025-10-24T08:54:48Z"
+  },
+  {
+   "number": 828,
+   "created_at": "2026-01-23T00:21:51Z"
+  },
+  {
+   "number": 760,
+   "created_at": "2025-09-12T16:09:07Z"
+  },
+  {
+   "number": 804,
+   "created_at": "2025-12-03T09:28:46Z"
+  },
+  {
+   "number": 774,
+   "created_at": "2025-09-19T16:06:08Z"
+  },
+  {
+   "number": 971,
+   "created_at": "2026-08-19T07:38:15Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2025-07-30T20:00:10Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2025-01-07T13:36:06Z"
+  },
+  {
+   "number": 754,
+   "created_at": "2025-09-04T13:31:47Z"
+  },
+  {
+   "number": 780,
+   "created_at": "2025-09-30T08:44:41Z"
+  },
+  {
+   "number": 822,
+   "created_at": "2026-01-06T06:10:09Z"
+  },
+  {
+   "number": 880,
+   "created_at": "2026-03-27T00:06:13Z"
+  },
+  {
+   "number": 733,
+   "created_at": "2025-08-09T19:57:00Z"
+  },
+  {
+   "number": 975,
+   "created_at": "2026-08-21T12:06:30Z"
+  },
+  {
+   "number": 734,
+   "created_at": "2025-08-12T08:07:53Z"
+  },
+  {
+   "number": 708,
+   "created_at": "2025-05-30T01:20:55Z"
+  },
+  {
+   "number": 759,
+   "created_at": "2025-09-10T01:55:10Z"
+  },
+  {
+   "number": 852,
+   "created_at": "2026-02-24T20:21:47Z"
+  },
+  {
+   "number": 871,
+   "created_at": "2026-03-14T10:51:33Z"
+  },
+  {
+   "number": 726,
+   "created_at": "2025-07-21T07:38:09Z"
+  },
+  {
+   "number": 685,
+   "created_at": "2025-03-05T20:34:13Z"
+  },
+  {
+   "number": 809,
+   "created_at": "2025-12-15T08:32:29Z"
+  },
+  {
+   "number": 791,
+   "created_at": "2025-10-29T18:52:32Z"
+  },
+  {
+   "number": 913,
+   "created_at": "2026-05-13T08:51:30Z"
+  },
+  {
+   "number": 784,
+   "created_at": "2025-10-08T18:38:22Z"
+  },
+  {
+   "number": 917,
+   "created_at": "2026-05-21T10:31:37Z"
+  },
+  {
+   "number": 820,
+   "created_at": "2025-12-19T11:15:50Z"
+  },
+  {
+   "number": 946,
+   "created_at": "2026-07-14T16:22:22Z"
+  },
+  {
+   "number": 1054,
+   "created_at": "2026-10-27T17:24:02Z"
+  },
+  {
+   "number": 706,
+   "created_at": "2025-04-30T11:37:49Z"
+  },
+  {
+   "number": 709,
+   "created_at": "2025-05-30T20:23:14Z"
+  },
+  {
+   "number": 687,
+   "created_at": "2025-03-11T06:01:09Z"
+  },
+  {
+   "number": 964,
+   "created_at": "2026-08-14T11:17:41Z"
+  },
+  {
+   "number": 732,
+   "created_at": "2025-08-08T16:22:23Z"
+  },
+  {
+   "number": 739,
+   "created_at": "2025-08-25T18:17:38Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2025-01-24T15:45:17Z"
+  },
+  {
+   "number": 1041,
+   "created_at": "2026-10-14T13:54:06Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2025-10-24T16:14:08Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-05-06T06:32:20Z"
+  },
+  {
+   "number": 824,
+   "created_at": "2026-01-07T12:51:24Z"
+  },
+  {
+   "number": 829,
+   "created_at": "2026-01-23T14:47:05Z"
+  },
+  {
+   "number": 683,
+   "created_at": "2025-03-03T23:38:11Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2026-08-03T08:13:13Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "googlemaps/android-maps-compose",
+  "databaseId": 455343699,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Jetpack Compose composables for the Maps SDK for Android",
+  "createdAt": "2022-02-03T22:04:23Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 408
+  },
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "kotlin"
+     }
+    },
+    {
+     "topic": {
+      "name": "jetpack-compose"
+     }
+    },
+    {
+     "topic": {
+      "name": "google-maps"
+     }
+    },
+    {
+     "topic": {
+      "name": "maps"
+     }
+    },
+    {
+     "topic": {
+      "name": "language-extension"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5a054726d016593f371cdef18f7080b61d6b827a"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/455343699/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 63,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

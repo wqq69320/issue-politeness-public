@@ -1,0 +1,48 @@
+{
+ "repo": "NSABATIEN/kasai_central_anopheles_distribution",
+ "repo_id": 1055352014,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NSABATIEN/kasai_central_anopheles_distribution",
+  "databaseId": 1055352014,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Geospatial distribution of indoor malaria vector species at a fine granular level",
+  "createdAt": "2025-09-12T06:27:52Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 27
+  },
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8125d5950bc64ca5238520407492ddd246cfda3d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1055352014/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 27
+}

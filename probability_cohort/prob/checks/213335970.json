@@ -1,0 +1,48 @@
+{
+ "repo": "erc-dharma/tfd-nusantara-philology",
+ "repo_id": 213335970,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 46,
+  "2025Q3": 6,
+  "2025Q4": 2,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 213335970,
+  "nameWithOwner": "erc-dharma/tfd-nusantara-philology",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2019-10-07T08:51:04Z",
+  "description": "DHARMA project, task force D",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "CC-BY-4.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4d95ff54e04789fd04378eba8135ccd9363ca3de"
+   }
+  },
+  "recent": {
+   "totalCount": 125
+  }
+ },
+ "frame_path": "screen-cache-v1/213335970/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

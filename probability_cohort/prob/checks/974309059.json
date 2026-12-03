@@ -1,0 +1,50 @@
+{
+ "repo": "AirGap-org/AirGap",
+ "repo_id": 974309059,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "AirGap-org/AirGap",
+  "databaseId": 974309059,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-04-28T15:18:30Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 98
+  },
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0f0b1ad46fa6fe0306648bcb593d934304596d8e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/974309059/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98
+}

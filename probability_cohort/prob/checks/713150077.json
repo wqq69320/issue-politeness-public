@@ -1,0 +1,48 @@
+{
+ "repo": "ROCm/vllm",
+ "repo_id": 713150077,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 7,
+  "2025Q3": 7,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 3,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 713150077,
+  "nameWithOwner": "ROCm/vllm",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-11-02T00:02:24Z",
+  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "eb9d4de9eb7649bdf36b2d0e4832fcaab8465153"
+   }
+  },
+  "recent": {
+   "totalCount": 37
+  }
+ },
+ "frame_path": "screen-cache-v1/713150077/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 35
+}

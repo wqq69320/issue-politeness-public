@@ -1,0 +1,480 @@
+{
+ "repo": "ElementsProject/lightning",
+ "repo_id": 37350472,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 249,
+ "quarter_counts": {
+  "2025Q1": 52,
+  "2025Q2": 38,
+  "2025Q3": 18,
+  "2025Q4": 40,
+  "2026Q1": 22,
+  "2026Q2": 25,
+  "2026Q3": 40
+ },
+ "pi_issue_given_repo": 0.40160642570281124,
+ "selected": [
+  {
+   "number": 8372,
+   "created_at": "2025-06-24T12:49:09Z"
+  },
+  {
+   "number": 9668,
+   "created_at": "2026-10-27T14:02:46Z"
+  },
+  {
+   "number": 8179,
+   "created_at": "2025-03-27T09:19:09Z"
+  },
+  {
+   "number": 8477,
+   "created_at": "2025-08-20T11:02:33Z"
+  },
+  {
+   "number": 8058,
+   "created_at": "2025-02-06T18:20:25Z"
+  },
+  {
+   "number": 8545,
+   "created_at": "2025-09-11T20:19:13Z"
+  },
+  {
+   "number": 8928,
+   "created_at": "2026-03-05T22:22:04Z"
+  },
+  {
+   "number": 8396,
+   "created_at": "2025-07-06T19:37:46Z"
+  },
+  {
+   "number": 8809,
+   "created_at": "2025-12-27T23:43:37Z"
+  },
+  {
+   "number": 8177,
+   "created_at": "2025-03-25T08:57:45Z"
+  },
+  {
+   "number": 8710,
+   "created_at": "2025-11-21T12:06:44Z"
+  },
+  {
+   "number": 8484,
+   "created_at": "2025-08-21T07:21:55Z"
+  },
+  {
+   "number": 7973,
+   "created_at": "2025-01-06T05:44:17Z"
+  },
+  {
+   "number": 8145,
+   "created_at": "2025-03-06T23:21:47Z"
+  },
+  {
+   "number": 8035,
+   "created_at": "2025-01-27T09:20:52Z"
+  },
+  {
+   "number": 9547,
+   "created_at": "2026-09-23T16:50:15Z"
+  },
+  {
+   "number": 9570,
+   "created_at": "2026-09-24T20:43:51Z"
+  },
+  {
+   "number": 9274,
+   "created_at": "2026-07-02T19:35:54Z"
+  },
+  {
+   "number": 8020,
+   "created_at": "2025-01-21T11:33:29Z"
+  },
+  {
+   "number": 9002,
+   "created_at": "2026-03-29T19:41:47Z"
+  },
+  {
+   "number": 8046,
+   "created_at": "2025-01-31T21:05:55Z"
+  },
+  {
+   "number": 9172,
+   "created_at": "2026-05-28T13:23:54Z"
+  },
+  {
+   "number": 8686,
+   "created_at": "2025-11-13T17:30:36Z"
+  },
+  {
+   "number": 8620,
+   "created_at": "2025-10-20T13:42:01Z"
+  },
+  {
+   "number": 8405,
+   "created_at": "2025-07-09T15:19:12Z"
+  },
+  {
+   "number": 8833,
+   "created_at": "2026-01-12T18:16:56Z"
+  },
+  {
+   "number": 9671,
+   "created_at": "2026-10-27T19:31:21Z"
+  },
+  {
+   "number": 8310,
+   "created_at": "2025-05-27T19:43:10Z"
+  },
+  {
+   "number": 8705,
+   "created_at": "2025-11-20T14:45:45Z"
+  },
+  {
+   "number": 9666,
+   "created_at": "2026-10-26T17:42:42Z"
+  },
+  {
+   "number": 8248,
+   "created_at": "2025-04-26T00:59:46Z"
+  },
+  {
+   "number": 8167,
+   "created_at": "2025-03-18T12:40:36Z"
+  },
+  {
+   "number": 8665,
+   "created_at": "2025-11-06T03:13:00Z"
+  },
+  {
+   "number": 7990,
+   "created_at": "2025-01-15T19:22:39Z"
+  },
+  {
+   "number": 9454,
+   "created_at": "2026-08-30T12:59:14Z"
+  },
+  {
+   "number": 8320,
+   "created_at": "2025-06-05T13:58:44Z"
+  },
+  {
+   "number": 8693,
+   "created_at": "2025-11-15T03:13:41Z"
+  },
+  {
+   "number": 9558,
+   "created_at": "2026-09-24T13:32:27Z"
+  },
+  {
+   "number": 9453,
+   "created_at": "2026-08-30T00:23:43Z"
+  },
+  {
+   "number": 8286,
+   "created_at": "2025-05-15T08:18:01Z"
+  },
+  {
+   "number": 9578,
+   "created_at": "2026-09-28T06:15:26Z"
+  },
+  {
+   "number": 8169,
+   "created_at": "2025-03-18T13:44:15Z"
+  },
+  {
+   "number": 8379,
+   "created_at": "2025-06-26T07:42:34Z"
+  },
+  {
+   "number": 9634,
+   "created_at": "2026-10-16T18:03:14Z"
+  },
+  {
+   "number": 9553,
+   "created_at": "2026-09-24T11:48:14Z"
+  },
+  {
+   "number": 9369,
+   "created_at": "2026-08-01T17:05:38Z"
+  },
+  {
+   "number": 8683,
+   "created_at": "2025-11-12T14:08:43Z"
+  },
+  {
+   "number": 9093,
+   "created_at": "2026-04-26T12:09:30Z"
+  },
+  {
+   "number": 9106,
+   "created_at": "2026-05-03T23:12:30Z"
+  },
+  {
+   "number": 9465,
+   "created_at": "2026-08-31T16:09:11Z"
+  },
+  {
+   "number": 9200,
+   "created_at": "2026-06-05T18:32:47Z"
+  },
+  {
+   "number": 8756,
+   "created_at": "2025-12-04T09:16:12Z"
+  },
+  {
+   "number": 9495,
+   "created_at": "2026-09-11T05:24:21Z"
+  },
+  {
+   "number": 9491,
+   "created_at": "2026-09-09T15:58:00Z"
+  },
+  {
+   "number": 8371,
+   "created_at": "2025-06-23T13:51:26Z"
+  },
+  {
+   "number": 9034,
+   "created_at": "2026-04-06T10:00:18Z"
+  },
+  {
+   "number": 7993,
+   "created_at": "2025-01-16T20:43:15Z"
+  },
+  {
+   "number": 9636,
+   "created_at": "2026-10-20T19:41:59Z"
+  },
+  {
+   "number": 8391,
+   "created_at": "2025-07-03T18:22:57Z"
+  },
+  {
+   "number": 8197,
+   "created_at": "2025-04-02T14:05:20Z"
+  },
+  {
+   "number": 8081,
+   "created_at": "2025-02-11T17:00:05Z"
+  },
+  {
+   "number": 8456,
+   "created_at": "2025-08-15T01:01:53Z"
+  },
+  {
+   "number": 8956,
+   "created_at": "2026-03-20T10:06:06Z"
+  },
+  {
+   "number": 9439,
+   "created_at": "2026-08-18T22:14:10Z"
+  },
+  {
+   "number": 9032,
+   "created_at": "2026-04-04T00:05:23Z"
+  },
+  {
+   "number": 9146,
+   "created_at": "2026-05-19T10:44:58Z"
+  },
+  {
+   "number": 8011,
+   "created_at": "2025-01-19T10:59:57Z"
+  },
+  {
+   "number": 8452,
+   "created_at": "2025-08-13T17:38:45Z"
+  },
+  {
+   "number": 9187,
+   "created_at": "2026-06-03T14:19:36Z"
+  },
+  {
+   "number": 9451,
+   "created_at": "2026-08-28T19:59:41Z"
+  },
+  {
+   "number": 8337,
+   "created_at": "2025-06-10T13:31:58Z"
+  },
+  {
+   "number": 9424,
+   "created_at": "2026-08-17T05:28:01Z"
+  },
+  {
+   "number": 8044,
+   "created_at": "2025-01-30T09:56:58Z"
+  },
+  {
+   "number": 8763,
+   "created_at": "2025-12-06T07:38:06Z"
+  },
+  {
+   "number": 8941,
+   "created_at": "2026-03-14T23:40:08Z"
+  },
+  {
+   "number": 9127,
+   "created_at": "2026-05-12T12:48:32Z"
+  },
+  {
+   "number": 8453,
+   "created_at": "2025-08-13T22:03:46Z"
+  },
+  {
+   "number": 8231,
+   "created_at": "2025-04-11T11:43:05Z"
+  },
+  {
+   "number": 9673,
+   "created_at": "2026-10-27T21:44:34Z"
+  },
+  {
+   "number": 8643,
+   "created_at": "2025-10-29T00:22:42Z"
+  },
+  {
+   "number": 9209,
+   "created_at": "2026-06-11T13:46:58Z"
+  },
+  {
+   "number": 9036,
+   "created_at": "2026-04-07T16:30:02Z"
+  },
+  {
+   "number": 8549,
+   "created_at": "2025-09-15T10:18:17Z"
+  },
+  {
+   "number": 8240,
+   "created_at": "2025-04-16T12:35:07Z"
+  },
+  {
+   "number": 9336,
+   "created_at": "2026-07-20T20:51:14Z"
+  },
+  {
+   "number": 8532,
+   "created_at": "2025-09-03T07:16:25Z"
+  },
+  {
+   "number": 7984,
+   "created_at": "2025-01-10T14:29:31Z"
+  },
+  {
+   "number": 7994,
+   "created_at": "2025-01-17T09:25:37Z"
+  },
+  {
+   "number": 8270,
+   "created_at": "2025-05-06T09:50:42Z"
+  },
+  {
+   "number": 9576,
+   "created_at": "2026-09-25T16:47:36Z"
+  },
+  {
+   "number": 8858,
+   "created_at": "2026-01-21T21:39:04Z"
+  },
+  {
+   "number": 8331,
+   "created_at": "2025-06-09T09:36:16Z"
+  },
+  {
+   "number": 8105,
+   "created_at": "2025-02-20T09:54:35Z"
+  },
+  {
+   "number": 8042,
+   "created_at": "2025-01-29T17:13:30Z"
+  },
+  {
+   "number": 8640,
+   "created_at": "2025-10-28T03:50:12Z"
+  },
+  {
+   "number": 9091,
+   "created_at": "2026-04-25T10:36:13Z"
+  },
+  {
+   "number": 9492,
+   "created_at": "2026-09-10T12:04:44Z"
+  },
+  {
+   "number": 9452,
+   "created_at": "2026-08-29T23:54:35Z"
+  },
+  {
+   "number": 8267,
+   "created_at": "2025-05-05T23:09:24Z"
+  },
+  {
+   "number": 8164,
+   "created_at": "2025-03-14T21:47:16Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "ElementsProject/lightning",
+  "databaseId": 37350472,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Core Lightning — Lightning Network implementation focusing on spec compliance and performance",
+  "createdAt": "2015-06-13T00:04:22Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 3622
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "bitcoin"
+     }
+    },
+    {
+     "topic": {
+      "name": "lightning"
+     }
+    },
+    {
+     "topic": {
+      "name": "lightning-network"
+     }
+    },
+    {
+     "topic": {
+      "name": "p2p"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5fefae08fc947e40d15fcf14908dc3ecad9190ec"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/37350472/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 555,
+ "license_evidence": {
+  "spdx_id": "MIT",
+  "repo": "ElementsProject/lightning",
+  "note": "Project includes the standard MIT grant for its code and identifies third-party ccan modules with their own licenses.",
+  "source": "Manually inspected project grant",
+  "git_oid": "77a6aa0b3fa792731991ed8ccef17a3ea892778b",
+  "evidence": "https://github.com/ElementsProject/lightning/blob/5fefae08fc947e40d15fcf14908dc3ecad9190ec/LICENSE"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "supatt-lab/SingCellaR",
+ "repo_id": 283525071,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "supatt-lab/SingCellaR",
+  "databaseId": 283525071,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "an integrative analysis tool for analysing large-scale single cell RNA-sequencing data",
+  "createdAt": "2020-07-29T14:44:09Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 24
+  },
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "504f07f0182fb96a7b86ed5349b9a5c7ad3bf709"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/283525071/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "socallinuxexpo/scale-network",
+ "repo_id": 104706364,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 5,
+  "2025Q2": 0,
+  "2025Q3": 1,
+  "2025Q4": 2,
+  "2026Q1": 4,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "socallinuxexpo/scale-network",
+  "databaseId": 104706364,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "SoCal Linux Expo (SCaLE) on-site network, WiFi, and server configs",
+  "createdAt": "2017-09-25T05:24:20Z",
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "issues": {
+   "totalCount": 438
+  },
+  "primaryLanguage": {
+   "name": "Nix"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "scale-networks"
+     }
+    },
+    {
+     "topic": {
+      "name": "scale"
+     }
+    },
+    {
+     "topic": {
+      "name": "juniper"
+     }
+    },
+    {
+     "topic": {
+      "name": "openwrt"
+     }
+    },
+    {
+     "topic": {
+      "name": "wifi"
+     }
+    },
+    {
+     "topic": {
+      "name": "wifi-network"
+     }
+    },
+    {
+     "topic": {
+      "name": "infrastructure-as-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "nix"
+     }
+    },
+    {
+     "topic": {
+      "name": "nixos"
+     }
+    },
+    {
+     "topic": {
+      "name": "iac"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8f83b6f613e2c4578f04d0514b2b0c76a866f75c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/104706364/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 89
+}

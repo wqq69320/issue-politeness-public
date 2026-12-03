@@ -1,0 +1,50 @@
+{
+ "repo": "xifan2333/xrwm",
+ "repo_id": 1366145984,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "xifan2333/xrwm",
+  "databaseId": 1366145984,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A River 0.4 Wayland window manager inspired by river-classic with composable shell CLI configuration, written in Rust",
+  "createdAt": "2026-09-11T13:15:25Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 135
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a2dc6f1a5ad41f984a965e2b0285ca7f708e5433"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1366145984/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 121
+}

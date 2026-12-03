@@ -1,0 +1,48 @@
+{
+ "repo": "VirusAngelic/virusvape",
+ "repo_id": 247559339,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "VirusAngelic/virusvape",
+  "databaseId": 247559339,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Vaping ecommerce webpage for international deals",
+  "createdAt": "2020-03-15T22:03:20Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 46
+  },
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "59c8d0ff054b41d75f863925607c75a092a1987f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/247559339/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 46
+}

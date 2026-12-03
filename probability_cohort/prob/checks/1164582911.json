@@ -1,0 +1,81 @@
+{
+ "repo": "the-cloud-clockwork/agentihooks",
+ "repo_id": 1164582911,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "the-cloud-clockwork/agentihooks",
+  "databaseId": 1164582911,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Hook system and MCP tool server for Claude Code agents. Designed for agenticore — fork and extend for custom workflows.",
+  "createdAt": "2026-02-23T08:53:06Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 6685
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "hooks"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "agenticore"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fcaa6bde7055ff50751642c82a41813456b061b2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1164582911/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 3765
+}

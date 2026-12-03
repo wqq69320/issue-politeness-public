@@ -1,0 +1,101 @@
+{
+ "repo": "investblog/spintax-js",
+ "repo_id": 1291089007,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "investblog/spintax-js",
+  "databaseId": 1291089007,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Framework-agnostic Spintax engine for JavaScript/TypeScript — parse, render, validate, extract. Zero-dep; runs on Cloudflare Workers, Node, and the browser. Published as @spintax/core.",
+  "createdAt": "2026-07-06T13:49:14Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 49
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "cloudflare-workers"
+     }
+    },
+    {
+     "topic": {
+      "name": "content-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "seo"
+     }
+    },
+    {
+     "topic": {
+      "name": "spintax"
+     }
+    },
+    {
+     "topic": {
+      "name": "template-engine"
+     }
+    },
+    {
+     "topic": {
+      "name": "text-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "permutations"
+     }
+    },
+    {
+     "topic": {
+      "name": "text-spinning"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "eff2e0fbcbea3cf1b1e7160402485393f64d7ef2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1291089007/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 49
+}

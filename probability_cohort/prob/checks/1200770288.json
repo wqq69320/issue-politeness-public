@@ -1,0 +1,66 @@
+{
+ "repo": "Trinity-S-AI-DNA/t27",
+ "repo_id": 1200770288,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Trinity-S-AI-DNA/t27",
+  "databaseId": 1200770288,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Spec-first ternary language: .t27 → synthesizable Verilog, bit-exact — the compiler behind Trinity's silicon",
+  "createdAt": "2026-04-03T20:05:22Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 8247
+  },
+  "primaryLanguage": {
+   "name": "Zig"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "golden-ratio"
+     }
+    },
+    {
+     "topic": {
+      "name": "trinity-ecosystem"
+     }
+    },
+    {
+     "topic": {
+      "name": "zig"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1df5fbebf7a3d2f02d6a51e07854b78af902ae39"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1200770288/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 7380
+}

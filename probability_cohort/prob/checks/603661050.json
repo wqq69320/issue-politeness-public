@@ -1,0 +1,101 @@
+{
+ "repo": "fromhgbwithluv/WSA-Script",
+ "repo_id": 603661050,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 24,
+  "2025Q4": 47,
+  "2026Q1": 26,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "fromhgbwithluv/WSA-Script",
+  "databaseId": 603661050,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions",
+  "createdAt": "2023-02-19T07:27:49Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1896
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "magisk"
+     }
+    },
+    {
+     "topic": {
+      "name": "magiskonwsa"
+     }
+    },
+    {
+     "topic": {
+      "name": "magiskonwsalocal"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows-11"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows11"
+     }
+    },
+    {
+     "topic": {
+      "name": "wsa"
+     }
+    },
+    {
+     "topic": {
+      "name": "windows-subsystem-for-android"
+     }
+    },
+    {
+     "topic": {
+      "name": "android"
+     }
+    },
+    {
+     "topic": {
+      "name": "google-apps"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "742d44c916a05ef8280b2cc8016af815e098def8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/603661050/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

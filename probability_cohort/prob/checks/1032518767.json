@@ -1,0 +1,69 @@
+{
+ "repo": "sul-dlss/heracles-etd",
+ "repo_id": 1032518767,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 53,
+  "2025Q4": 11,
+  "2026Q1": 6,
+  "2026Q2": 12,
+  "2026Q3": 15
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sul-dlss/heracles-etd",
+  "databaseId": 1032518767,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Heracles ETD is a web application for depositing Electronic Theses and Dissertations (ETDs) into the Stanford Digital Repository (SDR)",
+  "createdAt": "2025-08-05T12:28:03Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 208
+  },
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "infrastructure"
+     }
+    },
+    {
+     "topic": {
+      "name": "rails-api"
+     }
+    },
+    {
+     "topic": {
+      "name": "rails-ui"
+     }
+    },
+    {
+     "topic": {
+      "name": "application"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b217ab24fab90e1414e7c15b9c5b7bf86c4ec284"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1032518767/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 205
+}

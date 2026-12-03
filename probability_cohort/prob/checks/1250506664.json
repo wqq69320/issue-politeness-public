@@ -1,0 +1,42 @@
+{
+ "repo": "Gokulnathnallaiya/workshop-demo",
+ "repo_id": 1250506664,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Gokulnathnallaiya/workshop-demo",
+  "databaseId": 1250506664,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI Agents Workshop - Demo repository for n8n AI agents",
+  "createdAt": "2026-05-26T17:45:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 25
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": null
+ },
+ "frame_path": "screen-cache-v1/1250506664/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

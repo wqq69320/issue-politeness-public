@@ -1,0 +1,71 @@
+{
+ "repo": "Erilla/SlashWho",
+ "repo_id": 1323349478,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Erilla/SlashWho",
+  "databaseId": 1323349478,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Find possible World of Warcraft alt characters from a Raider.IO character URL",
+  "createdAt": "2026-08-04T20:19:51Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 426
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "raiderio"
+     }
+    },
+    {
+     "topic": {
+      "name": "world-of-warcraft"
+     }
+    },
+    {
+     "topic": {
+      "name": "alt-discovery"
+     }
+    },
+    {
+     "topic": {
+      "name": "railway"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2123d06fedf287dd077e6cef86e1f8fa9ebd72db"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1323349478/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 419
+}

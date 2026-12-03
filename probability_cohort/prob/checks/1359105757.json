@@ -1,0 +1,50 @@
+{
+ "repo": "MixaDoDs/AngelOS-Dotfiles",
+ "repo_id": 1359105757,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "MixaDoDs/AngelOS-Dotfiles",
+  "databaseId": 1359105757,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "CachyOS + Niri pixel street-art rice (dotfiles + install.sh)",
+  "createdAt": "2026-09-06T12:11:25Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 151
+  },
+  "primaryLanguage": {
+   "name": "QML"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "43692371f348b7b8ca2b7af38e9f20af4fd81dcf"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1359105757/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 115
+}

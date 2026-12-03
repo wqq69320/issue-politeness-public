@@ -1,0 +1,101 @@
+{
+ "repo": "pythonhealthdatascience/pydesrap_mms",
+ "repo_id": 900741940,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "pythonhealthdatascience/pydesrap_mms",
+  "databaseId": 900741940,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Reproducible analytical pipeline (RAP) for Python discrete-event simulation (DES) implementing an M/M/s queueing model.",
+  "createdAt": "2024-12-09T11:44:41Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 74
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "discrete-event-simulation"
+     }
+    },
+    {
+     "topic": {
+      "name": "healthcare"
+     }
+    },
+    {
+     "topic": {
+      "name": "healthcare-analysis"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-analysis"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-analytical-pipeline"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-analytical-pipelines"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-research"
+     }
+    },
+    {
+     "topic": {
+      "name": "reproducible-science"
+     }
+    },
+    {
+     "topic": {
+      "name": "simpy"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "27cd21b4802b93405a55a9b8f678dc66961917e8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/900741940/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 74
+}

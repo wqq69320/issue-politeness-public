@@ -1,0 +1,86 @@
+{
+ "repo": "mirrorstack-ai/app-module-sdk",
+ "repo_id": 1198321264,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mirrorstack-ai/app-module-sdk",
+  "databaseId": 1198321264,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Go SDK for building MirrorStack modules",
+  "createdAt": "2026-04-01T10:08:57Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 90
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "aws-lambda"
+     }
+    },
+    {
+     "topic": {
+      "name": "cms"
+     }
+    },
+    {
+     "topic": {
+      "name": "go"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "headless-cms"
+     }
+    },
+    {
+     "topic": {
+      "name": "mirrorstack"
+     }
+    },
+    {
+     "topic": {
+      "name": "sdk"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "89b06bd20660e70c7869368eba870ef0b23d3b38"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1198321264/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69
+}

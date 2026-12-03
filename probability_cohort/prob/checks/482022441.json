@@ -1,0 +1,452 @@
+{
+ "repo": "emmett-framework/granian",
+ "repo_id": 482022441,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-3-Clause",
+ "N_eligible": 181,
+ "quarter_counts": {
+  "2025Q1": 17,
+  "2025Q2": 34,
+  "2025Q3": 29,
+  "2025Q4": 33,
+  "2026Q1": 20,
+  "2026Q2": 15,
+  "2026Q3": 22
+ },
+ "pi_issue_given_repo": 0.5524861878453039,
+ "selected": [
+  {
+   "number": 493,
+   "created_at": "2025-01-25T20:59:36Z"
+  },
+  {
+   "number": 932,
+   "created_at": "2026-10-02T07:31:51Z"
+  },
+  {
+   "number": 739,
+   "created_at": "2025-11-13T09:10:12Z"
+  },
+  {
+   "number": 790,
+   "created_at": "2026-01-25T13:21:57Z"
+  },
+  {
+   "number": 577,
+   "created_at": "2025-05-13T20:52:16Z"
+  },
+  {
+   "number": 567,
+   "created_at": "2025-04-18T20:06:59Z"
+  },
+  {
+   "number": 816,
+   "created_at": "2026-02-21T23:41:16Z"
+  },
+  {
+   "number": 712,
+   "created_at": "2025-10-16T06:05:38Z"
+  },
+  {
+   "number": 737,
+   "created_at": "2025-11-13T07:39:00Z"
+  },
+  {
+   "number": 925,
+   "created_at": "2026-09-28T10:27:59Z"
+  },
+  {
+   "number": 732,
+   "created_at": "2025-11-10T07:52:42Z"
+  },
+  {
+   "number": 815,
+   "created_at": "2026-02-19T02:30:11Z"
+  },
+  {
+   "number": 487,
+   "created_at": "2025-01-20T12:19:12Z"
+  },
+  {
+   "number": 720,
+   "created_at": "2025-10-27T12:27:21Z"
+  },
+  {
+   "number": 917,
+   "created_at": "2026-09-10T12:53:47Z"
+  },
+  {
+   "number": 718,
+   "created_at": "2025-10-26T15:49:04Z"
+  },
+  {
+   "number": 649,
+   "created_at": "2025-07-25T09:16:03Z"
+  },
+  {
+   "number": 651,
+   "created_at": "2025-07-26T10:01:38Z"
+  },
+  {
+   "number": 518,
+   "created_at": "2025-03-14T15:52:07Z"
+  },
+  {
+   "number": 740,
+   "created_at": "2025-11-14T04:52:52Z"
+  },
+  {
+   "number": 845,
+   "created_at": "2026-05-05T10:33:41Z"
+  },
+  {
+   "number": 548,
+   "created_at": "2025-04-06T16:37:09Z"
+  },
+  {
+   "number": 532,
+   "created_at": "2025-03-24T16:12:19Z"
+  },
+  {
+   "number": 827,
+   "created_at": "2026-03-12T16:42:29Z"
+  },
+  {
+   "number": 756,
+   "created_at": "2025-11-28T09:52:00Z"
+  },
+  {
+   "number": 569,
+   "created_at": "2025-04-24T22:30:23Z"
+  },
+  {
+   "number": 621,
+   "created_at": "2025-06-29T10:08:27Z"
+  },
+  {
+   "number": 644,
+   "created_at": "2025-07-23T16:47:34Z"
+  },
+  {
+   "number": 513,
+   "created_at": "2025-03-04T15:03:14Z"
+  },
+  {
+   "number": 766,
+   "created_at": "2025-12-18T16:18:35Z"
+  },
+  {
+   "number": 729,
+   "created_at": "2025-11-03T16:10:12Z"
+  },
+  {
+   "number": 783,
+   "created_at": "2026-01-07T14:48:20Z"
+  },
+  {
+   "number": 576,
+   "created_at": "2025-05-13T07:36:53Z"
+  },
+  {
+   "number": 538,
+   "created_at": "2025-04-01T12:51:10Z"
+  },
+  {
+   "number": 846,
+   "created_at": "2026-05-06T01:56:49Z"
+  },
+  {
+   "number": 860,
+   "created_at": "2026-06-10T12:17:04Z"
+  },
+  {
+   "number": 828,
+   "created_at": "2026-03-25T10:31:24Z"
+  },
+  {
+   "number": 531,
+   "created_at": "2025-03-24T11:03:35Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2025-08-25T19:06:21Z"
+  },
+  {
+   "number": 772,
+   "created_at": "2025-12-31T15:49:09Z"
+  },
+  {
+   "number": 760,
+   "created_at": "2025-12-02T09:23:10Z"
+  },
+  {
+   "number": 761,
+   "created_at": "2025-12-03T06:22:44Z"
+  },
+  {
+   "number": 611,
+   "created_at": "2025-06-19T07:27:19Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2025-09-08T15:07:43Z"
+  },
+  {
+   "number": 601,
+   "created_at": "2025-06-10T10:41:51Z"
+  },
+  {
+   "number": 564,
+   "created_at": "2025-04-16T17:54:14Z"
+  },
+  {
+   "number": 553,
+   "created_at": "2025-04-09T08:49:57Z"
+  },
+  {
+   "number": 661,
+   "created_at": "2025-08-15T13:53:36Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2025-05-25T02:30:14Z"
+  },
+  {
+   "number": 798,
+   "created_at": "2026-02-03T05:50:32Z"
+  },
+  {
+   "number": 786,
+   "created_at": "2026-01-14T09:23:43Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2025-08-27T17:41:51Z"
+  },
+  {
+   "number": 686,
+   "created_at": "2025-09-13T03:40:16Z"
+  },
+  {
+   "number": 789,
+   "created_at": "2026-01-21T13:48:09Z"
+  },
+  {
+   "number": 849,
+   "created_at": "2026-05-11T21:50:33Z"
+  },
+  {
+   "number": 850,
+   "created_at": "2026-05-16T06:29:37Z"
+  },
+  {
+   "number": 859,
+   "created_at": "2026-06-08T14:39:19Z"
+  },
+  {
+   "number": 840,
+   "created_at": "2026-04-13T11:45:08Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2026-10-22T10:22:19Z"
+  },
+  {
+   "number": 684,
+   "created_at": "2025-09-11T10:35:36Z"
+  },
+  {
+   "number": 670,
+   "created_at": "2025-08-26T18:44:15Z"
+  },
+  {
+   "number": 690,
+   "created_at": "2025-09-17T10:35:01Z"
+  },
+  {
+   "number": 954,
+   "created_at": "2026-10-24T18:47:17Z"
+  },
+  {
+   "number": 508,
+   "created_at": "2025-02-26T04:55:14Z"
+  },
+  {
+   "number": 580,
+   "created_at": "2025-05-20T07:49:27Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2025-03-21T22:49:33Z"
+  },
+  {
+   "number": 505,
+   "created_at": "2025-02-06T15:27:48Z"
+  },
+  {
+   "number": 835,
+   "created_at": "2026-04-02T10:32:40Z"
+  },
+  {
+   "number": 903,
+   "created_at": "2026-08-10T22:41:36Z"
+  },
+  {
+   "number": 656,
+   "created_at": "2025-08-04T09:59:37Z"
+  },
+  {
+   "number": 922,
+   "created_at": "2026-09-21T06:16:41Z"
+  },
+  {
+   "number": 862,
+   "created_at": "2026-06-16T20:13:15Z"
+  },
+  {
+   "number": 923,
+   "created_at": "2026-09-22T18:17:10Z"
+  },
+  {
+   "number": 908,
+   "created_at": "2026-08-19T19:00:50Z"
+  },
+  {
+   "number": 616,
+   "created_at": "2025-06-26T04:08:05Z"
+  },
+  {
+   "number": 957,
+   "created_at": "2026-10-26T23:06:02Z"
+  },
+  {
+   "number": 525,
+   "created_at": "2025-03-18T23:34:47Z"
+  },
+  {
+   "number": 498,
+   "created_at": "2025-01-29T17:46:47Z"
+  },
+  {
+   "number": 814,
+   "created_at": "2026-02-18T11:02:50Z"
+  },
+  {
+   "number": 540,
+   "created_at": "2025-04-02T13:02:25Z"
+  },
+  {
+   "number": 679,
+   "created_at": "2025-09-04T04:19:45Z"
+  },
+  {
+   "number": 550,
+   "created_at": "2025-04-07T19:42:20Z"
+  },
+  {
+   "number": 650,
+   "created_at": "2025-07-25T16:57:06Z"
+  },
+  {
+   "number": 490,
+   "created_at": "2025-01-24T09:56:41Z"
+  },
+  {
+   "number": 733,
+   "created_at": "2025-11-11T03:49:32Z"
+  },
+  {
+   "number": 853,
+   "created_at": "2026-05-27T12:07:05Z"
+  },
+  {
+   "number": 595,
+   "created_at": "2025-06-07T23:22:38Z"
+  },
+  {
+   "number": 568,
+   "created_at": "2025-04-23T13:10:49Z"
+  },
+  {
+   "number": 711,
+   "created_at": "2025-10-16T03:20:47Z"
+  },
+  {
+   "number": 799,
+   "created_at": "2026-02-05T07:58:22Z"
+  },
+  {
+   "number": 875,
+   "created_at": "2026-07-03T14:42:40Z"
+  },
+  {
+   "number": 575,
+   "created_at": "2025-05-12T02:35:42Z"
+  },
+  {
+   "number": 806,
+   "created_at": "2026-02-11T09:01:52Z"
+  },
+  {
+   "number": 909,
+   "created_at": "2026-08-21T18:31:31Z"
+  },
+  {
+   "number": 547,
+   "created_at": "2025-04-06T14:14:11Z"
+  },
+  {
+   "number": 694,
+   "created_at": "2025-09-23T03:06:48Z"
+  },
+  {
+   "number": 855,
+   "created_at": "2026-05-29T19:40:02Z"
+  },
+  {
+   "number": 709,
+   "created_at": "2025-10-14T21:07:27Z"
+  },
+  {
+   "number": 630,
+   "created_at": "2025-07-10T20:04:57Z"
+  },
+  {
+   "number": 637,
+   "created_at": "2025-07-16T13:30:17Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 482022441,
+  "nameWithOwner": "emmett-framework/granian",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2022-04-15T16:41:30Z",
+  "description": "A Rust HTTP server for Python applications",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0aa7202723ba9bd0cf91c38b355019ee6fb121bf"
+   }
+  },
+  "recent": {
+   "totalCount": 246
+  }
+ },
+ "frame_path": "screen-cache-v1/482022441/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 196,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

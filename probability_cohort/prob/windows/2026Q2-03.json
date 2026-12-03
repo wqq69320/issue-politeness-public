@@ -1,0 +1,350 @@
+{
+ "window": {
+  "window_id": "2026Q2-03",
+  "stratum": "2026Q2",
+  "offset_minute": 29112,
+  "start": "2026-04-21T05:12:00Z",
+  "end_exclusive": "2026-04-21T05:13:00Z"
+ },
+ "rows": [
+  {
+   "repo": "sruj75/v1-openclaw",
+   "number": 44,
+   "issue_id": 4300426345,
+   "created_at": "2026-04-21T05:12:01Z"
+  },
+  {
+   "repo": "WeBuddhist-Data/pune-master-class-course",
+   "number": 2,
+   "issue_id": 4300426368,
+   "created_at": "2026-04-21T05:12:01Z"
+  },
+  {
+   "repo": "raymondjames090/flower-ordering-app-angular",
+   "number": 280,
+   "issue_id": 4300426587,
+   "created_at": "2026-04-21T05:12:02Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 634,
+   "issue_id": 4300426538,
+   "created_at": "2026-04-21T05:12:02Z"
+  },
+  {
+   "repo": "ohah/zntc",
+   "number": 1688,
+   "issue_id": 4300426620,
+   "created_at": "2026-04-21T05:12:03Z"
+  },
+  {
+   "repo": "gcpconnectorteam/agentspace",
+   "number": 1203,
+   "issue_id": 4300426670,
+   "created_at": "2026-04-21T05:12:04Z"
+  },
+  {
+   "repo": "bookseal/sentinel-real-time-cognitive-assistant",
+   "number": 20,
+   "issue_id": 4300426853,
+   "created_at": "2026-04-21T05:12:07Z"
+  },
+  {
+   "repo": "Dill1027/skills-introduction-to-github",
+   "number": 1,
+   "issue_id": 4300426878,
+   "created_at": "2026-04-21T05:12:08Z"
+  },
+  {
+   "repo": "cvoya-com/spring-voyage",
+   "number": 909,
+   "issue_id": 4300426895,
+   "created_at": "2026-04-21T05:12:08Z"
+  },
+  {
+   "repo": "cagnulein/qdomyos-zwift",
+   "number": 4563,
+   "issue_id": 4300426928,
+   "created_at": "2026-04-21T05:12:09Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 635,
+   "issue_id": 4300427008,
+   "created_at": "2026-04-21T05:12:10Z"
+  },
+  {
+   "repo": "RROrg/rr",
+   "number": 30483,
+   "issue_id": 4300427311,
+   "created_at": "2026-04-21T05:12:13Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 636,
+   "issue_id": 4300427609,
+   "created_at": "2026-04-21T05:12:16Z"
+  },
+  {
+   "repo": "stark81/VutronMusic",
+   "number": 379,
+   "issue_id": 4300427680,
+   "created_at": "2026-04-21T05:12:17Z"
+  },
+  {
+   "repo": "yellow-hammer/vscode-1c-platform-tools",
+   "number": 102,
+   "issue_id": 4300427707,
+   "created_at": "2026-04-21T05:12:18Z"
+  },
+  {
+   "repo": "sruj75/v1-openclaw",
+   "number": 45,
+   "issue_id": 4300427832,
+   "created_at": "2026-04-21T05:12:20Z"
+  },
+  {
+   "repo": "sruj75/v1-openclaw",
+   "number": 46,
+   "issue_id": 4300427834,
+   "created_at": "2026-04-21T05:12:20Z"
+  },
+  {
+   "repo": "cvoya-com/spring-voyage",
+   "number": 910,
+   "issue_id": 4300427837,
+   "created_at": "2026-04-21T05:12:20Z"
+  },
+  {
+   "repo": "windoliver/agentenv",
+   "number": 65,
+   "issue_id": 4300427875,
+   "created_at": "2026-04-21T05:12:21Z"
+  },
+  {
+   "repo": "ThinkEx-OSS/thinkex",
+   "number": 420,
+   "issue_id": 4300427973,
+   "created_at": "2026-04-21T05:12:23Z"
+  },
+  {
+   "repo": "Sulstice/Uptime-Cheminformatics",
+   "number": 64903,
+   "issue_id": 4300428045,
+   "created_at": "2026-04-21T05:12:24Z"
+  },
+  {
+   "repo": "koukikubo/test-rf",
+   "number": 68,
+   "issue_id": 4300428020,
+   "created_at": "2026-04-21T05:12:24Z"
+  },
+  {
+   "repo": "integrationMCTaw1va/integrationMCT",
+   "number": 102756,
+   "issue_id": 4300428081,
+   "created_at": "2026-04-21T05:12:25Z"
+  },
+  {
+   "repo": "UBC-MDS-2025-26/digital-music-search",
+   "number": 54,
+   "issue_id": 4300428353,
+   "created_at": "2026-04-21T05:12:27Z"
+  },
+  {
+   "repo": "anvik331/sp26-cse110-lab3",
+   "number": 3,
+   "issue_id": 4300428400,
+   "created_at": "2026-04-21T05:12:28Z"
+  },
+  {
+   "repo": "manjees/orchestra-dashboard",
+   "number": 109,
+   "issue_id": 4300428395,
+   "created_at": "2026-04-21T05:12:28Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 637,
+   "issue_id": 4300428438,
+   "created_at": "2026-04-21T05:12:29Z"
+  },
+  {
+   "repo": "manjees/orchestra-dashboard",
+   "number": 110,
+   "issue_id": 4300428474,
+   "created_at": "2026-04-21T05:12:30Z"
+  },
+  {
+   "repo": "windoliver/agentenv",
+   "number": 66,
+   "issue_id": 4300428663,
+   "created_at": "2026-04-21T05:12:33Z"
+  },
+  {
+   "repo": "sruj75/v1-openclaw",
+   "number": 47,
+   "issue_id": 4300428651,
+   "created_at": "2026-04-21T05:12:33Z"
+  },
+  {
+   "repo": "codeeatsleep2nd/VibeYTM",
+   "number": 56,
+   "issue_id": 4300428702,
+   "created_at": "2026-04-21T05:12:34Z"
+  },
+  {
+   "repo": "roshair/modernapp",
+   "number": 5,
+   "issue_id": 4300428727,
+   "created_at": "2026-04-21T05:12:35Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 638,
+   "issue_id": 4300428960,
+   "created_at": "2026-04-21T05:12:37Z"
+  },
+  {
+   "repo": "cvoya-com/spring-voyage",
+   "number": 911,
+   "issue_id": 4300428913,
+   "created_at": "2026-04-21T05:12:37Z"
+  },
+  {
+   "repo": "harishgorla5/devops-system-design-training-",
+   "number": 1,
+   "issue_id": 4300429048,
+   "created_at": "2026-04-21T05:12:38Z"
+  },
+  {
+   "repo": "aethersdr/AetherSDR",
+   "number": 1796,
+   "issue_id": 4300429138,
+   "created_at": "2026-04-21T05:12:40Z"
+  },
+  {
+   "repo": "RabeMaster/gakkaweo",
+   "number": 134,
+   "issue_id": 4300429231,
+   "created_at": "2026-04-21T05:12:41Z"
+  },
+  {
+   "repo": "8monkey-ai/hebo-platform",
+   "number": 421,
+   "issue_id": 4300429273,
+   "created_at": "2026-04-21T05:12:42Z"
+  },
+  {
+   "repo": "huggingface/trl",
+   "number": 5611,
+   "issue_id": 4300429292,
+   "created_at": "2026-04-21T05:12:43Z"
+  },
+  {
+   "repo": "windoliver/agentenv",
+   "number": 67,
+   "issue_id": 4300429388,
+   "created_at": "2026-04-21T05:12:44Z"
+  },
+  {
+   "repo": "typescript-eslint/typescript-eslint",
+   "number": 12245,
+   "issue_id": 4300429456,
+   "created_at": "2026-04-21T05:12:45Z"
+  },
+  {
+   "repo": "Azure/azure-dev",
+   "number": 7831,
+   "issue_id": 4300429489,
+   "created_at": "2026-04-21T05:12:46Z"
+  },
+  {
+   "repo": "StrataSource/Portal-2-Community-Edition",
+   "number": 2260,
+   "issue_id": 4300429560,
+   "created_at": "2026-04-21T05:12:47Z"
+  },
+  {
+   "repo": "mantiqjs/mantiq",
+   "number": 639,
+   "issue_id": 4300429558,
+   "created_at": "2026-04-21T05:12:47Z"
+  },
+  {
+   "repo": "helloIAmPau/pul.se",
+   "number": 24,
+   "issue_id": 4300429631,
+   "created_at": "2026-04-21T05:12:48Z"
+  },
+  {
+   "repo": "EffortlessMetrics/diffguard",
+   "number": 1002,
+   "issue_id": 4300429606,
+   "created_at": "2026-04-21T05:12:48Z"
+  },
+  {
+   "repo": "sruj75/v1-openclaw",
+   "number": 48,
+   "issue_id": 4300429617,
+   "created_at": "2026-04-21T05:12:48Z"
+  },
+  {
+   "repo": "StrataSource/Portal-2-Community-Edition",
+   "number": 2261,
+   "issue_id": 4300429699,
+   "created_at": "2026-04-21T05:12:49Z"
+  },
+  {
+   "repo": "EffortlessMetrics/diffguard",
+   "number": 1003,
+   "issue_id": 4300429745,
+   "created_at": "2026-04-21T05:12:50Z"
+  },
+  {
+   "repo": "bitwarden/clients",
+   "number": 20296,
+   "issue_id": 4300429858,
+   "created_at": "2026-04-21T05:12:52Z"
+  },
+  {
+   "repo": "GarrettS/pelvis",
+   "number": 15,
+   "issue_id": 4300429910,
+   "created_at": "2026-04-21T05:12:53Z"
+  },
+  {
+   "repo": "GarrettS/pelvis",
+   "number": 16,
+   "issue_id": 4300429914,
+   "created_at": "2026-04-21T05:12:53Z"
+  },
+  {
+   "repo": "GarrettS/pelvis",
+   "number": 14,
+   "issue_id": 4300429908,
+   "created_at": "2026-04-21T05:12:53Z"
+  },
+  {
+   "repo": "shimz-robotics/mapoi",
+   "number": 11,
+   "issue_id": 4300430103,
+   "created_at": "2026-04-21T05:12:57Z"
+  },
+  {
+   "repo": "raymondjames090/flower-delivery-platform-using-react",
+   "number": 285,
+   "issue_id": 4300430136,
+   "created_at": "2026-04-21T05:12:57Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2026-04-21T05:12:00Z",
+   "end_exclusive": "2026-04-21T05:13:00Z",
+   "total_count": 55,
+   "incomplete_results": false,
+   "enumerated": 55
+  }
+ ]
+}

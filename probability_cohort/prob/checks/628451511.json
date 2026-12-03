@@ -1,0 +1,452 @@
+{
+ "repo": "decentraland/unity-explorer",
+ "repo_id": 628451511,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 2322,
+ "quarter_counts": {
+  "2025Q1": 290,
+  "2025Q2": 279,
+  "2025Q3": 397,
+  "2025Q4": 329,
+  "2026Q1": 397,
+  "2026Q2": 221,
+  "2026Q3": 357
+ },
+ "pi_issue_given_repo": 0.04306632213608958,
+ "selected": [
+  {
+   "number": 10400,
+   "created_at": "2026-10-07T19:25:07Z"
+  },
+  {
+   "number": 7779,
+   "created_at": "2026-03-24T17:49:18Z"
+  },
+  {
+   "number": 7323,
+   "created_at": "2026-03-03T20:12:24Z"
+  },
+  {
+   "number": 9148,
+   "created_at": "2026-07-03T14:14:59Z"
+  },
+  {
+   "number": 5643,
+   "created_at": "2025-10-01T18:43:09Z"
+  },
+  {
+   "number": 3887,
+   "created_at": "2025-04-08T18:20:10Z"
+  },
+  {
+   "number": 7968,
+   "created_at": "2026-03-31T14:40:19Z"
+  },
+  {
+   "number": 6376,
+   "created_at": "2025-12-08T10:57:05Z"
+  },
+  {
+   "number": 3577,
+   "created_at": "2025-03-13T12:31:32Z"
+  },
+  {
+   "number": 6373,
+   "created_at": "2025-12-06T15:43:03Z"
+  },
+  {
+   "number": 3744,
+   "created_at": "2025-03-26T17:10:00Z"
+  },
+  {
+   "number": 3494,
+   "created_at": "2025-03-05T15:33:11Z"
+  },
+  {
+   "number": 4422,
+   "created_at": "2025-06-12T10:00:03Z"
+  },
+  {
+   "number": 4011,
+   "created_at": "2025-04-21T14:01:50Z"
+  },
+  {
+   "number": 8794,
+   "created_at": "2026-05-15T16:20:54Z"
+  },
+  {
+   "number": 6004,
+   "created_at": "2025-10-29T12:12:18Z"
+  },
+  {
+   "number": 8612,
+   "created_at": "2026-05-05T12:33:32Z"
+  },
+  {
+   "number": 6664,
+   "created_at": "2026-01-12T14:07:43Z"
+  },
+  {
+   "number": 6903,
+   "created_at": "2026-01-28T20:32:37Z"
+  },
+  {
+   "number": 6794,
+   "created_at": "2026-01-20T15:30:47Z"
+  },
+  {
+   "number": 9283,
+   "created_at": "2026-07-03T14:23:42Z"
+  },
+  {
+   "number": 4835,
+   "created_at": "2025-07-22T20:29:46Z"
+  },
+  {
+   "number": 4575,
+   "created_at": "2025-06-26T12:47:13Z"
+  },
+  {
+   "number": 9932,
+   "created_at": "2026-09-01T11:59:39Z"
+  },
+  {
+   "number": 7135,
+   "created_at": "2026-02-17T19:54:08Z"
+  },
+  {
+   "number": 4462,
+   "created_at": "2025-06-17T08:59:31Z"
+  },
+  {
+   "number": 5505,
+   "created_at": "2025-09-18T20:14:49Z"
+  },
+  {
+   "number": 5010,
+   "created_at": "2025-08-09T15:32:23Z"
+  },
+  {
+   "number": 5155,
+   "created_at": "2025-08-22T16:32:29Z"
+  },
+  {
+   "number": 4047,
+   "created_at": "2025-04-29T14:10:28Z"
+  },
+  {
+   "number": 3415,
+   "created_at": "2025-02-21T13:33:39Z"
+  },
+  {
+   "number": 3913,
+   "created_at": "2025-04-09T17:10:50Z"
+  },
+  {
+   "number": 3796,
+   "created_at": "2025-04-01T08:41:51Z"
+  },
+  {
+   "number": 7022,
+   "created_at": "2026-02-10T20:37:20Z"
+  },
+  {
+   "number": 3333,
+   "created_at": "2025-02-11T18:35:54Z"
+  },
+  {
+   "number": 6420,
+   "created_at": "2025-12-11T16:42:03Z"
+  },
+  {
+   "number": 6947,
+   "created_at": "2026-02-03T14:32:51Z"
+  },
+  {
+   "number": 9157,
+   "created_at": "2026-07-03T14:15:34Z"
+  },
+  {
+   "number": 4196,
+   "created_at": "2025-05-16T18:11:12Z"
+  },
+  {
+   "number": 9370,
+   "created_at": "2026-07-14T11:54:51Z"
+  },
+  {
+   "number": 10131,
+   "created_at": "2026-09-16T13:04:52Z"
+  },
+  {
+   "number": 6102,
+   "created_at": "2025-11-05T20:08:34Z"
+  },
+  {
+   "number": 5694,
+   "created_at": "2025-10-06T14:48:41Z"
+  },
+  {
+   "number": 9180,
+   "created_at": "2026-07-03T14:17:05Z"
+  },
+  {
+   "number": 8383,
+   "created_at": "2026-04-22T13:01:10Z"
+  },
+  {
+   "number": 8394,
+   "created_at": "2026-04-22T23:01:54Z"
+  },
+  {
+   "number": 3401,
+   "created_at": "2025-02-19T21:15:53Z"
+  },
+  {
+   "number": 7791,
+   "created_at": "2026-03-25T15:01:37Z"
+  },
+  {
+   "number": 3651,
+   "created_at": "2025-03-21T09:35:44Z"
+  },
+  {
+   "number": 5445,
+   "created_at": "2025-09-16T14:50:14Z"
+  },
+  {
+   "number": 9074,
+   "created_at": "2026-06-25T19:34:56Z"
+  },
+  {
+   "number": 6706,
+   "created_at": "2026-01-14T00:55:19Z"
+  },
+  {
+   "number": 10262,
+   "created_at": "2026-09-25T12:23:01Z"
+  },
+  {
+   "number": 7646,
+   "created_at": "2026-03-18T14:48:10Z"
+  },
+  {
+   "number": 10552,
+   "created_at": "2026-10-27T19:56:54Z"
+  },
+  {
+   "number": 3211,
+   "created_at": "2025-01-27T09:14:26Z"
+  },
+  {
+   "number": 7080,
+   "created_at": "2026-02-13T18:40:05Z"
+  },
+  {
+   "number": 6645,
+   "created_at": "2026-01-08T16:44:37Z"
+  },
+  {
+   "number": 9151,
+   "created_at": "2026-07-03T14:15:11Z"
+  },
+  {
+   "number": 9903,
+   "created_at": "2026-08-28T16:41:53Z"
+  },
+  {
+   "number": 7329,
+   "created_at": "2026-03-04T12:41:32Z"
+  },
+  {
+   "number": 6494,
+   "created_at": "2025-12-17T19:50:44Z"
+  },
+  {
+   "number": 10214,
+   "created_at": "2026-09-23T18:18:55Z"
+  },
+  {
+   "number": 9485,
+   "created_at": "2026-07-24T19:59:18Z"
+  },
+  {
+   "number": 3510,
+   "created_at": "2025-03-06T17:01:53Z"
+  },
+  {
+   "number": 4538,
+   "created_at": "2025-06-24T04:07:21Z"
+  },
+  {
+   "number": 3125,
+   "created_at": "2025-01-15T07:14:11Z"
+  },
+  {
+   "number": 3526,
+   "created_at": "2025-03-07T10:32:45Z"
+  },
+  {
+   "number": 6396,
+   "created_at": "2025-12-10T11:33:37Z"
+  },
+  {
+   "number": 3880,
+   "created_at": "2025-04-08T12:32:36Z"
+  },
+  {
+   "number": 5979,
+   "created_at": "2025-10-27T15:42:17Z"
+  },
+  {
+   "number": 6053,
+   "created_at": "2025-10-31T13:34:25Z"
+  },
+  {
+   "number": 5112,
+   "created_at": "2025-08-19T13:21:33Z"
+  },
+  {
+   "number": 8437,
+   "created_at": "2026-04-23T21:38:16Z"
+  },
+  {
+   "number": 6097,
+   "created_at": "2025-11-05T15:47:45Z"
+  },
+  {
+   "number": 5017,
+   "created_at": "2025-08-11T08:54:22Z"
+  },
+  {
+   "number": 3691,
+   "created_at": "2025-03-24T10:15:56Z"
+  },
+  {
+   "number": 4515,
+   "created_at": "2025-06-20T11:31:58Z"
+  },
+  {
+   "number": 9553,
+   "created_at": "2026-07-31T22:04:49Z"
+  },
+  {
+   "number": 4479,
+   "created_at": "2025-06-17T19:31:33Z"
+  },
+  {
+   "number": 4466,
+   "created_at": "2025-06-17T12:36:20Z"
+  },
+  {
+   "number": 4643,
+   "created_at": "2025-07-03T09:05:09Z"
+  },
+  {
+   "number": 7875,
+   "created_at": "2026-03-27T16:52:18Z"
+  },
+  {
+   "number": 9096,
+   "created_at": "2026-06-30T09:06:10Z"
+  },
+  {
+   "number": 3450,
+   "created_at": "2025-02-27T15:56:15Z"
+  },
+  {
+   "number": 9665,
+   "created_at": "2026-08-08T16:05:30Z"
+  },
+  {
+   "number": 4576,
+   "created_at": "2025-06-26T13:45:13Z"
+  },
+  {
+   "number": 9178,
+   "created_at": "2026-07-03T14:16:57Z"
+  },
+  {
+   "number": 3066,
+   "created_at": "2025-01-07T17:33:47Z"
+  },
+  {
+   "number": 7658,
+   "created_at": "2026-03-18T18:37:22Z"
+  },
+  {
+   "number": 8497,
+   "created_at": "2026-04-27T19:42:33Z"
+  },
+  {
+   "number": 10540,
+   "created_at": "2026-10-26T12:55:32Z"
+  },
+  {
+   "number": 5606,
+   "created_at": "2025-09-30T09:53:53Z"
+  },
+  {
+   "number": 8592,
+   "created_at": "2026-05-04T13:53:42Z"
+  },
+  {
+   "number": 5612,
+   "created_at": "2025-09-30T14:27:22Z"
+  },
+  {
+   "number": 9274,
+   "created_at": "2026-07-03T14:23:06Z"
+  },
+  {
+   "number": 6532,
+   "created_at": "2025-12-23T02:36:26Z"
+  },
+  {
+   "number": 3336,
+   "created_at": "2025-02-12T08:39:17Z"
+  },
+  {
+   "number": 5218,
+   "created_at": "2025-08-29T11:42:32Z"
+  },
+  {
+   "number": 4707,
+   "created_at": "2025-07-08T16:37:01Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 628451511,
+  "nameWithOwner": "decentraland/unity-explorer",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-04-16T01:35:13Z",
+  "description": "Unity Explorer is the official desktop client implementation for Decentraland 2.0, allowing users to explore and interact with the Decentraland world using Unity.",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5845b1918963630f9ef975310f6ea079b4ecc89f"
+   }
+  },
+  "recent": {
+   "totalCount": 4805
+  }
+ },
+ "frame_path": "screen-cache-v1/628451511/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4340,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

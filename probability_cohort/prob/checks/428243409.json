@@ -1,0 +1,48 @@
+{
+ "repo": "tokiwa-software/fuzion-idioms",
+ "repo_id": 428243409,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 428243409,
+  "nameWithOwner": "tokiwa-software/fuzion-idioms",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-11-15T11:53:00Z",
+  "description": "Idioms from https://www.programming-idioms.org implemented in the Fuzion language.",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2c184c2aed74606681f33d14ef789190edae53c5"
+   }
+  },
+  "recent": {
+   "totalCount": 116
+  }
+ },
+ "frame_path": "screen-cache-v1/428243409/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 99
+}

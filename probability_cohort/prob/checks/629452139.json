@@ -1,0 +1,454 @@
+{
+ "repo": "an-anime-team/the-honkers-railway-launcher",
+ "repo_id": 629452139,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "GPL-3.0",
+ "N_eligible": 123,
+ "quarter_counts": {
+  "2025Q1": 13,
+  "2025Q2": 13,
+  "2025Q3": 19,
+  "2025Q4": 16,
+  "2026Q1": 31,
+  "2026Q2": 23,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 0.8130081300813008,
+ "selected": [
+  {
+   "number": 232,
+   "created_at": "2025-05-06T12:27:31Z"
+  },
+  {
+   "number": 341,
+   "created_at": "2026-03-28T02:54:25Z"
+  },
+  {
+   "number": 322,
+   "created_at": "2026-02-12T22:32:21Z"
+  },
+  {
+   "number": 342,
+   "created_at": "2026-03-28T19:10:20Z"
+  },
+  {
+   "number": 352,
+   "created_at": "2026-04-26T16:26:39Z"
+  },
+  {
+   "number": 337,
+   "created_at": "2026-03-04T07:40:50Z"
+  },
+  {
+   "number": 317,
+   "created_at": "2026-02-12T08:24:54Z"
+  },
+  {
+   "number": 295,
+   "created_at": "2025-12-17T04:06:02Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2025-08-15T11:39:22Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2026-01-18T00:28:06Z"
+  },
+  {
+   "number": 330,
+   "created_at": "2026-02-14T01:22:08Z"
+  },
+  {
+   "number": 383,
+   "created_at": "2026-08-02T16:40:30Z"
+  },
+  {
+   "number": 251,
+   "created_at": "2025-08-13T21:53:12Z"
+  },
+  {
+   "number": 339,
+   "created_at": "2026-03-14T15:17:56Z"
+  },
+  {
+   "number": 234,
+   "created_at": "2025-05-19T05:02:23Z"
+  },
+  {
+   "number": 323,
+   "created_at": "2026-02-13T03:39:01Z"
+  },
+  {
+   "number": 363,
+   "created_at": "2026-05-30T08:36:28Z"
+  },
+  {
+   "number": 318,
+   "created_at": "2026-02-12T09:51:54Z"
+  },
+  {
+   "number": 283,
+   "created_at": "2025-11-18T17:19:22Z"
+  },
+  {
+   "number": 325,
+   "created_at": "2026-02-13T12:11:14Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2025-06-27T00:30:23Z"
+  },
+  {
+   "number": 329,
+   "created_at": "2026-02-13T22:48:04Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-06-05T19:30:35Z"
+  },
+  {
+   "number": 370,
+   "created_at": "2026-06-02T17:34:44Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2025-08-30T10:01:14Z"
+  },
+  {
+   "number": 345,
+   "created_at": "2026-04-05T15:56:37Z"
+  },
+  {
+   "number": 305,
+   "created_at": "2026-01-03T15:12:01Z"
+  },
+  {
+   "number": 225,
+   "created_at": "2025-03-13T20:43:02Z"
+  },
+  {
+   "number": 354,
+   "created_at": "2026-05-11T14:51:38Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2025-08-17T11:22:14Z"
+  },
+  {
+   "number": 304,
+   "created_at": "2025-12-24T14:55:36Z"
+  },
+  {
+   "number": 307,
+   "created_at": "2026-01-04T12:29:07Z"
+  },
+  {
+   "number": 271,
+   "created_at": "2025-09-27T05:39:13Z"
+  },
+  {
+   "number": 364,
+   "created_at": "2026-05-31T09:07:41Z"
+  },
+  {
+   "number": 253,
+   "created_at": "2025-08-14T12:08:57Z"
+  },
+  {
+   "number": 382,
+   "created_at": "2026-07-24T00:02:11Z"
+  },
+  {
+   "number": 293,
+   "created_at": "2025-12-16T00:39:48Z"
+  },
+  {
+   "number": 239,
+   "created_at": "2025-06-19T17:29:39Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2026-05-25T08:17:18Z"
+  },
+  {
+   "number": 347,
+   "created_at": "2026-04-14T03:51:26Z"
+  },
+  {
+   "number": 378,
+   "created_at": "2026-07-15T04:25:23Z"
+  },
+  {
+   "number": 365,
+   "created_at": "2026-06-01T20:36:30Z"
+  },
+  {
+   "number": 350,
+   "created_at": "2026-04-22T12:23:51Z"
+  },
+  {
+   "number": 228,
+   "created_at": "2025-04-21T04:27:25Z"
+  },
+  {
+   "number": 368,
+   "created_at": "2026-06-02T03:33:55Z"
+  },
+  {
+   "number": 236,
+   "created_at": "2025-05-22T09:38:18Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2025-11-11T22:14:52Z"
+  },
+  {
+   "number": 359,
+   "created_at": "2026-05-18T12:16:56Z"
+  },
+  {
+   "number": 349,
+   "created_at": "2026-04-22T11:42:06Z"
+  },
+  {
+   "number": 284,
+   "created_at": "2025-11-22T17:44:14Z"
+  },
+  {
+   "number": 254,
+   "created_at": "2025-08-14T21:55:11Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2026-07-17T11:58:03Z"
+  },
+  {
+   "number": 334,
+   "created_at": "2026-02-24T21:31:43Z"
+  },
+  {
+   "number": 298,
+   "created_at": "2025-12-17T20:49:00Z"
+  },
+  {
+   "number": 260,
+   "created_at": "2025-09-09T15:50:04Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2026-01-04T21:45:36Z"
+  },
+  {
+   "number": 376,
+   "created_at": "2026-07-02T16:14:53Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2025-01-06T07:18:01Z"
+  },
+  {
+   "number": 246,
+   "created_at": "2025-08-04T10:24:00Z"
+  },
+  {
+   "number": 287,
+   "created_at": "2025-11-27T12:54:16Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2025-07-11T15:20:08Z"
+  },
+  {
+   "number": 388,
+   "created_at": "2026-09-22T00:45:17Z"
+  },
+  {
+   "number": 333,
+   "created_at": "2026-02-20T18:19:00Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-01-31T10:04:17Z"
+  },
+  {
+   "number": 320,
+   "created_at": "2026-02-12T13:30:24Z"
+  },
+  {
+   "number": 332,
+   "created_at": "2026-02-16T07:50:44Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2025-09-24T18:14:40Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-01-16T20:03:38Z"
+  },
+  {
+   "number": 221,
+   "created_at": "2025-01-27T08:23:02Z"
+  },
+  {
+   "number": 288,
+   "created_at": "2025-11-29T06:01:10Z"
+  },
+  {
+   "number": 312,
+   "created_at": "2026-01-12T02:13:23Z"
+  },
+  {
+   "number": 361,
+   "created_at": "2026-05-21T18:41:07Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2025-07-03T07:55:37Z"
+  },
+  {
+   "number": 373,
+   "created_at": "2026-06-13T10:02:59Z"
+  },
+  {
+   "number": 310,
+   "created_at": "2026-01-09T01:28:59Z"
+  },
+  {
+   "number": 273,
+   "created_at": "2025-11-01T01:01:06Z"
+  },
+  {
+   "number": 353,
+   "created_at": "2026-05-10T20:14:48Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2025-02-27T15:14:30Z"
+  },
+  {
+   "number": 309,
+   "created_at": "2026-01-08T13:50:57Z"
+  },
+  {
+   "number": 346,
+   "created_at": "2026-04-10T19:08:01Z"
+  },
+  {
+   "number": 340,
+   "created_at": "2026-03-25T19:11:26Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2025-05-09T13:28:53Z"
+  },
+  {
+   "number": 219,
+   "created_at": "2025-01-17T02:14:04Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2025-11-26T18:05:21Z"
+  },
+  {
+   "number": 275,
+   "created_at": "2025-11-09T15:56:22Z"
+  },
+  {
+   "number": 213,
+   "created_at": "2025-01-05T09:17:04Z"
+  },
+  {
+   "number": 244,
+   "created_at": "2025-07-16T17:39:02Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-01-15T07:38:27Z"
+  },
+  {
+   "number": 220,
+   "created_at": "2025-01-25T00:43:22Z"
+  },
+  {
+   "number": 357,
+   "created_at": "2026-05-16T00:12:42Z"
+  },
+  {
+   "number": 315,
+   "created_at": "2026-01-20T12:09:36Z"
+  },
+  {
+   "number": 324,
+   "created_at": "2026-02-13T08:44:21Z"
+  },
+  {
+   "number": 371,
+   "created_at": "2026-06-04T21:03:03Z"
+  },
+  {
+   "number": 257,
+   "created_at": "2025-08-20T01:08:13Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2025-09-21T07:06:23Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2025-04-09T07:52:44Z"
+  },
+  {
+   "number": 343,
+   "created_at": "2026-04-01T15:26:11Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2025-08-11T21:24:11Z"
+  },
+  {
+   "number": 381,
+   "created_at": "2026-07-23T02:59:08Z"
+  },
+  {
+   "number": 335,
+   "created_at": "2026-02-26T03:35:20Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "an-anime-team/the-honkers-railway-launcher",
+  "databaseId": 629452139,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "The Honkers Railway launcher for Linux with automatic patching and telemetry disabling",
+  "createdAt": "2023-04-18T10:45:29Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 303
+  },
+  "primaryLanguage": {
+   "name": "Fluent"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f3a0b5ac17d28ccc3b7ed50c0488c3a03b22afe3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/629452139/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 138,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

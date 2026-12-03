@@ -1,0 +1,101 @@
+{
+ "repo": "jamie8johnson/cqs",
+ "repo_id": 1146378408,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jamie8johnson/cqs",
+  "databaseId": 1146378408,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Code intelligence and RAG for AI agents. Semantic search, call graphs, impact analysis, smart context assembly - in single tool calls. 54 languages + PLC exports. 69.8% R@5 / 43.6% R@1 on dual-judge code-search eval. Daemon mode (3-19ms). MCP server, 30 read tools, full schemas. Local-first, GPU-accelerated.",
+  "createdAt": "2026-01-31T02:08:45Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 546
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "claude-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-search"
+     }
+    },
+    {
+     "topic": {
+      "name": "embeddings"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "semantic-search"
+     }
+    },
+    {
+     "topic": {
+      "name": "vector-search"
+     }
+    },
+    {
+     "topic": {
+      "name": "code-intelligence"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    },
+    {
+     "topic": {
+      "name": "call-graph"
+     }
+    },
+    {
+     "topic": {
+      "name": "rag"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bcbdc4e23c473b098f87077ac96abde9bede727b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1146378408/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 395
+}

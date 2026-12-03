@@ -1,0 +1,50 @@
+{
+ "repo": "tonybolanyo/chordme",
+ "repo_id": 981691088,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "tonybolanyo/chordme",
+  "databaseId": 981691088,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Lyrics and chords in a simple way",
+  "createdAt": "2025-05-11T17:20:16Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 218
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b9af99a46b8108869c67a34f2e5572ce93fc1034"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/981691088/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

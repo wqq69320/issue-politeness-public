@@ -1,0 +1,46 @@
+{
+ "repo": "APPisode-Dev/run-or-not",
+ "repo_id": 985688345,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 7,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 985688345,
+  "nameWithOwner": "APPisode-Dev/run-or-not",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-05-18T10:12:34Z",
+  "description": "달릴까? 말까? 복불복 게임!",
+  "primaryLanguage": {
+   "name": "Dart"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3cf2fc0d9f6fabb18acb7cf9b7e44433b34f6d2e"
+   }
+  },
+  "recent": {
+   "totalCount": 55
+  }
+ },
+ "frame_path": "screen-cache-v1/985688345/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 55
+}

@@ -1,0 +1,101 @@
+{
+ "repo": "hacktegic/meshtastic-prometheus-exporter",
+ "repo_id": 768877900,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 4,
+  "2025Q4": 1,
+  "2026Q1": 4,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "hacktegic/meshtastic-prometheus-exporter",
+  "databaseId": 768877900,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Monitor your meshtastic network with Meshtastic Prometheus exporter",
+  "createdAt": "2024-03-07T22:39:54Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 41
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "grafana"
+     }
+    },
+    {
+     "topic": {
+      "name": "mesh-networks"
+     }
+    },
+    {
+     "topic": {
+      "name": "meshtastic"
+     }
+    },
+    {
+     "topic": {
+      "name": "monitoring"
+     }
+    },
+    {
+     "topic": {
+      "name": "off-grid"
+     }
+    },
+    {
+     "topic": {
+      "name": "prometheus"
+     }
+    },
+    {
+     "topic": {
+      "name": "prometheus-exporter"
+     }
+    },
+    {
+     "topic": {
+      "name": "ham-radio"
+     }
+    },
+    {
+     "topic": {
+      "name": "hamradio"
+     }
+    },
+    {
+     "topic": {
+      "name": "lora"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "856471e44b9d456e77d5fea11ac8834976e8bfc7"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/768877900/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 12
+}

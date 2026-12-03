@@ -1,0 +1,452 @@
+{
+ "repo": "tallstackui/tallstackui",
+ "repo_id": 688106651,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 151,
+ "quarter_counts": {
+  "2025Q1": 31,
+  "2025Q2": 46,
+  "2025Q3": 20,
+  "2025Q4": 7,
+  "2026Q1": 27,
+  "2026Q2": 12,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": 0.6622516556291391,
+ "selected": [
+  {
+   "number": 1036,
+   "created_at": "2025-06-24T14:54:03Z"
+  },
+  {
+   "number": 1180,
+   "created_at": "2026-02-14T13:45:46Z"
+  },
+  {
+   "number": 1339,
+   "created_at": "2026-08-06T07:46:32Z"
+  },
+  {
+   "number": 985,
+   "created_at": "2025-05-29T12:56:28Z"
+  },
+  {
+   "number": 1176,
+   "created_at": "2026-02-13T06:27:47Z"
+  },
+  {
+   "number": 1077,
+   "created_at": "2025-07-22T17:44:07Z"
+  },
+  {
+   "number": 991,
+   "created_at": "2025-06-05T05:32:39Z"
+  },
+  {
+   "number": 1277,
+   "created_at": "2026-05-08T14:08:50Z"
+  },
+  {
+   "number": 1402,
+   "created_at": "2026-10-22T15:45:42Z"
+  },
+  {
+   "number": 1037,
+   "created_at": "2025-06-24T14:57:10Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2025-02-15T08:47:58Z"
+  },
+  {
+   "number": 868,
+   "created_at": "2025-03-17T16:45:47Z"
+  },
+  {
+   "number": 1055,
+   "created_at": "2025-07-02T12:26:12Z"
+  },
+  {
+   "number": 1069,
+   "created_at": "2025-07-12T03:16:39Z"
+  },
+  {
+   "number": 1035,
+   "created_at": "2025-06-24T14:48:09Z"
+  },
+  {
+   "number": 1020,
+   "created_at": "2025-06-18T15:24:35Z"
+  },
+  {
+   "number": 1029,
+   "created_at": "2025-06-22T12:24:23Z"
+  },
+  {
+   "number": 1204,
+   "created_at": "2026-03-04T18:13:03Z"
+  },
+  {
+   "number": 794,
+   "created_at": "2025-02-14T09:48:05Z"
+  },
+  {
+   "number": 770,
+   "created_at": "2025-01-17T19:59:45Z"
+  },
+  {
+   "number": 1376,
+   "created_at": "2026-09-15T04:30:15Z"
+  },
+  {
+   "number": 1049,
+   "created_at": "2025-06-30T13:19:27Z"
+  },
+  {
+   "number": 961,
+   "created_at": "2025-05-17T07:46:23Z"
+  },
+  {
+   "number": 1062,
+   "created_at": "2025-07-07T18:25:35Z"
+  },
+  {
+   "number": 1127,
+   "created_at": "2025-10-12T04:21:57Z"
+  },
+  {
+   "number": 1111,
+   "created_at": "2025-09-05T10:47:01Z"
+  },
+  {
+   "number": 1101,
+   "created_at": "2025-08-16T19:27:24Z"
+  },
+  {
+   "number": 813,
+   "created_at": "2025-02-19T13:06:50Z"
+  },
+  {
+   "number": 1014,
+   "created_at": "2025-06-16T16:40:55Z"
+  },
+  {
+   "number": 1282,
+   "created_at": "2026-05-14T17:37:30Z"
+  },
+  {
+   "number": 1181,
+   "created_at": "2026-02-14T14:25:26Z"
+  },
+  {
+   "number": 1201,
+   "created_at": "2026-03-04T12:04:38Z"
+  },
+  {
+   "number": 1372,
+   "created_at": "2026-09-08T06:30:47Z"
+  },
+  {
+   "number": 916,
+   "created_at": "2025-04-17T20:21:04Z"
+  },
+  {
+   "number": 1203,
+   "created_at": "2026-03-04T16:03:15Z"
+  },
+  {
+   "number": 1034,
+   "created_at": "2025-06-24T09:11:15Z"
+  },
+  {
+   "number": 790,
+   "created_at": "2025-02-12T14:38:04Z"
+  },
+  {
+   "number": 1065,
+   "created_at": "2025-07-09T02:50:59Z"
+  },
+  {
+   "number": 1156,
+   "created_at": "2026-01-18T20:26:23Z"
+  },
+  {
+   "number": 806,
+   "created_at": "2025-02-17T19:23:59Z"
+  },
+  {
+   "number": 1155,
+   "created_at": "2026-01-16T16:06:19Z"
+  },
+  {
+   "number": 932,
+   "created_at": "2025-04-30T15:10:19Z"
+  },
+  {
+   "number": 1354,
+   "created_at": "2026-08-18T11:16:51Z"
+  },
+  {
+   "number": 1022,
+   "created_at": "2025-06-19T21:48:43Z"
+  },
+  {
+   "number": 791,
+   "created_at": "2025-02-12T15:55:25Z"
+  },
+  {
+   "number": 807,
+   "created_at": "2025-02-17T19:27:04Z"
+  },
+  {
+   "number": 1198,
+   "created_at": "2026-03-01T11:44:31Z"
+  },
+  {
+   "number": 797,
+   "created_at": "2025-02-14T15:12:35Z"
+  },
+  {
+   "number": 998,
+   "created_at": "2025-06-12T02:15:38Z"
+  },
+  {
+   "number": 1243,
+   "created_at": "2026-04-22T03:37:26Z"
+  },
+  {
+   "number": 1187,
+   "created_at": "2026-02-19T23:46:56Z"
+  },
+  {
+   "number": 1003,
+   "created_at": "2025-06-12T15:33:50Z"
+  },
+  {
+   "number": 1178,
+   "created_at": "2026-02-13T16:33:54Z"
+  },
+  {
+   "number": 1235,
+   "created_at": "2026-04-14T01:30:42Z"
+  },
+  {
+   "number": 1209,
+   "created_at": "2026-03-10T10:14:31Z"
+  },
+  {
+   "number": 1159,
+   "created_at": "2026-01-21T18:14:17Z"
+  },
+  {
+   "number": 1128,
+   "created_at": "2025-10-14T15:40:01Z"
+  },
+  {
+   "number": 1276,
+   "created_at": "2026-05-08T12:06:49Z"
+  },
+  {
+   "number": 1208,
+   "created_at": "2026-03-09T17:09:02Z"
+  },
+  {
+   "number": 805,
+   "created_at": "2025-02-17T13:23:50Z"
+  },
+  {
+   "number": 1225,
+   "created_at": "2026-04-01T21:19:29Z"
+  },
+  {
+   "number": 834,
+   "created_at": "2025-02-28T19:59:33Z"
+  },
+  {
+   "number": 1193,
+   "created_at": "2026-02-25T23:44:11Z"
+  },
+  {
+   "number": 926,
+   "created_at": "2025-04-24T18:26:02Z"
+  },
+  {
+   "number": 879,
+   "created_at": "2025-03-26T21:15:20Z"
+  },
+  {
+   "number": 804,
+   "created_at": "2025-02-17T13:13:18Z"
+  },
+  {
+   "number": 1115,
+   "created_at": "2025-09-11T10:49:44Z"
+  },
+  {
+   "number": 1090,
+   "created_at": "2025-08-09T13:11:42Z"
+  },
+  {
+   "number": 975,
+   "created_at": "2025-05-26T12:48:02Z"
+  },
+  {
+   "number": 1078,
+   "created_at": "2025-07-23T21:15:07Z"
+  },
+  {
+   "number": 1140,
+   "created_at": "2025-12-01T03:50:12Z"
+  },
+  {
+   "number": 1021,
+   "created_at": "2025-06-19T18:11:18Z"
+  },
+  {
+   "number": 1045,
+   "created_at": "2025-06-27T07:26:47Z"
+  },
+  {
+   "number": 1076,
+   "created_at": "2025-07-17T09:48:10Z"
+  },
+  {
+   "number": 1026,
+   "created_at": "2025-06-21T08:31:31Z"
+  },
+  {
+   "number": 1008,
+   "created_at": "2025-06-14T11:13:00Z"
+  },
+  {
+   "number": 994,
+   "created_at": "2025-06-10T14:55:47Z"
+  },
+  {
+   "number": 1292,
+   "created_at": "2026-05-23T23:55:06Z"
+  },
+  {
+   "number": 778,
+   "created_at": "2025-01-29T19:49:14Z"
+  },
+  {
+   "number": 967,
+   "created_at": "2025-05-21T21:02:25Z"
+  },
+  {
+   "number": 1032,
+   "created_at": "2025-06-23T08:04:17Z"
+  },
+  {
+   "number": 846,
+   "created_at": "2025-03-08T22:25:18Z"
+  },
+  {
+   "number": 1007,
+   "created_at": "2025-06-13T14:02:48Z"
+  },
+  {
+   "number": 952,
+   "created_at": "2025-05-14T19:33:23Z"
+  },
+  {
+   "number": 1067,
+   "created_at": "2025-07-09T18:20:53Z"
+  },
+  {
+   "number": 964,
+   "created_at": "2025-05-19T19:21:15Z"
+  },
+  {
+   "number": 870,
+   "created_at": "2025-03-18T21:12:32Z"
+  },
+  {
+   "number": 1283,
+   "created_at": "2026-05-14T18:51:21Z"
+  },
+  {
+   "number": 1006,
+   "created_at": "2025-06-12T22:07:32Z"
+  },
+  {
+   "number": 883,
+   "created_at": "2025-03-27T10:32:09Z"
+  },
+  {
+   "number": 1134,
+   "created_at": "2025-10-21T22:43:24Z"
+  },
+  {
+   "number": 829,
+   "created_at": "2025-02-25T16:16:04Z"
+  },
+  {
+   "number": 1057,
+   "created_at": "2025-07-02T17:20:12Z"
+  },
+  {
+   "number": 925,
+   "created_at": "2025-04-24T15:15:09Z"
+  },
+  {
+   "number": 1017,
+   "created_at": "2025-06-17T19:17:40Z"
+  },
+  {
+   "number": 1381,
+   "created_at": "2026-09-26T14:27:14Z"
+  },
+  {
+   "number": 1211,
+   "created_at": "2026-03-11T17:54:17Z"
+  },
+  {
+   "number": 1158,
+   "created_at": "2026-01-19T13:18:15Z"
+  },
+  {
+   "number": 996,
+   "created_at": "2025-06-11T16:55:48Z"
+  },
+  {
+   "number": 796,
+   "created_at": "2025-02-14T14:56:07Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 688106651,
+  "nameWithOwner": "tallstackui/tallstackui",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2023-09-06T17:01:29Z",
+  "description": "TallStackUI is a powerful suite of 80+ Blade components that elevate your workflow of Livewire applications.",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6a96adaab7bd6a5d68acc77c37a438a412b1c890"
+   }
+  },
+  "recent": {
+   "totalCount": 175
+  }
+ },
+ "frame_path": "screen-cache-v1/688106651/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 163,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

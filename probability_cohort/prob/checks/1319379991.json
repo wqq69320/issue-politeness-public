@@ -1,0 +1,56 @@
+{
+ "repo": "akira-io/ui",
+ "repo_id": 1319379991,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "akira-io/ui",
+  "databaseId": 1319379991,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "An opinionated React component library on an OKLCH design-token system with swappable brand palettes.",
+  "createdAt": "2026-08-01T14:56:46Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 132
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "akira-foundations"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f53cdae8bb55e80f1a5bd4d034aaac103285514e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1319379991/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 132
+}

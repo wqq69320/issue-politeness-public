@@ -1,0 +1,500 @@
+{
+ "repo": "orbstack/orbstack",
+ "repo_id": 602943934,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 949,
+ "quarter_counts": {
+  "2025Q1": 142,
+  "2025Q2": 142,
+  "2025Q3": 125,
+  "2025Q4": 99,
+  "2026Q1": 76,
+  "2026Q2": 179,
+  "2026Q3": 139
+ },
+ "pi_issue_given_repo": 0.1053740779768177,
+ "selected": [
+  {
+   "number": 2483,
+   "created_at": "2026-05-22T22:08:47Z"
+  },
+  {
+   "number": 1887,
+   "created_at": "2025-04-09T09:07:10Z"
+  },
+  {
+   "number": 1901,
+   "created_at": "2025-04-20T15:17:02Z"
+  },
+  {
+   "number": 2285,
+   "created_at": "2025-12-27T16:22:52Z"
+  },
+  {
+   "number": 2353,
+   "created_at": "2026-03-09T13:08:12Z"
+  },
+  {
+   "number": 1923,
+   "created_at": "2025-05-09T11:52:29Z"
+  },
+  {
+   "number": 1734,
+   "created_at": "2025-01-17T13:58:44Z"
+  },
+  {
+   "number": 2651,
+   "created_at": "2026-08-12T09:51:38Z"
+  },
+  {
+   "number": 2557,
+   "created_at": "2026-06-22T17:28:37Z"
+  },
+  {
+   "number": 1963,
+   "created_at": "2025-06-02T09:30:03Z"
+  },
+  {
+   "number": 2361,
+   "created_at": "2026-03-17T10:40:49Z"
+  },
+  {
+   "number": 2339,
+   "created_at": "2026-02-24T11:07:44Z"
+  },
+  {
+   "number": 2154,
+   "created_at": "2025-09-24T22:27:33Z"
+  },
+  {
+   "number": 2416,
+   "created_at": "2026-04-22T14:05:36Z"
+  },
+  {
+   "number": 2625,
+   "created_at": "2026-08-03T11:45:43Z"
+  },
+  {
+   "number": 1954,
+   "created_at": "2025-05-29T12:40:03Z"
+  },
+  {
+   "number": 1940,
+   "created_at": "2025-05-17T08:37:05Z"
+  },
+  {
+   "number": 1905,
+   "created_at": "2025-04-23T20:35:39Z"
+  },
+  {
+   "number": 2403,
+   "created_at": "2026-04-19T09:37:06Z"
+  },
+  {
+   "number": 2579,
+   "created_at": "2026-07-05T02:50:02Z"
+  },
+  {
+   "number": 1717,
+   "created_at": "2025-01-13T11:14:06Z"
+  },
+  {
+   "number": 2700,
+   "created_at": "2026-09-17T16:08:54Z"
+  },
+  {
+   "number": 2129,
+   "created_at": "2025-09-09T15:01:31Z"
+  },
+  {
+   "number": 1857,
+   "created_at": "2025-03-24T09:18:29Z"
+  },
+  {
+   "number": 1913,
+   "created_at": "2025-04-30T20:05:24Z"
+  },
+  {
+   "number": 2696,
+   "created_at": "2026-09-16T06:04:24Z"
+  },
+  {
+   "number": 2629,
+   "created_at": "2026-08-03T22:04:56Z"
+  },
+  {
+   "number": 2278,
+   "created_at": "2025-12-21T12:43:25Z"
+  },
+  {
+   "number": 2334,
+   "created_at": "2026-02-19T08:17:10Z"
+  },
+  {
+   "number": 2245,
+   "created_at": "2025-11-23T01:51:18Z"
+  },
+  {
+   "number": 2007,
+   "created_at": "2025-06-20T02:05:25Z"
+  },
+  {
+   "number": 2670,
+   "created_at": "2026-08-24T06:26:01Z"
+  },
+  {
+   "number": 1998,
+   "created_at": "2025-06-18T04:24:12Z"
+  },
+  {
+   "number": 2048,
+   "created_at": "2025-07-18T07:21:48Z"
+  },
+  {
+   "number": 1939,
+   "created_at": "2025-05-17T03:39:11Z"
+  },
+  {
+   "number": 2552,
+   "created_at": "2026-06-19T19:18:39Z"
+  },
+  {
+   "number": 2426,
+   "created_at": "2026-04-25T07:11:05Z"
+  },
+  {
+   "number": 1969,
+   "created_at": "2025-06-03T07:26:38Z"
+  },
+  {
+   "number": 1996,
+   "created_at": "2025-06-16T11:29:07Z"
+  },
+  {
+   "number": 2658,
+   "created_at": "2026-08-17T12:22:12Z"
+  },
+  {
+   "number": 2349,
+   "created_at": "2026-03-05T18:27:55Z"
+  },
+  {
+   "number": 2320,
+   "created_at": "2026-01-28T08:02:46Z"
+  },
+  {
+   "number": 1768,
+   "created_at": "2025-02-06T12:33:22Z"
+  },
+  {
+   "number": 2322,
+   "created_at": "2026-01-30T19:31:14Z"
+  },
+  {
+   "number": 1802,
+   "created_at": "2025-02-23T13:05:58Z"
+  },
+  {
+   "number": 2186,
+   "created_at": "2025-10-10T07:51:38Z"
+  },
+  {
+   "number": 1911,
+   "created_at": "2025-04-29T04:20:58Z"
+  },
+  {
+   "number": 2418,
+   "created_at": "2026-04-23T09:09:07Z"
+  },
+  {
+   "number": 2303,
+   "created_at": "2026-01-12T09:56:30Z"
+  },
+  {
+   "number": 2635,
+   "created_at": "2026-08-04T23:23:59Z"
+  },
+  {
+   "number": 2479,
+   "created_at": "2026-05-21T11:37:55Z"
+  },
+  {
+   "number": 2487,
+   "created_at": "2026-05-26T00:06:12Z"
+  },
+  {
+   "number": 2243,
+   "created_at": "2025-11-22T18:12:57Z"
+  },
+  {
+   "number": 2321,
+   "created_at": "2026-01-30T01:38:33Z"
+  },
+  {
+   "number": 2146,
+   "created_at": "2025-09-21T14:24:19Z"
+  },
+  {
+   "number": 2073,
+   "created_at": "2025-08-05T03:19:08Z"
+  },
+  {
+   "number": 2020,
+   "created_at": "2025-06-28T12:11:52Z"
+  },
+  {
+   "number": 2227,
+   "created_at": "2025-11-13T14:18:45Z"
+  },
+  {
+   "number": 1780,
+   "created_at": "2025-02-14T22:30:54Z"
+  },
+  {
+   "number": 2698,
+   "created_at": "2026-09-16T19:37:45Z"
+  },
+  {
+   "number": 2405,
+   "created_at": "2026-04-20T08:25:29Z"
+  },
+  {
+   "number": 2172,
+   "created_at": "2025-10-01T03:05:09Z"
+  },
+  {
+   "number": 2372,
+   "created_at": "2026-03-26T15:23:57Z"
+  },
+  {
+   "number": 2055,
+   "created_at": "2025-07-21T05:54:41Z"
+  },
+  {
+   "number": 2044,
+   "created_at": "2025-07-16T16:34:38Z"
+  },
+  {
+   "number": 1731,
+   "created_at": "2025-01-16T16:13:45Z"
+  },
+  {
+   "number": 1728,
+   "created_at": "2025-01-16T10:28:17Z"
+  },
+  {
+   "number": 1995,
+   "created_at": "2025-06-16T09:19:13Z"
+  },
+  {
+   "number": 2036,
+   "created_at": "2025-07-10T15:23:37Z"
+  },
+  {
+   "number": 2536,
+   "created_at": "2026-06-12T09:22:22Z"
+  },
+  {
+   "number": 2250,
+   "created_at": "2025-11-25T14:37:26Z"
+  },
+  {
+   "number": 2045,
+   "created_at": "2025-07-17T02:00:41Z"
+  },
+  {
+   "number": 2029,
+   "created_at": "2025-07-03T10:17:19Z"
+  },
+  {
+   "number": 2676,
+   "created_at": "2026-08-28T15:02:39Z"
+  },
+  {
+   "number": 2101,
+   "created_at": "2025-08-27T04:05:27Z"
+  },
+  {
+   "number": 2291,
+   "created_at": "2026-01-05T02:00:30Z"
+  },
+  {
+   "number": 1822,
+   "created_at": "2025-03-06T17:49:55Z"
+  },
+  {
+   "number": 1792,
+   "created_at": "2025-02-20T12:51:52Z"
+  },
+  {
+   "number": 2026,
+   "created_at": "2025-07-01T10:10:04Z"
+  },
+  {
+   "number": 1748,
+   "created_at": "2025-01-28T22:03:06Z"
+  },
+  {
+   "number": 2408,
+   "created_at": "2026-04-20T22:52:21Z"
+  },
+  {
+   "number": 2575,
+   "created_at": "2026-07-03T15:48:39Z"
+  },
+  {
+   "number": 1772,
+   "created_at": "2025-02-07T17:11:19Z"
+  },
+  {
+   "number": 2743,
+   "created_at": "2026-10-11T15:27:35Z"
+  },
+  {
+   "number": 2505,
+   "created_at": "2026-06-04T16:35:46Z"
+  },
+  {
+   "number": 2723,
+   "created_at": "2026-10-02T08:23:53Z"
+  },
+  {
+   "number": 2515,
+   "created_at": "2026-06-07T21:00:08Z"
+  },
+  {
+   "number": 1974,
+   "created_at": "2025-06-04T13:37:34Z"
+  },
+  {
+   "number": 2008,
+   "created_at": "2025-06-20T12:08:42Z"
+  },
+  {
+   "number": 1736,
+   "created_at": "2025-01-19T22:41:39Z"
+  },
+  {
+   "number": 2300,
+   "created_at": "2026-01-09T10:21:35Z"
+  },
+  {
+   "number": 1711,
+   "created_at": "2025-01-10T12:29:49Z"
+  },
+  {
+   "number": 2131,
+   "created_at": "2025-09-09T17:34:30Z"
+  },
+  {
+   "number": 1805,
+   "created_at": "2025-02-24T16:53:16Z"
+  },
+  {
+   "number": 2554,
+   "created_at": "2026-06-22T07:22:16Z"
+  },
+  {
+   "number": 2613,
+   "created_at": "2026-07-27T08:33:09Z"
+  },
+  {
+   "number": 1776,
+   "created_at": "2025-02-11T09:59:28Z"
+  },
+  {
+   "number": 2480,
+   "created_at": "2026-05-21T11:48:13Z"
+  },
+  {
+   "number": 1847,
+   "created_at": "2025-03-21T13:20:44Z"
+  },
+  {
+   "number": 1966,
+   "created_at": "2025-06-02T17:46:18Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "orbstack/orbstack",
+  "databaseId": 602943934,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Fast, light, simple Docker containers & Linux machines",
+  "createdAt": "2023-02-17T09:27:53Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 2570
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "mac"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker"
+     }
+    },
+    {
+     "topic": {
+      "name": "linux"
+     }
+    },
+    {
+     "topic": {
+      "name": "macos"
+     }
+    },
+    {
+     "topic": {
+      "name": "utm"
+     }
+    },
+    {
+     "topic": {
+      "name": "virtual-machine"
+     }
+    },
+    {
+     "topic": {
+      "name": "colima"
+     }
+    },
+    {
+     "topic": {
+      "name": "docker-desktop"
+     }
+    },
+    {
+     "topic": {
+      "name": "lima"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fee7fc42276310059957bf3ea4c73d11c05f212e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/602943934/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 992,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

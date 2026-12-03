@@ -1,0 +1,101 @@
+{
+ "repo": "stacklok/toolhive-registry-server",
+ "repo_id": 1073637195,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 50,
+  "2026Q1": 10,
+  "2026Q2": 12,
+  "2026Q3": 11
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "stacklok/toolhive-registry-server",
+  "databaseId": 1073637195,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Discover, govern and control access to MCP servers and agent skills across your organization",
+  "createdAt": "2025-10-10T11:58:48Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 171
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-governance"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-security"
+     }
+    },
+    {
+     "topic": {
+      "name": "golang"
+     }
+    },
+    {
+     "topic": {
+      "name": "governance"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp-registry"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp-security"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp-servers"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp-tools"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0012cded05ee7fae52252642b72718d69f15bee2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1073637195/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 170
+}

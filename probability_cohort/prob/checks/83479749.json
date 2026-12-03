@@ -1,0 +1,50 @@
+{
+ "repo": "DukeCosmology/roman_imsim",
+ "repo_id": 83479749,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "DukeCosmology/roman_imsim",
+  "databaseId": 83479749,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2017-02-28T21:13:51Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 40
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4ef4182f924213bd4131489b693897e57ea30883"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/83479749/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 25
+}

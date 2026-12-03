@@ -1,0 +1,48 @@
+{
+ "repo": "lsnsvra/coffeeshop-nongki",
+ "repo_id": 1185785714,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "lsnsvra/coffeeshop-nongki",
+  "databaseId": 1185785714,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Project pemrograman web 2 - Kelompok 1",
+  "createdAt": "2026-03-19T00:07:06Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 30
+  },
+  "primaryLanguage": {
+   "name": "Blade"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ad1475cdb4dc58de1ac27b8f61047eae41bf8f82"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1185785714/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

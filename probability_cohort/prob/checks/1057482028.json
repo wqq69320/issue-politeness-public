@@ -1,0 +1,48 @@
+{
+ "repo": "rysweet/amplihack",
+ "repo_id": 1057482028,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 1
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "rysweet/amplihack",
+  "databaseId": 1057482028,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": true,
+  "hasIssuesEnabled": true,
+  "description": "Framework for agentic coding supporting many popular agent coding tools. ",
+  "createdAt": "2025-09-15T19:36:32Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 2924
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "84424457d588fce4e492abfebfd03432ec647a56"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1057482028/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 500
+}

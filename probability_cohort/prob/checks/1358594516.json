@@ -1,0 +1,48 @@
+{
+ "repo": "Thunderspies/CityOfHeroes",
+ "repo_id": 1358594516,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 17
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Thunderspies/CityOfHeroes",
+  "databaseId": 1358594516,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Cryptic engine source code for City of Heroes up until its shut down in 2012 with some changes for modern tooling",
+  "createdAt": "2026-09-05T22:07:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 67
+  },
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a290edb0a90195f68b4769c37bc54021c72bcd5f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1358594516/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65
+}

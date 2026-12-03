@@ -1,0 +1,454 @@
+{
+ "repo": "SeedSigner/seedsigner",
+ "repo_id": 321206474,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 100,
+ "quarter_counts": {
+  "2025Q1": 20,
+  "2025Q2": 17,
+  "2025Q3": 4,
+  "2025Q4": 7,
+  "2026Q1": 8,
+  "2026Q2": 12,
+  "2026Q3": 30
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 901,
+   "created_at": "2026-04-07T20:25:34Z"
+  },
+  {
+   "number": 700,
+   "created_at": "2025-04-01T16:05:01Z"
+  },
+  {
+   "number": 682,
+   "created_at": "2025-02-14T12:22:07Z"
+  },
+  {
+   "number": 765,
+   "created_at": "2025-06-09T14:33:36Z"
+  },
+  {
+   "number": 678,
+   "created_at": "2025-02-02T14:11:50Z"
+  },
+  {
+   "number": 1017,
+   "created_at": "2026-08-22T06:35:54Z"
+  },
+  {
+   "number": 866,
+   "created_at": "2026-01-15T22:10:35Z"
+  },
+  {
+   "number": 793,
+   "created_at": "2025-07-26T07:52:57Z"
+  },
+  {
+   "number": 982,
+   "created_at": "2026-08-04T20:08:52Z"
+  },
+  {
+   "number": 914,
+   "created_at": "2026-04-11T10:41:03Z"
+  },
+  {
+   "number": 896,
+   "created_at": "2026-04-03T16:43:51Z"
+  },
+  {
+   "number": 1028,
+   "created_at": "2026-08-30T06:22:31Z"
+  },
+  {
+   "number": 961,
+   "created_at": "2026-07-31T13:01:11Z"
+  },
+  {
+   "number": 870,
+   "created_at": "2026-02-02T18:40:14Z"
+  },
+  {
+   "number": 1030,
+   "created_at": "2026-09-01T19:47:02Z"
+  },
+  {
+   "number": 1019,
+   "created_at": "2026-08-22T13:23:23Z"
+  },
+  {
+   "number": 794,
+   "created_at": "2025-07-26T08:54:48Z"
+  },
+  {
+   "number": 854,
+   "created_at": "2025-12-20T13:42:18Z"
+  },
+  {
+   "number": 692,
+   "created_at": "2025-03-18T10:09:35Z"
+  },
+  {
+   "number": 869,
+   "created_at": "2026-01-30T15:15:10Z"
+  },
+  {
+   "number": 1049,
+   "created_at": "2026-09-29T07:03:24Z"
+  },
+  {
+   "number": 767,
+   "created_at": "2025-06-09T14:45:43Z"
+  },
+  {
+   "number": 766,
+   "created_at": "2025-06-09T14:36:40Z"
+  },
+  {
+   "number": 777,
+   "created_at": "2025-06-20T17:23:56Z"
+  },
+  {
+   "number": 795,
+   "created_at": "2025-07-27T13:45:04Z"
+  },
+  {
+   "number": 817,
+   "created_at": "2025-10-23T10:02:03Z"
+  },
+  {
+   "number": 726,
+   "created_at": "2025-04-11T14:26:52Z"
+  },
+  {
+   "number": 662,
+   "created_at": "2025-01-19T11:44:09Z"
+  },
+  {
+   "number": 1037,
+   "created_at": "2026-09-13T17:45:13Z"
+  },
+  {
+   "number": 903,
+   "created_at": "2026-04-09T10:13:15Z"
+  },
+  {
+   "number": 856,
+   "created_at": "2025-12-24T16:47:53Z"
+  },
+  {
+   "number": 873,
+   "created_at": "2026-02-07T21:21:31Z"
+  },
+  {
+   "number": 1024,
+   "created_at": "2026-08-27T11:01:28Z"
+  },
+  {
+   "number": 989,
+   "created_at": "2026-08-08T10:48:51Z"
+  },
+  {
+   "number": 964,
+   "created_at": "2026-08-01T09:07:16Z"
+  },
+  {
+   "number": 732,
+   "created_at": "2025-04-14T10:58:23Z"
+  },
+  {
+   "number": 693,
+   "created_at": "2025-03-23T16:42:24Z"
+  },
+  {
+   "number": 921,
+   "created_at": "2026-04-19T19:49:10Z"
+  },
+  {
+   "number": 917,
+   "created_at": "2026-04-13T16:40:45Z"
+  },
+  {
+   "number": 973,
+   "created_at": "2026-08-02T05:27:06Z"
+  },
+  {
+   "number": 875,
+   "created_at": "2026-02-12T14:12:36Z"
+  },
+  {
+   "number": 905,
+   "created_at": "2026-04-09T10:23:19Z"
+  },
+  {
+   "number": 665,
+   "created_at": "2025-01-19T22:08:07Z"
+  },
+  {
+   "number": 1035,
+   "created_at": "2026-09-11T23:01:49Z"
+  },
+  {
+   "number": 829,
+   "created_at": "2025-12-03T01:02:40Z"
+  },
+  {
+   "number": 974,
+   "created_at": "2026-08-02T15:23:14Z"
+  },
+  {
+   "number": 683,
+   "created_at": "2025-02-15T12:03:39Z"
+  },
+  {
+   "number": 996,
+   "created_at": "2026-08-11T15:45:53Z"
+  },
+  {
+   "number": 676,
+   "created_at": "2025-01-30T22:04:26Z"
+  },
+  {
+   "number": 997,
+   "created_at": "2026-08-12T13:45:20Z"
+  },
+  {
+   "number": 1033,
+   "created_at": "2026-09-05T08:52:05Z"
+  },
+  {
+   "number": 951,
+   "created_at": "2026-07-15T14:47:22Z"
+  },
+  {
+   "number": 818,
+   "created_at": "2025-10-24T15:35:01Z"
+  },
+  {
+   "number": 775,
+   "created_at": "2025-06-19T03:59:40Z"
+  },
+  {
+   "number": 1045,
+   "created_at": "2026-09-23T11:31:03Z"
+  },
+  {
+   "number": 857,
+   "created_at": "2025-12-24T23:51:11Z"
+  },
+  {
+   "number": 946,
+   "created_at": "2026-07-02T11:32:42Z"
+  },
+  {
+   "number": 981,
+   "created_at": "2026-08-04T10:17:51Z"
+  },
+  {
+   "number": 1029,
+   "created_at": "2026-09-01T12:23:37Z"
+  },
+  {
+   "number": 1004,
+   "created_at": "2026-08-14T21:00:13Z"
+  },
+  {
+   "number": 764,
+   "created_at": "2025-06-07T21:13:17Z"
+  },
+  {
+   "number": 653,
+   "created_at": "2025-01-01T08:16:14Z"
+  },
+  {
+   "number": 689,
+   "created_at": "2025-03-06T01:33:31Z"
+  },
+  {
+   "number": 931,
+   "created_at": "2026-05-03T22:55:23Z"
+  },
+  {
+   "number": 660,
+   "created_at": "2025-01-11T18:12:10Z"
+  },
+  {
+   "number": 924,
+   "created_at": "2026-04-20T14:38:50Z"
+  },
+  {
+   "number": 681,
+   "created_at": "2025-02-11T23:54:49Z"
+  },
+  {
+   "number": 759,
+   "created_at": "2025-05-23T10:31:14Z"
+  },
+  {
+   "number": 721,
+   "created_at": "2025-04-09T18:06:34Z"
+  },
+  {
+   "number": 685,
+   "created_at": "2025-02-24T16:14:29Z"
+  },
+  {
+   "number": 975,
+   "created_at": "2026-08-02T16:57:50Z"
+  },
+  {
+   "number": 663,
+   "created_at": "2025-01-19T14:37:54Z"
+  },
+  {
+   "number": 902,
+   "created_at": "2026-04-09T10:11:42Z"
+  },
+  {
+   "number": 948,
+   "created_at": "2026-07-02T15:40:21Z"
+  },
+  {
+   "number": 1058,
+   "created_at": "2026-10-25T06:43:48Z"
+  },
+  {
+   "number": 701,
+   "created_at": "2025-04-01T18:48:19Z"
+  },
+  {
+   "number": 890,
+   "created_at": "2026-03-08T16:52:09Z"
+  },
+  {
+   "number": 1022,
+   "created_at": "2026-08-22T20:42:36Z"
+  },
+  {
+   "number": 654,
+   "created_at": "2025-01-01T19:46:16Z"
+  },
+  {
+   "number": 679,
+   "created_at": "2025-02-11T19:52:05Z"
+  },
+  {
+   "number": 934,
+   "created_at": "2026-05-15T22:38:48Z"
+  },
+  {
+   "number": 1055,
+   "created_at": "2026-10-16T19:38:49Z"
+  },
+  {
+   "number": 674,
+   "created_at": "2025-01-24T02:22:57Z"
+  },
+  {
+   "number": 770,
+   "created_at": "2025-06-11T17:36:49Z"
+  },
+  {
+   "number": 754,
+   "created_at": "2025-05-19T18:05:07Z"
+  },
+  {
+   "number": 670,
+   "created_at": "2025-01-23T16:01:41Z"
+  },
+  {
+   "number": 791,
+   "created_at": "2025-07-17T17:59:49Z"
+  },
+  {
+   "number": 876,
+   "created_at": "2026-02-13T12:54:59Z"
+  },
+  {
+   "number": 659,
+   "created_at": "2025-01-05T04:40:29Z"
+  },
+  {
+   "number": 978,
+   "created_at": "2026-08-03T18:36:26Z"
+  },
+  {
+   "number": 715,
+   "created_at": "2025-04-07T14:50:13Z"
+  },
+  {
+   "number": 907,
+   "created_at": "2026-04-09T14:36:27Z"
+  },
+  {
+   "number": 872,
+   "created_at": "2026-02-07T19:37:40Z"
+  },
+  {
+   "number": 814,
+   "created_at": "2025-10-01T13:31:23Z"
+  },
+  {
+   "number": 656,
+   "created_at": "2025-01-02T17:47:09Z"
+  },
+  {
+   "number": 963,
+   "created_at": "2026-07-31T21:29:34Z"
+  },
+  {
+   "number": 1031,
+   "created_at": "2026-09-01T19:51:32Z"
+  },
+  {
+   "number": 735,
+   "created_at": "2025-04-16T19:09:54Z"
+  },
+  {
+   "number": 768,
+   "created_at": "2025-06-10T17:11:40Z"
+  },
+  {
+   "number": 1006,
+   "created_at": "2026-08-15T17:02:09Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "SeedSigner/seedsigner",
+  "databaseId": 321206474,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Use an air-gapped Raspberry Pi Zero to sign for Bitcoin transactions! (and do other cool stuff)",
+  "createdAt": "2020-12-14T02:06:37Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 361
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6295ac070cbb02a381c069d00e42e1a4764c8da9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/321206474/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 101,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

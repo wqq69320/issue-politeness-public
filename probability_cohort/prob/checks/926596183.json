@@ -1,0 +1,50 @@
+{
+ "repo": "base/base",
+ "repo_id": 926596183,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 12,
+  "2025Q4": 17,
+  "2026Q1": 166,
+  "2026Q2": 200,
+  "2026Q3": 85
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "base/base",
+  "databaseId": 926596183,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "All components used to run Base",
+  "createdAt": "2025-02-03T14:38:16Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 675
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "664f19dc164ced26c8174a5b9bae197588809598"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/926596183/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 649
+}

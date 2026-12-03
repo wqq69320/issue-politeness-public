@@ -1,0 +1,46 @@
+{
+ "repo": "portugalgit/aws",
+ "repo_id": 1011364442,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1011364442,
+  "nameWithOwner": "portugalgit/aws",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-06-30T17:44:58Z",
+  "description": "AWS Certified Cloud - amazon web services",
+  "primaryLanguage": null,
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9ebe90ff24997318c806547851982a5b0407c85b"
+   }
+  },
+  "recent": {
+   "totalCount": 60
+  }
+ },
+ "frame_path": "screen-cache-v1/1011364442/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 60
+}

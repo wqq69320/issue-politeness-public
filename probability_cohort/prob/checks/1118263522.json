@@ -1,0 +1,46 @@
+{
+ "repo": "KiminonawaResa/HyperLight",
+ "repo_id": 1118263522,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 2,
+  "2026Q2": 7,
+  "2026Q3": 23
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "KiminonawaResa/HyperLight",
+  "databaseId": 1118263522,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Light up your HyperOS",
+  "createdAt": "2025-12-17T13:52:21Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 466
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4bf98b6f4c3fd9ae87fe5233d35e8cccc188c25d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1118263522/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 390
+}

@@ -1,0 +1,23 @@
+{
+ "completed_windows": 58,
+ "unique_issue_ids": 3645,
+ "unique_repo_names_casefolded": 2590,
+ "sum_exhausted_reported_total": 3653,
+ "object_count_discrepancies": {
+  "2026Q3-02": 1,
+  "2026Oct-01": 1,
+  "2025Q2-06": 1,
+  "2026Q3-06": 1,
+  "2025Q4-01": 2,
+  "2025Q4-06": 1,
+  "2025Q3-03": 1
+ },
+ "phase2_ids_with_scope_review": 1251,
+ "explicit_scope_exclusions": 55,
+ "denominator_note": "Search is GitHub\u2019s current public issue index. Its count sometimes exceeds the jointly retrievable REST/GraphQL issue nodes. Original .error files describe early discovery discrepancies followed by successful full visible-ID reconciliation; canonical .json records supersede them. Deleted, inaccessible or unindexed issue history cannot be guaranteed visible. Repository archival status was unrestricted.",
+ "sources": [
+  "https://docs.github.com/en/rest/search/search",
+  "https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests",
+  "https://www.gharchive.org/"
+ ]
+}

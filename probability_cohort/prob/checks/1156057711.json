@@ -1,0 +1,50 @@
+{
+ "repo": "CPNV-ES-BI-RIA-PROJECT/Orchestrator",
+ "repo_id": 1156057711,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CPNV-ES-BI-RIA-PROJECT/Orchestrator",
+  "databaseId": 1156057711,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Orchestrator for an ETL project",
+  "createdAt": "2026-02-12T07:58:49Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 22
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0031a99cf086dcc5036a4e48c747ac135fe072e3"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1156057711/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 22
+}

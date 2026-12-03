@@ -1,0 +1,505 @@
+{
+ "repo": "kestra-io/kestra",
+ "repo_id": 204164353,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 1846,
+ "quarter_counts": {
+  "2025Q1": 185,
+  "2025Q2": 173,
+  "2025Q3": 177,
+  "2025Q4": 224,
+  "2026Q1": 148,
+  "2026Q2": 109,
+  "2026Q3": 404
+ },
+ "pi_issue_given_repo": 0.05417118093174431,
+ "selected": [
+  {
+   "number": 15904,
+   "created_at": "2026-05-06T14:41:56Z"
+  },
+  {
+   "number": 11568,
+   "created_at": "2025-09-29T11:44:14Z"
+  },
+  {
+   "number": 8327,
+   "created_at": "2025-04-10T11:24:44Z"
+  },
+  {
+   "number": 20089,
+   "created_at": "2026-10-01T10:04:54Z"
+  },
+  {
+   "number": 7990,
+   "created_at": "2025-03-23T18:50:06Z"
+  },
+  {
+   "number": 21746,
+   "created_at": "2026-10-23T07:56:31Z"
+  },
+  {
+   "number": 9319,
+   "created_at": "2025-06-04T09:32:52Z"
+  },
+  {
+   "number": 14623,
+   "created_at": "2026-02-13T16:14:49Z"
+  },
+  {
+   "number": 14651,
+   "created_at": "2026-02-17T13:32:01Z"
+  },
+  {
+   "number": 20811,
+   "created_at": "2026-10-13T11:23:32Z"
+  },
+  {
+   "number": 21193,
+   "created_at": "2026-10-18T05:43:01Z"
+  },
+  {
+   "number": 21769,
+   "created_at": "2026-10-23T13:07:03Z"
+  },
+  {
+   "number": 9764,
+   "created_at": "2025-06-27T13:20:53Z"
+  },
+  {
+   "number": 20808,
+   "created_at": "2026-10-13T11:23:10Z"
+  },
+  {
+   "number": 18410,
+   "created_at": "2026-08-21T12:09:30Z"
+  },
+  {
+   "number": 10326,
+   "created_at": "2025-07-24T13:19:49Z"
+  },
+  {
+   "number": 21751,
+   "created_at": "2026-10-23T08:19:06Z"
+  },
+  {
+   "number": 8530,
+   "created_at": "2025-04-25T09:32:06Z"
+  },
+  {
+   "number": 14253,
+   "created_at": "2026-01-21T09:51:30Z"
+  },
+  {
+   "number": 21369,
+   "created_at": "2026-10-19T11:03:10Z"
+  },
+  {
+   "number": 10575,
+   "created_at": "2025-08-05T17:50:16Z"
+  },
+  {
+   "number": 9945,
+   "created_at": "2025-07-07T10:17:51Z"
+  },
+  {
+   "number": 8396,
+   "created_at": "2025-04-15T14:26:42Z"
+  },
+  {
+   "number": 12997,
+   "created_at": "2025-11-17T13:34:59Z"
+  },
+  {
+   "number": 8494,
+   "created_at": "2025-04-23T12:35:57Z"
+  },
+  {
+   "number": 20725,
+   "created_at": "2026-10-12T11:19:14Z"
+  },
+  {
+   "number": 20597,
+   "created_at": "2026-10-09T08:38:39Z"
+  },
+  {
+   "number": 15614,
+   "created_at": "2026-04-17T10:02:24Z"
+  },
+  {
+   "number": 7882,
+   "created_at": "2025-03-14T12:11:10Z"
+  },
+  {
+   "number": 14349,
+   "created_at": "2026-01-29T02:15:57Z"
+  },
+  {
+   "number": 17332,
+   "created_at": "2026-07-09T10:23:02Z"
+  },
+  {
+   "number": 17324,
+   "created_at": "2026-07-09T02:45:02Z"
+  },
+  {
+   "number": 8121,
+   "created_at": "2025-03-28T10:28:54Z"
+  },
+  {
+   "number": 6812,
+   "created_at": "2025-01-17T16:31:19Z"
+  },
+  {
+   "number": 10668,
+   "created_at": "2025-08-11T01:43:31Z"
+  },
+  {
+   "number": 19397,
+   "created_at": "2026-09-11T10:55:52Z"
+  },
+  {
+   "number": 12365,
+   "created_at": "2025-10-25T12:53:36Z"
+  },
+  {
+   "number": 18737,
+   "created_at": "2026-08-27T12:35:52Z"
+  },
+  {
+   "number": 14356,
+   "created_at": "2026-01-29T13:20:40Z"
+  },
+  {
+   "number": 17352,
+   "created_at": "2026-07-10T04:02:06Z"
+  },
+  {
+   "number": 9414,
+   "created_at": "2025-06-10T07:58:00Z"
+  },
+  {
+   "number": 14116,
+   "created_at": "2026-01-12T09:03:14Z"
+  },
+  {
+   "number": 20326,
+   "created_at": "2026-10-05T05:39:51Z"
+  },
+  {
+   "number": 21675,
+   "created_at": "2026-10-22T08:45:41Z"
+  },
+  {
+   "number": 17351,
+   "created_at": "2026-07-10T04:02:05Z"
+  },
+  {
+   "number": 18287,
+   "created_at": "2026-08-19T22:23:47Z"
+  },
+  {
+   "number": 15453,
+   "created_at": "2026-04-08T14:02:23Z"
+  },
+  {
+   "number": 20530,
+   "created_at": "2026-10-07T17:04:26Z"
+  },
+  {
+   "number": 8491,
+   "created_at": "2025-04-23T10:47:01Z"
+  },
+  {
+   "number": 13081,
+   "created_at": "2025-11-19T17:37:04Z"
+  },
+  {
+   "number": 7845,
+   "created_at": "2025-03-12T13:30:09Z"
+  },
+  {
+   "number": 20995,
+   "created_at": "2026-10-14T22:21:05Z"
+  },
+  {
+   "number": 8036,
+   "created_at": "2025-03-25T14:44:40Z"
+  },
+  {
+   "number": 10993,
+   "created_at": "2025-09-01T09:57:36Z"
+  },
+  {
+   "number": 10308,
+   "created_at": "2025-07-23T18:55:22Z"
+  },
+  {
+   "number": 20659,
+   "created_at": "2026-10-11T12:12:15Z"
+  },
+  {
+   "number": 6681,
+   "created_at": "2025-01-08T08:55:25Z"
+  },
+  {
+   "number": 16338,
+   "created_at": "2026-05-28T15:50:23Z"
+  },
+  {
+   "number": 13536,
+   "created_at": "2025-12-09T10:12:43Z"
+  },
+  {
+   "number": 11423,
+   "created_at": "2025-09-22T12:15:09Z"
+  },
+  {
+   "number": 18108,
+   "created_at": "2026-08-12T14:33:30Z"
+  },
+  {
+   "number": 19719,
+   "created_at": "2026-09-22T14:00:25Z"
+  },
+  {
+   "number": 14300,
+   "created_at": "2026-01-26T07:44:20Z"
+  },
+  {
+   "number": 15779,
+   "created_at": "2026-04-29T07:25:29Z"
+  },
+  {
+   "number": 17947,
+   "created_at": "2026-08-07T12:30:29Z"
+  },
+  {
+   "number": 21656,
+   "created_at": "2026-10-21T21:54:31Z"
+  },
+  {
+   "number": 18310,
+   "created_at": "2026-08-20T13:50:42Z"
+  },
+  {
+   "number": 20069,
+   "created_at": "2026-10-01T05:51:24Z"
+  },
+  {
+   "number": 18415,
+   "created_at": "2026-08-21T12:18:53Z"
+  },
+  {
+   "number": 16736,
+   "created_at": "2026-06-12T09:28:05Z"
+  },
+  {
+   "number": 8459,
+   "created_at": "2025-04-22T01:36:08Z"
+  },
+  {
+   "number": 12505,
+   "created_at": "2025-10-29T13:38:15Z"
+  },
+  {
+   "number": 14616,
+   "created_at": "2026-02-13T14:53:12Z"
+  },
+  {
+   "number": 14234,
+   "created_at": "2026-01-20T15:00:33Z"
+  },
+  {
+   "number": 20315,
+   "created_at": "2026-10-05T05:14:51Z"
+  },
+  {
+   "number": 14482,
+   "created_at": "2026-02-06T22:27:17Z"
+  },
+  {
+   "number": 19277,
+   "created_at": "2026-09-10T06:45:03Z"
+  },
+  {
+   "number": 14056,
+   "created_at": "2026-01-08T09:08:11Z"
+  },
+  {
+   "number": 9083,
+   "created_at": "2025-05-28T07:40:26Z"
+  },
+  {
+   "number": 18335,
+   "created_at": "2026-08-21T05:40:05Z"
+  },
+  {
+   "number": 19075,
+   "created_at": "2026-09-04T16:48:33Z"
+  },
+  {
+   "number": 13082,
+   "created_at": "2025-11-19T18:24:18Z"
+  },
+  {
+   "number": 11817,
+   "created_at": "2025-10-07T16:06:38Z"
+  },
+  {
+   "number": 12835,
+   "created_at": "2025-11-11T12:55:06Z"
+  },
+  {
+   "number": 7930,
+   "created_at": "2025-03-18T09:34:09Z"
+  },
+  {
+   "number": 21388,
+   "created_at": "2026-10-19T13:57:22Z"
+  },
+  {
+   "number": 15721,
+   "created_at": "2026-04-27T03:05:15Z"
+  },
+  {
+   "number": 11256,
+   "created_at": "2025-09-12T09:47:57Z"
+  },
+  {
+   "number": 11168,
+   "created_at": "2025-09-09T11:25:09Z"
+  },
+  {
+   "number": 20815,
+   "created_at": "2026-10-13T11:23:59Z"
+  },
+  {
+   "number": 15694,
+   "created_at": "2026-04-22T18:28:26Z"
+  },
+  {
+   "number": 21717,
+   "created_at": "2026-10-22T15:31:56Z"
+  },
+  {
+   "number": 12974,
+   "created_at": "2025-11-14T12:51:43Z"
+  },
+  {
+   "number": 19705,
+   "created_at": "2026-09-22T10:31:11Z"
+  },
+  {
+   "number": 17730,
+   "created_at": "2026-07-30T12:07:23Z"
+  },
+  {
+   "number": 7878,
+   "created_at": "2025-03-14T10:17:33Z"
+  },
+  {
+   "number": 15079,
+   "created_at": "2026-03-15T22:20:16Z"
+  },
+  {
+   "number": 14615,
+   "created_at": "2026-02-13T14:46:36Z"
+  },
+  {
+   "number": 20061,
+   "created_at": "2026-10-01T05:50:33Z"
+  },
+  {
+   "number": 21124,
+   "created_at": "2026-10-16T12:09:19Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "kestra-io/kestra",
+  "databaseId": 204164353,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+  "createdAt": "2019-08-24T13:56:15Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 7306
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "orchestration"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-orchestration"
+     }
+    },
+    {
+     "topic": {
+      "name": "high-availability"
+     }
+    },
+    {
+     "topic": {
+      "name": "infrastructure-as-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "automation"
+     }
+    },
+    {
+     "topic": {
+      "name": "devops"
+     }
+    },
+    {
+     "topic": {
+      "name": "java"
+     }
+    },
+    {
+     "topic": {
+      "name": "low-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "pipeline"
+     }
+    },
+    {
+     "topic": {
+      "name": "pipeline-as-code"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b176d0a9999f5ded90a73f3ecaa596fda0c6eb0f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/204164353/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 4229,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "repo": "hamboneZA/caffeine",
+ "repo_id": 465547211,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "hamboneZA/caffeine",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/hamboneZA/caffeine",
+  "evidence_urls": [
+   "https://github.com/hamboneZA/caffeine/issues/15687",
+   "https://github.com/hamboneZA/caffeine/issues/20493",
+   "https://github.com/hamboneZA/caffeine/issues/20492"
+  ]
+ }
+}

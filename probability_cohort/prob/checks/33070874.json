@@ -1,0 +1,457 @@
+{
+ "repo": "DaxStudio/DaxStudio",
+ "repo_id": 33070874,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MS-RL",
+ "N_eligible": 144,
+ "quarter_counts": {
+  "2025Q1": 12,
+  "2025Q2": 37,
+  "2025Q3": 17,
+  "2025Q4": 14,
+  "2026Q1": 9,
+  "2026Q2": 15,
+  "2026Q3": 28
+ },
+ "pi_issue_given_repo": 0.6944444444444444,
+ "selected": [
+  {
+   "number": 1407,
+   "created_at": "2025-09-22T06:50:47Z"
+  },
+  {
+   "number": 1499,
+   "created_at": "2026-10-21T01:07:44Z"
+  },
+  {
+   "number": 1413,
+   "created_at": "2025-10-21T12:15:29Z"
+  },
+  {
+   "number": 1494,
+   "created_at": "2026-10-11T19:39:08Z"
+  },
+  {
+   "number": 1501,
+   "created_at": "2026-10-22T17:42:24Z"
+  },
+  {
+   "number": 1390,
+   "created_at": "2025-07-03T11:50:53Z"
+  },
+  {
+   "number": 1427,
+   "created_at": "2025-12-22T09:55:40Z"
+  },
+  {
+   "number": 1495,
+   "created_at": "2026-10-16T20:16:14Z"
+  },
+  {
+   "number": 1431,
+   "created_at": "2026-01-21T16:53:33Z"
+  },
+  {
+   "number": 1411,
+   "created_at": "2025-10-14T21:01:26Z"
+  },
+  {
+   "number": 1382,
+   "created_at": "2025-06-16T04:54:59Z"
+  },
+  {
+   "number": 1493,
+   "created_at": "2026-10-02T14:35:04Z"
+  },
+  {
+   "number": 1415,
+   "created_at": "2025-11-09T02:07:15Z"
+  },
+  {
+   "number": 1455,
+   "created_at": "2026-05-28T18:14:23Z"
+  },
+  {
+   "number": 1399,
+   "created_at": "2025-07-31T16:26:00Z"
+  },
+  {
+   "number": 1491,
+   "created_at": "2026-09-09T17:31:22Z"
+  },
+  {
+   "number": 1394,
+   "created_at": "2025-07-17T05:24:03Z"
+  },
+  {
+   "number": 1470,
+   "created_at": "2026-08-19T23:04:49Z"
+  },
+  {
+   "number": 1461,
+   "created_at": "2026-07-14T21:56:06Z"
+  },
+  {
+   "number": 1448,
+   "created_at": "2026-04-27T14:07:36Z"
+  },
+  {
+   "number": 1401,
+   "created_at": "2025-08-08T16:34:50Z"
+  },
+  {
+   "number": 1392,
+   "created_at": "2025-07-09T14:42:33Z"
+  },
+  {
+   "number": 1479,
+   "created_at": "2026-08-24T07:43:09Z"
+  },
+  {
+   "number": 1344,
+   "created_at": "2025-02-21T00:20:27Z"
+  },
+  {
+   "number": 1354,
+   "created_at": "2025-04-16T18:26:29Z"
+  },
+  {
+   "number": 1454,
+   "created_at": "2026-05-26T07:08:12Z"
+  },
+  {
+   "number": 1402,
+   "created_at": "2025-08-20T01:08:04Z"
+  },
+  {
+   "number": 1377,
+   "created_at": "2025-06-09T11:16:52Z"
+  },
+  {
+   "number": 1397,
+   "created_at": "2025-07-24T14:41:20Z"
+  },
+  {
+   "number": 1352,
+   "created_at": "2025-04-15T18:42:23Z"
+  },
+  {
+   "number": 1422,
+   "created_at": "2025-12-02T18:29:33Z"
+  },
+  {
+   "number": 1503,
+   "created_at": "2026-10-23T05:43:49Z"
+  },
+  {
+   "number": 1379,
+   "created_at": "2025-06-13T06:38:04Z"
+  },
+  {
+   "number": 1366,
+   "created_at": "2025-05-28T00:45:42Z"
+  },
+  {
+   "number": 1389,
+   "created_at": "2025-06-27T10:06:43Z"
+  },
+  {
+   "number": 1476,
+   "created_at": "2026-08-20T17:04:26Z"
+  },
+  {
+   "number": 1372,
+   "created_at": "2025-05-28T01:53:26Z"
+  },
+  {
+   "number": 1357,
+   "created_at": "2025-05-11T11:39:53Z"
+  },
+  {
+   "number": 1475,
+   "created_at": "2026-08-20T16:33:58Z"
+  },
+  {
+   "number": 1484,
+   "created_at": "2026-08-30T01:57:46Z"
+  },
+  {
+   "number": 1483,
+   "created_at": "2026-08-27T09:27:08Z"
+  },
+  {
+   "number": 1346,
+   "created_at": "2025-03-01T19:41:20Z"
+  },
+  {
+   "number": 1336,
+   "created_at": "2025-01-26T09:39:53Z"
+  },
+  {
+   "number": 1489,
+   "created_at": "2026-08-31T06:39:12Z"
+  },
+  {
+   "number": 1478,
+   "created_at": "2026-08-20T19:45:20Z"
+  },
+  {
+   "number": 1395,
+   "created_at": "2025-07-17T12:58:23Z"
+  },
+  {
+   "number": 1416,
+   "created_at": "2025-11-09T11:33:29Z"
+  },
+  {
+   "number": 1438,
+   "created_at": "2026-03-23T19:58:25Z"
+  },
+  {
+   "number": 1474,
+   "created_at": "2026-08-20T16:02:10Z"
+  },
+  {
+   "number": 1383,
+   "created_at": "2025-06-16T17:26:07Z"
+  },
+  {
+   "number": 1351,
+   "created_at": "2025-04-15T03:14:53Z"
+  },
+  {
+   "number": 1410,
+   "created_at": "2025-10-11T07:37:50Z"
+  },
+  {
+   "number": 1362,
+   "created_at": "2025-05-22T10:17:51Z"
+  },
+  {
+   "number": 1387,
+   "created_at": "2025-06-26T03:27:19Z"
+  },
+  {
+   "number": 1391,
+   "created_at": "2025-07-07T20:01:43Z"
+  },
+  {
+   "number": 1433,
+   "created_at": "2026-02-03T19:22:35Z"
+  },
+  {
+   "number": 1443,
+   "created_at": "2026-04-18T10:02:29Z"
+  },
+  {
+   "number": 1358,
+   "created_at": "2025-05-13T02:19:00Z"
+  },
+  {
+   "number": 1339,
+   "created_at": "2025-02-03T14:03:09Z"
+  },
+  {
+   "number": 1378,
+   "created_at": "2025-06-09T14:12:25Z"
+  },
+  {
+   "number": 1442,
+   "created_at": "2026-04-13T17:16:28Z"
+  },
+  {
+   "number": 1453,
+   "created_at": "2026-05-26T06:54:25Z"
+  },
+  {
+   "number": 1406,
+   "created_at": "2025-08-31T19:55:13Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2025-06-05T14:49:34Z"
+  },
+  {
+   "number": 1403,
+   "created_at": "2025-08-20T23:16:25Z"
+  },
+  {
+   "number": 1444,
+   "created_at": "2026-04-20T12:38:34Z"
+  },
+  {
+   "number": 1400,
+   "created_at": "2025-08-01T17:10:28Z"
+  },
+  {
+   "number": 1345,
+   "created_at": "2025-02-21T15:53:56Z"
+  },
+  {
+   "number": 1464,
+   "created_at": "2026-08-09T16:06:39Z"
+  },
+  {
+   "number": 1421,
+   "created_at": "2025-12-01T17:37:20Z"
+  },
+  {
+   "number": 1477,
+   "created_at": "2026-08-20T17:43:30Z"
+  },
+  {
+   "number": 1384,
+   "created_at": "2025-06-19T10:53:05Z"
+  },
+  {
+   "number": 1425,
+   "created_at": "2025-12-10T14:14:19Z"
+  },
+  {
+   "number": 1365,
+   "created_at": "2025-05-28T00:33:45Z"
+  },
+  {
+   "number": 1334,
+   "created_at": "2025-01-10T15:12:29Z"
+  },
+  {
+   "number": 1393,
+   "created_at": "2025-07-15T21:53:46Z"
+  },
+  {
+   "number": 1338,
+   "created_at": "2025-01-28T08:24:42Z"
+  },
+  {
+   "number": 1482,
+   "created_at": "2026-08-24T16:04:19Z"
+  },
+  {
+   "number": 1485,
+   "created_at": "2026-08-30T02:33:10Z"
+  },
+  {
+   "number": 1414,
+   "created_at": "2025-10-24T08:36:04Z"
+  },
+  {
+   "number": 1480,
+   "created_at": "2026-08-24T07:49:03Z"
+  },
+  {
+   "number": 1340,
+   "created_at": "2025-02-04T20:11:56Z"
+  },
+  {
+   "number": 1426,
+   "created_at": "2025-12-10T20:43:48Z"
+  },
+  {
+   "number": 1386,
+   "created_at": "2025-06-24T09:04:22Z"
+  },
+  {
+   "number": 1359,
+   "created_at": "2025-05-13T02:20:58Z"
+  },
+  {
+   "number": 1369,
+   "created_at": "2025-05-28T01:10:39Z"
+  },
+  {
+   "number": 1441,
+   "created_at": "2026-04-11T09:23:42Z"
+  },
+  {
+   "number": 1465,
+   "created_at": "2026-08-09T17:05:38Z"
+  },
+  {
+   "number": 1361,
+   "created_at": "2025-05-17T21:42:27Z"
+  },
+  {
+   "number": 1349,
+   "created_at": "2025-04-08T18:07:24Z"
+  },
+  {
+   "number": 1458,
+   "created_at": "2026-06-18T11:11:40Z"
+  },
+  {
+   "number": 1449,
+   "created_at": "2026-04-29T06:29:50Z"
+  },
+  {
+   "number": 1405,
+   "created_at": "2025-08-29T13:37:22Z"
+  },
+  {
+   "number": 1412,
+   "created_at": "2025-10-15T19:47:11Z"
+  },
+  {
+   "number": 1460,
+   "created_at": "2026-07-12T09:12:18Z"
+  },
+  {
+   "number": 1463,
+   "created_at": "2026-08-09T05:37:50Z"
+  },
+  {
+   "number": 1408,
+   "created_at": "2025-10-03T12:31:43Z"
+  },
+  {
+   "number": 1337,
+   "created_at": "2025-01-27T16:13:26Z"
+  },
+  {
+   "number": 1481,
+   "created_at": "2026-08-24T09:06:08Z"
+  },
+  {
+   "number": 1434,
+   "created_at": "2026-02-20T08:51:07Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 33070874,
+  "nameWithOwner": "DaxStudio/DaxStudio",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2015-03-29T11:40:46Z",
+  "description": "DAX Studio is a tool to write, execute, and analyze DAX queries in Power BI Desktop, Power Pivot for Excel, and Analysis Services Tabular.",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2ba04ee4a92e246309f09dd069fae9d8a4087f60"
+   }
+  },
+  "recent": {
+   "totalCount": 186
+  }
+ },
+ "frame_path": "screen-cache-v1/33070874/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 144,
+ "license_evidence": {
+  "spdx_id": "MS-RL",
+  "repo": "DaxStudio/DaxStudio",
+  "note": "The root DAX Studio software license identifies Microsoft Reciprocal License and includes its terms.",
+  "source": "Manually inspected project grant",
+  "git_oid": "7ea30bc02344ed717fc68f11624101c10b4ee33f",
+  "evidence": "https://github.com/DaxStudio/DaxStudio/blob/2ba04ee4a92e246309f09dd069fae9d8a4087f60/license.rtf"
+ }
+}

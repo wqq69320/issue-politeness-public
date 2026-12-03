@@ -1,0 +1,86 @@
+{
+ "repo": "nextcloud/nextcloudpi",
+ "repo_id": 81749801,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 15,
+  "2025Q2": 12,
+  "2025Q3": 9,
+  "2025Q4": 9,
+  "2026Q1": 10,
+  "2026Q2": 7,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "nextcloud/nextcloudpi",
+  "databaseId": 81749801,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "📦 Build code for NextcloudPi: Raspberry Pi, Odroid, Rock64, curl installer...",
+  "createdAt": "2017-02-12T19:11:16Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 1732
+  },
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "nextcloud"
+     }
+    },
+    {
+     "topic": {
+      "name": "qemu"
+     }
+    },
+    {
+     "topic": {
+      "name": "raspbian"
+     }
+    },
+    {
+     "topic": {
+      "name": "raspberry-pi"
+     }
+    },
+    {
+     "topic": {
+      "name": "arm"
+     }
+    },
+    {
+     "topic": {
+      "name": "x86-64"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3a82be939acb43d5e9972263965fdd0bca8f6289"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/81749801/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 88,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "3a82be939acb43d5e9972263965fdd0bca8f6289",
+  "github_spdx": null,
+  "spdx_id": null,
+  "paths": {}
+ }
+}

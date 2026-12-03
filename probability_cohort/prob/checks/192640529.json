@@ -1,0 +1,505 @@
+{
+ "repo": "HumanSignal/label-studio",
+ "repo_id": 192640529,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 512,
+ "quarter_counts": {
+  "2025Q1": 136,
+  "2025Q2": 108,
+  "2025Q3": 78,
+  "2025Q4": 68,
+  "2026Q1": 45,
+  "2026Q2": 35,
+  "2026Q3": 29
+ },
+ "pi_issue_given_repo": 0.1953125,
+ "selected": [
+  {
+   "number": 7809,
+   "created_at": "2025-06-22T03:38:16Z"
+  },
+  {
+   "number": 7064,
+   "created_at": "2025-02-12T15:21:05Z"
+  },
+  {
+   "number": 8472,
+   "created_at": "2025-09-18T08:12:20Z"
+  },
+  {
+   "number": 7038,
+   "created_at": "2025-02-07T14:32:31Z"
+  },
+  {
+   "number": 6839,
+   "created_at": "2025-01-02T10:25:40Z"
+  },
+  {
+   "number": 9986,
+   "created_at": "2026-10-16T09:17:37Z"
+  },
+  {
+   "number": 9706,
+   "created_at": "2026-04-24T13:55:55Z"
+  },
+  {
+   "number": 9102,
+   "created_at": "2025-12-30T08:21:41Z"
+  },
+  {
+   "number": 8251,
+   "created_at": "2025-08-24T18:16:25Z"
+  },
+  {
+   "number": 9965,
+   "created_at": "2026-10-02T08:31:46Z"
+  },
+  {
+   "number": 8203,
+   "created_at": "2025-08-20T13:47:23Z"
+  },
+  {
+   "number": 7176,
+   "created_at": "2025-03-06T16:51:36Z"
+  },
+  {
+   "number": 7146,
+   "created_at": "2025-02-27T15:51:54Z"
+  },
+  {
+   "number": 9782,
+   "created_at": "2026-06-17T13:07:04Z"
+  },
+  {
+   "number": 7112,
+   "created_at": "2025-02-19T11:09:00Z"
+  },
+  {
+   "number": 7287,
+   "created_at": "2025-03-26T07:20:47Z"
+  },
+  {
+   "number": 8801,
+   "created_at": "2025-11-11T12:59:44Z"
+  },
+  {
+   "number": 7265,
+   "created_at": "2025-03-21T06:47:29Z"
+  },
+  {
+   "number": 7031,
+   "created_at": "2025-02-06T18:25:45Z"
+  },
+  {
+   "number": 9878,
+   "created_at": "2026-08-05T08:07:36Z"
+  },
+  {
+   "number": 7110,
+   "created_at": "2025-02-19T03:14:09Z"
+  },
+  {
+   "number": 7456,
+   "created_at": "2025-05-01T17:12:36Z"
+  },
+  {
+   "number": 6868,
+   "created_at": "2025-01-08T08:52:15Z"
+  },
+  {
+   "number": 7053,
+   "created_at": "2025-02-10T22:13:11Z"
+  },
+  {
+   "number": 9847,
+   "created_at": "2026-07-24T13:38:34Z"
+  },
+  {
+   "number": 9920,
+   "created_at": "2026-09-02T07:11:48Z"
+  },
+  {
+   "number": 9887,
+   "created_at": "2026-08-06T15:03:31Z"
+  },
+  {
+   "number": 8458,
+   "created_at": "2025-09-17T12:28:40Z"
+  },
+  {
+   "number": 7627,
+   "created_at": "2025-05-26T21:36:06Z"
+  },
+  {
+   "number": 8855,
+   "created_at": "2025-11-20T15:03:47Z"
+  },
+  {
+   "number": 8978,
+   "created_at": "2025-12-10T09:08:25Z"
+  },
+  {
+   "number": 8501,
+   "created_at": "2025-09-23T01:01:16Z"
+  },
+  {
+   "number": 7279,
+   "created_at": "2025-03-25T06:43:30Z"
+  },
+  {
+   "number": 7981,
+   "created_at": "2025-07-15T09:07:50Z"
+  },
+  {
+   "number": 9868,
+   "created_at": "2026-08-04T06:10:54Z"
+  },
+  {
+   "number": 7587,
+   "created_at": "2025-05-21T21:09:11Z"
+  },
+  {
+   "number": 8176,
+   "created_at": "2025-08-18T15:48:45Z"
+  },
+  {
+   "number": 7123,
+   "created_at": "2025-02-21T09:14:14Z"
+  },
+  {
+   "number": 8268,
+   "created_at": "2025-08-26T06:42:16Z"
+  },
+  {
+   "number": 9369,
+   "created_at": "2026-02-10T08:05:37Z"
+  },
+  {
+   "number": 7408,
+   "created_at": "2025-04-22T16:45:28Z"
+  },
+  {
+   "number": 9708,
+   "created_at": "2026-04-25T00:37:33Z"
+  },
+  {
+   "number": 8717,
+   "created_at": "2025-10-27T10:38:45Z"
+  },
+  {
+   "number": 9533,
+   "created_at": "2026-03-06T08:30:49Z"
+  },
+  {
+   "number": 9586,
+   "created_at": "2026-03-11T06:23:35Z"
+  },
+  {
+   "number": 7431,
+   "created_at": "2025-04-28T14:49:31Z"
+  },
+  {
+   "number": 7087,
+   "created_at": "2025-02-14T17:11:49Z"
+  },
+  {
+   "number": 7072,
+   "created_at": "2025-02-13T08:51:13Z"
+  },
+  {
+   "number": 9966,
+   "created_at": "2026-10-02T13:01:24Z"
+  },
+  {
+   "number": 8872,
+   "created_at": "2025-11-24T10:09:03Z"
+  },
+  {
+   "number": 8800,
+   "created_at": "2025-11-11T10:13:06Z"
+  },
+  {
+   "number": 8893,
+   "created_at": "2025-11-26T09:00:10Z"
+  },
+  {
+   "number": 8201,
+   "created_at": "2025-08-20T09:03:40Z"
+  },
+  {
+   "number": 9857,
+   "created_at": "2026-07-31T12:52:49Z"
+  },
+  {
+   "number": 6860,
+   "created_at": "2025-01-07T07:18:50Z"
+  },
+  {
+   "number": 10005,
+   "created_at": "2026-10-25T16:37:37Z"
+  },
+  {
+   "number": 6886,
+   "created_at": "2025-01-10T00:14:28Z"
+  },
+  {
+   "number": 7016,
+   "created_at": "2025-02-04T09:54:11Z"
+  },
+  {
+   "number": 8766,
+   "created_at": "2025-11-06T09:43:46Z"
+  },
+  {
+   "number": 9678,
+   "created_at": "2026-04-05T02:50:32Z"
+  },
+  {
+   "number": 7519,
+   "created_at": "2025-05-13T12:32:54Z"
+  },
+  {
+   "number": 7709,
+   "created_at": "2025-06-05T23:01:36Z"
+  },
+  {
+   "number": 9639,
+   "created_at": "2026-03-18T14:48:52Z"
+  },
+  {
+   "number": 7153,
+   "created_at": "2025-03-02T16:07:01Z"
+  },
+  {
+   "number": 9895,
+   "created_at": "2026-08-12T14:04:16Z"
+  },
+  {
+   "number": 7124,
+   "created_at": "2025-02-21T09:37:26Z"
+  },
+  {
+   "number": 8828,
+   "created_at": "2025-11-16T16:04:25Z"
+  },
+  {
+   "number": 8843,
+   "created_at": "2025-11-19T09:42:52Z"
+  },
+  {
+   "number": 7807,
+   "created_at": "2025-06-21T05:52:37Z"
+  },
+  {
+   "number": 7543,
+   "created_at": "2025-05-15T11:42:50Z"
+  },
+  {
+   "number": 8375,
+   "created_at": "2025-09-09T12:49:17Z"
+  },
+  {
+   "number": 7042,
+   "created_at": "2025-02-08T05:47:05Z"
+  },
+  {
+   "number": 8963,
+   "created_at": "2025-12-08T17:18:09Z"
+  },
+  {
+   "number": 9971,
+   "created_at": "2026-10-06T09:04:24Z"
+  },
+  {
+   "number": 9191,
+   "created_at": "2026-01-15T15:23:56Z"
+  },
+  {
+   "number": 9985,
+   "created_at": "2026-10-16T09:15:02Z"
+  },
+  {
+   "number": 7188,
+   "created_at": "2025-03-08T15:17:35Z"
+  },
+  {
+   "number": 9651,
+   "created_at": "2026-03-24T11:45:45Z"
+  },
+  {
+   "number": 7093,
+   "created_at": "2025-02-16T06:20:24Z"
+  },
+  {
+   "number": 9147,
+   "created_at": "2026-01-08T02:30:28Z"
+  },
+  {
+   "number": 9305,
+   "created_at": "2026-01-30T17:54:26Z"
+  },
+  {
+   "number": 7516,
+   "created_at": "2025-05-13T09:42:37Z"
+  },
+  {
+   "number": 9331,
+   "created_at": "2026-02-05T11:00:51Z"
+  },
+  {
+   "number": 7436,
+   "created_at": "2025-04-28T22:22:58Z"
+  },
+  {
+   "number": 7091,
+   "created_at": "2025-02-15T19:21:19Z"
+  },
+  {
+   "number": 6950,
+   "created_at": "2025-01-23T05:48:14Z"
+  },
+  {
+   "number": 8016,
+   "created_at": "2025-07-21T09:55:42Z"
+  },
+  {
+   "number": 8635,
+   "created_at": "2025-10-13T09:11:15Z"
+  },
+  {
+   "number": 6861,
+   "created_at": "2025-01-07T07:25:28Z"
+  },
+  {
+   "number": 9034,
+   "created_at": "2025-12-18T05:23:19Z"
+  },
+  {
+   "number": 7111,
+   "created_at": "2025-02-19T08:13:39Z"
+  },
+  {
+   "number": 9774,
+   "created_at": "2026-06-15T08:54:13Z"
+  },
+  {
+   "number": 8544,
+   "created_at": "2025-09-26T16:58:30Z"
+  },
+  {
+   "number": 8947,
+   "created_at": "2025-12-04T08:40:32Z"
+  },
+  {
+   "number": 7858,
+   "created_at": "2025-06-27T06:11:45Z"
+  },
+  {
+   "number": 7070,
+   "created_at": "2025-02-13T00:28:29Z"
+  },
+  {
+   "number": 7330,
+   "created_at": "2025-04-04T13:56:24Z"
+  },
+  {
+   "number": 7815,
+   "created_at": "2025-06-23T12:06:49Z"
+  },
+  {
+   "number": 8055,
+   "created_at": "2025-07-29T02:57:42Z"
+  },
+  {
+   "number": 8601,
+   "created_at": "2025-10-08T08:09:57Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "HumanSignal/label-studio",
+  "databaseId": 192640529,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format",
+  "createdAt": "2019-06-19T02:00:44Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 2901
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "computer-vision"
+     }
+    },
+    {
+     "topic": {
+      "name": "deep-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-annotation"
+     }
+    },
+    {
+     "topic": {
+      "name": "annotation-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "annotation"
+     }
+    },
+    {
+     "topic": {
+      "name": "labeling"
+     }
+    },
+    {
+     "topic": {
+      "name": "labeling-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-labeling"
+     }
+    },
+    {
+     "topic": {
+      "name": "image-labelling-tool"
+     }
+    },
+    {
+     "topic": {
+      "name": "boundingbox"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2323516385b01bae0565be0a048de072466be439"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/192640529/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 535,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

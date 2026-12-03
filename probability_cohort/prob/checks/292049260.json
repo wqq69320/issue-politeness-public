@@ -1,0 +1,101 @@
+{
+ "repo": "Niketkumardheeryan/ML-CaPsule",
+ "repo_id": 292049260,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 9,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 418,
+  "2026Q3": 97
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Niketkumardheeryan/ML-CaPsule",
+  "databaseId": 292049260,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ML-capsule is a Project for beginners and experienced data science Enthusiasts who don't have a mentor or guidance and wish to learn Machine learning. Using our repo they can learn ML, DL, and many related technologies with different real-world projects and become Interview ready.",
+  "createdAt": "2020-09-01T16:25:00Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1263
+  },
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "machine-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-science"
+     }
+    },
+    {
+     "topic": {
+      "name": "statistics"
+     }
+    },
+    {
+     "topic": {
+      "name": "analytics"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-analysis"
+     }
+    },
+    {
+     "topic": {
+      "name": "python"
+     }
+    },
+    {
+     "topic": {
+      "name": "data-visualization"
+     }
+    },
+    {
+     "topic": {
+      "name": "datascience"
+     }
+    },
+    {
+     "topic": {
+      "name": "deep-learning"
+     }
+    },
+    {
+     "topic": {
+      "name": "deep-neural-networks"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ceff5923b1540da4db6cb6d67f369e2288b4637b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/292049260/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 548
+}

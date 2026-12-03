@@ -1,0 +1,48 @@
+{
+ "repo": "COSC-499-W2025/capstone-project-team-3",
+ "repo_id": 1058232725,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 30,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "COSC-499-W2025/capstone-project-team-3",
+  "databaseId": 1058232725,
+  "isPrivate": false,
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "cosc-499-w2025-capstone-project-project-starter created by GitHub Classroom",
+  "createdAt": "2025-09-16T20:03:45Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 548
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "22b9f56662d5af71c4aba97c659de4cd080b16e1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1058232725/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

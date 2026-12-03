@@ -1,0 +1,17 @@
+{
+ "repo": "dominiklawetzky/status-page",
+ "repo_id": 367888652,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "dominiklawetzky/status-page",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/dominiklawetzky/status-page",
+  "evidence_urls": [
+   "https://github.com/dominiklawetzky/status-page/issues/2257",
+   "https://github.com/dominiklawetzky/status-page/issues/2553",
+   "https://github.com/dominiklawetzky/status-page/issues/2552"
+  ]
+ }
+}

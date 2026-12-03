@@ -1,0 +1,50 @@
+{
+ "repo": "keyboard-studio/keyboard-studio",
+ "repo_id": 1257346029,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "keyboard-studio/keyboard-studio",
+  "databaseId": 1257346029,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Browser-based authoring studio for Keyman keyboards. Survey + show-by-example gallery for language experts.",
+  "createdAt": "2026-06-02T15:37:08Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 1667
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "68e5316435c6252ab9cbebe46f09adf6d757a457"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1257346029/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1285
+}

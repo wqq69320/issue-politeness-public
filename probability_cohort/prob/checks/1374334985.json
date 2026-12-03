@@ -1,0 +1,48 @@
+{
+ "repo": "Die4U23/arcbench-agent",
+ "repo_id": 1374334985,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Die4U23/arcbench-agent",
+  "databaseId": 1374334985,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "ArcBench Agent 是一个面向 ARC-Bench 任务环境的 Web 开发智能体，目标是根据需求文档生成可交付的应用。系统将 YAML 或 Markdown 需求整理成结构化需求，围绕规划、文件操作、代码实现、构建测试和有界修复形成开发流程。",
+  "createdAt": "2026-09-17T11:33:38Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 18
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3b32729cb1e14977ae493235ada5e4913c8e3e68"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1374334985/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 15
+}

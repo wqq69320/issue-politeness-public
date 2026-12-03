@@ -1,0 +1,35 @@
+{
+ "repo": "petersonsenadevs/jornalia-api",
+ "repo_id": 845209720,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 845209720,
+  "nameWithOwner": "petersonsenadevs/jornalia-api",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-08-20T19:55:35Z",
+  "description": "Jornalia: Calculo y gestión de jornadas laborales",
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "81b6d6fac25c16360305cb55fca9fd5cfa316b5a"
+   }
+  },
+  "recent": {
+   "totalCount": 12
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "repo": "CSCI-435-SE/excalidraw",
+ "repo_id": 1314347710,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 4
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "CSCI-435-SE/excalidraw",
+  "databaseId": 1314347710,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-07-27T23:09:46Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 96
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e595ed47119e6f5eda88e527181743f8d78a865b"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1314347710/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 77
+}

@@ -1,0 +1,79 @@
+{
+ "repo": "mgubi/texmacs",
+ "repo_id": 46714588,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mgubi/texmacs",
+  "databaseId": 46714588,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "TeXmacs development. If you look for bug fixes try TeXmacs Fixes (wip_fixes default branch) or better try TeXmacs Upsilon, a bleeding-edge version of TeXmacs (branch [upsilon_texmacs](https://github.com/mgubi/texmacs/tree/upsilon_texmacs))",
+  "createdAt": "2015-11-23T11:00:51Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 416
+  },
+  "primaryLanguage": {
+   "name": "Tcl"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "mathematics"
+     }
+    },
+    {
+     "topic": {
+      "name": "mathematics-education"
+     }
+    },
+    {
+     "topic": {
+      "name": "scheme-language"
+     }
+    },
+    {
+     "topic": {
+      "name": "scientific-research"
+     }
+    },
+    {
+     "topic": {
+      "name": "scientific-writing"
+     }
+    },
+    {
+     "topic": {
+      "name": "typesetting"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d3d2796ae99450bcbfb1bd3f8e7665389244b5f8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/46714588/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 227
+}

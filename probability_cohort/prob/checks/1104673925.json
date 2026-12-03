@@ -1,0 +1,48 @@
+{
+ "repo": "EpiTrello-Organisation/EpiTrello",
+ "repo_id": 1104673925,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "EpiTrello-Organisation/EpiTrello",
+  "databaseId": 1104673925,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2025-11-26T14:29:24Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 101
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3d5279efd78aa946c8d354736cf141c1bf83aaaa"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1104673925/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

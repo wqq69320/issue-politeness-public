@@ -1,0 +1,50 @@
+{
+ "repo": "leag1234/elixiroffice",
+ "repo_id": 1414674472,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "leag1234/elixiroffice",
+  "databaseId": 1414674472,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Open Source Office suite for users used to MS Office - multi-platform, tuned for performance ",
+  "createdAt": "2026-10-11T18:56:51Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 131
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c1b518f36f6ece3423ee410a3de443fb49c3c3ac"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1414674472/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 38
+}

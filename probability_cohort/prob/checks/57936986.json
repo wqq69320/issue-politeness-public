@@ -1,0 +1,50 @@
+{
+ "repo": "githubdoe/DFTFringe",
+ "repo_id": 57936986,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 1,
+  "2026Q1": 1,
+  "2026Q2": 1,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "githubdoe/DFTFringe",
+  "databaseId": 57936986,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "DFTFringe Telescope Mirror interferometry analysis Program.",
+  "createdAt": "2016-05-03T02:54:32Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 176
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a38156b9954848b1f1cd8ee685b5653bc2620bc1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/57936986/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 92
+}

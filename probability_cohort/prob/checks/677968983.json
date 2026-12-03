@@ -1,0 +1,62 @@
+{
+ "repo": "MehVahdJukaar/amendments",
+ "repo_id": 677968983,
+ "status": "review",
+ "reason": "license_requires_review",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 42,
+  "2025Q2": 25,
+  "2025Q3": 46,
+  "2025Q4": 47,
+  "2026Q1": 24,
+  "2026Q2": 25,
+  "2026Q3": 12
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "MehVahdJukaar/amendments",
+  "databaseId": 677968983,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2023-08-13T08:48:55Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 411
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c58571c4aee9091b58cce568b3948aca21809355"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/677968983/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 249,
+ "license_evidence": {
+  "source": "root license exact normalized comparison",
+  "commit": "c58571c4aee9091b58cce568b3948aca21809355",
+  "github_spdx": "NOASSERTION",
+  "spdx_id": null,
+  "paths": {
+   "LICENSE.md": {
+    "oid": "04e4ad7017905ef90652b0199c3a9a99df87b7be",
+    "spdx_id": null
+   }
+  }
+ }
+}

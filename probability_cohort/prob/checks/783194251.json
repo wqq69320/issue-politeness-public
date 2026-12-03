@@ -1,0 +1,48 @@
+{
+ "repo": "thisjam/comfyui-sixgod_prompt",
+ "repo_id": 783194251,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 1,
+  "2025Q3": 1,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 783194251,
+  "nameWithOwner": "thisjam/comfyui-sixgod_prompt",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2024-04-07T07:40:01Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Vue"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1929057b0854e83d448b440b5d344d574f47b203"
+   }
+  },
+  "recent": {
+   "totalCount": 44
+  }
+ },
+ "frame_path": "screen-cache-v1/783194251/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 24
+}

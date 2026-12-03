@@ -1,0 +1,50 @@
+{
+ "repo": "endazon/microservices-platform",
+ "repo_id": 1281252450,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "endazon/microservices-platform",
+  "databaseId": 1281252450,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "社内に分散する文書・データを横断的に検索・活用し、RAGとAI分析により誰でも根拠付きの回答を得られる社内ナレッジ活用プラットフォームを構築する。",
+  "createdAt": "2026-06-26T11:20:14Z",
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "issues": {
+   "totalCount": 1079
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d80440660a5a2e45a00d49c2f763eb5a4534ced5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1281252450/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 1013
+}

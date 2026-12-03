@@ -1,0 +1,46 @@
+{
+ "repo": "JACart2/Hardware-Electronics",
+ "repo_id": 927301806,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 1,
+  "2025Q2": 1,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 1,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 927301806,
+  "nameWithOwner": "JACart2/Hardware-Electronics",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-04T18:27:05Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "41438d6b8dd8924b9d90a5c14b180024175a00a2"
+   }
+  },
+  "recent": {
+   "totalCount": 65
+  }
+ },
+ "frame_path": "screen-cache-v1/927301806/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 65
+}

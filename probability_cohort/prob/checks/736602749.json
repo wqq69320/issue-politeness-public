@@ -1,0 +1,96 @@
+{
+ "repo": "gianpaj/sexyvoice",
+ "repo_id": 736602749,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "gianpaj/sexyvoice",
+  "databaseId": 736602749,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Voice Cloning, Voice Call, and Text-to-Speech platform. Perfect for content creators, developers, and storytellers 😉",
+  "createdAt": "2023-12-28T10:56:24Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 102
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "generative-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "audio-generation"
+     }
+    },
+    {
+     "topic": {
+      "name": "generate-audio"
+     }
+    },
+    {
+     "topic": {
+      "name": "text-to-speech"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-calling"
+     }
+    },
+    {
+     "topic": {
+      "name": "livekit"
+     }
+    },
+    {
+     "topic": {
+      "name": "voice-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "voice-call"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "74c6642c6795bbdc53550a19f39d8ab536c15968"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/736602749/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 86
+}

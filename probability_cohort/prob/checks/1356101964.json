@@ -1,0 +1,50 @@
+{
+ "repo": "alexsosn/Pseudepigrapha-TF",
+ "repo_id": 1356101964,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "alexsosn/Pseudepigrapha-TF",
+  "databaseId": 1356101964,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Converters for Critical Pseudepigrapha files to Text Fabric format",
+  "createdAt": "2026-09-03T14:56:25Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 120
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5a03ccdd2024d7f7b33c15973752083878532131"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1356101964/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 108
+}

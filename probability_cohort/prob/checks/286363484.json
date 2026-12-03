@@ -1,0 +1,48 @@
+{
+ "repo": "hazelgrove/tylr",
+ "repo_id": 286363484,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 29,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 286363484,
+  "nameWithOwner": "hazelgrove/tylr",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2020-08-10T03:07:39Z",
+  "description": "a tiny tile-based editor",
+  "primaryLanguage": {
+   "name": "Reason"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1543f29f87db20bdd94bc9fa82df5c8142ae73e7"
+   }
+  },
+  "recent": {
+   "totalCount": 155
+  }
+ },
+ "frame_path": "screen-cache-v1/286363484/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 98
+}

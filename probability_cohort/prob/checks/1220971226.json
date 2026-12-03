@@ -1,0 +1,91 @@
+{
+ "repo": "NumstackPtyLtd/supaproxy-core",
+ "repo_id": 1220971226,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 55,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "NumstackPtyLtd/supaproxy-core",
+  "databaseId": 1220971226,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "AI operations platform. Route any LLM to any team through one governed layer.",
+  "createdAt": "2026-04-25T15:27:52Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 55
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "ai-operations"
+     }
+    },
+    {
+     "topic": {
+      "name": "guardrails"
+     }
+    },
+    {
+     "topic": {
+      "name": "llm"
+     }
+    },
+    {
+     "topic": {
+      "name": "mcp"
+     }
+    },
+    {
+     "topic": {
+      "name": "model-context-protocol"
+     }
+    },
+    {
+     "topic": {
+      "name": "proxy"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "44670e8be2d990e0837fcb57cf5e360a8fb5aa0c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1220971226/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 55
+}

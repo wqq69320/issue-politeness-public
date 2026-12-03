@@ -1,0 +1,48 @@
+{
+ "repo": "SKNETWORKS-FAMILY-AICAMP/SKN34-4th-1Team",
+ "repo_id": 1373771897,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "SKNETWORKS-FAMILY-AICAMP/SKN34-4th-1Team",
+  "databaseId": 1373771897,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "34기 1팀 4번째 프로젝트",
+  "createdAt": "2026-09-17T00:46:11Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 568
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a07e8d1d263ce9adb7b6bb41153fa46e7a8a7b53"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1373771897/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 568
+}

@@ -1,0 +1,48 @@
+{
+ "repo": "jonesrussell/northops-waaseyaa",
+ "repo_id": 1189870110,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "jonesrussell/northops-waaseyaa",
+  "databaseId": 1189870110,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "NorthOps marketing site — Waaseyaa + Twig",
+  "createdAt": "2026-03-23T18:45:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 110
+  },
+  "primaryLanguage": {
+   "name": "PHP"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "74098f65dd014d159fb6b12d8e3d68f6035f4db9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1189870110/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

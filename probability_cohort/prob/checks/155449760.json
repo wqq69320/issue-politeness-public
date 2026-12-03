@@ -1,0 +1,48 @@
+{
+ "repo": "obentoo/bentoo",
+ "repo_id": 155449760,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 2,
+  "2025Q3": 2,
+  "2025Q4": 2,
+  "2026Q1": 0,
+  "2026Q2": 5,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 155449760,
+  "nameWithOwner": "obentoo/bentoo",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2018-10-30T20:11:31Z",
+  "description": "A user-friendly Stage5 of Gentoo Linux. https://t.me/bentoolinux",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e7efd245071fc5a437eefaa77356dba94313d99a"
+   }
+  },
+  "recent": {
+   "totalCount": 61
+  }
+ },
+ "frame_path": "screen-cache-v1/155449760/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 36
+}

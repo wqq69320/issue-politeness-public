@@ -1,0 +1,61 @@
+{
+ "repo": "chromaui/chromatic-cli",
+ "repo_id": 202098477,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 8,
+  "2025Q2": 5,
+  "2025Q3": 6,
+  "2025Q4": 2,
+  "2026Q1": 7,
+  "2026Q2": 2,
+  "2026Q3": 16
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "chromaui/chromatic-cli",
+  "databaseId": 202098477,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Chromatic CLI: `npx chromatic`",
+  "createdAt": "2019-08-13T08:23:34Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 505
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "storybook"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "18edd96e527ff1e6b7661d8bdb836738c8414fe2"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/202098477/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 53
+}

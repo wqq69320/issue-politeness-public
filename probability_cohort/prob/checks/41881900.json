@@ -1,0 +1,480 @@
+{
+ "repo": "microsoft/vscode",
+ "repo_id": 41881900,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 50027,
+ "quarter_counts": {
+  "2025Q1": 3791,
+  "2025Q2": 3815,
+  "2025Q3": 9762,
+  "2025Q4": 9138,
+  "2026Q1": 11343,
+  "2026Q2": 6130,
+  "2026Q3": 4469
+ },
+ "pi_issue_given_repo": 0.0019989205828852418,
+ "selected": [
+  {
+   "number": 304371,
+   "created_at": "2026-03-24T06:53:56Z"
+  },
+  {
+   "number": 253181,
+   "created_at": "2025-07-01T06:39:39Z"
+  },
+  {
+   "number": 247637,
+   "created_at": "2025-04-28T18:09:43Z"
+  },
+  {
+   "number": 282179,
+   "created_at": "2025-12-09T09:26:40Z"
+  },
+  {
+   "number": 243446,
+   "created_at": "2025-03-13T11:31:05Z"
+  },
+  {
+   "number": 285180,
+   "created_at": "2025-12-27T14:01:06Z"
+  },
+  {
+   "number": 259390,
+   "created_at": "2025-08-03T04:59:06Z"
+  },
+  {
+   "number": 319537,
+   "created_at": "2026-06-02T07:30:56Z"
+  },
+  {
+   "number": 283196,
+   "created_at": "2025-03-19T08:33:47Z"
+  },
+  {
+   "number": 241442,
+   "created_at": "2025-02-21T08:38:15Z"
+  },
+  {
+   "number": 332860,
+   "created_at": "2026-08-27T02:55:45Z"
+  },
+  {
+   "number": 323941,
+   "created_at": "2026-07-01T20:57:26Z"
+  },
+  {
+   "number": 242776,
+   "created_at": "2025-03-06T07:37:49Z"
+  },
+  {
+   "number": 328796,
+   "created_at": "2026-08-03T18:39:49Z"
+  },
+  {
+   "number": 312395,
+   "created_at": "2026-04-24T16:22:10Z"
+  },
+  {
+   "number": 253540,
+   "created_at": "2025-07-02T02:08:48Z"
+  },
+  {
+   "number": 247985,
+   "created_at": "2025-05-01T22:47:46Z"
+  },
+  {
+   "number": 270923,
+   "created_at": "2025-10-11T18:38:36Z"
+  },
+  {
+   "number": 292090,
+   "created_at": "2026-01-31T21:34:01Z"
+  },
+  {
+   "number": 342761,
+   "created_at": "2026-10-20T00:49:25Z"
+  },
+  {
+   "number": 256056,
+   "created_at": "2025-07-15T15:05:02Z"
+  },
+  {
+   "number": 334439,
+   "created_at": "2026-09-04T07:31:43Z"
+  },
+  {
+   "number": 296921,
+   "created_at": "2026-02-23T07:55:14Z"
+  },
+  {
+   "number": 260273,
+   "created_at": "2025-08-07T07:45:06Z"
+  },
+  {
+   "number": 310811,
+   "created_at": "2026-04-16T17:50:39Z"
+  },
+  {
+   "number": 342542,
+   "created_at": "2026-10-19T13:22:27Z"
+  },
+  {
+   "number": 292653,
+   "created_at": "2026-02-03T19:47:23Z"
+  },
+  {
+   "number": 275899,
+   "created_at": "2025-11-06T18:11:34Z"
+  },
+  {
+   "number": 242129,
+   "created_at": "2025-02-26T23:55:52Z"
+  },
+  {
+   "number": 294323,
+   "created_at": "2026-02-11T02:49:12Z"
+  },
+  {
+   "number": 285490,
+   "created_at": "2025-12-31T09:29:39Z"
+  },
+  {
+   "number": 255712,
+   "created_at": "2025-07-14T03:32:09Z"
+  },
+  {
+   "number": 337658,
+   "created_at": "2026-09-24T08:33:46Z"
+  },
+  {
+   "number": 290331,
+   "created_at": "2026-01-26T07:26:13Z"
+  },
+  {
+   "number": 259495,
+   "created_at": "2025-08-04T08:05:21Z"
+  },
+  {
+   "number": 273087,
+   "created_at": "2025-10-24T10:51:47Z"
+  },
+  {
+   "number": 252657,
+   "created_at": "2025-06-27T15:50:36Z"
+  },
+  {
+   "number": 304436,
+   "created_at": "2026-03-24T11:50:08Z"
+  },
+  {
+   "number": 341207,
+   "created_at": "2026-10-13T00:01:51Z"
+  },
+  {
+   "number": 281408,
+   "created_at": "2025-12-05T01:09:27Z"
+  },
+  {
+   "number": 284905,
+   "created_at": "2025-12-24T00:37:29Z"
+  },
+  {
+   "number": 314968,
+   "created_at": "2026-05-07T09:41:05Z"
+  },
+  {
+   "number": 245202,
+   "created_at": "2025-04-01T06:24:26Z"
+  },
+  {
+   "number": 269975,
+   "created_at": "2025-10-06T06:20:32Z"
+  },
+  {
+   "number": 317810,
+   "created_at": "2026-05-21T17:20:07Z"
+  },
+  {
+   "number": 296191,
+   "created_at": "2026-02-19T05:06:31Z"
+  },
+  {
+   "number": 264957,
+   "created_at": "2025-09-03T17:27:24Z"
+  },
+  {
+   "number": 307376,
+   "created_at": "2026-04-02T09:41:02Z"
+  },
+  {
+   "number": 272199,
+   "created_at": "2025-10-20T00:57:53Z"
+  },
+  {
+   "number": 237619,
+   "created_at": "2025-01-10T05:46:50Z"
+  },
+  {
+   "number": 271675,
+   "created_at": "2025-10-14T16:32:37Z"
+  },
+  {
+   "number": 292065,
+   "created_at": "2026-01-31T15:56:36Z"
+  },
+  {
+   "number": 309937,
+   "created_at": "2026-04-14T18:43:22Z"
+  },
+  {
+   "number": 244795,
+   "created_at": "2025-03-26T22:11:08Z"
+  },
+  {
+   "number": 284846,
+   "created_at": "2025-12-23T11:22:27Z"
+  },
+  {
+   "number": 253987,
+   "created_at": "2025-07-03T20:31:45Z"
+  },
+  {
+   "number": 271640,
+   "created_at": "2025-10-16T07:08:33Z"
+  },
+  {
+   "number": 280108,
+   "created_at": "2025-11-29T23:20:54Z"
+  },
+  {
+   "number": 301691,
+   "created_at": "2026-03-14T11:13:17Z"
+  },
+  {
+   "number": 299151,
+   "created_at": "2026-03-04T08:54:30Z"
+  },
+  {
+   "number": 249172,
+   "created_at": "2025-05-17T11:30:14Z"
+  },
+  {
+   "number": 239321,
+   "created_at": "2025-01-31T13:47:07Z"
+  },
+  {
+   "number": 257267,
+   "created_at": "2025-07-22T13:25:10Z"
+  },
+  {
+   "number": 266169,
+   "created_at": "2025-09-11T09:56:03Z"
+  },
+  {
+   "number": 244408,
+   "created_at": "2025-03-24T03:00:08Z"
+  },
+  {
+   "number": 286613,
+   "created_at": "2026-01-08T20:27:33Z"
+  },
+  {
+   "number": 274764,
+   "created_at": "2025-11-03T14:23:16Z"
+  },
+  {
+   "number": 301284,
+   "created_at": "2026-03-12T23:10:53Z"
+  },
+  {
+   "number": 249973,
+   "created_at": "2025-05-28T10:25:26Z"
+  },
+  {
+   "number": 271409,
+   "created_at": "2025-10-14T22:17:30Z"
+  },
+  {
+   "number": 238072,
+   "created_at": "2025-01-16T18:42:34Z"
+  },
+  {
+   "number": 250404,
+   "created_at": "2025-06-03T08:46:55Z"
+  },
+  {
+   "number": 246340,
+   "created_at": "2025-04-11T18:22:16Z"
+  },
+  {
+   "number": 303379,
+   "created_at": "2026-03-20T02:19:21Z"
+  },
+  {
+   "number": 308270,
+   "created_at": "2026-04-07T17:43:50Z"
+  },
+  {
+   "number": 339158,
+   "created_at": "2026-10-01T18:49:34Z"
+  },
+  {
+   "number": 266548,
+   "created_at": "2025-09-13T17:57:34Z"
+  },
+  {
+   "number": 289794,
+   "created_at": "2026-01-23T00:34:35Z"
+  },
+  {
+   "number": 285778,
+   "created_at": "2026-01-04T05:09:10Z"
+  },
+  {
+   "number": 286780,
+   "created_at": "2026-01-09T17:43:27Z"
+  },
+  {
+   "number": 265552,
+   "created_at": "2025-09-07T13:47:40Z"
+  },
+  {
+   "number": 254288,
+   "created_at": "2025-07-06T06:10:08Z"
+  },
+  {
+   "number": 297182,
+   "created_at": "2026-02-24T01:54:19Z"
+  },
+  {
+   "number": 281723,
+   "created_at": "2025-12-06T21:02:04Z"
+  },
+  {
+   "number": 304437,
+   "created_at": "2026-03-24T11:52:38Z"
+  },
+  {
+   "number": 242205,
+   "created_at": "2025-02-27T16:52:55Z"
+  },
+  {
+   "number": 238531,
+   "created_at": "2025-01-23T08:25:49Z"
+  },
+  {
+   "number": 293605,
+   "created_at": "2026-02-07T08:39:37Z"
+  },
+  {
+   "number": 326981,
+   "created_at": "2026-07-22T14:31:44Z"
+  },
+  {
+   "number": 301851,
+   "created_at": "2026-03-15T14:47:31Z"
+  },
+  {
+   "number": 326939,
+   "created_at": "2026-07-22T09:50:05Z"
+  },
+  {
+   "number": 261953,
+   "created_at": "2025-08-16T15:34:36Z"
+  },
+  {
+   "number": 302101,
+   "created_at": "2026-03-16T14:17:30Z"
+  },
+  {
+   "number": 247088,
+   "created_at": "2025-04-22T01:19:02Z"
+  },
+  {
+   "number": 304005,
+   "created_at": "2026-03-23T09:19:24Z"
+  },
+  {
+   "number": 331122,
+   "created_at": "2026-08-16T21:22:32Z"
+  },
+  {
+   "number": 284813,
+   "created_at": "2025-12-23T04:08:25Z"
+  },
+  {
+   "number": 256803,
+   "created_at": "2025-07-18T23:34:32Z"
+  },
+  {
+   "number": 319866,
+   "created_at": "2026-06-04T07:57:21Z"
+  },
+  {
+   "number": 284649,
+   "created_at": "2025-12-21T05:08:53Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "microsoft/vscode",
+  "databaseId": 41881900,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Visual Studio Code",
+  "createdAt": "2015-09-03T20:23:38Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 260363
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "editor"
+     }
+    },
+    {
+     "topic": {
+      "name": "electron"
+     }
+    },
+    {
+     "topic": {
+      "name": "visual-studio-code"
+     }
+    },
+    {
+     "topic": {
+      "name": "typescript"
+     }
+    },
+    {
+     "topic": {
+      "name": "microsoft"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "dbafe8d8492b9700c84db274b586fb5fcab5c93c"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/41881900/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69414,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

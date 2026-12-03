@@ -1,0 +1,101 @@
+{
+ "repo": "marko-koljancic/solarxy",
+ "repo_id": 1103013094,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "marko-koljancic/solarxy",
+  "databaseId": 1103013094,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Solarxy Web is a node-based 3D modeling and inspection studio. Build parametric geometry on a node graph, validate and review it in a WebGPU viewport, and keep every byte on your own machine.",
+  "createdAt": "2025-11-24T10:17:02Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 460
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "3dmodel"
+     }
+    },
+    {
+     "topic": {
+      "name": "graphics"
+     }
+    },
+    {
+     "topic": {
+      "name": "rust"
+     }
+    },
+    {
+     "topic": {
+      "name": "tui"
+     }
+    },
+    {
+     "topic": {
+      "name": "viewer"
+     }
+    },
+    {
+     "topic": {
+      "name": "3d"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    },
+    {
+     "topic": {
+      "name": "wgpu"
+     }
+    },
+    {
+     "topic": {
+      "name": "cross-platform"
+     }
+    },
+    {
+     "topic": {
+      "name": "analyizer"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9aa3b49191f0904478fd3a19dc7a4c1fbbfb6e36"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1103013094/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 460
+}

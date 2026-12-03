@@ -1,0 +1,56 @@
+{
+ "repo": "8monkey-ai/hebo-platform",
+ "repo_id": 990531580,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 3,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 40,
+  "2026Q2": 52,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "8monkey-ai/hebo-platform",
+  "databaseId": 990531580,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Hebo is the fastest way to build & scale high-quality conversational agents",
+  "createdAt": "2025-05-26T08:57:05Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 152
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ai-agents"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3b719e07ae8b59b80c40a6916c7814676bc54afd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/990531580/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 147
+}

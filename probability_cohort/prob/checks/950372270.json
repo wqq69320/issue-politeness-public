@@ -1,0 +1,48 @@
+{
+ "repo": "zucca-devops-tooling/gradle-publisher",
+ "repo_id": 950372270,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 3,
+  "2025Q2": 19,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 1,
+  "2026Q2": 2,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 950372270,
+  "nameWithOwner": "zucca-devops-tooling/gradle-publisher",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-03-18T04:01:46Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7c5a73b580ff8bf575919b1da235b202f6942b91"
+   }
+  },
+  "recent": {
+   "totalCount": 30
+  }
+ },
+ "frame_path": "screen-cache-v1/950372270/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

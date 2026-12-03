@@ -1,0 +1,48 @@
+{
+ "repo": "Metal-Pipe-Org/Metal-Planner",
+ "repo_id": 1297726106,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 3
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Metal-Pipe-Org/Metal-Planner",
+  "databaseId": 1297726106,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Public transport planner app",
+  "createdAt": "2026-07-11T19:24:55Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 323
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5136cdab54bd459977ef478f32bee0ba5fdfc616"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1297726106/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 236
+}

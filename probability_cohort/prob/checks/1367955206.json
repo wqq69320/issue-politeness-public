@@ -1,0 +1,50 @@
+{
+ "repo": "throndir2/Martlet",
+ "repo_id": 1367955206,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "throndir2/Martlet",
+  "databaseId": 1367955206,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Your AI companion for Windows: she talks, listens, watches your screen and lives on your desktop as an animated Live2D/VRM character.",
+  "createdAt": "2026-09-13T03:15:00Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 119
+  },
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f4ea8af1c4a7627da9a67c9fb02cdd33a8d0fcd8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1367955206/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 113
+}

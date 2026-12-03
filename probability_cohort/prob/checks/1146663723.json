@@ -1,0 +1,48 @@
+{
+ "repo": "ricardoparro/MetalDrummerGear",
+ "repo_id": 1146663723,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "ricardoparro/MetalDrummerGear",
+  "databaseId": 1146663723,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Web app for metal drummers - discover legendary drummers and their gear",
+  "createdAt": "2026-01-31T13:26:37Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 4887
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9780e39b86d3f088b5e848cad823ad6fc125e13f"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1146663723/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 3724
+}

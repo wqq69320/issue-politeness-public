@@ -1,0 +1,66 @@
+{
+ "repo": "mozilla-ai/agent-factory",
+ "repo_id": 984695018,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 11,
+  "2025Q3": 62,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mozilla-ai/agent-factory",
+  "databaseId": 984695018,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Generate agents by simply describing your task in natural language",
+  "createdAt": "2025-05-16T10:58:22Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 155
+  },
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "agent"
+     }
+    },
+    {
+     "topic": {
+      "name": "agentic-ai"
+     }
+    },
+    {
+     "topic": {
+      "name": "cli"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cc77b41cb0cef4cd8b171e0893d5fb52cb05d6fd"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/984695018/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 100
+}

@@ -1,0 +1,66 @@
+{
+  "retained": 10000,
+  "projects": 57,
+  "projects_per_band": {
+    "small": 21,
+    "medium": 18,
+    "large": 18
+  },
+  "official_issues_examined": 211733,
+  "eligible_before_draw": 158258,
+  "discarded_after_draw": {
+    "reply_identity_uncertain": 63,
+    "project_specific_marker": 11,
+    "form_prose_non_english": 7,
+    "imported_prior_tracker_issue": 29,
+    "placeholder_only_body": 1,
+    "siyuan_chinese_narrative_with_short_english_fragments": 17,
+    "siyuan_no_english_after_diagnostic_sections": 33,
+    "siyuan_verbatim_windows_error_only": 1,
+    "dart_flutter_terminal_output_only": 1,
+    "relayed_forum_or_client_report": 140
+  },
+  "recovered_opening_text": 3483,
+  "opening_text_differs": 1033,
+  "sampled_collection_seconds": 2996.02,
+  "sampled_issues_per_minute": 200.27,
+  "discovery_through_export_qa_seconds": 3246.52,
+  "end_to_end_issues_per_minute": 184.81,
+  "start_utc": "2026-12-01T13:59:48.111301+00:00",
+  "last_sample_utc": "2026-12-01T14:49:44.133317+00:00",
+  "speed_note": "Local wall-clock measurements. Candidate discovery through QA includes preparation, audits, and archive recovery. Neither is pure API throughput.",
+  "graphql_benchmark": {
+    "n": 200,
+    "elapsed_s": 13.72,
+    "api_calls": {
+      "graphql": 8
+    },
+    "first_any_agree": 200,
+    "first_maint_agree": 200,
+    "first_any_no_30d": 59,
+    "first_maint_no_30d": 121,
+    "n_comments_zero": 32,
+    "missing": [],
+    "mismatch": []
+  },
+  "rest_benchmark": {
+    "n": 200,
+    "seed": 20261201,
+    "elapsed_s": 159.77,
+    "api_calls": {
+      "issues": 200,
+      "comments": 168
+    },
+    "calls_total": 368,
+    "exact_within_original_rounding": {
+      "first_any_hours": 200,
+      "first_maint_hours": 200
+    },
+    "no_response_within_30d": {
+      "first_any_hours": 59,
+      "first_maint_hours": 121
+    },
+    "mismatch": [],
+    "unit": "sequential authenticated REST, one reused HTTPS connection, issue details plus first 100 comments on nonempty issues, further pages when needed"
+  }
+}

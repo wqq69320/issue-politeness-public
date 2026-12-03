@@ -1,0 +1,48 @@
+{
+ "repo": "yokiikoy/nabla-kaitai",
+ "repo_id": 1209529179,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "yokiikoy/nabla-kaitai",
+  "databaseId": 1209529179,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-13T14:16:31Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 133
+  },
+  "primaryLanguage": {
+   "name": "TeX"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "41603665c0ccd50be4d1ae9362cad17580a13d57"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1209529179/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 133
+}

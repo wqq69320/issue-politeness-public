@@ -1,0 +1,46 @@
+{
+ "repo": "fga-eps-mds/2025.1-SGI-Docs",
+ "repo_id": 964127980,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 964127980,
+  "nameWithOwner": "fga-eps-mds/2025.1-SGI-Docs",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-10T18:22:00Z",
+  "description": "Repositório responsável por armazenar a documentação do projeto SGI",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ca74a709af4f661c98341408a7fef9fffd53d2d3"
+   }
+  },
+  "recent": {
+   "totalCount": 91
+  }
+ },
+ "frame_path": "screen-cache-v1/964127980/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 91
+}

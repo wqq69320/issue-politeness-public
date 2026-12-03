@@ -1,0 +1,349 @@
+{
+ "repo": "insightsengineering/teal.modules.clinical",
+ "repo_id": 383270623,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 73,
+ "quarter_counts": {
+  "2025Q1": 19,
+  "2025Q2": 15,
+  "2025Q3": 12,
+  "2025Q4": 9,
+  "2026Q1": 7,
+  "2026Q2": 7,
+  "2026Q3": 2
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 1380,
+   "created_at": "2025-05-12T18:27:56Z"
+  },
+  {
+   "number": 1310,
+   "created_at": "2025-01-09T12:03:54Z"
+  },
+  {
+   "number": 1404,
+   "created_at": "2025-07-29T15:40:24Z"
+  },
+  {
+   "number": 1474,
+   "created_at": "2026-03-18T01:37:15Z"
+  },
+  {
+   "number": 1320,
+   "created_at": "2025-01-23T18:00:00Z"
+  },
+  {
+   "number": 1459,
+   "created_at": "2026-02-09T17:37:50Z"
+  },
+  {
+   "number": 1391,
+   "created_at": "2025-07-01T18:11:14Z"
+  },
+  {
+   "number": 1324,
+   "created_at": "2025-01-28T09:49:50Z"
+  },
+  {
+   "number": 1330,
+   "created_at": "2025-02-03T14:51:44Z"
+  },
+  {
+   "number": 1376,
+   "created_at": "2025-05-02T21:56:17Z"
+  },
+  {
+   "number": 1335,
+   "created_at": "2025-02-06T04:26:29Z"
+  },
+  {
+   "number": 1388,
+   "created_at": "2025-06-11T12:21:13Z"
+  },
+  {
+   "number": 1337,
+   "created_at": "2025-02-09T09:57:06Z"
+  },
+  {
+   "number": 1406,
+   "created_at": "2025-07-31T07:58:27Z"
+  },
+  {
+   "number": 1537,
+   "created_at": "2026-05-25T13:49:36Z"
+  },
+  {
+   "number": 1440,
+   "created_at": "2025-11-21T09:22:50Z"
+  },
+  {
+   "number": 1375,
+   "created_at": "2025-04-22T12:40:46Z"
+  },
+  {
+   "number": 1547,
+   "created_at": "2026-08-28T18:43:17Z"
+  },
+  {
+   "number": 1552,
+   "created_at": "2026-10-19T08:00:17Z"
+  },
+  {
+   "number": 1468,
+   "created_at": "2026-02-24T15:46:25Z"
+  },
+  {
+   "number": 1382,
+   "created_at": "2025-05-15T09:22:53Z"
+  },
+  {
+   "number": 1333,
+   "created_at": "2025-02-05T16:05:39Z"
+  },
+  {
+   "number": 1548,
+   "created_at": "2026-08-28T19:44:31Z"
+  },
+  {
+   "number": 1455,
+   "created_at": "2025-12-15T11:00:30Z"
+  },
+  {
+   "number": 1369,
+   "created_at": "2025-04-02T02:57:42Z"
+  },
+  {
+   "number": 1553,
+   "created_at": "2026-10-19T14:39:09Z"
+  },
+  {
+   "number": 1373,
+   "created_at": "2025-04-22T11:25:45Z"
+  },
+  {
+   "number": 1360,
+   "created_at": "2025-03-07T09:55:34Z"
+  },
+  {
+   "number": 1343,
+   "created_at": "2025-02-17T08:42:28Z"
+  },
+  {
+   "number": 1424,
+   "created_at": "2025-09-17T10:10:58Z"
+  },
+  {
+   "number": 1381,
+   "created_at": "2025-05-13T01:30:05Z"
+  },
+  {
+   "number": 1316,
+   "created_at": "2025-01-21T10:04:16Z"
+  },
+  {
+   "number": 1396,
+   "created_at": "2025-07-14T11:42:05Z"
+  },
+  {
+   "number": 1528,
+   "created_at": "2026-05-13T09:18:47Z"
+  },
+  {
+   "number": 1456,
+   "created_at": "2026-01-15T19:58:08Z"
+  },
+  {
+   "number": 1402,
+   "created_at": "2025-07-28T08:35:11Z"
+  },
+  {
+   "number": 1496,
+   "created_at": "2026-04-10T06:44:04Z"
+  },
+  {
+   "number": 1457,
+   "created_at": "2026-01-20T14:24:35Z"
+  },
+  {
+   "number": 1383,
+   "created_at": "2025-05-20T22:41:48Z"
+  },
+  {
+   "number": 1362,
+   "created_at": "2025-03-11T16:20:56Z"
+  },
+  {
+   "number": 1451,
+   "created_at": "2025-12-08T10:31:03Z"
+  },
+  {
+   "number": 1365,
+   "created_at": "2025-03-26T07:52:24Z"
+  },
+  {
+   "number": 1340,
+   "created_at": "2025-02-10T13:50:19Z"
+  },
+  {
+   "number": 1384,
+   "created_at": "2025-05-28T17:54:33Z"
+  },
+  {
+   "number": 1379,
+   "created_at": "2025-05-12T08:16:05Z"
+  },
+  {
+   "number": 1403,
+   "created_at": "2025-07-28T08:36:54Z"
+  },
+  {
+   "number": 1500,
+   "created_at": "2026-04-16T12:38:22Z"
+  },
+  {
+   "number": 1311,
+   "created_at": "2025-01-10T23:29:47Z"
+  },
+  {
+   "number": 1367,
+   "created_at": "2025-03-31T09:40:34Z"
+  },
+  {
+   "number": 1358,
+   "created_at": "2025-03-05T16:31:05Z"
+  },
+  {
+   "number": 1437,
+   "created_at": "2025-10-29T10:27:06Z"
+  },
+  {
+   "number": 1401,
+   "created_at": "2025-07-28T08:32:39Z"
+  },
+  {
+   "number": 1465,
+   "created_at": "2026-02-19T10:43:36Z"
+  },
+  {
+   "number": 1472,
+   "created_at": "2026-03-13T10:36:33Z"
+  },
+  {
+   "number": 1377,
+   "created_at": "2025-05-08T13:06:54Z"
+  },
+  {
+   "number": 1541,
+   "created_at": "2026-06-02T19:30:16Z"
+  },
+  {
+   "number": 1398,
+   "created_at": "2025-07-21T12:55:53Z"
+  },
+  {
+   "number": 1535,
+   "created_at": "2026-05-19T13:47:43Z"
+  },
+  {
+   "number": 1439,
+   "created_at": "2025-11-13T14:00:29Z"
+  },
+  {
+   "number": 1317,
+   "created_at": "2025-01-21T15:57:21Z"
+  },
+  {
+   "number": 1417,
+   "created_at": "2025-08-21T07:28:29Z"
+  },
+  {
+   "number": 1421,
+   "created_at": "2025-09-03T16:41:10Z"
+  },
+  {
+   "number": 1378,
+   "created_at": "2025-05-10T16:19:41Z"
+  },
+  {
+   "number": 1430,
+   "created_at": "2025-10-10T22:54:57Z"
+  },
+  {
+   "number": 1393,
+   "created_at": "2025-07-02T19:37:05Z"
+  },
+  {
+   "number": 1544,
+   "created_at": "2026-06-23T10:42:35Z"
+  },
+  {
+   "number": 1344,
+   "created_at": "2025-02-18T05:55:31Z"
+  },
+  {
+   "number": 1374,
+   "created_at": "2025-04-22T12:21:14Z"
+  },
+  {
+   "number": 1434,
+   "created_at": "2025-10-23T14:34:00Z"
+  },
+  {
+   "number": 1433,
+   "created_at": "2025-10-21T15:30:45Z"
+  },
+  {
+   "number": 1371,
+   "created_at": "2025-04-07T20:18:46Z"
+  },
+  {
+   "number": 1450,
+   "created_at": "2025-12-08T10:20:00Z"
+  },
+  {
+   "number": 1357,
+   "created_at": "2025-02-28T17:19:02Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 383270623,
+  "nameWithOwner": "insightsengineering/teal.modules.clinical",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2021-07-05T21:42:24Z",
+  "description": "Provides teal modules for the standard clinical trials outputs",
+  "primaryLanguage": {
+   "name": "R"
+  },
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9b70c114254049fe19f909e5efafc8ce8db4cc67"
+   }
+  },
+  "recent": {
+   "totalCount": 87
+  }
+ },
+ "frame_path": "screen-cache-v1/383270623/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 78,
+ "license_evidence": {
+  "spdx_id": "Apache-2.0",
+  "repo": "insightsengineering/teal.modules.clinical",
+  "note": "Project copyright owner specifies Apache License version 2.0.",
+  "source": "Manually inspected project grant",
+  "git_oid": "63aaf2de2194c997aeb99ab9f3820cc25528ffe0",
+  "evidence": "https://github.com/insightsengineering/teal.modules.clinical/blob/9b70c114254049fe19f909e5efafc8ce8db4cc67/LICENSE"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "repo": "vodaioan03/UBB-SE-2025-NewFolder",
+ "repo_id": 938213294,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 938213294,
+  "nameWithOwner": "vodaioan03/UBB-SE-2025-NewFolder",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-02-24T15:46:32Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "595993cbfcb2d8f8bd22420810aacb1d525cfe02"
+   }
+  },
+  "recent": {
+   "totalCount": 83
+  }
+ },
+ "frame_path": "screen-cache-v1/938213294/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 83
+}

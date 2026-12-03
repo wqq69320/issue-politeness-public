@@ -1,0 +1,48 @@
+{
+ "repo": "mieweb/eSheet",
+ "repo_id": 1166985091,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 2,
+  "2026Q3": 6
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "mieweb/eSheet",
+  "databaseId": 1166985091,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-02-25T20:29:45Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 74
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8e7d259cb7ed1a518e00da6b545f0bf3486445c5"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1166985091/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 69
+}

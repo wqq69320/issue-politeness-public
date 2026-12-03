@@ -1,0 +1,251 @@
+{
+ "repo": "davmac314/dinit",
+ "repo_id": 46341079,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "Apache-2.0",
+ "N_eligible": 44,
+ "quarter_counts": {
+  "2025Q1": 6,
+  "2025Q2": 6,
+  "2025Q3": 5,
+  "2025Q4": 4,
+  "2026Q1": 11,
+  "2026Q2": 1,
+  "2026Q3": 9
+ },
+ "pi_issue_given_repo": 1.0,
+ "selected": [
+  {
+   "number": 574,
+   "created_at": "2026-08-15T21:11:50Z"
+  },
+  {
+   "number": 522,
+   "created_at": "2025-12-20T12:10:11Z"
+  },
+  {
+   "number": 564,
+   "created_at": "2026-07-16T16:46:47Z"
+  },
+  {
+   "number": 468,
+   "created_at": "2025-05-08T17:10:11Z"
+  },
+  {
+   "number": 519,
+   "created_at": "2025-12-10T09:01:00Z"
+  },
+  {
+   "number": 589,
+   "created_at": "2026-10-13T07:56:12Z"
+  },
+  {
+   "number": 446,
+   "created_at": "2025-03-18T23:05:55Z"
+  },
+  {
+   "number": 526,
+   "created_at": "2026-01-13T19:40:16Z"
+  },
+  {
+   "number": 501,
+   "created_at": "2025-09-16T02:03:53Z"
+  },
+  {
+   "number": 429,
+   "created_at": "2025-01-08T03:46:17Z"
+  },
+  {
+   "number": 562,
+   "created_at": "2026-07-05T14:35:53Z"
+  },
+  {
+   "number": 579,
+   "created_at": "2026-08-23T03:52:40Z"
+  },
+  {
+   "number": 432,
+   "created_at": "2025-01-19T17:46:23Z"
+  },
+  {
+   "number": 479,
+   "created_at": "2025-06-29T08:00:04Z"
+  },
+  {
+   "number": 536,
+   "created_at": "2026-03-15T09:19:05Z"
+  },
+  {
+   "number": 565,
+   "created_at": "2026-07-17T12:59:31Z"
+  },
+  {
+   "number": 540,
+   "created_at": "2026-03-22T15:26:01Z"
+  },
+  {
+   "number": 491,
+   "created_at": "2025-08-21T13:33:45Z"
+  },
+  {
+   "number": 575,
+   "created_at": "2026-08-18T11:36:09Z"
+  },
+  {
+   "number": 569,
+   "created_at": "2026-07-30T12:56:06Z"
+  },
+  {
+   "number": 585,
+   "created_at": "2026-09-23T16:58:57Z"
+  },
+  {
+   "number": 537,
+   "created_at": "2026-03-18T20:31:15Z"
+  },
+  {
+   "number": 555,
+   "created_at": "2026-06-09T22:50:56Z"
+  },
+  {
+   "number": 456,
+   "created_at": "2025-04-24T13:37:34Z"
+  },
+  {
+   "number": 523,
+   "created_at": "2025-12-23T22:48:25Z"
+  },
+  {
+   "number": 431,
+   "created_at": "2025-01-16T11:41:06Z"
+  },
+  {
+   "number": 532,
+   "created_at": "2026-02-18T12:10:54Z"
+  },
+  {
+   "number": 494,
+   "created_at": "2025-08-31T21:53:19Z"
+  },
+  {
+   "number": 559,
+   "created_at": "2026-07-01T21:53:12Z"
+  },
+  {
+   "number": 530,
+   "created_at": "2026-01-30T19:38:02Z"
+  },
+  {
+   "number": 529,
+   "created_at": "2026-01-21T12:24:44Z"
+  },
+  {
+   "number": 535,
+   "created_at": "2026-03-15T09:11:59Z"
+  },
+  {
+   "number": 486,
+   "created_at": "2025-08-10T20:47:24Z"
+  },
+  {
+   "number": 528,
+   "created_at": "2026-01-16T14:13:34Z"
+  },
+  {
+   "number": 439,
+   "created_at": "2025-02-10T16:18:33Z"
+  },
+  {
+   "number": 435,
+   "created_at": "2025-02-02T16:28:15Z"
+  },
+  {
+   "number": 470,
+   "created_at": "2025-05-11T16:51:57Z"
+  },
+  {
+   "number": 591,
+   "created_at": "2026-10-20T15:47:31Z"
+  },
+  {
+   "number": 538,
+   "created_at": "2026-03-19T13:55:11Z"
+  },
+  {
+   "number": 475,
+   "created_at": "2025-06-05T08:40:05Z"
+  },
+  {
+   "number": 541,
+   "created_at": "2026-03-25T20:20:48Z"
+  },
+  {
+   "number": 499,
+   "created_at": "2025-09-10T18:45:25Z"
+  },
+  {
+   "number": 508,
+   "created_at": "2025-11-05T03:19:44Z"
+  },
+  {
+   "number": 457,
+   "created_at": "2025-04-26T12:33:20Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "davmac314/dinit",
+  "databaseId": 46341079,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Service monitoring / \"init\" system",
+  "createdAt": "2015-11-17T10:54:54Z",
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "issues": {
+   "totalCount": 231
+  },
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "init-system"
+     }
+    },
+    {
+     "topic": {
+      "name": "service-manager"
+     }
+    },
+    {
+     "topic": {
+      "name": "service-management"
+     }
+    },
+    {
+     "topic": {
+      "name": "init"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ac65eef5a918d10e299cde3ea4552db0b2911228"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/46341079/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 67,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

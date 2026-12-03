@@ -1,0 +1,48 @@
+{
+ "repo": "sruj75/v1-openclaw",
+ "repo_id": 1199300614,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "sruj75/v1-openclaw",
+  "databaseId": 1199300614,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-04-02T08:10:17Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 47
+  },
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6c7e21f87810b262f912f2dbfed171ad949fe11e"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1199300614/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 47
+}

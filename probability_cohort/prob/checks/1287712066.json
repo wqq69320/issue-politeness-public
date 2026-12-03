@@ -1,0 +1,46 @@
+{
+ "repo": "Leo-T22/grass-mod",
+ "repo_id": 1287712066,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 55
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "Leo-T22/grass-mod",
+  "databaseId": 1287712066,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Issue tracker for now, will host Source later",
+  "createdAt": "2026-07-03T00:12:32Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 76
+  },
+  "primaryLanguage": null,
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1a55747abe5b5ee846bae0af1732192217428f91"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1287712066/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 70
+}

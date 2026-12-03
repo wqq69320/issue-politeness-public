@@ -1,0 +1,17 @@
+{
+ "repo": "uptimereports/iwebup",
+ "repo_id": 1115440975,
+ "status": "ineligible",
+ "reason": "scope_exclusion",
+ "scope": {
+  "repo": "uptimereports/iwebup",
+  "exclude": true,
+  "reason": "Dedicated service availability tracker; repeated downtime or degradation tickets, rather than a software support queue.",
+  "url": "https://github.com/uptimereports/iwebup",
+  "evidence_urls": [
+   "https://github.com/uptimereports/iwebup/issues/812",
+   "https://github.com/uptimereports/iwebup/issues/1615",
+   "https://github.com/uptimereports/iwebup/issues/1614"
+  ]
+ }
+}

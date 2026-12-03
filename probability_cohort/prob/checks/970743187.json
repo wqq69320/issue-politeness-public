@@ -1,0 +1,46 @@
+{
+ "repo": "reema-dass26/REPO",
+ "repo_id": 970743187,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 970743187,
+  "nameWithOwner": "reema-dass26/REPO",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-04-22T13:21:55Z",
+  "description": null,
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "licenseInfo": null,
+  "defaultBranchRef": {
+   "target": {
+    "oid": "bda33a04e4a84a3291a30ca746c826c41f1e2585"
+   }
+  },
+  "recent": {
+   "totalCount": 40
+  }
+ },
+ "frame_path": "screen-cache-v1/970743187/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 40
+}

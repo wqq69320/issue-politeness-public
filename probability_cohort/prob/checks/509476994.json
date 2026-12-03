@@ -1,0 +1,459 @@
+{
+ "repo": "117HD/RLHD",
+ "repo_id": 509476994,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "BSD-2-Clause",
+ "N_eligible": 101,
+ "quarter_counts": {
+  "2025Q1": 7,
+  "2025Q2": 7,
+  "2025Q3": 14,
+  "2025Q4": 24,
+  "2026Q1": 10,
+  "2026Q2": 16,
+  "2026Q3": 7
+ },
+ "pi_issue_given_repo": 0.9900990099009901,
+ "selected": [
+  {
+   "number": 936,
+   "created_at": "2026-02-01T07:59:16Z"
+  },
+  {
+   "number": 973,
+   "created_at": "2026-02-28T13:04:22Z"
+  },
+  {
+   "number": 782,
+   "created_at": "2025-11-13T03:02:37Z"
+  },
+  {
+   "number": 1219,
+   "created_at": "2026-10-18T22:19:17Z"
+  },
+  {
+   "number": 857,
+   "created_at": "2025-12-09T20:30:57Z"
+  },
+  {
+   "number": 869,
+   "created_at": "2025-12-12T12:17:53Z"
+  },
+  {
+   "number": 1235,
+   "created_at": "2026-10-25T13:01:54Z"
+  },
+  {
+   "number": 1162,
+   "created_at": "2026-08-08T20:00:22Z"
+  },
+  {
+   "number": 556,
+   "created_at": "2025-03-03T21:55:07Z"
+  },
+  {
+   "number": 668,
+   "created_at": "2025-08-04T15:12:08Z"
+  },
+  {
+   "number": 563,
+   "created_at": "2025-04-30T16:17:04Z"
+  },
+  {
+   "number": 677,
+   "created_at": "2025-08-09T17:44:12Z"
+  },
+  {
+   "number": 1056,
+   "created_at": "2026-04-19T13:32:14Z"
+  },
+  {
+   "number": 1228,
+   "created_at": "2026-10-21T19:45:20Z"
+  },
+  {
+   "number": 830,
+   "created_at": "2025-12-05T16:36:31Z"
+  },
+  {
+   "number": 1212,
+   "created_at": "2026-10-18T14:03:22Z"
+  },
+  {
+   "number": 1090,
+   "created_at": "2026-05-21T17:54:48Z"
+  },
+  {
+   "number": 720,
+   "created_at": "2025-09-18T22:36:33Z"
+  },
+  {
+   "number": 666,
+   "created_at": "2025-08-03T13:22:22Z"
+  },
+  {
+   "number": 614,
+   "created_at": "2025-07-05T07:34:01Z"
+  },
+  {
+   "number": 760,
+   "created_at": "2025-11-06T12:38:54Z"
+  },
+  {
+   "number": 555,
+   "created_at": "2025-02-27T19:53:39Z"
+  },
+  {
+   "number": 1121,
+   "created_at": "2026-06-23T00:32:38Z"
+  },
+  {
+   "number": 1124,
+   "created_at": "2026-06-25T14:56:36Z"
+  },
+  {
+   "number": 1215,
+   "created_at": "2026-10-18T19:56:18Z"
+  },
+  {
+   "number": 1111,
+   "created_at": "2026-06-06T21:53:14Z"
+  },
+  {
+   "number": 1073,
+   "created_at": "2026-04-29T15:36:58Z"
+  },
+  {
+   "number": 766,
+   "created_at": "2025-11-07T17:26:07Z"
+  },
+  {
+   "number": 818,
+   "created_at": "2025-11-30T16:46:31Z"
+  },
+  {
+   "number": 1100,
+   "created_at": "2026-05-30T06:06:53Z"
+  },
+  {
+   "number": 765,
+   "created_at": "2025-11-07T16:19:53Z"
+  },
+  {
+   "number": 807,
+   "created_at": "2025-11-23T19:40:10Z"
+  },
+  {
+   "number": 1237,
+   "created_at": "2026-10-27T03:56:01Z"
+  },
+  {
+   "number": 1058,
+   "created_at": "2026-04-20T05:00:05Z"
+  },
+  {
+   "number": 780,
+   "created_at": "2025-11-12T14:46:08Z"
+  },
+  {
+   "number": 1028,
+   "created_at": "2026-03-25T23:20:59Z"
+  },
+  {
+   "number": 1224,
+   "created_at": "2026-10-19T21:17:37Z"
+  },
+  {
+   "number": 715,
+   "created_at": "2025-09-16T18:03:08Z"
+  },
+  {
+   "number": 810,
+   "created_at": "2025-11-24T03:29:35Z"
+  },
+  {
+   "number": 744,
+   "created_at": "2025-09-27T00:28:15Z"
+  },
+  {
+   "number": 1189,
+   "created_at": "2026-09-25T16:23:25Z"
+  },
+  {
+   "number": 1040,
+   "created_at": "2026-04-11T16:28:09Z"
+  },
+  {
+   "number": 932,
+   "created_at": "2026-01-27T22:40:24Z"
+  },
+  {
+   "number": 1183,
+   "created_at": "2026-09-07T00:29:38Z"
+  },
+  {
+   "number": 598,
+   "created_at": "2025-06-25T21:47:32Z"
+  },
+  {
+   "number": 1218,
+   "created_at": "2026-10-18T21:11:05Z"
+  },
+  {
+   "number": 564,
+   "created_at": "2025-05-01T18:57:19Z"
+  },
+  {
+   "number": 586,
+   "created_at": "2025-06-20T20:49:27Z"
+  },
+  {
+   "number": 739,
+   "created_at": "2025-09-23T03:52:29Z"
+  },
+  {
+   "number": 843,
+   "created_at": "2025-12-07T05:41:41Z"
+  },
+  {
+   "number": 560,
+   "created_at": "2025-04-09T17:18:49Z"
+  },
+  {
+   "number": 823,
+   "created_at": "2025-12-01T01:36:31Z"
+  },
+  {
+   "number": 675,
+   "created_at": "2025-08-08T15:37:24Z"
+  },
+  {
+   "number": 1117,
+   "created_at": "2026-06-14T17:38:39Z"
+  },
+  {
+   "number": 678,
+   "created_at": "2025-08-10T23:04:45Z"
+  },
+  {
+   "number": 787,
+   "created_at": "2025-11-16T23:43:02Z"
+  },
+  {
+   "number": 813,
+   "created_at": "2025-11-26T16:58:05Z"
+  },
+  {
+   "number": 1076,
+   "created_at": "2026-05-09T20:43:46Z"
+  },
+  {
+   "number": 712,
+   "created_at": "2025-09-11T16:51:43Z"
+  },
+  {
+   "number": 1220,
+   "created_at": "2026-10-18T22:24:05Z"
+  },
+  {
+   "number": 1032,
+   "created_at": "2026-03-30T14:21:55Z"
+  },
+  {
+   "number": 1045,
+   "created_at": "2026-04-15T08:39:06Z"
+  },
+  {
+   "number": 804,
+   "created_at": "2025-11-23T01:24:45Z"
+  },
+  {
+   "number": 1238,
+   "created_at": "2026-10-27T04:11:57Z"
+  },
+  {
+   "number": 550,
+   "created_at": "2025-01-26T17:33:36Z"
+  },
+  {
+   "number": 862,
+   "created_at": "2025-12-10T07:09:24Z"
+  },
+  {
+   "number": 931,
+   "created_at": "2026-01-22T04:25:50Z"
+  },
+  {
+   "number": 1213,
+   "created_at": "2026-10-18T17:30:55Z"
+  },
+  {
+   "number": 874,
+   "created_at": "2025-12-16T14:55:40Z"
+  },
+  {
+   "number": 820,
+   "created_at": "2025-11-30T20:22:14Z"
+  },
+  {
+   "number": 684,
+   "created_at": "2025-08-15T01:07:03Z"
+  },
+  {
+   "number": 1044,
+   "created_at": "2026-04-14T04:38:47Z"
+  },
+  {
+   "number": 753,
+   "created_at": "2025-11-02T17:26:18Z"
+  },
+  {
+   "number": 1191,
+   "created_at": "2026-09-28T15:08:01Z"
+  },
+  {
+   "number": 549,
+   "created_at": "2025-01-21T17:40:46Z"
+  },
+  {
+   "number": 1229,
+   "created_at": "2026-10-22T01:44:51Z"
+  },
+  {
+   "number": 961,
+   "created_at": "2026-02-26T14:02:10Z"
+  },
+  {
+   "number": 1216,
+   "created_at": "2026-10-18T20:34:55Z"
+  },
+  {
+   "number": 1110,
+   "created_at": "2026-06-06T20:56:21Z"
+  },
+  {
+   "number": 846,
+   "created_at": "2025-12-07T18:02:42Z"
+  },
+  {
+   "number": 1202,
+   "created_at": "2026-10-14T20:33:16Z"
+  },
+  {
+   "number": 701,
+   "created_at": "2025-08-25T12:42:07Z"
+  },
+  {
+   "number": 822,
+   "created_at": "2025-11-30T22:18:54Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2026-01-28T20:32:05Z"
+  },
+  {
+   "number": 1154,
+   "created_at": "2026-07-31T20:35:01Z"
+  },
+  {
+   "number": 899,
+   "created_at": "2025-12-23T06:11:15Z"
+  },
+  {
+   "number": 987,
+   "created_at": "2026-03-05T04:45:43Z"
+  },
+  {
+   "number": 554,
+   "created_at": "2025-02-26T04:10:34Z"
+  },
+  {
+   "number": 559,
+   "created_at": "2025-04-09T10:25:09Z"
+  },
+  {
+   "number": 1065,
+   "created_at": "2026-04-25T16:40:31Z"
+  },
+  {
+   "number": 1232,
+   "created_at": "2026-10-22T04:55:41Z"
+  },
+  {
+   "number": 861,
+   "created_at": "2025-12-10T02:32:19Z"
+  },
+  {
+   "number": 551,
+   "created_at": "2025-02-19T01:35:35Z"
+  },
+  {
+   "number": 1185,
+   "created_at": "2026-09-13T13:48:50Z"
+  },
+  {
+   "number": 1182,
+   "created_at": "2026-08-31T18:18:48Z"
+  },
+  {
+   "number": 686,
+   "created_at": "2025-08-15T20:31:27Z"
+  },
+  {
+   "number": 1075,
+   "created_at": "2026-05-09T13:03:10Z"
+  },
+  {
+   "number": 1231,
+   "created_at": "2026-10-22T04:51:55Z"
+  },
+  {
+   "number": 562,
+   "created_at": "2025-04-12T23:31:58Z"
+  },
+  {
+   "number": 972,
+   "created_at": "2026-02-28T08:02:08Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "117HD/RLHD",
+  "databaseId": 509476994,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Old School RuneScape GPU renderer with a suite of graphical enhancements.",
+  "createdAt": "2022-07-01T14:04:17Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 204
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "828a758e2f3bf16fcb73b8e4d7e62f8451004288"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/509476994/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 112,
+ "license_evidence": {
+  "spdx_id": "BSD-2-Clause",
+  "repo": "117HD/RLHD",
+  "note": "Project software under BSD 2-Clause. Bundled third-party textures are separately licensed.",
+  "source": "Manually inspected project grant",
+  "git_oid": "9231013d5a3d048253e2cf63744e583bb049979e",
+  "evidence": "https://github.com/117HD/RLHD/blob/828a758e2f3bf16fcb73b8e4d7e62f8451004288/LICENSE"
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "repo": "FAIRDataTeam/FAIRDataPoint",
+ "repo_id": 69339468,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 146,
+ "quarter_counts": {
+  "2025Q1": 22,
+  "2025Q2": 15,
+  "2025Q3": 13,
+  "2025Q4": 10,
+  "2026Q1": 25,
+  "2026Q2": 25,
+  "2026Q3": 22
+ },
+ "pi_issue_given_repo": 0.684931506849315,
+ "selected": [
+  {
+   "number": 711,
+   "created_at": "2025-06-02T18:46:11Z"
+  },
+  {
+   "number": 966,
+   "created_at": "2026-08-20T09:22:55Z"
+  },
+  {
+   "number": 887,
+   "created_at": "2026-05-06T13:22:46Z"
+  },
+  {
+   "number": 643,
+   "created_at": "2025-03-05T10:15:50Z"
+  },
+  {
+   "number": 997,
+   "created_at": "2026-09-18T11:52:35Z"
+  },
+  {
+   "number": 911,
+   "created_at": "2026-05-29T08:49:42Z"
+  },
+  {
+   "number": 627,
+   "created_at": "2025-02-18T14:14:02Z"
+  },
+  {
+   "number": 851,
+   "created_at": "2026-03-04T14:14:23Z"
+  },
+  {
+   "number": 686,
+   "created_at": "2025-05-08T13:54:52Z"
+  },
+  {
+   "number": 735,
+   "created_at": "2025-07-01T12:30:05Z"
+  },
+  {
+   "number": 856,
+   "created_at": "2026-03-17T09:37:57Z"
+  },
+  {
+   "number": 634,
+   "created_at": "2025-02-26T13:06:39Z"
+  },
+  {
+   "number": 901,
+   "created_at": "2026-05-19T12:39:10Z"
+  },
+  {
+   "number": 632,
+   "created_at": "2025-02-24T14:13:29Z"
+  },
+  {
+   "number": 1034,
+   "created_at": "2026-10-08T08:33:18Z"
+  },
+  {
+   "number": 950,
+   "created_at": "2026-07-23T08:03:17Z"
+  },
+  {
+   "number": 814,
+   "created_at": "2025-12-09T15:58:28Z"
+  },
+  {
+   "number": 852,
+   "created_at": "2026-03-09T07:54:00Z"
+  },
+  {
+   "number": 818,
+   "created_at": "2025-12-17T10:51:45Z"
+  },
+  {
+   "number": 761,
+   "created_at": "2025-08-27T11:00:53Z"
+  },
+  {
+   "number": 905,
+   "created_at": "2026-05-20T08:12:22Z"
+  },
+  {
+   "number": 787,
+   "created_at": "2025-10-28T15:47:43Z"
+  },
+  {
+   "number": 752,
+   "created_at": "2025-08-22T09:14:33Z"
+  },
+  {
+   "number": 928,
+   "created_at": "2026-06-16T09:26:26Z"
+  },
+  {
+   "number": 959,
+   "created_at": "2026-08-10T10:41:34Z"
+  },
+  {
+   "number": 847,
+   "created_at": "2026-02-18T15:18:41Z"
+  },
+  {
+   "number": 1037,
+   "created_at": "2026-10-09T14:57:59Z"
+  },
+  {
+   "number": 1053,
+   "created_at": "2026-10-27T17:21:19Z"
+  },
+  {
+   "number": 697,
+   "created_at": "2025-05-20T11:28:34Z"
+  },
+  {
+   "number": 830,
+   "created_at": "2026-01-20T13:35:33Z"
+  },
+  {
+   "number": 747,
+   "created_at": "2025-08-08T14:10:25Z"
+  },
+  {
+   "number": 858,
+   "created_at": "2026-03-18T17:04:44Z"
+  },
+  {
+   "number": 687,
+   "created_at": "2025-05-09T14:59:21Z"
+  },
+  {
+   "number": 816,
+   "created_at": "2025-12-15T16:43:33Z"
+  },
+  {
+   "number": 952,
+   "created_at": "2026-07-24T08:25:50Z"
+  },
+  {
+   "number": 673,
+   "created_at": "2025-04-15T19:16:16Z"
+  },
+  {
+   "number": 612,
+   "created_at": "2025-02-03T15:58:19Z"
+  },
+  {
+   "number": 635,
+   "created_at": "2025-03-03T13:55:00Z"
+  },
+  {
+   "number": 923,
+   "created_at": "2026-06-12T07:33:43Z"
+  },
+  {
+   "number": 1046,
+   "created_at": "2026-10-15T09:16:41Z"
+  },
+  {
+   "number": 999,
+   "created_at": "2026-09-20T14:16:33Z"
+  },
+  {
+   "number": 800,
+   "created_at": "2025-11-11T08:45:40Z"
+  },
+  {
+   "number": 1022,
+   "created_at": "2026-09-29T12:22:19Z"
+  },
+  {
+   "number": 716,
+   "created_at": "2025-06-05T15:29:20Z"
+  },
+  {
+   "number": 960,
+   "created_at": "2026-08-10T12:36:57Z"
+  },
+  {
+   "number": 621,
+   "created_at": "2025-02-17T15:05:18Z"
+  },
+  {
+   "number": 605,
+   "created_at": "2025-01-24T08:21:30Z"
+  },
+  {
+   "number": 909,
+   "created_at": "2026-05-27T07:50:43Z"
+  },
+  {
+   "number": 862,
+   "created_at": "2026-03-20T13:38:56Z"
+  },
+  {
+   "number": 857,
+   "created_at": "2026-03-17T14:24:25Z"
+  },
+  {
+   "number": 1048,
+   "created_at": "2026-10-20T13:02:23Z"
+  },
+  {
+   "number": 937,
+   "created_at": "2026-06-22T13:32:46Z"
+  },
+  {
+   "number": 1032,
+   "created_at": "2026-10-02T21:27:56Z"
+  },
+  {
+   "number": 962,
+   "created_at": "2026-08-10T15:18:03Z"
+  },
+  {
+   "number": 1035,
+   "created_at": "2026-10-08T08:55:06Z"
+  },
+  {
+   "number": 957,
+   "created_at": "2026-07-27T12:37:23Z"
+  },
+  {
+   "number": 831,
+   "created_at": "2026-01-20T14:51:09Z"
+  },
+  {
+   "number": 815,
+   "created_at": "2025-12-15T09:11:07Z"
+  },
+  {
+   "number": 899,
+   "created_at": "2026-05-18T20:33:30Z"
+  },
+  {
+   "number": 1033,
+   "created_at": "2026-10-06T08:09:24Z"
+  },
+  {
+   "number": 914,
+   "created_at": "2026-06-05T08:49:21Z"
+  },
+  {
+   "number": 1015,
+   "created_at": "2026-09-24T09:53:25Z"
+  },
+  {
+   "number": 896,
+   "created_at": "2026-05-12T15:54:49Z"
+  },
+  {
+   "number": 743,
+   "created_at": "2025-07-14T13:02:09Z"
+  },
+  {
+   "number": 933,
+   "created_at": "2026-06-19T12:31:58Z"
+  },
+  {
+   "number": 606,
+   "created_at": "2025-01-27T12:54:20Z"
+  },
+  {
+   "number": 821,
+   "created_at": "2025-12-19T13:09:03Z"
+  },
+  {
+   "number": 850,
+   "created_at": "2026-02-23T17:11:52Z"
+  },
+  {
+   "number": 808,
+   "created_at": "2025-11-19T21:47:02Z"
+  },
+  {
+   "number": 871,
+   "created_at": "2026-03-25T12:22:57Z"
+  },
+  {
+   "number": 842,
+   "created_at": "2026-02-02T16:47:47Z"
+  },
+  {
+   "number": 900,
+   "created_at": "2026-05-19T10:12:59Z"
+  },
+  {
+   "number": 873,
+   "created_at": "2026-03-27T08:43:48Z"
+  },
+  {
+   "number": 615,
+   "created_at": "2025-02-07T10:05:00Z"
+  },
+  {
+   "number": 889,
+   "created_at": "2026-05-06T16:02:34Z"
+  },
+  {
+   "number": 624,
+   "created_at": "2025-02-18T08:49:21Z"
+  },
+  {
+   "number": 1024,
+   "created_at": "2026-09-29T13:06:05Z"
+  },
+  {
+   "number": 744,
+   "created_at": "2025-07-15T12:46:18Z"
+  },
+  {
+   "number": 657,
+   "created_at": "2025-03-31T18:09:23Z"
+  },
+  {
+   "number": 1052,
+   "created_at": "2026-10-27T16:43:01Z"
+  },
+  {
+   "number": 865,
+   "created_at": "2026-03-23T14:55:43Z"
+  },
+  {
+   "number": 625,
+   "created_at": "2025-02-18T08:55:03Z"
+  },
+  {
+   "number": 908,
+   "created_at": "2026-05-21T00:14:27Z"
+  },
+  {
+   "number": 731,
+   "created_at": "2025-06-23T10:42:00Z"
+  },
+  {
+   "number": 671,
+   "created_at": "2025-04-15T13:53:13Z"
+  },
+  {
+   "number": 762,
+   "created_at": "2025-09-01T13:14:32Z"
+  },
+  {
+   "number": 948,
+   "created_at": "2026-07-22T10:09:54Z"
+  },
+  {
+   "number": 824,
+   "created_at": "2026-01-14T15:41:01Z"
+  },
+  {
+   "number": 891,
+   "created_at": "2026-05-07T09:59:43Z"
+  },
+  {
+   "number": 895,
+   "created_at": "2026-05-12T11:06:50Z"
+  },
+  {
+   "number": 690,
+   "created_at": "2025-05-19T11:58:15Z"
+  },
+  {
+   "number": 640,
+   "created_at": "2025-03-04T15:48:21Z"
+  },
+  {
+   "number": 970,
+   "created_at": "2026-08-28T14:48:20Z"
+  },
+  {
+   "number": 839,
+   "created_at": "2026-01-29T16:24:15Z"
+  },
+  {
+   "number": 738,
+   "created_at": "2025-07-07T08:26:41Z"
+  },
+  {
+   "number": 714,
+   "created_at": "2025-06-03T10:03:06Z"
+  },
+  {
+   "number": 647,
+   "created_at": "2025-03-10T09:23:12Z"
+  },
+  {
+   "number": 798,
+   "created_at": "2025-11-10T10:58:28Z"
+  },
+  {
+   "number": 987,
+   "created_at": "2026-09-11T09:43:25Z"
+  },
+  {
+   "number": 929,
+   "created_at": "2026-06-16T13:39:01Z"
+  }
+ ],
+ "metadata": {
+  "databaseId": 69339468,
+  "nameWithOwner": "FAIRDataTeam/FAIRDataPoint",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2016-09-27T09:14:46Z",
+  "description": "The reference implementation of the FAIR Data Point specification.",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c30b350881e15351f8ea21ae605f8025aa4c6bf0"
+   }
+  },
+  "recent": {
+   "totalCount": 176
+  }
+ },
+ "frame_path": "screen-cache-v1/69339468/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 151,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

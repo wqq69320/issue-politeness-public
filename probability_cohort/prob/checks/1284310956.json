@@ -1,0 +1,50 @@
+{
+ "repo": "EncoreKaraoke/Encore",
+ "repo_id": 1284310956,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "EncoreKaraoke/Encore",
+  "databaseId": 1284310956,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Simple, fast, karoake app that just works.",
+  "createdAt": "2026-06-29T18:28:08Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 756
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "52eb6e407aa6b162d3c793310575ca662fc75ac8"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1284310956/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 443
+}

@@ -1,0 +1,454 @@
+{
+ "repo": "george8188625/Create-Diesel-Generators",
+ "repo_id": 659287829,
+ "status": "eligible",
+ "reason": "",
+ "license_spdx": "MIT",
+ "N_eligible": 206,
+ "quarter_counts": {
+  "2025Q1": 22,
+  "2025Q2": 14,
+  "2025Q3": 39,
+  "2025Q4": 20,
+  "2026Q1": 24,
+  "2026Q2": 53,
+  "2026Q3": 30
+ },
+ "pi_issue_given_repo": 0.4854368932038835,
+ "selected": [
+  {
+   "number": 339,
+   "created_at": "2026-06-08T06:15:32Z"
+  },
+  {
+   "number": 156,
+   "created_at": "2025-04-11T23:46:19Z"
+  },
+  {
+   "number": 163,
+   "created_at": "2025-05-21T01:08:55Z"
+  },
+  {
+   "number": 350,
+   "created_at": "2026-06-21T11:57:22Z"
+  },
+  {
+   "number": 197,
+   "created_at": "2025-08-12T04:05:17Z"
+  },
+  {
+   "number": 372,
+   "created_at": "2026-08-02T15:01:20Z"
+  },
+  {
+   "number": 243,
+   "created_at": "2025-11-25T10:09:59Z"
+  },
+  {
+   "number": 256,
+   "created_at": "2026-01-17T15:54:50Z"
+  },
+  {
+   "number": 320,
+   "created_at": "2026-05-15T16:46:51Z"
+  },
+  {
+   "number": 260,
+   "created_at": "2026-02-02T03:21:48Z"
+  },
+  {
+   "number": 204,
+   "created_at": "2025-08-16T17:45:05Z"
+  },
+  {
+   "number": 400,
+   "created_at": "2026-10-11T16:05:02Z"
+  },
+  {
+   "number": 268,
+   "created_at": "2026-03-08T21:13:37Z"
+  },
+  {
+   "number": 255,
+   "created_at": "2026-01-17T10:45:10Z"
+  },
+  {
+   "number": 218,
+   "created_at": "2025-09-20T20:58:01Z"
+  },
+  {
+   "number": 216,
+   "created_at": "2025-09-19T03:27:13Z"
+  },
+  {
+   "number": 185,
+   "created_at": "2025-07-27T10:10:03Z"
+  },
+  {
+   "number": 233,
+   "created_at": "2025-11-02T09:12:22Z"
+  },
+  {
+   "number": 133,
+   "created_at": "2025-02-26T18:22:39Z"
+  },
+  {
+   "number": 139,
+   "created_at": "2025-03-07T17:18:56Z"
+  },
+  {
+   "number": 314,
+   "created_at": "2026-05-11T16:55:05Z"
+  },
+  {
+   "number": 267,
+   "created_at": "2026-03-05T04:18:55Z"
+  },
+  {
+   "number": 357,
+   "created_at": "2026-07-03T09:25:16Z"
+  },
+  {
+   "number": 396,
+   "created_at": "2026-09-24T18:56:36Z"
+  },
+  {
+   "number": 210,
+   "created_at": "2025-09-01T18:26:54Z"
+  },
+  {
+   "number": 394,
+   "created_at": "2026-09-07T13:13:49Z"
+  },
+  {
+   "number": 338,
+   "created_at": "2026-06-08T00:12:10Z"
+  },
+  {
+   "number": 134,
+   "created_at": "2025-02-27T00:55:49Z"
+  },
+  {
+   "number": 371,
+   "created_at": "2026-08-02T14:52:38Z"
+  },
+  {
+   "number": 222,
+   "created_at": "2025-09-29T21:54:00Z"
+  },
+  {
+   "number": 164,
+   "created_at": "2025-05-22T08:16:34Z"
+  },
+  {
+   "number": 215,
+   "created_at": "2025-09-13T02:04:45Z"
+  },
+  {
+   "number": 317,
+   "created_at": "2026-05-14T02:32:10Z"
+  },
+  {
+   "number": 342,
+   "created_at": "2026-06-09T16:03:36Z"
+  },
+  {
+   "number": 188,
+   "created_at": "2025-07-31T01:21:52Z"
+  },
+  {
+   "number": 377,
+   "created_at": "2026-08-09T11:54:44Z"
+  },
+  {
+   "number": 241,
+   "created_at": "2025-11-14T23:34:42Z"
+  },
+  {
+   "number": 352,
+   "created_at": "2026-06-23T14:33:22Z"
+  },
+  {
+   "number": 285,
+   "created_at": "2026-04-19T15:38:46Z"
+  },
+  {
+   "number": 397,
+   "created_at": "2026-09-30T20:45:43Z"
+  },
+  {
+   "number": 165,
+   "created_at": "2025-05-22T08:47:52Z"
+  },
+  {
+   "number": 266,
+   "created_at": "2026-03-01T06:52:25Z"
+  },
+  {
+   "number": 313,
+   "created_at": "2026-05-11T03:05:13Z"
+  },
+  {
+   "number": 246,
+   "created_at": "2025-12-11T16:51:48Z"
+  },
+  {
+   "number": 280,
+   "created_at": "2026-04-04T07:50:13Z"
+  },
+  {
+   "number": 374,
+   "created_at": "2026-08-06T00:10:30Z"
+  },
+  {
+   "number": 369,
+   "created_at": "2026-08-02T10:45:32Z"
+  },
+  {
+   "number": 159,
+   "created_at": "2025-04-18T09:36:52Z"
+  },
+  {
+   "number": 206,
+   "created_at": "2025-08-24T03:01:11Z"
+  },
+  {
+   "number": 214,
+   "created_at": "2025-09-12T23:30:06Z"
+  },
+  {
+   "number": 242,
+   "created_at": "2025-11-16T17:26:15Z"
+  },
+  {
+   "number": 386,
+   "created_at": "2026-08-25T09:02:10Z"
+  },
+  {
+   "number": 308,
+   "created_at": "2026-05-08T14:22:12Z"
+  },
+  {
+   "number": 194,
+   "created_at": "2025-08-09T14:35:23Z"
+  },
+  {
+   "number": 332,
+   "created_at": "2026-05-31T15:34:38Z"
+  },
+  {
+   "number": 136,
+   "created_at": "2025-03-06T00:07:48Z"
+  },
+  {
+   "number": 147,
+   "created_at": "2025-03-12T19:48:35Z"
+  },
+  {
+   "number": 174,
+   "created_at": "2025-07-16T06:55:35Z"
+  },
+  {
+   "number": 258,
+   "created_at": "2026-01-24T16:56:08Z"
+  },
+  {
+   "number": 362,
+   "created_at": "2026-07-24T13:39:37Z"
+  },
+  {
+   "number": 379,
+   "created_at": "2026-08-17T10:58:28Z"
+  },
+  {
+   "number": 252,
+   "created_at": "2026-01-11T15:24:59Z"
+  },
+  {
+   "number": 182,
+   "created_at": "2025-07-24T16:00:20Z"
+  },
+  {
+   "number": 366,
+   "created_at": "2026-07-31T17:27:04Z"
+  },
+  {
+   "number": 158,
+   "created_at": "2025-04-18T08:35:08Z"
+  },
+  {
+   "number": 359,
+   "created_at": "2026-07-13T14:56:45Z"
+  },
+  {
+   "number": 179,
+   "created_at": "2025-07-17T09:30:25Z"
+  },
+  {
+   "number": 249,
+   "created_at": "2026-01-03T07:07:53Z"
+  },
+  {
+   "number": 364,
+   "created_at": "2026-07-30T19:02:35Z"
+  },
+  {
+   "number": 226,
+   "created_at": "2025-10-10T02:58:16Z"
+  },
+  {
+   "number": 286,
+   "created_at": "2026-04-20T13:24:26Z"
+  },
+  {
+   "number": 143,
+   "created_at": "2025-03-09T10:44:46Z"
+  },
+  {
+   "number": 173,
+   "created_at": "2025-07-05T02:25:07Z"
+  },
+  {
+   "number": 292,
+   "created_at": "2026-04-28T11:22:16Z"
+  },
+  {
+   "number": 295,
+   "created_at": "2026-05-02T20:47:19Z"
+  },
+  {
+   "number": 294,
+   "created_at": "2026-04-30T04:24:04Z"
+  },
+  {
+   "number": 224,
+   "created_at": "2025-09-30T18:28:34Z"
+  },
+  {
+   "number": 399,
+   "created_at": "2026-10-10T23:17:24Z"
+  },
+  {
+   "number": 148,
+   "created_at": "2025-03-13T17:12:48Z"
+  },
+  {
+   "number": 132,
+   "created_at": "2025-02-26T16:27:22Z"
+  },
+  {
+   "number": 259,
+   "created_at": "2026-02-01T11:17:45Z"
+  },
+  {
+   "number": 212,
+   "created_at": "2025-09-02T14:49:09Z"
+  },
+  {
+   "number": 346,
+   "created_at": "2026-06-16T13:33:29Z"
+  },
+  {
+   "number": 130,
+   "created_at": "2025-02-11T19:45:56Z"
+  },
+  {
+   "number": 263,
+   "created_at": "2026-02-14T19:39:02Z"
+  },
+  {
+   "number": 265,
+   "created_at": "2026-02-20T12:11:28Z"
+  },
+  {
+   "number": 262,
+   "created_at": "2026-02-09T15:52:25Z"
+  },
+  {
+   "number": 343,
+   "created_at": "2026-06-13T07:10:31Z"
+  },
+  {
+   "number": 127,
+   "created_at": "2025-01-24T07:53:35Z"
+  },
+  {
+   "number": 316,
+   "created_at": "2026-05-13T19:29:39Z"
+  },
+  {
+   "number": 290,
+   "created_at": "2026-04-25T09:40:07Z"
+  },
+  {
+   "number": 392,
+   "created_at": "2026-09-05T08:43:24Z"
+  },
+  {
+   "number": 277,
+   "created_at": "2026-03-29T13:19:30Z"
+  },
+  {
+   "number": 264,
+   "created_at": "2026-02-18T04:54:12Z"
+  },
+  {
+   "number": 279,
+   "created_at": "2026-04-02T16:23:44Z"
+  },
+  {
+   "number": 247,
+   "created_at": "2025-12-23T06:10:06Z"
+  },
+  {
+   "number": 335,
+   "created_at": "2026-06-03T13:30:33Z"
+  },
+  {
+   "number": 272,
+   "created_at": "2026-03-19T16:48:35Z"
+  },
+  {
+   "number": 281,
+   "created_at": "2026-04-04T15:08:36Z"
+  },
+  {
+   "number": 180,
+   "created_at": "2025-07-17T17:21:28Z"
+  }
+ ],
+ "metadata": {
+  "nameWithOwner": "george8188625/Create-Diesel-Generators",
+  "databaseId": 659287829,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Source code of Create Diesel Generators mod",
+  "createdAt": "2023-06-27T14:09:13Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 330
+  },
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "150ff6ea6b809e6c7ce7138df5c7be9fbf807c15"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/659287829/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 218,
+ "license_evidence": {
+  "source": "GitHub licenseInfo"
+ }
+}

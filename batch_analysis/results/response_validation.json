@@ -1,0 +1,10 @@
+{
+  "unique": 23732,
+  "requeried": 2346,
+  "late_replies": 1734,
+  "dispositions": {
+    "known": 15519,
+    "none": 8187,
+    "comment_author_unknown": 26
+  }
+}

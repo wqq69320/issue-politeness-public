@@ -1,0 +1,48 @@
+{
+ "repo": "asonas/weblog.ason.as",
+ "repo_id": 1335130954,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "asonas/weblog.ason.as",
+  "databaseId": 1335130954,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": null,
+  "createdAt": "2026-08-15T13:57:53Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 203
+  },
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "980609d19f16af7588bbfeb748f3901d1ced01f1"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1335130954/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 203
+}

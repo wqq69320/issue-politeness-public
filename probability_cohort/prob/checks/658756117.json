@@ -1,0 +1,50 @@
+{
+ "repo": "takara9/marmot",
+ "repo_id": 658756117,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "takara9/marmot",
+  "databaseId": 658756117,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "検証、実験、そして学習のための、簡便で高速な仮想サーバーの実行環境",
+  "createdAt": "2023-06-26T12:32:25Z",
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "issues": {
+   "totalCount": 292
+  },
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "de55ad372d61aa9ef61b217da9dfc59747c81c44"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/658756117/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 279
+}

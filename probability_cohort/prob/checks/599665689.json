@@ -1,0 +1,29 @@
+{
+ "repo": "Riccardalina/Abonax-Website",
+ "repo_id": 599665689,
+ "status": "ineligible",
+ "reason": "fewer_than_18_issues_in_upper_bound",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": null,
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 599665689,
+  "nameWithOwner": "Riccardalina/Abonax-Website",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": true,
+  "createdAt": "2023-02-09T16:15:12Z",
+  "description": null,
+  "primaryLanguage": null,
+  "licenseInfo": null,
+  "defaultBranchRef": null,
+  "recent": {
+   "totalCount": 15
+  }
+ }
+}

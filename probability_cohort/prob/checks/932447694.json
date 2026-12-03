@@ -1,0 +1,50 @@
+{
+ "repo": "chariot-group/Chariot",
+ "repo_id": 932447694,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "chariot-group/Chariot",
+  "databaseId": 932447694,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Web toolbox for Dungeon Masters",
+  "createdAt": "2025-02-13T23:34:41Z",
+  "licenseInfo": {
+   "spdxId": "NOASSERTION"
+  },
+  "issues": {
+   "totalCount": 358
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "57a153d0f6bc4940daea64f16d44627665aa33f9"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/932447694/inventory.json",
+ "frame_complete": false,
+ "raw_issues_seen": 170
+}

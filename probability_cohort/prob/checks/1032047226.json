@@ -1,0 +1,48 @@
+{
+ "repo": "ctcpip/meet",
+ "repo_id": 1032047226,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "databaseId": 1032047226,
+  "nameWithOwner": "ctcpip/meet",
+  "isPrivate": false,
+  "visibility": "PUBLIC",
+  "isFork": true,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "isEmpty": false,
+  "createdAt": "2025-08-04T18:10:39Z",
+  "description": "Create a meeting issue on a schedule",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9cbb57c93a2474d5d1ed445033adfc85a4a7921f"
+   }
+  },
+  "recent": {
+   "totalCount": 82
+  }
+ },
+ "frame_path": "screen-cache-v1/1032047226/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 82
+}

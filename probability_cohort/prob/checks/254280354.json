@@ -1,0 +1,61 @@
+{
+ "repo": "meetzaveri/craftbase",
+ "repo_id": 254280354,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "meetzaveri/craftbase",
+  "databaseId": 254280354,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "online open source whiteboard — sketch ideas, share boards . No signup/login required.",
+  "createdAt": "2020-04-09T05:34:35Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 43
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "react"
+     }
+    },
+    {
+     "topic": {
+      "name": "canvas"
+     }
+    }
+   ]
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "64444ae798a222bf109fe8a3941b5f06cdf57554"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/254280354/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 30
+}

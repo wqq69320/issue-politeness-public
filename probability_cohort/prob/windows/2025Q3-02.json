@@ -1,0 +1,152 @@
+{
+ "window": {
+  "window_id": "2025Q3-02",
+  "stratum": "2025Q3",
+  "offset_minute": 26795,
+  "start": "2025-07-19T14:35:00Z",
+  "end_exclusive": "2025-07-19T14:36:00Z"
+ },
+ "rows": [
+  {
+   "repo": "hathach/tinyusb",
+   "number": 3180,
+   "issue_id": 3245347849,
+   "created_at": "2025-07-19T14:35:02Z"
+  },
+  {
+   "repo": "high-u/vector-search-for-md-docs",
+   "number": 10,
+   "issue_id": 3245347899,
+   "created_at": "2025-07-19T14:35:06Z"
+  },
+  {
+   "repo": "anish2105/MetroPulse",
+   "number": 5,
+   "issue_id": 3245347898,
+   "created_at": "2025-07-19T14:35:06Z"
+  },
+  {
+   "repo": "juicedata/juicefs",
+   "number": 6273,
+   "issue_id": 3245347965,
+   "created_at": "2025-07-19T14:35:13Z"
+  },
+  {
+   "repo": "meta-llama/llama-api-typescript",
+   "number": 21,
+   "issue_id": 3245347973,
+   "created_at": "2025-07-19T14:35:13Z"
+  },
+  {
+   "repo": "uos-zetin/linetracer-counter",
+   "number": 44,
+   "issue_id": 3245347981,
+   "created_at": "2025-07-19T14:35:14Z"
+  },
+  {
+   "repo": "high-u/vector-search-for-md-docs",
+   "number": 11,
+   "issue_id": 3245348023,
+   "created_at": "2025-07-19T14:35:19Z"
+  },
+  {
+   "repo": "studiogangster/sensibull-realtime-options-api-ingestor",
+   "number": 7,
+   "issue_id": 3245348027,
+   "created_at": "2025-07-19T14:35:19Z"
+  },
+  {
+   "repo": "QuickBackupMultiMod-Dev/QuickBackupM-Reforged",
+   "number": 6,
+   "issue_id": 3245348040,
+   "created_at": "2025-07-19T14:35:21Z"
+  },
+  {
+   "repo": "elasticdotventures/_b00t_",
+   "number": 31,
+   "issue_id": 3245348064,
+   "created_at": "2025-07-19T14:35:23Z"
+  },
+  {
+   "repo": "rustdesk/rustdesk-server",
+   "number": 575,
+   "issue_id": 3245348120,
+   "created_at": "2025-07-19T14:35:30Z"
+  },
+  {
+   "repo": "Deathhush/vscode-portfolio-insight",
+   "number": 60,
+   "issue_id": 3245348155,
+   "created_at": "2025-07-19T14:35:34Z"
+  },
+  {
+   "repo": "Salesr4/PI_biblioteca_2bim",
+   "number": 4,
+   "issue_id": 3245348180,
+   "created_at": "2025-07-19T14:35:36Z"
+  },
+  {
+   "repo": "iyear/tdl",
+   "number": 1003,
+   "issue_id": 3245348179,
+   "created_at": "2025-07-19T14:35:36Z"
+  },
+  {
+   "repo": "ryomeblog/shin-lifeplan-app",
+   "number": 3,
+   "issue_id": 3245348238,
+   "created_at": "2025-07-19T14:35:44Z"
+  },
+  {
+   "repo": "HL7Austria/ELGA-MOPED-R5",
+   "number": 563,
+   "issue_id": 3245348241,
+   "created_at": "2025-07-19T14:35:44Z"
+  },
+  {
+   "repo": "ietf-wg-asdf/asdf-nipc",
+   "number": 123,
+   "issue_id": 3245348251,
+   "created_at": "2025-07-19T14:35:45Z"
+  },
+  {
+   "repo": "scala/docs.scala-lang",
+   "number": 3201,
+   "issue_id": 3245348261,
+   "created_at": "2025-07-19T14:35:46Z"
+  },
+  {
+   "repo": "DaniloTorquatoDev/CadastroDeNinjas",
+   "number": 3,
+   "issue_id": 3245348266,
+   "created_at": "2025-07-19T14:35:47Z"
+  },
+  {
+   "repo": "OSGeo/gdal",
+   "number": 12768,
+   "issue_id": 3245348272,
+   "created_at": "2025-07-19T14:35:47Z"
+  },
+  {
+   "repo": "anish2105/MetroPulse",
+   "number": 6,
+   "issue_id": 3245348321,
+   "created_at": "2025-07-19T14:35:51Z"
+  },
+  {
+   "repo": "Rahmaa-aa/Refugee-Camp",
+   "number": 6,
+   "issue_id": 3245348400,
+   "created_at": "2025-07-19T14:35:59Z"
+  }
+ ],
+ "subqueries": [
+  {
+   "start": "2025-07-19T14:35:00Z",
+   "end_exclusive": "2025-07-19T14:36:00Z",
+   "total_count": 22,
+   "incomplete_results": false,
+   "enumerated": 22
+  }
+ ]
+}

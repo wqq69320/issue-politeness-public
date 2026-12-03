@@ -1,0 +1,48 @@
+{
+ "repo": "fernandolisboa/fetha",
+ "repo_id": 1354638877,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 0,
+  "2026Q2": 0,
+  "2026Q3": 0
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "fernandolisboa/fetha",
+  "databaseId": 1354638877,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "Personal trading & investment lab: market data, options engine, backtests, AI decision journal",
+  "createdAt": "2026-09-02T10:40:15Z",
+  "licenseInfo": null,
+  "issues": {
+   "totalCount": 176
+  },
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "27f266dab4ad26e10a2198e92db6aaa92756c123"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1354638877/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 149
+}

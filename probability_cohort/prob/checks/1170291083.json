@@ -1,0 +1,50 @@
+{
+ "repo": "xingkongliang/skills-manager",
+ "repo_id": 1170291083,
+ "status": "ineligible",
+ "reason": "insufficient_quarters",
+ "license_spdx": null,
+ "N_eligible": null,
+ "quarter_counts": {
+  "2025Q1": 0,
+  "2025Q2": 0,
+  "2025Q3": 0,
+  "2025Q4": 0,
+  "2026Q1": 5,
+  "2026Q2": 34,
+  "2026Q3": 49
+ },
+ "pi_issue_given_repo": null,
+ "selected": [],
+ "metadata": {
+  "nameWithOwner": "xingkongliang/skills-manager",
+  "databaseId": 1170291083,
+  "isPrivate": false,
+  "isFork": false,
+  "isArchived": false,
+  "hasIssuesEnabled": true,
+  "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "createdAt": "2026-03-02T00:38:18Z",
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "issues": {
+   "totalCount": 474
+  },
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "repositoryTopics": {
+   "nodes": []
+  },
+  "visibility": "PUBLIC",
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8bce085df8c209923a1dd79dc5777d5ca8a1cf5d"
+   }
+  }
+ },
+ "frame_path": "screen-cache-v1/1170291083/inventory.json",
+ "frame_complete": true,
+ "raw_issues_seen": 425
+}
